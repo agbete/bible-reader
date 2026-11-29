@@ -353,9 +353,8 @@ Joel;Joël;2;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolut
 Joel;Joël;2;5;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Construct";14/h6186;6186;array.
 Joel;Joël;2;6;DBY90;en;texte_brut;;;;Before them
 Joel;Joël;2;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h5971;5971;the peoples
-Joel;Joël;2;6;DBY90;en;texte_brut;;;;are
-Joel;Joël;2;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";2/h2342;2342;in
-Joel;Joël;2;6;DBY90;en;texte_brut;;;;anguish:
+Joel;Joël;2;6;DBY90;en;texte_brut;;;;are in
+Joel;Joël;2;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";2/h2342;2342;anguish:
 Joel;Joël;2;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h3605;3605;all
 Joel;Joël;2;6;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";5/h6440;6440;faces
 Joel;Joël;2;6;DBY90;en;texte_brut;;;;turn pale.
@@ -381,9 +380,11 @@ Joel;Joël;2;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constr
 Joel;Joël;2;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural ; Suffix: Paragogic Nun";7/h3212;3212;they march
 Joel;Joël;2;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h1397;1397;every one
 Joel;Joël;2;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h4546;4546;"in his path;"
-Joel;Joël;2;8;DBY90;en;reference;"Preposition ; Conjunction";8/h1157;1157;and
+Joel;Joël;2;8;DBY90;en;texte_brut;;;;and
 Joel;Joël;2;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";10/h5307;5307;fall
-Joel;Joël;2;8;DBY90;en;texte_brut;;;;amid weapons, but are
+Joel;Joël;2;8;DBY90;en;reference;"Preposition ; Conjunction";8/h1157;1157;amid
+Joel;Joël;2;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h7973;7973;weapons,
+Joel;Joël;2;8;DBY90;en;texte_brut;;;;but are
 Joel;Joël;2;8;DBY90;en;reference;"Particle ; Particle: Negative";11/h3808;3808;not
 Joel;Joël;2;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";12/h1214;1214;wounded.
 Joel;Joël;2;9;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";2/h8264;8264;They spread themselves over
@@ -432,11 +433,8 @@ Joel;Joël;2;11;DBY90;en;texte_brut;;;;and
 Joel;Joël;2;11;DBY90;en;reference;Adverb;19/h3966;3966;very
 Joel;Joël;2;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Participle Active Masculine Singular Absolute";18/h3372;3372;"terrible;"
 Joel;Joël;2;11;DBY90;en;reference;"Particle ; Conjunction ; Particle: Interrogative";20/h4310;4310;and who
-Joel;Joël;2;11;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";21/h3557;3557;can
-Joel;Joël;2;11;DBY90;en;texte_brut;;;;bear
-Joel;Joël;2;11;DBY90;en;texte_brut;;;;it?
-Joel;Joël;2;12;DBY90;en;texte_brut;;;;Yet
-Joel;Joël;2;12;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";1/h1571;1571;even
+Joel;Joël;2;11;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";21/h3557;3557;can bear it?
+Joel;Joël;2;12;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";1/h1571;1571;Yet even
 Joel;Joël;2;12;DBY90;en;reference;Adverb;2/h6258;6258;now,
 Joel;Joël;2;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h5002;5002;saith
 Joel;Joël;2;12;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;Jehovah,
@@ -476,7 +474,8 @@ Joel;Joël;2;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential
 Joel;Joël;2;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) 3rd Person Masculine Singular";5/h7604;7604;and leave
 Joel;Joël;2;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h1293;1293;a blessing
 Joel;Joël;2;14;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";6/h0310;310;behind him,
-Joel;Joël;2;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h4503;4503;an oblation
+Joel;Joël;2;14;DBY90;en;texte_brut;;;;an
+Joel;Joël;2;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h4503;4503;oblation
 Joel;Joël;2;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";9/h5262;5262;and a drink-offering
 Joel;Joël;2;14;DBY90;en;texte_brut;;;;for
 Joel;Joël;2;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";10/h3068;3068;Jehovah
@@ -570,7 +569,7 @@ Joel;Joël;2;20;DBY90;en;mot_ajoute;;;;[that cometh]
 Joel;Joël;2;20;DBY90;en;texte_brut;;;;from
 Joel;Joël;2;20;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";2/h6830;6830;the north,
 Joel;Joël;2;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Singular";5/h5080;5080;and will drive him
-Joel;Joël;2;20;DBY90;en;reference;Preposition;6/h0413;413;into
+Joel;Joël;2;20;DBY90;en;texte_brut;;;;into
 Joel;Joël;2;20;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";7/h0776;776;a land
 Joel;Joël;2;20;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";8/h6723;6723;barren
 Joel;Joël;2;20;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";9/h8077;8077;and desolate,
@@ -592,7 +591,9 @@ Joel;Joël;2;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Constr
 Joel;Joël;2;20;DBY90;en;texte_brut;;;;odour
 Joel;Joël;2;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";21/h5927;5927;shall come up,
 Joel;Joël;2;20;DBY90;en;reference;Conjunction;23/h3588;3588;for
-Joel;Joël;2;20;DBY90;en;texte_brut;;;;he hath exalted himself to do
+Joel;Joël;2;20;DBY90;en;texte_brut;;;;he hath exalted
+Joel;Joël;2;20;DBY90;en;reference;Preposition;6/h0413;413;himself
+Joel;Joël;2;20;DBY90;en;texte_brut;;;;to do
 Joel;Joël;2;20;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";24/h1431;1431;great things.
 Joel;Joël;2;21;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Feminine Singular";2/h3372;3372;–Fear
 Joel;Joël;2;21;DBY90;en;reference;"Particle ; Particle: Negative";1/h0408;408;not,
@@ -621,10 +622,11 @@ Joel;Joël;2;22;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolu
 Joel;Joël;2;22;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Singular Absolute";14/h1612;1612;and the vine
 Joel;Joël;2;22;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";15/h5414;5414;yield
 Joel;Joël;2;22;DBY90;en;texte_brut;;;;full increase.
-Joel;Joël;2;23;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";3/h1523;1523;And
+Joel;Joël;2;23;DBY90;en;texte_brut;;;;And
 Joel;Joël;2;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";1/h1121;1121;ye, children
 Joel;Joël;2;23;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h6726;6726;of Zion,
-Joel;Joël;2;23;DBY90;en;texte_brut;;;;be glad
+Joel;Joël;2;23;DBY90;en;texte_brut;;;;be
+Joel;Joël;2;23;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";3/h1523;1523;glad
 Joel;Joël;2;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Plural";4/h8055;8055;and rejoice
 Joel;Joël;2;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h3068;3068;in Jehovah
 Joel;Joël;2;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";6/h0430;430;"your God;"
@@ -632,14 +634,13 @@ Joel;Joël;2;23;DBY90;en;reference;Conjunction;7/h3588;3588;for
 Joel;Joël;2;23;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";8/h5414;5414;he giveth
 Joel;Joël;2;23;DBY90;en;texte_brut;;;;you
 Joel;Joël;2;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h4175;4175;the early rain
-Joel;Joël;2;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";10/h6666;6666;in
-Joel;Joël;2;23;DBY90;en;texte_brut;;;;due measure,
+Joel;Joël;2;23;DBY90;en;texte_brut;;;;in due measure,
 Joel;Joël;2;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h3381;3381;and he causeth to come down
 Joel;Joël;2;23;DBY90;en;texte_brut;;;;for you
 Joel;Joël;2;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h1653;1653;the rain,
 Joel;Joël;2;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h4175;4175;the early rain,
 Joel;Joël;2;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";14/h4456;4456;and the latter rain
-Joel;Joël;2;23;DBY90;en;texte_brut;;;;at the beginning
+Joel;Joël;2;23;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";15/h7223;7223;at the beginning
 Joel;Joël;2;23;DBY90;en;mot_ajoute;;;;[of the season].
 Joel;Joël;2;24;DBY90;en;texte_brut;;;;And
 Joel;Joël;2;24;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Plural Absolute";2/h1637;1637;the floors
@@ -737,7 +738,8 @@ Joel;Joël;2;30;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Singu
 Joel;Joël;2;30;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct";7/h8490;8490;and pillars
 Joel;Joël;2;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h6227;6227;of smoke.
 Joel;Joël;2;31;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";1/h8121;8121;The sun
-Joel;Joël;2;31;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";2/h2015;2015;shall be changed to
+Joel;Joël;2;31;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";2/h2015;2015;shall be changed
+Joel;Joël;2;31;DBY90;en;texte_brut;;;;to
 Joel;Joël;2;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";3/h2822;2822;darkness,
 Joel;Joël;2;31;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h3394;3394;and the moon
 Joel;Joël;2;31;DBY90;en;texte_brut;;;;to
@@ -798,13 +800,13 @@ Joel;Joël;3;2;DBY90;en;reference;Preposition;11/h5921;5921;on
 Joel;Joël;3;2;DBY90;en;texte_brut;;;;account of
 Joel;Joël;3;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";12/h5971;5971;my people
 Joel;Joël;3;2;DBY90;en;texte_brut;;;;and
-Joel;Joël;3;2;DBY90;en;texte_brut;;;;mine
+Joel;Joël;3;2;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";18/h0853;853;mine
 Joel;Joël;3;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";13/h5159;5159;inheritance,
 Joel;Joël;3;2;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3478;3478;Israel,
 Joel;Joël;3;2;DBY90;en;reference;"Particle ; Particle: Relative";15/h0834;834;whom
 Joel;Joël;3;2;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Common Plural";16/h6340;6340;they have scattered
 Joel;Joël;3;2;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";17/h1471;1471;among the nations:
-Joel;Joël;3;2;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";18/h0853;853;and
+Joel;Joël;3;2;DBY90;en;texte_brut;;;;and
 Joel;Joël;3;2;DBY90;en;texte_brut;;;;they have
 Joel;Joël;3;2;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Common Plural";20/h2505;2505;parted
 Joel;Joël;3;2;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";19/h0776;776;"my land;"
@@ -864,8 +866,10 @@ Joel;Joël;3;6;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3063;3063;of Jud
 Joel;Joël;3;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";3/h1121;1121;and the children
 Joel;Joël;3;6;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3389;3389;of Jerusalem
 Joel;Joël;3;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";5/h4376;4376;have ye sold
-Joel;Joël;3;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";6/h1121;1121;unto
-Joel;Joël;3;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";7/h3125;3125;the children of the Greeks,
+Joel;Joël;3;6;DBY90;en;texte_brut;;;;unto
+Joel;Joël;3;6;DBY90;en;texte_brut;;;;the
+Joel;Joël;3;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";6/h1121;1121;children
+Joel;Joël;3;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";7/h3125;3125;of the Greeks,
 Joel;Joël;3;6;DBY90;en;reference;Preposition;8/h4616;4616;that
 Joel;Joël;3;6;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";9/h7368;7368;ye might remove them far
 Joel;Joël;3;6;DBY90;en;reference;Preposition;10/h5921;5921;from
@@ -995,12 +999,15 @@ Joel;Joël;3;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Pe
 Joel;Joël;3;16;DBY90;en;texte_brut;;;;and
 Joel;Joël;3;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";10/h3068;3068;Jehovah
 Joel;Joël;3;16;DBY90;en;texte_brut;;;;will be
-Joel;Joël;3;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h4268;4268;a shelter for
+Joel;Joël;3;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h4268;4268;a shelter
+Joel;Joël;3;16;DBY90;en;texte_brut;;;;for
 Joel;Joël;3;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h5971;5971;his people,
 Joel;Joël;3;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";13/h4581;4581;and the refuge
 Joel;Joël;3;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";14/h1121;1121;of the children
 Joel;Joël;3;16;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3478;3478;of Israel.
-Joel;Joël;3;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";1/h3045;3045;And ye shall know
+Joel;Joël;3;17;DBY90;en;texte_brut;;;;And
+Joel;Joël;3;17;DBY90;en;texte_brut;;;;ye
+Joel;Joël;3;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";1/h3045;3045;shall know
 Joel;Joël;3;17;DBY90;en;reference;Conjunction;2/h3588;3588;that
 Joel;Joël;3;17;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";3/h0589;589;I,
 Joel;Joël;3;17;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;Jehovah,

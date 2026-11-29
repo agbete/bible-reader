@@ -69,8 +69,7 @@
 1Pet;1 Pierre;1;3;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";21/g0386;386;resurrection
 1Pet;1 Pierre;1;3;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";22/g2424;2424;of Jesus
 1Pet;1 Pierre;1;3;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";23/g5547;5547;Christ
-1Pet;1 Pierre;1;3;DBY90;en;reference;Preposition;24/g1537;1537;from
-1Pet;1 Pierre;1;3;DBY90;en;texte_brut;;;;among
+1Pet;1 Pierre;1;3;DBY90;en;reference;Preposition;24/g1537;1537;from among
 1Pet;1 Pierre;1;3;DBY90;en;mot_ajoute;;;;[the]
 1Pet;1 Pierre;1;3;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";25/g3498;3498;dead,
 1Pet;1 Pierre;1;4;DBY90;en;reference;Preposition;1/g1519;1519;to
@@ -79,7 +78,8 @@
 1Pet;1 Pierre;1;4;DBY90;en;reference;Conjunction;4/g2532;2532;and
 1Pet;1 Pierre;1;4;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";5/g0283;283;undefiled
 1Pet;1 Pierre;1;4;DBY90;en;reference;Conjunction;6/g2532;2532;and
-1Pet;1 Pierre;1;4;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";7/g0263;263;unfading inheritance,
+1Pet;1 Pierre;1;4;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";7/g0263;263;unfading
+1Pet;1 Pierre;1;4;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";2/g2817;2817;inheritance,
 1Pet;1 Pierre;1;4;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Accusative ; Feminine ; Singular";8/g5083;5083;reserved
 1Pet;1 Pierre;1;4;DBY90;en;reference;Preposition;9/g1722;1722;in
 1Pet;1 Pierre;1;4;DBY90;en;mot_ajoute;;;;[the]
@@ -105,13 +105,13 @@
 1Pet;1 Pierre;1;5;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";13/g2540;2540;time.
 1Pet;1 Pierre;1;6;DBY90;en;reference;Preposition;1/g1722;1722, 3739;Wherein
 1Pet;1 Pierre;1;6;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 2nd Person ; Plural";2/g0021;21;ye exult,
-1Pet;1 Pierre;1;6;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";3/g3641;3641;for a little
-1Pet;1 Pierre;1;6;DBY90;en;texte_brut;;;;while at present,
+1Pet;1 Pierre;1;6;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";3/g3641;3641;for a little while
+1Pet;1 Pierre;1;6;DBY90;en;texte_brut;;;;at
+1Pet;1 Pierre;1;6;DBY90;en;reference;Adverb;4/g0737;737;present,
 1Pet;1 Pierre;1;6;DBY90;en;reference;Conditional Particle or Conjunction;5/g1487;1487;if
 1Pet;1 Pierre;1;6;DBY90;en;reference;"Verb ; Present ; Impersonal Active ; Participle ; Nominative ; Neuter ; Singular";6/g1163;1163;needed,
 1Pet;1 Pierre;1;6;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";7/g2076;2076;put
-1Pet;1 Pierre;1;6;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Nominative ; Masculine ; Plural";8/g3076;3076;to
-1Pet;1 Pierre;1;6;DBY90;en;reference;Preposition;9/g1722;1722;grief
+1Pet;1 Pierre;1;6;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Nominative ; Masculine ; Plural";8/g3076;3076;to grief
 1Pet;1 Pierre;1;6;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Plural";10/g4164;4164;by various
 1Pet;1 Pierre;1;6;DBY90;en;texte_brut;;;;trials,
 1Pet;1 Pierre;1;7;DBY90;en;reference;Conjunction;1/g2443;2443;that
@@ -149,8 +149,8 @@
 1Pet;1 Pierre;1;8;DBY90;en;reference;"Relative Pronoun ; Accusative ; Masculine ; Singular";6/g3739;3739;whom
 1Pet;1 Pierre;1;8;DBY90;en;mot_ajoute;;;;[though]
 1Pet;1 Pierre;1;8;DBY90;en;reference;Adverb;7/g0737;737;not now
-1Pet;1 Pierre;1;8;DBY90;en;texte_brut;;;;looking,
-1Pet;1 Pierre;1;8;DBY90;en;reference;Conjunction;11/g1161;1161;but
+1Pet;1 Pierre;1;8;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";9/g3708;3708;looking,
+1Pet;1 Pierre;1;8;DBY90;en;texte_brut;;;;but
 1Pet;1 Pierre;1;8;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";10/g4100;4100;believing,
 1Pet;1 Pierre;1;8;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 2nd Person ; Plural";12/g0021;21;ye exult
 1Pet;1 Pierre;1;8;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";13/g5479;5479;with joy
@@ -173,13 +173,15 @@
 1Pet;1 Pierre;1;10;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Singular";2/g3739;3739;which
 1Pet;1 Pierre;1;10;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";3/g4991;4991;salvation
 1Pet;1 Pierre;1;10;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";7/g4396;4396;prophets,
-1Pet;1 Pierre;1;10;DBY90;en;texte_brut;;;;who have
+1Pet;1 Pierre;1;10;DBY90;en;texte_brut;;;;who
+1Pet;1 Pierre;1;10;DBY90;en;texte_brut;;;;have
 1Pet;1 Pierre;1;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Plural";12/g4395;4395;prophesied
 1Pet;1 Pierre;1;10;DBY90;en;reference;Preposition;8/g4012;4012;of
 1Pet;1 Pierre;1;10;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";11/g5485;5485;the grace
 1Pet;1 Pierre;1;10;DBY90;en;reference;Preposition;9/g1519;1519;towards
 1Pet;1 Pierre;1;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";10/g5209;5209;you,
-1Pet;1 Pierre;1;10;DBY90;en;texte_brut;;;;"sought out and searched out;"
+1Pet;1 Pierre;1;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Plural";4/g1567;1567;sought
+1Pet;1 Pierre;1;10;DBY90;en;texte_brut;;;;"out and searched out;"
 1Pet;1 Pierre;1;11;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";1/g2045;2045;searching
 1Pet;1 Pierre;1;11;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Accusative ; Masculine ; Singular";2/g5101;5101;what,
 1Pet;1 Pierre;1;11;DBY90;en;reference;Particle, Disjunctive Particle;3/g2228;2228;or
@@ -201,8 +203,7 @@
 1Pet;1 Pierre;1;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";14/g5547;5547;Christ,
 1Pet;1 Pierre;1;11;DBY90;en;reference;Conjunction;16/g2532;2532;and
 1Pet;1 Pierre;1;11;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";18/g1391;1391;the glories
-1Pet;1 Pierre;1;11;DBY90;en;reference;Preposition;17/g3326;3326;after
-1Pet;1 Pierre;1;11;DBY90;en;texte_brut;;;;these.
+1Pet;1 Pierre;1;11;DBY90;en;texte_brut;;;;after these.
 1Pet;1 Pierre;1;12;DBY90;en;reference;"Relative Pronoun ; Dative ; Masculine ; Plural";1/g3739;3739;To whom
 1Pet;1 Pierre;1;12;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";2/g0601;601;it was revealed,
 1Pet;1 Pierre;1;12;DBY90;en;reference;Conjunction;3/g3754;3754;that
@@ -303,9 +304,10 @@
 1Pet;1 Pierre;1;17;DBY90;en;reference;Adverb;6/g0678;678;of persons,
 1Pet;1 Pierre;1;17;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Masculine ; Singular";7/g2919;2919;judges
 1Pet;1 Pierre;1;17;DBY90;en;reference;Preposition;8/g2596;2596;according to
-1Pet;1 Pierre;1;17;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";9/g1538;1538;the
+1Pet;1 Pierre;1;17;DBY90;en;texte_brut;;;;the
 1Pet;1 Pierre;1;17;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";10/g2041;2041;work
-1Pet;1 Pierre;1;17;DBY90;en;texte_brut;;;;of each,
+1Pet;1 Pierre;1;17;DBY90;en;texte_brut;;;;of
+1Pet;1 Pierre;1;17;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";9/g1538;1538;each,
 1Pet;1 Pierre;1;17;DBY90;en;reference;"Verb ; Second Aorist ; Passive ; Imperative ; 2nd Person ; Plural";16/g0390;390;pass
 1Pet;1 Pierre;1;17;DBY90;en;texte_brut;;;;your
 1Pet;1 Pierre;1;17;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";15/g5550;5550;time
@@ -357,22 +359,23 @@
 1Pet;1 Pierre;1;20;DBY90;en;texte_brut;;;;been
 1Pet;1 Pierre;1;20;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Genitive ; Masculine ; Singular";6/g5319;5319;manifested
 1Pet;1 Pierre;1;20;DBY90;en;reference;Preposition;8/g1909;1909;at
-1Pet;1 Pierre;1;20;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";9/g2078;2078;the
-1Pet;1 Pierre;1;20;DBY90;en;texte_brut;;;;end of
+1Pet;1 Pierre;1;20;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";9/g2078;2078;the end
+1Pet;1 Pierre;1;20;DBY90;en;texte_brut;;;;of
 1Pet;1 Pierre;1;20;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";10/g5550;5550;times
 1Pet;1 Pierre;1;20;DBY90;en;reference;Preposition;11/g1223;1223;for
-1Pet;1 Pierre;1;20;DBY90;en;texte_brut;;;;your sakes,
+1Pet;1 Pierre;1;20;DBY90;en;texte_brut;;;;your
+1Pet;1 Pierre;1;20;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";12/g5209;5209;sakes,
 1Pet;1 Pierre;1;21;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";1/g3588;3588;who
 1Pet;1 Pierre;1;21;DBY90;en;reference;Preposition;2/g1223;1223;by
 1Pet;1 Pierre;1;21;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";3/g0846;846;him
 1Pet;1 Pierre;1;21;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Masculine ; Plural";4/g4100;4100;do believe
 1Pet;1 Pierre;1;21;DBY90;en;reference;Preposition;5/g1519;1519;on
 1Pet;1 Pierre;1;21;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";6/g2316;2316;God,
-1Pet;1 Pierre;1;21;DBY90;en;texte_brut;;;;who
-1Pet;1 Pierre;1;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Accusative ; Masculine ; Singular";7/g1453;1453;has raised
+1Pet;1 Pierre;1;21;DBY90;en;texte_brut;;;;who has
+1Pet;1 Pierre;1;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Accusative ; Masculine ; Singular";7/g1453;1453;raised
 1Pet;1 Pierre;1;21;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";8/g0846;846;him
 1Pet;1 Pierre;1;21;DBY90;en;reference;Preposition;9/g1537;1537;from
-1Pet;1 Pierre;1;21;DBY90;en;texte_brut;;;;among
+1Pet;1 Pierre;1;21;DBY90;en;reference;Preposition;21/g1519;1519;among
 1Pet;1 Pierre;1;21;DBY90;en;mot_ajoute;;;;[the]
 1Pet;1 Pierre;1;21;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";10/g3498;3498;dead
 1Pet;1 Pierre;1;21;DBY90;en;reference;Conjunction;11/g2532;2532;and
@@ -384,8 +387,8 @@
 1Pet;1 Pierre;1;21;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";16/g4102;4102;faith
 1Pet;1 Pierre;1;21;DBY90;en;reference;Conjunction;18/g2532;2532;and
 1Pet;1 Pierre;1;21;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";19/g1680;1680;hope
-1Pet;1 Pierre;1;21;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";20/g1511;1511;should be
-1Pet;1 Pierre;1;21;DBY90;en;reference;Preposition;21/g1519;1519;in
+1Pet;1 Pierre;1;21;DBY90;en;texte_brut;;;;should be
+1Pet;1 Pierre;1;21;DBY90;en;texte_brut;;;;in
 1Pet;1 Pierre;1;21;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";22/g2316;2316;God.
 1Pet;1 Pierre;1;22;DBY90;en;texte_brut;;;;Having
 1Pet;1 Pierre;1;22;DBY90;en;reference;"Verb ; Perfect ; Active ; Participle ; Nominative ; Masculine ; Plural";3/g0048;48;purified
@@ -415,7 +418,10 @@
 1Pet;1 Pierre;1;23;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";7/g0862;862;of incorruptible,
 1Pet;1 Pierre;1;23;DBY90;en;reference;Preposition;8/g1223;1223;by
 1Pet;1 Pierre;1;23;DBY90;en;mot_ajoute;;;;[the]
-1Pet;1 Pierre;1;23;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";9/g3056;3056;living and abiding word
+1Pet;1 Pierre;1;23;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Singular";10/g2198;2198;living
+1Pet;1 Pierre;1;23;DBY90;en;texte_brut;;;;and
+1Pet;1 Pierre;1;23;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Singular";13/g3306;3306;abiding
+1Pet;1 Pierre;1;23;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";9/g3056;3056;word
 1Pet;1 Pierre;1;23;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";11/g2316;2316;of God.
 1Pet;1 Pierre;1;24;DBY90;en;reference;Conjunction;1/g1360;1360;Because
 1Pet;1 Pierre;1;24;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";2/g3956;3956;all
@@ -487,9 +493,7 @@
 1Pet;1 Pierre;2;2;DBY90;en;reference;Conjunction;9/g2443;2443;that
 1Pet;1 Pierre;2;2;DBY90;en;texte_brut;;;;by it
 1Pet;1 Pierre;2;2;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 2nd Person ; Plural";11/g0837;837;ye may grow
-1Pet;1 Pierre;2;2;DBY90;en;texte_brut;;;;up
-1Pet;1 Pierre;2;2;DBY90;en;reference;Preposition;10/g1722;1722, 846;to
-1Pet;1 Pierre;2;2;DBY90;en;texte_brut;;;;salvation,
+1Pet;1 Pierre;2;2;DBY90;en;texte_brut;;;;up to salvation,
 1Pet;1 Pierre;2;3;DBY90;en;reference;Conditional Particle or Conjunction;1/g1512;1512;if indeed
 1Pet;1 Pierre;2;3;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Indicative ; 2nd Person ; Plural";2/g1089;1089;ye have tasted
 1Pet;1 Pierre;2;3;DBY90;en;reference;Conjunction;3/g3754;3754;that
@@ -512,7 +516,7 @@
 1Pet;1 Pierre;2;4;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";12/g2316;2316;God
 1Pet;1 Pierre;2;4;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";13/g1588;1588;chosen,
 1Pet;1 Pierre;2;4;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";14/g1784;1784;precious,
-1Pet;1 Pierre;2;5;DBY90;en;texte_brut;;;;yourselves
+1Pet;1 Pierre;2;5;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Plural";2/g0846;846;yourselves
 1Pet;1 Pierre;2;5;DBY90;en;reference;Conjunction;1/g2532;2532;also,
 1Pet;1 Pierre;2;5;DBY90;en;reference;Adverb;3/g5613;5613;as
 1Pet;1 Pierre;2;5;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";5/g2198;2198;living
@@ -549,9 +553,11 @@
 1Pet;1 Pierre;2;6;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";17/g4100;4100;believes
 1Pet;1 Pierre;2;6;DBY90;en;reference;Preposition;18/g1909;1909;on
 1Pet;1 Pierre;2;6;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";19/g0846;846;him
-1Pet;1 Pierre;2;6;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";21/g2617;2617;shall
+1Pet;1 Pierre;2;6;DBY90;en;texte_brut;;;;shall
 1Pet;1 Pierre;2;6;DBY90;en;reference;Particle, Disjunctive Particle;20/g3361;3361;not
-1Pet;1 Pierre;2;6;DBY90;en;texte_brut;;;;be put to shame.
+1Pet;1 Pierre;2;6;DBY90;en;texte_brut;;;;be
+1Pet;1 Pierre;2;6;DBY90;en;texte_brut;;;;put to
+1Pet;1 Pierre;2;6;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";21/g2617;2617;shame.
 1Pet;1 Pierre;2;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";1/g5213;5213;To you
 1Pet;1 Pierre;2;7;DBY90;en;reference;Conjunction;2/g3767;3767;therefore
 1Pet;1 Pierre;2;7;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Plural";4/g3588;3588;who
@@ -560,13 +566,14 @@
 1Pet;1 Pierre;2;7;DBY90;en;texte_brut;;;;the
 1Pet;1 Pierre;2;7;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g5092;5092;"preciousness;"
 1Pet;1 Pierre;2;7;DBY90;en;reference;Conjunction;7/g1161;1161;but
-1Pet;1 Pierre;2;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Plural";6/g0544;544;to the disobedient,
+1Pet;1 Pierre;2;7;DBY90;en;texte_brut;;;;to
+1Pet;1 Pierre;2;7;DBY90;en;texte_brut;;;;the
+1Pet;1 Pierre;2;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Plural";6/g0544;544;disobedient,
 1Pet;1 Pierre;2;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";8/g3037;3037;the stone
 1Pet;1 Pierre;2;7;DBY90;en;reference;"Relative Pronoun ; Accusative ; Masculine ; Singular";9/g3739;3739;which
 1Pet;1 Pierre;2;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";11/g3618;3618;the builders
 1Pet;1 Pierre;2;7;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Plural";10/g0593;593;cast away
-1Pet;1 Pierre;2;7;DBY90;en;texte_brut;;;;as worthless,
-1Pet;1 Pierre;2;7;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculine ; Singular";12/g3778;3778;this
+1Pet;1 Pierre;2;7;DBY90;en;texte_brut;;;;as worthless, this
 1Pet;1 Pierre;2;7;DBY90;en;reference;"Verb ; Aorist ; Passive Deponent ; Indicative ; 3rd Person ; Singular";13/g1096;1096;is become
 1Pet;1 Pierre;2;7;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";14/g2776;2776;head
 1Pet;1 Pierre;2;7;DBY90;en;texte_brut;;;;of
@@ -583,7 +590,7 @@
 1Pet;1 Pierre;2;8;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";9/g3588;3588;at the
 1Pet;1 Pierre;2;8;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";10/g3056;3056;word,
 1Pet;1 Pierre;2;8;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";11/g0544;544;being disobedient
-1Pet;1 Pierre;2;8;DBY90;en;reference;Preposition;12/g1519;1519, 3739;to which
+1Pet;1 Pierre;2;8;DBY90;en;texte_brut;;;;to which
 1Pet;1 Pierre;2;8;DBY90;en;reference;Conjunction;13/g2532;2532;also
 1Pet;1 Pierre;2;8;DBY90;en;texte_brut;;;;they have
 1Pet;1 Pierre;2;8;DBY90;en;texte_brut;;;;been
@@ -658,7 +665,7 @@
 1Pet;1 Pierre;2;12;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";5/g1484;1484;Gentiles,
 1Pet;1 Pierre;2;12;DBY90;en;reference;Conjunction;8/g2443;2443;that
 1Pet;1 Pierre;2;12;DBY90;en;mot_ajoute;;;;[as to that]
-1Pet;1 Pierre;2;12;DBY90;en;reference;Preposition;9/g1722;1722, 3739;in which
+1Pet;1 Pierre;2;12;DBY90;en;texte_brut;;;;in which
 1Pet;1 Pierre;2;12;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";10/g2635;2635;they speak against
 1Pet;1 Pierre;2;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";11/g5216;5216;you
 1Pet;1 Pierre;2;12;DBY90;en;reference;Adverb;12/g5613;5613;as
@@ -677,7 +684,9 @@
 1Pet;1 Pierre;2;12;DBY90;en;mot_ajoute;;;;[the]
 1Pet;1 Pierre;2;12;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";21/g2250;2250;day
 1Pet;1 Pierre;2;12;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";22/g1984;1984;of visitation.
-1Pet;1 Pierre;2;13;DBY90;en;reference;"Verb ; Second Aorist ; Passive ; Imperative ; 2nd Person ; Plural";1/g5293;5293;Be in subjection
+1Pet;1 Pierre;2;13;DBY90;en;texte_brut;;;;Be
+1Pet;1 Pierre;2;13;DBY90;en;texte_brut;;;;in
+1Pet;1 Pierre;2;13;DBY90;en;reference;"Verb ; Second Aorist ; Passive ; Imperative ; 2nd Person ; Plural";1/g5293;5293;subjection
 1Pet;1 Pierre;2;13;DBY90;en;mot_ajoute;;;;[therefore]
 1Pet;1 Pierre;2;13;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";2/g3956;3956;to every
 1Pet;1 Pierre;2;13;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";3/g0442;442;human institution
@@ -697,7 +706,8 @@
 1Pet;1 Pierre;2;14;DBY90;en;reference;Preposition;4/g1223;1223;by
 1Pet;1 Pierre;2;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";5/g0846;846;him,
 1Pet;1 Pierre;2;14;DBY90;en;reference;Preposition;7/g1519;1519;for
-1Pet;1 Pierre;2;14;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g1557;1557;vengeance on
+1Pet;1 Pierre;2;14;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g1557;1557;vengeance
+1Pet;1 Pierre;2;14;DBY90;en;texte_brut;;;;on
 1Pet;1 Pierre;2;14;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";9/g2555;2555;evildoers,
 1Pet;1 Pierre;2;14;DBY90;en;reference;Conjunction;11/g1161;1161;and
 1Pet;1 Pierre;2;14;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";10/g1868;1868;praise
@@ -763,9 +773,9 @@
 1Pet;1 Pierre;2;19;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g5485;5485;acceptable,
 1Pet;1 Pierre;2;19;DBY90;en;reference;Conditional Particle or Conjunction;4/g1487;1487;if
 1Pet;1 Pierre;2;19;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";9/g5100;5100;one,
-1Pet;1 Pierre;2;19;DBY90;en;reference;Preposition;5/g1223;1223;for
+1Pet;1 Pierre;2;19;DBY90;en;texte_brut;;;;for
 1Pet;1 Pierre;2;19;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";6/g4893;4893;conscience
-1Pet;1 Pierre;2;19;DBY90;en;texte_brut;;;;sake
+1Pet;1 Pierre;2;19;DBY90;en;reference;Preposition;5/g1223;1223;sake
 1Pet;1 Pierre;2;19;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g2316;2316;towards God,
 1Pet;1 Pierre;2;19;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";8/g5297;5297;endure
 1Pet;1 Pierre;2;19;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";10/g3077;3077;griefs,
@@ -776,7 +786,7 @@
 1Pet;1 Pierre;2;20;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";3/g2811;2811;glory
 1Pet;1 Pierre;2;20;DBY90;en;mot_ajoute;;;;[is it],
 1Pet;1 Pierre;2;20;DBY90;en;reference;Conditional Particle or Conjunction;4/g1487;1487;if
-1Pet;1 Pierre;2;20;DBY90;en;texte_brut;;;;sinning
+1Pet;1 Pierre;2;20;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";5/g0264;264;sinning
 1Pet;1 Pierre;2;20;DBY90;en;reference;Conjunction;6/g2532;2532;and
 1Pet;1 Pierre;2;20;DBY90;en;texte_brut;;;;being
 1Pet;1 Pierre;2;20;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";7/g2852;2852;buffeted
@@ -796,8 +806,7 @@
 1Pet;1 Pierre;2;20;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";18/g2316;2316;God.
 1Pet;1 Pierre;2;21;DBY90;en;reference;Conjunction;3/g1063;1063;For
 1Pet;1 Pierre;2;21;DBY90;en;reference;Preposition;1/g1519;1519;to
-1Pet;1 Pierre;2;21;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";2/g5124;5124;this
-1Pet;1 Pierre;2;21;DBY90;en;texte_brut;;;;have
+1Pet;1 Pierre;2;21;DBY90;en;texte_brut;;;;this have
 1Pet;1 Pierre;2;21;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 2nd Person ; Plural";4/g2564;2564;"ye been called;"
 1Pet;1 Pierre;2;21;DBY90;en;reference;Conjunction;5/g3754;3754;for
 1Pet;1 Pierre;2;21;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";7/g5547;5547;Christ
@@ -894,7 +903,8 @@
 1Pet;1 Pierre;3;1;DBY90;en;texte_brut;;;;even
 1Pet;1 Pierre;3;1;DBY90;en;reference;Conditional Particle or Conjunction;8/g1487;1487;if
 1Pet;1 Pierre;3;1;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Plural";9/g5100;5100;any
-1Pet;1 Pierre;3;1;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";10/g0544;544;are disobedient to
+1Pet;1 Pierre;3;1;DBY90;en;texte_brut;;;;are
+1Pet;1 Pierre;3;1;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";10/g0544;544;disobedient to
 1Pet;1 Pierre;3;1;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";11/g3588;3588;the
 1Pet;1 Pierre;3;1;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";12/g3056;3056;word,
 1Pet;1 Pierre;3;1;DBY90;en;texte_brut;;;;they
@@ -915,13 +925,14 @@
 1Pet;1 Pierre;3;2;DBY90;en;mot_ajoute;;;;[carried out]
 1Pet;1 Pierre;3;2;DBY90;en;reference;Preposition;2/g1722;1722;in
 1Pet;1 Pierre;3;2;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";3/g5401;5401;"fear;"
-1Pet;1 Pierre;3;3;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Plural";1/g3739;3739;whose
+1Pet;1 Pierre;3;3;DBY90;en;texte_brut;;;;whose
 1Pet;1 Pierre;3;3;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";13/g2889;2889;adorning
 1Pet;1 Pierre;3;3;DBY90;en;texte_brut;;;;let it
 1Pet;1 Pierre;3;3;DBY90;en;reference;Particle, Disjunctive Particle;3/g3756;3756;not
 1Pet;1 Pierre;3;3;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Imperative ; 3rd Person ; Singular";2/g2077;2077;be
 1Pet;1 Pierre;3;3;DBY90;en;reference;Adverb;4/g1855;1855;that outward
-1Pet;1 Pierre;3;3;DBY90;en;texte_brut;;;;one of tressing of
+1Pet;1 Pierre;3;3;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Plural";1/g3739;3739;one
+1Pet;1 Pierre;3;3;DBY90;en;texte_brut;;;;of tressing of
 1Pet;1 Pierre;3;3;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";6/g2359;2359;hair,
 1Pet;1 Pierre;3;3;DBY90;en;reference;Conjunction;7/g2532;2532;and
 1Pet;1 Pierre;3;3;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";8/g4025;4025;wearing
@@ -936,7 +947,8 @@
 1Pet;1 Pierre;3;4;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";4/g3588;3588;of the
 1Pet;1 Pierre;3;4;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g2588;2588;heart,
 1Pet;1 Pierre;3;4;DBY90;en;reference;Preposition;7/g1722;1722;in
-1Pet;1 Pierre;3;4;DBY90;en;texte_brut;;;;the incorruptible
+1Pet;1 Pierre;3;4;DBY90;en;texte_brut;;;;the
+1Pet;1 Pierre;3;4;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";9/g0862;862;incorruptible
 1Pet;1 Pierre;3;4;DBY90;en;mot_ajoute;;;;[ornament]
 1Pet;1 Pierre;3;4;DBY90;en;reference;"Definite article ; Genitive ; Neuter ; Singular";10/g3588;3588;of a
 1Pet;1 Pierre;3;4;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Singular";11/g4239;4239;meek
@@ -984,7 +996,7 @@
 1Pet;1 Pierre;3;6;DBY90;en;texte_brut;;;;kind of consternation.
 1Pet;1 Pierre;3;7;DBY90;en;mot_ajoute;;;;[Ye]
 1Pet;1 Pierre;3;7;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";1/g0435;435;husbands
-1Pet;1 Pierre;3;7;DBY90;en;reference;Adverb;2/g3668;3668;likewise,
+1Pet;1 Pierre;3;7;DBY90;en;reference;Conjunction;14/g2532;2532;likewise,
 1Pet;1 Pierre;3;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";3/g4924;4924;dwell with
 1Pet;1 Pierre;3;7;DBY90;en;mot_ajoute;;;;[them]
 1Pet;1 Pierre;3;7;DBY90;en;reference;Preposition;4/g2596;2596;according to
@@ -995,11 +1007,12 @@
 1Pet;1 Pierre;3;7;DBY90;en;mot_ajoute;;;;[even]
 1Pet;1 Pierre;3;7;DBY90;en;texte_brut;;;;the female,
 1Pet;1 Pierre;3;7;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";8/g4632;4632;vessel,
-1Pet;1 Pierre;3;7;DBY90;en;reference;Conjunction;14/g2532;2532;giving
+1Pet;1 Pierre;3;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";11/g0632;632;giving
 1Pet;1 Pierre;3;7;DBY90;en;mot_ajoute;;;;[them]
 1Pet;1 Pierre;3;7;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g5092;5092;honour,
 1Pet;1 Pierre;3;7;DBY90;en;reference;Adverb;13/g5613;5613;as
-1Pet;1 Pierre;3;7;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";15/g4789;4789;also fellow-heirs
+1Pet;1 Pierre;3;7;DBY90;en;texte_brut;;;;also
+1Pet;1 Pierre;3;7;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";15/g4789;4789;fellow-heirs
 1Pet;1 Pierre;3;7;DBY90;en;texte_brut;;;;of
 1Pet;1 Pierre;3;7;DBY90;en;mot_ajoute;;;;[the]
 1Pet;1 Pierre;3;7;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";16/g5485;5485;grace
@@ -1138,16 +1151,16 @@
 1Pet;1 Pierre;3;15;DBY90;en;reference;Conjunction;9/g1161;1161;and
 1Pet;1 Pierre;3;15;DBY90;en;mot_ajoute;;;;[be]
 1Pet;1 Pierre;3;15;DBY90;en;reference;Adverb;10/g0104;104;always
-1Pet;1 Pierre;3;15;DBY90;en;texte_brut;;;;prepared
+1Pet;1 Pierre;3;15;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";8/g2092;2092;prepared
 1Pet;1 Pierre;3;15;DBY90;en;reference;Preposition;11/g4314;4314;to
 1Pet;1 Pierre;3;15;DBY90;en;mot_ajoute;;;;[give]
 1Pet;1 Pierre;3;15;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g0627;627;an answer
 1Pet;1 Pierre;3;15;DBY90;en;mot_ajoute;;;;[to]
-1Pet;1 Pierre;3;15;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Singular";13/g3956;3956;every
-1Pet;1 Pierre;3;15;DBY90;en;texte_brut;;;;one
+1Pet;1 Pierre;3;15;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Singular";13/g3956;3956;every one
 1Pet;1 Pierre;3;15;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Singular";14/g0154;154;that asks
 1Pet;1 Pierre;3;15;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";15/g5209;5209;you
-1Pet;1 Pierre;3;15;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";16/g3056;3056;to give an account
+1Pet;1 Pierre;3;15;DBY90;en;texte_brut;;;;to give an
+1Pet;1 Pierre;3;15;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";16/g3056;3056;account
 1Pet;1 Pierre;3;15;DBY90;en;reference;Preposition;17/g4012;4012;of
 1Pet;1 Pierre;3;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";20/g1680;1680;the hope
 1Pet;1 Pierre;3;15;DBY90;en;texte_brut;;;;that
@@ -1164,7 +1177,7 @@
 1Pet;1 Pierre;3;16;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";1/g4893;4893;conscience,
 1Pet;1 Pierre;3;16;DBY90;en;reference;Conjunction;4/g2443;2443;that
 1Pet;1 Pierre;3;16;DBY90;en;mot_ajoute;;;;[as to that]
-1Pet;1 Pierre;3;16;DBY90;en;reference;Preposition;5/g1722;1722, 3739;in which
+1Pet;1 Pierre;3;16;DBY90;en;texte_brut;;;;in which
 1Pet;1 Pierre;3;16;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 3rd Person ; Plural";6/g2635;2635;they speak against
 1Pet;1 Pierre;3;16;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";7/g5216;5216;you
 1Pet;1 Pierre;3;16;DBY90;en;reference;Adverb;8/g5613;5613;as
@@ -1184,9 +1197,8 @@
 1Pet;1 Pierre;3;17;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";7/g2307;2307;will
 1Pet;1 Pierre;3;17;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";8/g2316;2316;of God
 1Pet;1 Pierre;3;17;DBY90;en;texte_brut;;;;should
-1Pet;1 Pierre;3;17;DBY90;en;texte_brut;;;;will
-1Pet;1 Pierre;3;17;DBY90;en;texte_brut;;;;it,
-1Pet;1 Pierre;3;17;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";5/g2309;2309;to
+1Pet;1 Pierre;3;17;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";5/g2309;2309;will
+1Pet;1 Pierre;3;17;DBY90;en;texte_brut;;;;it, to
 1Pet;1 Pierre;3;17;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";9/g3958;3958;suffer
 1Pet;1 Pierre;3;17;DBY90;en;mot_ajoute;;;;[as]
 1Pet;1 Pierre;3;17;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Masculine ; Plural";3/g0015;15;well-doers
@@ -1212,14 +1224,14 @@
 1Pet;1 Pierre;3;18;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Nominative ; Masculine ; Singular";15/g2289;2289;being put to death
 1Pet;1 Pierre;3;18;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";16/g4561;4561;in flesh,
 1Pet;1 Pierre;3;18;DBY90;en;reference;Conjunction;18/g1161;1161;but
-1Pet;1 Pierre;3;18;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Nominative ; Masculine ; Singular";17/g2227;2227;made
-1Pet;1 Pierre;3;18;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Singular";19/g3588;3588;alive in
+1Pet;1 Pierre;3;18;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Nominative ; Masculine ; Singular";17/g2227;2227;made alive
+1Pet;1 Pierre;3;18;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Singular";19/g3588;3588;in
 1Pet;1 Pierre;3;18;DBY90;en;mot_ajoute;;;;[the]
 1Pet;1 Pierre;3;18;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";20/g4151;4151;Spirit,
 1Pet;1 Pierre;3;19;DBY90;en;reference;Preposition;1/g1722;1722;in
 1Pet;1 Pierre;3;19;DBY90;en;reference;"Relative Pronoun ; Dative ; Neuter ; Singular";2/g3739;3739;which
 1Pet;1 Pierre;3;19;DBY90;en;reference;Conjunction;3/g2532;2532;also
-1Pet;1 Pierre;3;19;DBY90;en;texte_brut;;;;going he
+1Pet;1 Pierre;3;19;DBY90;en;reference;"Verb ; Aorist ; Passive Deponent ; Participle ; Nominative ; Masculine ; Singular";8/g4198;4198;going he
 1Pet;1 Pierre;3;19;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";9/g2784;2784;preached
 1Pet;1 Pierre;3;19;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Plural";4/g3588;3588;to the
 1Pet;1 Pierre;3;19;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";7/g4151;4151;spirits
@@ -1239,7 +1251,7 @@
 1Pet;1 Pierre;3;20;DBY90;en;reference;Indeclinable Proper Noun;11/g3575;3575;of Noah
 1Pet;1 Pierre;3;20;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";13/g2787;2787;while the ark
 1Pet;1 Pierre;3;20;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Genitive ; Feminine ; Singular";12/g2680;2680;was preparing,
-1Pet;1 Pierre;3;20;DBY90;en;reference;Preposition;14/g1519;1519, 3739;into which
+1Pet;1 Pierre;3;20;DBY90;en;texte_brut;;;;into which
 1Pet;1 Pierre;3;20;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Plural";15/g3641;3641;few,
 1Pet;1 Pierre;3;20;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Neuter ; Singular";16/g5124;5124;that
 1Pet;1 Pierre;3;20;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";17/g2076;2076;is,
@@ -1265,7 +1277,8 @@
 1Pet;1 Pierre;3;21;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";9/g4561;4561;of flesh,
 1Pet;1 Pierre;3;21;DBY90;en;reference;Conjunction;12/g0235;235;but
 1Pet;1 Pierre;3;21;DBY90;en;mot_ajoute;;;;[the]
-1Pet;1 Pierre;3;21;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";15/g1906;1906;demand as before God
+1Pet;1 Pierre;3;21;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";15/g1906;1906;demand as before
+1Pet;1 Pierre;3;21;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";17/g2316;2316;God
 1Pet;1 Pierre;3;21;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";14/g0018;18;of a good
 1Pet;1 Pierre;3;21;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";13/g4893;4893;conscience,
 1Pet;1 Pierre;3;21;DBY90;en;reference;Preposition;18/g1223;1223;by
@@ -1274,11 +1287,13 @@
 1Pet;1 Pierre;3;21;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";20/g2424;2424;of Jesus
 1Pet;1 Pierre;3;21;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";21/g5547;5547;Christ,
 1Pet;1 Pierre;3;22;DBY90;en;reference;"Relative Pronoun ; Nominative ; Masculine ; Singular";1/g3739;3739;who
-1Pet;1 Pierre;3;22;DBY90;en;texte_brut;;;;is at
+1Pet;1 Pierre;3;22;DBY90;en;texte_brut;;;;is
+1Pet;1 Pierre;3;22;DBY90;en;texte_brut;;;;at
 1Pet;1 Pierre;3;22;DBY90;en;mot_ajoute;;;;[the]
 1Pet;1 Pierre;3;22;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";4/g1188;1188;right hand
 1Pet;1 Pierre;3;22;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";5/g2316;2316;of God,
-1Pet;1 Pierre;3;22;DBY90;en;texte_brut;;;;gone into
+1Pet;1 Pierre;3;22;DBY90;en;reference;"Verb ; Aorist ; Passive Deponent ; Participle ; Nominative ; Masculine ; Singular";6/g4198;4198;gone
+1Pet;1 Pierre;3;22;DBY90;en;texte_brut;;;;into
 1Pet;1 Pierre;3;22;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";8/g3772;3772;heaven,
 1Pet;1 Pierre;3;22;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";11/g0032;32;angels
 1Pet;1 Pierre;3;22;DBY90;en;reference;Conjunction;12/g2532;2532;and
@@ -1402,7 +1417,9 @@
 1Pet;1 Pierre;4;7;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Singular";3/g3588;3588;the
 1Pet;1 Pierre;4;7;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";4/g5056;5056;end
 1Pet;1 Pierre;4;7;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural";1/g3956;3956;of all things
-1Pet;1 Pierre;4;7;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";5/g1448;1448;is drawn nigh:
+1Pet;1 Pierre;4;7;DBY90;en;texte_brut;;;;is
+1Pet;1 Pierre;4;7;DBY90;en;texte_brut;;;;drawn
+1Pet;1 Pierre;4;7;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";5/g1448;1448;nigh:
 1Pet;1 Pierre;4;7;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Plural";6/g4993;4993;be sober
 1Pet;1 Pierre;4;7;DBY90;en;reference;Conjunction;7/g3767;3767;therefore,
 1Pet;1 Pierre;4;7;DBY90;en;reference;Conjunction;8/g2532;2532;and
@@ -1411,7 +1428,7 @@
 1Pet;1 Pierre;4;7;DBY90;en;reference;Preposition;10/g1519;1519;unto
 1Pet;1 Pierre;4;7;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";11/g4335;4335;"prayers;"
 1Pet;1 Pierre;4;8;DBY90;en;reference;Conjunction;3/g1161;1161;but
-1Pet;1 Pierre;4;8;DBY90;en;reference;Preposition;1/g4253;4253;before
+1Pet;1 Pierre;4;8;DBY90;en;texte_brut;;;;before
 1Pet;1 Pierre;4;8;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";2/g3956;3956;all things
 1Pet;1 Pierre;4;8;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";8/g2192;2192;having
 1Pet;1 Pierre;4;8;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";7/g1618;1618;fervent
@@ -1430,18 +1447,17 @@
 1Pet;1 Pierre;4;9;DBY90;en;reference;Preposition;4/g0427;427;without
 1Pet;1 Pierre;4;9;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";5/g1112;1112;"murmuring;"
 1Pet;1 Pierre;4;10;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g1538;1538;each
-1Pet;1 Pierre;4;10;DBY90;en;texte_brut;;;;according
+1Pet;1 Pierre;4;10;DBY90;en;reference;Adverb;9/g5613;5613;according
 1Pet;1 Pierre;4;10;DBY90;en;reference;Adverb;2/g2531;2531;as
 1Pet;1 Pierre;4;10;DBY90;en;texte_brut;;;;he
 1Pet;1 Pierre;4;10;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";3/g2983;2983;has received
 1Pet;1 Pierre;4;10;DBY90;en;texte_brut;;;;a
 1Pet;1 Pierre;4;10;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";4/g5486;5486;gift,
 1Pet;1 Pierre;4;10;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";8/g1247;1247;ministering
-1Pet;1 Pierre;4;10;DBY90;en;texte_brut;;;;it
-1Pet;1 Pierre;4;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Neuter ; Singular";7/g0846;846;to
+1Pet;1 Pierre;4;10;DBY90;en;texte_brut;;;;it to
 1Pet;1 Pierre;4;10;DBY90;en;texte_brut;;;;one
 1Pet;1 Pierre;4;10;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Plural";6/g1438;1438;another,
-1Pet;1 Pierre;4;10;DBY90;en;reference;Adverb;9/g5613;5613;as
+1Pet;1 Pierre;4;10;DBY90;en;texte_brut;;;;as
 1Pet;1 Pierre;4;10;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Plural";10/g2570;2570;good
 1Pet;1 Pierre;4;10;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";11/g3623;3623;stewards
 1Pet;1 Pierre;4;10;DBY90;en;texte_brut;;;;of
@@ -1478,31 +1494,34 @@
 1Pet;1 Pierre;4;11;DBY90;en;reference;Conjunction;27/g2532;2532;and
 1Pet;1 Pierre;4;11;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";28/g2904;2904;the might
 1Pet;1 Pierre;4;11;DBY90;en;reference;Preposition;29/g1519;1519;for
-1Pet;1 Pierre;4;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";30/g0165;165;the
-1Pet;1 Pierre;4;11;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";31/g0165;165;ages of ages.
+1Pet;1 Pierre;4;11;DBY90;en;texte_brut;;;;the
+1Pet;1 Pierre;4;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";30/g0165;165;ages
+1Pet;1 Pierre;4;11;DBY90;en;texte_brut;;;;of
+1Pet;1 Pierre;4;11;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";31/g0165;165;ages.
 1Pet;1 Pierre;4;11;DBY90;en;reference;Hebrew transliterated word (indeclinable);32/g0281;281;Amen.
 1Pet;1 Pierre;4;12;DBY90;en;reference;"Adjective ; Vocative ; Masculine ; Plural";1/g0027;27;Beloved,
-1Pet;1 Pierre;4;12;DBY90;en;texte_brut;;;;take
-1Pet;1 Pierre;4;12;DBY90;en;reference;Particle, Disjunctive Particle;2/g3361;3361;not
+1Pet;1 Pierre;4;12;DBY90;en;reference;Particle, Disjunctive Particle;2/g3361;3361;take not
 1Pet;1 Pierre;4;12;DBY90;en;mot_ajoute;;;;[as]
 1Pet;1 Pierre;4;12;DBY90;en;reference;"Verb ; Present ; Passive ; Imperative ; 2nd Person ; Plural";3/g3579;3579;strange
-1Pet;1 Pierre;4;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";5/g5213;5213;the
-1Pet;1 Pierre;4;12;DBY90;en;texte_brut;;;;fire
+1Pet;1 Pierre;4;12;DBY90;en;texte_brut;;;;the fire
 1Pet;1 Pierre;4;12;DBY90;en;mot_ajoute;;;;[of persecution]
-1Pet;1 Pierre;4;12;DBY90;en;texte_brut;;;;which has taken place amongst you for
+1Pet;1 Pierre;4;12;DBY90;en;texte_brut;;;;which has taken place
+1Pet;1 Pierre;4;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";13/g5213;5213;amongst
+1Pet;1 Pierre;4;12;DBY90;en;texte_brut;;;;you for
 1Pet;1 Pierre;4;12;DBY90;en;mot_ajoute;;;;[your]
 1Pet;1 Pierre;4;12;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";6/g4451;4451;trial,
 1Pet;1 Pierre;4;12;DBY90;en;reference;Adverb;11/g5613;5613;as
-1Pet;1 Pierre;4;12;DBY90;en;texte_brut;;;;if a
-1Pet;1 Pierre;4;12;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Singular";12/g3581;3581;strange thing
+1Pet;1 Pierre;4;12;DBY90;en;texte_brut;;;;if
+1Pet;1 Pierre;4;12;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Singular";12/g3581;3581;a strange thing
 1Pet;1 Pierre;4;12;DBY90;en;texte_brut;;;;was
 1Pet;1 Pierre;4;12;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Neuter ; Singular";14/g4819;4819;happening
-1Pet;1 Pierre;4;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";13/g5213;5213;"to you;"
+1Pet;1 Pierre;4;12;DBY90;en;texte_brut;;;;"to you;"
 1Pet;1 Pierre;4;13;DBY90;en;reference;Conjunction;1/g0235;235;but
-1Pet;1 Pierre;4;13;DBY90;en;reference;Adverb;2/g2526;2526;as
-1Pet;1 Pierre;4;13;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";3/g2841;2841;ye have share in the sufferings
+1Pet;1 Pierre;4;13;DBY90;en;texte_brut;;;;as
+1Pet;1 Pierre;4;13;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";3/g2841;2841;ye have share in the
+1Pet;1 Pierre;4;13;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";5/g3804;3804;sufferings
 1Pet;1 Pierre;4;13;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";4/g5547;5547;of Christ,
-1Pet;1 Pierre;4;13;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";5/g3804;3804;rejoice,
+1Pet;1 Pierre;4;13;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Plural";14/g0021;21;rejoice,
 1Pet;1 Pierre;4;13;DBY90;en;reference;Conjunction;7/g2443;2443;that
 1Pet;1 Pierre;4;13;DBY90;en;reference;Preposition;9/g1722;1722;in
 1Pet;1 Pierre;4;13;DBY90;en;texte_brut;;;;the
@@ -1512,7 +1531,8 @@
 1Pet;1 Pierre;4;13;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";11/g1391;1391;glory
 1Pet;1 Pierre;4;13;DBY90;en;texte_brut;;;;also
 1Pet;1 Pierre;4;13;DBY90;en;reference;"Verb ; Second Aorist ; Passive Deponent ; Subjunctive ; 2nd Person ; Plural";13/g5463;5463;ye may rejoice
-1Pet;1 Pierre;4;13;DBY90;en;texte_brut;;;;with exultation.
+1Pet;1 Pierre;4;13;DBY90;en;texte_brut;;;;with
+1Pet;1 Pierre;4;13;DBY90;en;texte_brut;;;;exultation.
 1Pet;1 Pierre;4;14;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;If
 1Pet;1 Pierre;4;14;DBY90;en;texte_brut;;;;ye
 1Pet;1 Pierre;4;14;DBY90;en;texte_brut;;;;are
@@ -1547,11 +1567,11 @@
 1Pet;1 Pierre;4;15;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";9/g2555;2555;evildoer,
 1Pet;1 Pierre;4;15;DBY90;en;reference;Particle, Disjunctive Particle;10/g2228;2228;or
 1Pet;1 Pierre;4;15;DBY90;en;reference;Adverb;11/g5613;5613;as
-1Pet;1 Pierre;4;15;DBY90;en;texte_brut;;;;overseer
-1Pet;1 Pierre;4;15;DBY90;en;texte_brut;;;;of other
+1Pet;1 Pierre;4;15;DBY90;en;texte_brut;;;;overseer of
+1Pet;1 Pierre;4;15;DBY90;en;texte_brut;;;;other
 1Pet;1 Pierre;4;15;DBY90;en;texte_brut;;;;people's
 1Pet;1 Pierre;4;15;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";12/g0244;244;"matters;"
-1Pet;1 Pierre;4;16;DBY90;en;reference;Conjunction;2/g1161;1161;but
+1Pet;1 Pierre;4;16;DBY90;en;texte_brut;;;;but
 1Pet;1 Pierre;4;16;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;if
 1Pet;1 Pierre;4;16;DBY90;en;reference;Adverb;3/g5613;5613;as
 1Pet;1 Pierre;4;16;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g5546;5546;a christian,
@@ -1567,8 +1587,7 @@
 1Pet;1 Pierre;4;17;DBY90;en;reference;Conjunction;1/g3754;3754;For
 1Pet;1 Pierre;4;17;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";2/g3588;3588;the
 1Pet;1 Pierre;4;17;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3/g2540;2540;time
-1Pet;1 Pierre;4;17;DBY90;en;texte_brut;;;;of
-1Pet;1 Pierre;4;17;DBY90;en;texte_brut;;;;having
+1Pet;1 Pierre;4;17;DBY90;en;texte_brut;;;;of having
 1Pet;1 Pierre;4;17;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";5/g2917;2917;the judgment
 1Pet;1 Pierre;4;17;DBY90;en;reference;"Verb ; Aorist ; Middle ; Infinitive";4/g0756;756;begin
 1Pet;1 Pierre;4;17;DBY90;en;reference;Preposition;6/g0575;575;from
@@ -1656,7 +1675,7 @@
 1Pet;1 Pierre;5;2;DBY90;en;reference;Adverb;13/g0147;147;for base gain,
 1Pet;1 Pierre;5;2;DBY90;en;reference;Conjunction;14/g0235;235;but
 1Pet;1 Pierre;5;2;DBY90;en;texte_brut;;;;"readily;"
-1Pet;1 Pierre;5;3;DBY90;en;reference;Conjunction;1/g3366;3366;not
+1Pet;1 Pierre;5;3;DBY90;en;texte_brut;;;;not
 1Pet;1 Pierre;5;3;DBY90;en;reference;Adverb;2/g5613;5613;as
 1Pet;1 Pierre;5;3;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";3/g2634;2634;lording it over
 1Pet;1 Pierre;5;3;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";4/g2819;2819;your possessions,
@@ -1668,7 +1687,8 @@
 1Pet;1 Pierre;5;4;DBY90;en;reference;Conjunction;1/g2532;2532;And
 1Pet;1 Pierre;5;4;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";3/g3588;3588;when the
 1Pet;1 Pierre;5;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";4/g0750;750;chief shepherd
-1Pet;1 Pierre;5;4;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Genitive ; Masculine ; Singular";2/g5319;5319;is manifested
+1Pet;1 Pierre;5;4;DBY90;en;texte_brut;;;;is
+1Pet;1 Pierre;5;4;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Genitive ; Masculine ; Singular";2/g5319;5319;manifested
 1Pet;1 Pierre;5;4;DBY90;en;reference;"Verb ; Future ; Middle Deponent ; Indicative ; 2nd Person ; Plural";5/g2865;2865;ye shall receive
 1Pet;1 Pierre;5;4;DBY90;en;texte_brut;;;;the
 1Pet;1 Pierre;5;4;DBY90;en;texte_brut;;;;unfading
@@ -1681,10 +1701,12 @@
 1Pet;1 Pierre;5;5;DBY90;en;texte_brut;;;;to
 1Pet;1 Pierre;5;5;DBY90;en;mot_ajoute;;;;[the]
 1Pet;1 Pierre;5;5;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Plural";4/g4245;4245;elder,
-1Pet;1 Pierre;5;5;DBY90;en;reference;Conjunction;6/g1161;1161;and
+1Pet;1 Pierre;5;5;DBY90;en;texte_brut;;;;and
 1Pet;1 Pierre;5;5;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";5/g3956;3956;all
 1Pet;1 Pierre;5;5;DBY90;en;texte_brut;;;;of you
-1Pet;1 Pierre;5;5;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";8/g5293;5293;bind on humility towards
+1Pet;1 Pierre;5;5;DBY90;en;texte_brut;;;;bind on
+1Pet;1 Pierre;5;5;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";9/g5012;5012;humility
+1Pet;1 Pierre;5;5;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";8/g5293;5293;towards
 1Pet;1 Pierre;5;5;DBY90;en;reference;"Reciprocal Pronoun ; Dative ; Masculine ; Plural";7/g0240;240;"one another;"
 1Pet;1 Pierre;5;5;DBY90;en;reference;Conjunction;11/g3754;3754;for
 1Pet;1 Pierre;5;5;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";12/g2316;2316;God
@@ -1695,7 +1717,7 @@
 1Pet;1 Pierre;5;5;DBY90;en;texte_brut;;;;to
 1Pet;1 Pierre;5;5;DBY90;en;mot_ajoute;;;;[the]
 1Pet;1 Pierre;5;5;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Plural";15/g5011;5011;humble
-1Pet;1 Pierre;5;5;DBY90;en;texte_brut;;;;gives
+1Pet;1 Pierre;5;5;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";17/g1325;1325;gives
 1Pet;1 Pierre;5;5;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";18/g5485;5485;grace.
 1Pet;1 Pierre;5;6;DBY90;en;reference;"Verb ; Aorist ; Passive ; Imperative ; 2nd Person ; Plural";1/g5013;5013;Humble yourselves
 1Pet;1 Pierre;5;6;DBY90;en;reference;Conjunction;2/g3767;3767;therefore
@@ -1724,7 +1746,7 @@
 1Pet;1 Pierre;5;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";11/g5216;5216;you.
 1Pet;1 Pierre;5;8;DBY90;en;texte_brut;;;;Be
 1Pet;1 Pierre;5;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Plural";2/g1127;1127;vigilant,
-1Pet;1 Pierre;5;8;DBY90;en;reference;Conjunction;3/g3754;3754;watch.
+1Pet;1 Pierre;5;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Plural";1/g3525;3525;watch.
 1Pet;1 Pierre;5;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";5/g5216;5216;Your
 1Pet;1 Pierre;5;8;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g0476;476;adversary
 1Pet;1 Pierre;5;8;DBY90;en;mot_ajoute;;;;[the]
@@ -1762,7 +1784,7 @@
 1Pet;1 Pierre;5;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";7/g2564;2564;has called
 1Pet;1 Pierre;5;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Plural";8/g2248;2248;you
 1Pet;1 Pierre;5;10;DBY90;en;reference;Preposition;9/g1519;1519;to
-1Pet;1 Pierre;5;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";11/g0846;846;his
+1Pet;1 Pierre;5;10;DBY90;en;texte_brut;;;;his
 1Pet;1 Pierre;5;10;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";10/g0166;166;eternal
 1Pet;1 Pierre;5;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g1391;1391;glory
 1Pet;1 Pierre;5;10;DBY90;en;reference;Preposition;13/g1722;1722;in
@@ -1772,12 +1794,13 @@
 1Pet;1 Pierre;5;10;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Accusative ; Masculine ; Plural";17/g3958;3958;ye have suffered
 1Pet;1 Pierre;5;10;DBY90;en;texte_brut;;;;for
 1Pet;1 Pierre;5;10;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";16/g3641;3641;a little while,
-1Pet;1 Pierre;5;10;DBY90;en;texte_brut;;;;himself shall
+1Pet;1 Pierre;5;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";11/g0846;846;himself
+1Pet;1 Pierre;5;10;DBY90;en;texte_brut;;;;shall
 1Pet;1 Pierre;5;10;DBY90;en;texte_brut;;;;make
 1Pet;1 Pierre;5;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Optative ; 3rd Person ; Singular";18/g2675;2675;perfect,
 1Pet;1 Pierre;5;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Optative ; 3rd Person ; Singular";20/g4741;4741;stablish,
 1Pet;1 Pierre;5;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Optative ; 3rd Person ; Singular";21/g4599;4599;strengthen,
-1Pet;1 Pierre;5;10;DBY90;en;texte_brut;;;;ground:
+1Pet;1 Pierre;5;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Optative ; 3rd Person ; Singular";22/g2311;2311;ground:
 1Pet;1 Pierre;5;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";1/g0846;846;to him
 1Pet;1 Pierre;5;11;DBY90;en;mot_ajoute;;;;[be]
 1Pet;1 Pierre;5;11;DBY90;en;texte_brut;;;;the
@@ -1785,8 +1808,10 @@
 1Pet;1 Pierre;5;11;DBY90;en;reference;Conjunction;3/g2532;2532;and
 1Pet;1 Pierre;5;11;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";4/g2904;2904;the might
 1Pet;1 Pierre;5;11;DBY90;en;reference;Preposition;5/g1519;1519;for
-1Pet;1 Pierre;5;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";6/g0165;165;the
-1Pet;1 Pierre;5;11;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";7/g0165;165;ages of the ages.
+1Pet;1 Pierre;5;11;DBY90;en;texte_brut;;;;the
+1Pet;1 Pierre;5;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";6/g0165;165;ages
+1Pet;1 Pierre;5;11;DBY90;en;texte_brut;;;;of the
+1Pet;1 Pierre;5;11;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";7/g0165;165;ages.
 1Pet;1 Pierre;5;11;DBY90;en;reference;Hebrew transliterated word (indeclinable);8/g0281;281;Amen.
 1Pet;1 Pierre;5;12;DBY90;en;reference;Preposition;1/g1223;1223;By
 1Pet;1 Pierre;5;12;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";2/g4610;4610;Silvanus,
@@ -1807,7 +1832,7 @@
 1Pet;1 Pierre;5;12;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";16/g0227;227;true
 1Pet;1 Pierre;5;12;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";17/g5485;5485;grace
 1Pet;1 Pierre;5;12;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";18/g2316;2316;of God
-1Pet;1 Pierre;5;12;DBY90;en;reference;Preposition;19/g1519;1519, 3739;in which
+1Pet;1 Pierre;5;12;DBY90;en;texte_brut;;;;in which
 1Pet;1 Pierre;5;12;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 2nd Person ; Plural";20/g2476;2476;ye stand.
 1Pet;1 Pierre;5;13;DBY90;en;texte_brut;;;;She
 1Pet;1 Pierre;5;13;DBY90;en;texte_brut;;;;that is

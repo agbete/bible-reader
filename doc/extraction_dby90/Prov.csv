@@ -37,7 +37,7 @@ Prov;Proverbes;1;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Ab
 Prov;Proverbes;1;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";3/h4426;4426;and an allegory, the
 Prov;Proverbes;1;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";4/h1697;1697;words
 Prov;Proverbes;1;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";5/h2450;2450;of the wise
-Prov;Proverbes;1;6;DBY90;en;texte_brut;;;;and their enigmas.
+Prov;Proverbes;1;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";6/h2420;2420;and their enigmas.
 Prov;Proverbes;1;7;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";1/h3374;3374;The fear
 Prov;Proverbes;1;7;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;of Jehovah
 Prov;Proverbes;1;7;DBY90;en;texte_brut;;;;is
@@ -75,8 +75,7 @@ Prov;Proverbes;1;11;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person M
 Prov;Proverbes;1;11;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";4/h0854;854;with us,
 Prov;Proverbes;1;11;DBY90;en;reference;"Verb ; Verb: Qal Cohortative First Person Common Plural";5/h0693;693;let us lay wait
 Prov;Proverbes;1;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";6/h1818;1818;for blood,
-Prov;Proverbes;1;11;DBY90;en;reference;"Verb ; Verb: Qal Cohortative First Person Common Plural";7/h6845;6845;let us lurk
-Prov;Proverbes;1;11;DBY90;en;texte_brut;;;;secretly
+Prov;Proverbes;1;11;DBY90;en;reference;"Verb ; Verb: Qal Cohortative First Person Common Plural";7/h6845;6845;let us lurk secretly
 Prov;Proverbes;1;11;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Singular Absolute";8/h5355;5355;for the innocent
 Prov;Proverbes;1;11;DBY90;en;reference;Adverb;9/h2600;2600;"without cause;"
 Prov;Proverbes;1;12;DBY90;en;reference;"Verb ; Verb: Qal Cohortative First Person Common Plural ; Suffix: Pronominal 3rd Person Masculine Plural";1/h1104;1104;let us swallow them up
@@ -117,7 +116,7 @@ Prov;Proverbes;1;16;DBY90;en;reference;"Noun ; Preposition: Definite Article ; N
 Prov;Proverbes;1;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural";5/h4116;4116;and they make haste
 Prov;Proverbes;1;16;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";6/h8210;8210;to shed
 Prov;Proverbes;1;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h1818;1818;blood.
-Prov;Proverbes;1;17;DBY90;en;reference;Conjunction;1/h3588;3588;For
+Prov;Proverbes;1;17;DBY90;en;texte_brut;;;;For
 Prov;Proverbes;1;17;DBY90;en;reference;Adverb;2/h2600;2600;in vain
 Prov;Proverbes;1;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";4/h7568;7568;the net
 Prov;Proverbes;1;17;DBY90;en;reference;"Verb ; Verb: Pael Participle Passive Feminine Singular Absolute";3/h2219;2219;is spread
@@ -127,8 +126,7 @@ Prov;Proverbes;1;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Ab
 Prov;Proverbes;1;18;DBY90;en;texte_brut;;;;And these
 Prov;Proverbes;1;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";3/h0693;693;lay wait
 Prov;Proverbes;1;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";2/h1818;1818;"for their own blood;"
-Prov;Proverbes;1;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";4/h6845;6845;they lurk
-Prov;Proverbes;1;18;DBY90;en;texte_brut;;;;secretly
+Prov;Proverbes;1;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";4/h6845;6845;they lurk secretly
 Prov;Proverbes;1;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";5/h5315;5315;for their own lives.
 Prov;Proverbes;1;19;DBY90;en;reference;"Particle ; Particle: Demonstrative";1/h3651;3651;So
 Prov;Proverbes;1;19;DBY90;en;texte_brut;;;;are
@@ -226,7 +224,7 @@ Prov;Proverbes;1;28;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;1;28;DBY90;en;texte_brut;;;;shall
 Prov;Proverbes;1;28;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";6/h3808;3808;not
 Prov;Proverbes;1;28;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal First Person Common Singular";7/h4672;4672;find me.
-Prov;Proverbes;1;29;DBY90;en;texte_brut;;;;Because
+Prov;Proverbes;1;29;DBY90;en;reference;Conjunction;2/h3588;3588;Because
 Prov;Proverbes;1;29;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";3/h8130;8130;they hated
 Prov;Proverbes;1;29;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h1847;1847;knowledge,
 Prov;Proverbes;1;29;DBY90;en;texte_brut;;;;and
@@ -268,8 +266,7 @@ Prov;Proverbes;2;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Prov;Proverbes;2;1;DBY90;en;reference;Conjunction;2/h0518;518;if
 Prov;Proverbes;2;1;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";3/h3947;3947;thou receivest
 Prov;Proverbes;2;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";4/h0561;561;my words, and
-Prov;Proverbes;2;1;DBY90;en;texte_brut;;;;layest
-Prov;Proverbes;2;1;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";6/h6845;6845;up
+Prov;Proverbes;2;1;DBY90;en;texte_brut;;;;layest up
 Prov;Proverbes;2;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal First Person Common Singular";5/h4687;4687;my commandments
 Prov;Proverbes;2;1;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Feminine Singular";7/h0854;854;with thee,
 Prov;Proverbes;2;2;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";1/h7181;7181;so that thou incline
@@ -426,12 +423,15 @@ Prov;Proverbes;2;22;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adj
 Prov;Proverbes;2;22;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Plural";3/h3772;3772;shall be cut off
 Prov;Proverbes;2;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Absolute";2/h0776;776;from the land,
 Prov;Proverbes;2;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Absolute";4/h0898;898;and the unfaithful
-Prov;Proverbes;2;22;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";5/h5255;5255;shall be plucked up out
+Prov;Proverbes;2;22;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";5/h5255;5255;shall be plucked
+Prov;Proverbes;2;22;DBY90;en;texte_brut;;;;up
+Prov;Proverbes;2;22;DBY90;en;texte_brut;;;;out
 Prov;Proverbes;2;22;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";6/h4480;4480;of it.
 Prov;Proverbes;3;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";1/h1121;1121;My son,
 Prov;Proverbes;3;1;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Singular";4/h7911;7911;forget
 Prov;Proverbes;3;1;DBY90;en;reference;"Particle ; Particle: Negative";3/h0408;408;not
-Prov;Proverbes;3;1;DBY90;en;texte_brut;;;;my teaching, and
+Prov;Proverbes;3;1;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";2/h8451;8451;my teaching,
+Prov;Proverbes;3;1;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;3;1;DBY90;en;texte_brut;;;;let
 Prov;Proverbes;3;1;DBY90;en;texte_brut;;;;thy
 Prov;Proverbes;3;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";7/h3820;3820;heart
@@ -548,7 +548,9 @@ Prov;Proverbes;3;14;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;3;14;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h2896;2896;better
 Prov;Proverbes;3;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h5505;5505;than the gain
 Prov;Proverbes;3;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h3701;3701;of silver,
-Prov;Proverbes;3;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";7/h8393;8393;and her revenue
+Prov;Proverbes;3;14;DBY90;en;texte_brut;;;;and
+Prov;Proverbes;3;14;DBY90;en;texte_brut;;;;her
+Prov;Proverbes;3;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";7/h8393;8393;revenue
 Prov;Proverbes;3;14;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Absolute";6/h2742;2742;than fine gold.
 Prov;Proverbes;3;15;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Feminine Singular";2/h1931;1931;She
 Prov;Proverbes;3;15;DBY90;en;texte_brut;;;;is
@@ -556,9 +558,9 @@ Prov;Proverbes;3;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminin
 Prov;Proverbes;3;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Absolute";3/h6443;6443;"than rubies;"
 Prov;Proverbes;3;15;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";4/h3605;3605;and all the things
 Prov;Proverbes;3;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h2656;2656;thou canst desire
-Prov;Proverbes;3;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";7/h7737;7737;are
+Prov;Proverbes;3;15;DBY90;en;texte_brut;;;;are
 Prov;Proverbes;3;15;DBY90;en;reference;"Particle ; Particle: Negative";6/h3808;3808;not
-Prov;Proverbes;3;15;DBY90;en;texte_brut;;;;equal unto
+Prov;Proverbes;3;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";7/h7737;7737;equal unto
 Prov;Proverbes;3;15;DBY90;en;texte_brut;;;;her.
 Prov;Proverbes;3;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h0753;753;Length
 Prov;Proverbes;3;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h3117;3117;of days
@@ -823,7 +825,9 @@ Prov;Proverbes;4;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect
 Prov;Proverbes;4;11;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular ; Suffix: Pronominal 2nd Person Masculine Singular";3/h3384;3384;I will teach thee
 Prov;Proverbes;4;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";1/h1870;1870;in the way
 Prov;Proverbes;4;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";2/h2451;2451;of wisdom,
-Prov;Proverbes;4;11;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular ; Suffix: Pronominal 2nd Person Masculine Singular";4/h1869;1869;I will lead thee
+Prov;Proverbes;4;11;DBY90;en;texte_brut;;;;I
+Prov;Proverbes;4;11;DBY90;en;texte_brut;;;;will
+Prov;Proverbes;4;11;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular ; Suffix: Pronominal 2nd Person Masculine Singular";4/h1869;1869;lead thee
 Prov;Proverbes;4;11;DBY90;en;texte_brut;;;;in
 Prov;Proverbes;4;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";5/h4570;4570;paths
 Prov;Proverbes;4;11;DBY90;en;texte_brut;;;;of
@@ -892,7 +896,8 @@ Prov;Proverbes;4;18;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;4;18;DBY90;en;texte_brut;;;;as
 Prov;Proverbes;4;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h5051;5051;the shining
 Prov;Proverbes;4;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";3/h0216;216;light,
-Prov;Proverbes;4;18;DBY90;en;texte_brut;;;;going on
+Prov;Proverbes;4;18;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";5/h1980;1980;going
+Prov;Proverbes;4;18;DBY90;en;texte_brut;;;;on
 Prov;Proverbes;4;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";6/h0215;215;and
 Prov;Proverbes;4;18;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Construct";8/h3559;3559;brightening
 Prov;Proverbes;4;18;DBY90;en;reference;Preposition;7/h5704;5704;until
@@ -933,7 +938,9 @@ Prov;Proverbes;4;22;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun:
 Prov;Proverbes;4;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h1320;1320;their flesh.
 Prov;Proverbes;4;23;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";3/h5341;5341;Keep
 Prov;Proverbes;4;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";4/h3820;3820;thy heart
-Prov;Proverbes;4;23;DBY90;en;texte_brut;;;;"more than anything that is guarded;"
+Prov;Proverbes;4;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";1/h3605;3605;more
+Prov;Proverbes;4;23;DBY90;en;texte_brut;;;;than anything that is
+Prov;Proverbes;4;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h4929;4929;"guarded;"
 Prov;Proverbes;4;23;DBY90;en;reference;Conjunction;5/h3588;3588;for
 Prov;Proverbes;4;23;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";6/h4480;4480;out of it
 Prov;Proverbes;4;23;DBY90;en;texte_brut;;;;are
@@ -1015,10 +1022,11 @@ Prov;Proverbes;5;6;DBY90;en;texte_brut;;;;she
 Prov;Proverbes;5;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";8/h3045;3045;knoweth
 Prov;Proverbes;5;6;DBY90;en;texte_brut;;;;not
 Prov;Proverbes;5;6;DBY90;en;mot_ajoute;;;;[whither].
-Prov;Proverbes;5;7;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";3/h8085;8085;And
+Prov;Proverbes;5;7;DBY90;en;texte_brut;;;;And
 Prov;Proverbes;5;7;DBY90;en;reference;"Adverb ; Conjunction";1/h6258;6258;now,
 Prov;Proverbes;5;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h1121;1121;children,
-Prov;Proverbes;5;7;DBY90;en;texte_brut;;;;hearken unto me,
+Prov;Proverbes;5;7;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";3/h8085;8085;hearken
+Prov;Proverbes;5;7;DBY90;en;texte_brut;;;;unto me,
 Prov;Proverbes;5;7;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;5;7;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Plural";6/h5493;5493;depart
 Prov;Proverbes;5;7;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";5/h0408;408;not
@@ -1070,7 +1078,8 @@ Prov;Proverbes;5;13;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;5;13;DBY90;en;texte_brut;;;;I
 Prov;Proverbes;5;13;DBY90;en;texte_brut;;;;have
 Prov;Proverbes;5;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";1/h3808;3808;not
-Prov;Proverbes;5;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";2/h8085;8085;hearkened unto
+Prov;Proverbes;5;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";2/h8085;8085;hearkened
+Prov;Proverbes;5;13;DBY90;en;texte_brut;;;;unto
 Prov;Proverbes;5;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h6963;6963;the voice of
 Prov;Proverbes;5;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";4/h3384;3384;my teachers,
 Prov;Proverbes;5;13;DBY90;en;reference;"Particle ; Particle: Negative";6/h3808;3808;nor
@@ -1096,7 +1105,7 @@ Prov;Proverbes;5;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Con
 Prov;Proverbes;5;16;DBY90;en;texte_brut;;;;shall
 Prov;Proverbes;5;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";1/h6327;6327;be poured
 Prov;Proverbes;5;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute ; Suffix: Directional He";3/h2351;2351;forth,
-Prov;Proverbes;5;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";5/h6388;6388;as
+Prov;Proverbes;5;16;DBY90;en;texte_brut;;;;as
 Prov;Proverbes;5;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";6/h4325;4325;water-brooks
 Prov;Proverbes;5;16;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Plural Absolute";4/h7339;7339;in the broadways.
 Prov;Proverbes;5;17;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Plural";1/h1961;1961;Let them be
@@ -1108,7 +1117,9 @@ Prov;Proverbes;5;18;DBY90;en;texte_brut;;;;Let
 Prov;Proverbes;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h4726;4726;thy fountain
 Prov;Proverbes;5;18;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";1/h1961;1961;be
 Prov;Proverbes;5;18;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";3/h1288;1288;"blessed;"
-Prov;Proverbes;5;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";4/h8055;8055;and have joy
+Prov;Proverbes;5;18;DBY90;en;texte_brut;;;;and
+Prov;Proverbes;5;18;DBY90;en;texte_brut;;;;have
+Prov;Proverbes;5;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";4/h8055;8055;joy
 Prov;Proverbes;5;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";5/h0802;802;of the wife
 Prov;Proverbes;5;18;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";6/h5271;5271;of thy youth.
 Prov;Proverbes;5;19;DBY90;en;texte_brut;;;;As
@@ -1237,7 +1248,7 @@ Prov;Proverbes;6;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Abso
 Prov;Proverbes;6;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h4592;4592;a little
 Prov;Proverbes;6;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h2264;2264;folding
 Prov;Proverbes;6;10;DBY90;en;reference;"Noun ; Noun: Common Both Dual Absolute";7/h3027;3027;of the hands
-Prov;Proverbes;6;10;DBY90;en;texte_brut;;;;to rest!
+Prov;Proverbes;6;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";8/h7901;7901;to rest!
 Prov;Proverbes;6;11;DBY90;en;texte_brut;;;;So shall
 Prov;Proverbes;6;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";3/h7389;7389;thy poverty
 Prov;Proverbes;6;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h0935;935;come
@@ -1247,12 +1258,13 @@ Prov;Proverbes;6;11;DBY90;en;texte_brut;;;;as
 Prov;Proverbes;6;11;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";6/h4043;4043;an armed
 Prov;Proverbes;6;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";5/h0376;376;man.
 Prov;Proverbes;6;12;DBY90;en;texte_brut;;;;A
-Prov;Proverbes;6;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h0120;120;man of
-Prov;Proverbes;6;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h1100;1100;Belial,
+Prov;Proverbes;6;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h0376;376;man
+Prov;Proverbes;6;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h1100;1100;of Belial,
 Prov;Proverbes;6;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h0205;205;a wicked
-Prov;Proverbes;6;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h0376;376;person, is
-Prov;Proverbes;6;12;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";5/h1980;1980;he that
-Prov;Proverbes;6;12;DBY90;en;texte_brut;;;;goeth about
+Prov;Proverbes;6;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h0120;120;person,
+Prov;Proverbes;6;12;DBY90;en;texte_brut;;;;is
+Prov;Proverbes;6;12;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";5/h1980;1980;he that goeth
+Prov;Proverbes;6;12;DBY90;en;texte_brut;;;;about
 Prov;Proverbes;6;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";6/h6143;6143;with a perverse
 Prov;Proverbes;6;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h6310;6310;"mouth;"
 Prov;Proverbes;6;13;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";1/h7169;7169;he winketh
@@ -1288,7 +1300,7 @@ Prov;Proverbes;6;16;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Car
 Prov;Proverbes;6;16;DBY90;en;texte_brut;;;;are
 Prov;Proverbes;6;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";6/h8441;8441;an abomination
 Prov;Proverbes;6;16;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h5315;5315;unto him:
-Prov;Proverbes;6;17;DBY90;en;texte_brut;;;;haughty
+Prov;Proverbes;6;17;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Feminine Plural Absolute";2/h7311;7311;haughty
 Prov;Proverbes;6;17;DBY90;en;reference;"Noun ; Noun: Common Both Dual Absolute";1/h5869;5869;eyes,
 Prov;Proverbes;6;17;DBY90;en;texte_brut;;;;a
 Prov;Proverbes;6;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h8267;8267;lying
@@ -1439,7 +1451,8 @@ Prov;Proverbes;6;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular C
 Prov;Proverbes;6;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h1004;1004;of his house.
 Prov;Proverbes;6;32;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";1/h5003;5003;Whoso committeth adultery
 Prov;Proverbes;6;32;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";2/h0802;802;with a woman
-Prov;Proverbes;6;32;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";3/h2638;2638;is void of
+Prov;Proverbes;6;32;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";3/h2638;2638;is void
+Prov;Proverbes;6;32;DBY90;en;texte_brut;;;;of
 Prov;Proverbes;6;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h3820;3820;understanding:
 Prov;Proverbes;6;32;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";7/h1931;1931;he
 Prov;Proverbes;6;32;DBY90;en;texte_brut;;;;that
@@ -1630,11 +1643,9 @@ Prov;Proverbes;7;20;DBY90;en;texte_brut;;;;he
 Prov;Proverbes;7;20;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h0935;935;will come
 Prov;Proverbes;7;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h1004;1004;home
 Prov;Proverbes;7;20;DBY90;en;texte_brut;;;;on
-Prov;Proverbes;7;20;DBY90;en;texte_brut;;;;the
-Prov;Proverbes;7;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";5/h3117;3117;day
-Prov;Proverbes;7;20;DBY90;en;texte_brut;;;;of
 Prov;Proverbes;7;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h3677;3677;the
-Prov;Proverbes;7;20;DBY90;en;texte_brut;;;;full moon.
+Prov;Proverbes;7;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";5/h3117;3117;day
+Prov;Proverbes;7;20;DBY90;en;texte_brut;;;;of the full moon.
 Prov;Proverbes;7;21;DBY90;en;texte_brut;;;;With
 Prov;Proverbes;7;21;DBY90;en;texte_brut;;;;her
 Prov;Proverbes;7;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";2/h7230;7230;much
@@ -1651,11 +1662,12 @@ Prov;Proverbes;7;22;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd 
 Prov;Proverbes;7;22;DBY90;en;reference;Preposition;5/h0413;413;to
 Prov;Proverbes;7;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h2874;2874;the slaughter,
 Prov;Proverbes;7;22;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Absolute";8/h5914;5914;and as
-Prov;Proverbes;7;22;DBY90;en;texte_brut;;;;stocks
+Prov;Proverbes;7;22;DBY90;en;reference;Preposition;9/h0413;413;stocks
 Prov;Proverbes;7;22;DBY90;en;mot_ajoute;;;;[serve]
 Prov;Proverbes;7;22;DBY90;en;texte_brut;;;;for
 Prov;Proverbes;7;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h4148;4148;the correction of
-Prov;Proverbes;7;22;DBY90;en;texte_brut;;;;"the fool;"
+Prov;Proverbes;7;22;DBY90;en;texte_brut;;;;the
+Prov;Proverbes;7;22;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";11/h0191;191;"fool;"
 Prov;Proverbes;7;23;DBY90;en;reference;Preposition;1/h5704;5704;till
 Prov;Proverbes;7;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h2671;2671;an arrow
 Prov;Proverbes;7;23;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";2/h6398;6398;strike
@@ -1698,10 +1710,10 @@ Prov;Proverbes;7;26;DBY90;en;reference;Conjunction;1/h3588;3588;for
 Prov;Proverbes;7;26;DBY90;en;reference;"Verb ; Verb: Haphel Perfect (qatal) 3rd Person Feminine Singular";4/h5307;5307;she hath cast down
 Prov;Proverbes;7;26;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";2/h7227;7227;many
 Prov;Proverbes;7;26;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";3/h2491;2491;wounded,
-Prov;Proverbes;7;26;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Absolute";5/h6099;6099;and
-Prov;Proverbes;7;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h3605;3605;all
+Prov;Proverbes;7;26;DBY90;en;texte_brut;;;;and all
 Prov;Proverbes;7;26;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";7/h2026;2026;slain by her
-Prov;Proverbes;7;26;DBY90;en;texte_brut;;;;were strong.
+Prov;Proverbes;7;26;DBY90;en;texte_brut;;;;were
+Prov;Proverbes;7;26;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Absolute";5/h6099;6099;strong.
 Prov;Proverbes;7;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";3/h1004;1004;Her house
 Prov;Proverbes;7;27;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;7;27;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";1/h1870;1870;the way
@@ -1722,15 +1734,16 @@ Prov;Proverbes;8;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Abso
 Prov;Proverbes;8;2;DBY90;en;reference;Preposition;3/h5921;5921;by
 Prov;Proverbes;8;2;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";4/h1870;1870;the way,
 Prov;Proverbes;8;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h1004;1004;at the cross-paths she taketh
-Prov;Proverbes;8;2;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";6/h5410;5410;her
-Prov;Proverbes;8;2;DBY90;en;texte_brut;;;;stand.
+Prov;Proverbes;8;2;DBY90;en;texte_brut;;;;her
+Prov;Proverbes;8;2;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Feminine Singular";7/h5324;5324;stand.
 Prov;Proverbes;8;3;DBY90;en;texte_brut;;;;Beside
 Prov;Proverbes;8;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h8179;8179;the gates,
 Prov;Proverbes;8;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h6310;6310;at the entry
 Prov;Proverbes;8;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h7176;7176;of the city,
 Prov;Proverbes;8;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h3996;3996;at the coming in
 Prov;Proverbes;8;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";6/h6607;6607;at the doors,
-Prov;Proverbes;8;3;DBY90;en;texte_brut;;;;she crieth aloud.
+Prov;Proverbes;8;3;DBY90;en;texte_brut;;;;she crieth
+Prov;Proverbes;8;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";7/h7442;7442;aloud.
 Prov;Proverbes;8;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Plural";1/h0413;413;Unto you,
 Prov;Proverbes;8;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h0376;376;men,
 Prov;Proverbes;8;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";3/h7121;7121;I call,
@@ -1795,9 +1808,9 @@ Prov;Proverbes;8;11;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminin
 Prov;Proverbes;8;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Absolute";4/h6443;6443;than rubies,
 Prov;Proverbes;8;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h3605;3605;and all the things
 Prov;Proverbes;8;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";6/h2656;2656;that may be desired
-Prov;Proverbes;8;11;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";8/h7737;7737;are
+Prov;Proverbes;8;11;DBY90;en;texte_brut;;;;are
 Prov;Proverbes;8;11;DBY90;en;reference;"Particle ; Particle: Negative";7/h3808;3808;not
-Prov;Proverbes;8;11;DBY90;en;texte_brut;;;;equal to
+Prov;Proverbes;8;11;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";8/h7737;7737;equal to
 Prov;Proverbes;8;11;DBY90;en;texte_brut;;;;it.
 Prov;Proverbes;8;12;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";1/h0589;589;I
 Prov;Proverbes;8;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";2/h2451;2451;wisdom
@@ -1836,7 +1849,9 @@ Prov;Proverbes;8;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Ab
 Prov;Proverbes;8;15;DBY90;en;texte_brut;;;;By me
 Prov;Proverbes;8;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";1/h4428;4428;kings
 Prov;Proverbes;8;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";2/h4427;4427;reign,
-Prov;Proverbes;8;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Absolute";3/h7336;7336;and rulers make just
+Prov;Proverbes;8;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Absolute";3/h7336;7336;and rulers
+Prov;Proverbes;8;15;DBY90;en;texte_brut;;;;make
+Prov;Proverbes;8;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h6664;6664;just
 Prov;Proverbes;8;15;DBY90;en;reference;"Verb ; Verb: Poel Imperfect (yiqtol) 3rd Person Masculine Plural";4/h2710;2710;"decrees;"
 Prov;Proverbes;8;16;DBY90;en;texte_brut;;;;by me
 Prov;Proverbes;8;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";1/h8269;8269;princes
@@ -1935,7 +1950,8 @@ Prov;Proverbes;8;28;DBY90;en;reference;"Adverb ; Preposition";3/h4605;4605;above
 Prov;Proverbes;8;28;DBY90;en;texte_brut;;;;when
 Prov;Proverbes;8;28;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";5/h5869;5869;the fountains
 Prov;Proverbes;8;28;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";6/h8415;8415;of the deep
-Prov;Proverbes;8;28;DBY90;en;texte_brut;;;;"became strong;"
+Prov;Proverbes;8;28;DBY90;en;texte_brut;;;;became
+Prov;Proverbes;8;28;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h5810;5810;"strong;"
 Prov;Proverbes;8;29;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";1/h7760;7760;when he imposed on
 Prov;Proverbes;8;29;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";2/h3220;3220;the sea
 Prov;Proverbes;8;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h2706;2706;his decree
@@ -1968,10 +1984,10 @@ Prov;Proverbes;8;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Con
 Prov;Proverbes;8;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h0120;120;of men.
 Prov;Proverbes;8;32;DBY90;en;texte_brut;;;;And
 Prov;Proverbes;8;32;DBY90;en;reference;"Adverb ; Conjunction";1/h6258;6258;now,
-Prov;Proverbes;8;32;DBY90;en;texte_brut;;;;sons,
+Prov;Proverbes;8;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h1121;1121;sons,
 Prov;Proverbes;8;32;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";3/h8085;8085;hearken
 Prov;Proverbes;8;32;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";4/h0589;589;unto me,
-Prov;Proverbes;8;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h1121;1121;and
+Prov;Proverbes;8;32;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;8;32;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";5/h0835;835;blessed
 Prov;Proverbes;8;32;DBY90;en;texte_brut;;;;are they that
 Prov;Proverbes;8;32;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";7/h8104;8104;keep
@@ -2002,7 +2018,9 @@ Prov;Proverbes;8;35;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequen
 Prov;Proverbes;8;35;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h7522;7522;favour
 Prov;Proverbes;8;35;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";7/h3068;3068;"of Jehovah;"
 Prov;Proverbes;8;36;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";1/h2398;2398;but he that sinneth against me
-Prov;Proverbes;8;36;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";2/h2554;2554;doeth violence to
+Prov;Proverbes;8;36;DBY90;en;texte_brut;;;;doeth
+Prov;Proverbes;8;36;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";2/h2554;2554;violence
+Prov;Proverbes;8;36;DBY90;en;texte_brut;;;;to
 Prov;Proverbes;8;36;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h5315;5315;his own soul:
 Prov;Proverbes;8;36;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h3605;3605;all
 Prov;Proverbes;8;36;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";5/h8130;8130;they that hate me
@@ -2035,7 +2053,8 @@ Prov;Proverbes;9;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Ab
 Prov;Proverbes;9;4;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";3/h5493;5493;let him turn in
 Prov;Proverbes;9;4;DBY90;en;reference;Adverb;4/h2008;2008;hither.
 Prov;Proverbes;9;4;DBY90;en;texte_brut;;;;To
-Prov;Proverbes;9;4;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";5/h2638;2638;him that is void of
+Prov;Proverbes;9;4;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";5/h2638;2638;him that is void
+Prov;Proverbes;9;4;DBY90;en;texte_brut;;;;of
 Prov;Proverbes;9;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h3820;3820;understanding,
 Prov;Proverbes;9;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";7/h0559;559;she saith,
 Prov;Proverbes;9;5;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";1/h3212;3212;Come,
@@ -2095,10 +2114,11 @@ Prov;Proverbes;9;11;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Prov;Proverbes;9;11;DBY90;en;texte_brut;;;;by me
 Prov;Proverbes;9;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";3/h3117;3117;thy days
 Prov;Proverbes;9;11;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";2/h7235;7235;shall be multiplied,
-Prov;Proverbes;9;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Plural";4/h3254;3254;and
+Prov;Proverbes;9;11;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;9;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";5/h8141;8141;years
 Prov;Proverbes;9;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";6/h2416;2416;of life
-Prov;Proverbes;9;11;DBY90;en;texte_brut;;;;shall be added to thee.
+Prov;Proverbes;9;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Plural";4/h3254;3254;shall be added
+Prov;Proverbes;9;11;DBY90;en;texte_brut;;;;to thee.
 Prov;Proverbes;9;12;DBY90;en;reference;Conjunction;1/h0518;518;If
 Prov;Proverbes;9;12;DBY90;en;texte_brut;;;;thou
 Prov;Proverbes;9;12;DBY90;en;texte_brut;;;;art
@@ -2137,7 +2157,10 @@ Prov;Proverbes;9;16;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;9;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h6612;6612;simple,
 Prov;Proverbes;9;16;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";3/h5493;5493;let him turn in
 Prov;Proverbes;9;16;DBY90;en;reference;Adverb;4/h2008;2008;hither.
-Prov;Proverbes;9;16;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Construct";5/h2638;2638;And to him that is void of
+Prov;Proverbes;9;16;DBY90;en;texte_brut;;;;And
+Prov;Proverbes;9;16;DBY90;en;texte_brut;;;;to
+Prov;Proverbes;9;16;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Construct";5/h2638;2638;him that is void
+Prov;Proverbes;9;16;DBY90;en;texte_brut;;;;of
 Prov;Proverbes;9;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h3820;3820;understanding
 Prov;Proverbes;9;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Feminine Singular";7/h0559;559;she saith,
 Prov;Proverbes;9;17;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Absolute";2/h1589;1589;Stolen
@@ -2215,12 +2238,14 @@ Prov;Proverbes;10;5;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Ma
 Prov;Proverbes;10;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";1/h1293;1293;Blessings
 Prov;Proverbes;10;6;DBY90;en;texte_brut;;;;are
 Prov;Proverbes;10;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";2/h7218;7218;upon the head
-Prov;Proverbes;10;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";3/h6662;6662;of a righteous
+Prov;Proverbes;10;6;DBY90;en;texte_brut;;;;of
+Prov;Proverbes;10;6;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;10;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";3/h6662;6662;righteous
 Prov;Proverbes;10;6;DBY90;en;mot_ajoute;;;;"[man];"
 Prov;Proverbes;10;6;DBY90;en;texte_brut;;;;but
 Prov;Proverbes;10;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";4/h6310;6310;the mouth
 Prov;Proverbes;10;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";5/h7563;7563;of the wicked
-Prov;Proverbes;10;6;DBY90;en;texte_brut;;;;covereth
+Prov;Proverbes;10;6;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";6/h3680;3680;covereth
 Prov;Proverbes;10;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h2555;2555;violence.
 Prov;Proverbes;10;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h2143;2143;The memory
 Prov;Proverbes;10;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;of the righteous
@@ -2262,7 +2287,7 @@ Prov;Proverbes;10;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Ab
 Prov;Proverbes;10;11;DBY90;en;texte_brut;;;;but
 Prov;Proverbes;10;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h6310;6310;the mouth
 Prov;Proverbes;10;11;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";6/h7563;7563;of the wicked
-Prov;Proverbes;10;11;DBY90;en;texte_brut;;;;covereth
+Prov;Proverbes;10;11;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";7/h3680;3680;covereth
 Prov;Proverbes;10;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h2555;2555;violence.
 Prov;Proverbes;10;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";1/h8135;8135;Hatred
 Prov;Proverbes;10;12;DBY90;en;reference;"Verb ; Verb: Polel Imperfect (yiqtol) 3rd Person Feminine Singular";2/h5782;5782;stirreth up
@@ -2303,7 +2328,9 @@ Prov;Proverbes;10;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascul
 Prov;Proverbes;10;15;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;10;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h7389;7389;their poverty.
 Prov;Proverbes;10;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";1/h6468;6468;The labour
-Prov;Proverbes;10;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;of a righteous
+Prov;Proverbes;10;16;DBY90;en;texte_brut;;;;of
+Prov;Proverbes;10;16;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;10;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;righteous
 Prov;Proverbes;10;16;DBY90;en;mot_ajoute;;;;[man] [tendeth]
 Prov;Proverbes;10;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";3/h2416;2416;"to life;"
 Prov;Proverbes;10;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";4/h8393;8393;the revenue
@@ -2312,7 +2339,7 @@ Prov;Proverbes;10;16;DBY90;en;texte_brut;;;;a
 Prov;Proverbes;10;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";5/h7563;7563;wicked
 Prov;Proverbes;10;16;DBY90;en;mot_ajoute;;;;[man],
 Prov;Proverbes;10;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";6/h2403;2403;to sin.
-Prov;Proverbes;10;17;DBY90;en;texte_brut;;;;Keeping
+Prov;Proverbes;10;17;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";3/h8104;8104;Keeping
 Prov;Proverbes;10;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h4148;4148;instruction
 Prov;Proverbes;10;17;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;10;17;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";1/h0734;734;the path
@@ -2354,14 +2381,16 @@ Prov;Proverbes;10;20;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascul
 Prov;Proverbes;10;20;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;10;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";7/h4592;4592;little worth.
 Prov;Proverbes;10;21;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct";1/h8193;8193;The lips
-Prov;Proverbes;10;21;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;of a righteous
+Prov;Proverbes;10;21;DBY90;en;texte_brut;;;;of
+Prov;Proverbes;10;21;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;10;21;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;righteous
 Prov;Proverbes;10;21;DBY90;en;mot_ajoute;;;;[man]
 Prov;Proverbes;10;21;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";3/h7462;7462;feed
 Prov;Proverbes;10;21;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";4/h7227;7227;"many;"
 Prov;Proverbes;10;21;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Absolute";5/h0191;191;but fools
 Prov;Proverbes;10;21;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";8/h4191;4191;die
 Prov;Proverbes;10;21;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Singular Construct";6/h2638;2638;for want
-Prov;Proverbes;10;21;DBY90;en;texte_brut;;;;of understanding.
+Prov;Proverbes;10;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h3820;3820;of understanding.
 Prov;Proverbes;10;22;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";1/h1293;1293;The blessing
 Prov;Proverbes;10;22;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;of Jehovah,
 Prov;Proverbes;10;22;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Feminine Singular";3/h1931;1931;it
@@ -2446,7 +2475,9 @@ Prov;Proverbes;10;30;DBY90;en;reference;"Particle ; Particle: Negative";5/h3808;
 Prov;Proverbes;10;30;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";6/h7931;7931;inhabit
 Prov;Proverbes;10;30;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";7/h0776;776;the land.
 Prov;Proverbes;10;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h6310;6310;The mouth
-Prov;Proverbes;10;31;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;of a righteous
+Prov;Proverbes;10;31;DBY90;en;texte_brut;;;;of
+Prov;Proverbes;10;31;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;10;31;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;righteous
 Prov;Proverbes;10;31;DBY90;en;mot_ajoute;;;;[man]
 Prov;Proverbes;10;31;DBY90;en;texte_brut;;;;putteth
 Prov;Proverbes;10;31;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h5107;5107;forth
@@ -2456,7 +2487,9 @@ Prov;Proverbes;10;31;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Abs
 Prov;Proverbes;10;31;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Singular Construct";5/h3956;3956;tongue
 Prov;Proverbes;10;31;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Feminine Singular";7/h3772;3772;shall be cut out.
 Prov;Proverbes;10;32;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct";1/h8193;8193;The lips
-Prov;Proverbes;10;32;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;of a righteous
+Prov;Proverbes;10;32;DBY90;en;texte_brut;;;;of
+Prov;Proverbes;10;32;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;10;32;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;righteous
 Prov;Proverbes;10;32;DBY90;en;mot_ajoute;;;;[man]
 Prov;Proverbes;10;32;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural ; Suffix: Paragogic Nun";3/h3045;3045;know
 Prov;Proverbes;10;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h7522;7522;"what is acceptable;"
@@ -2542,7 +2575,8 @@ Prov;Proverbes;11;8;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Per
 Prov;Proverbes;11;9;DBY90;en;texte_brut;;;;With
 Prov;Proverbes;11;9;DBY90;en;texte_brut;;;;his
 Prov;Proverbes;11;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";1/h6310;6310;mouth
-Prov;Proverbes;11;9;DBY90;en;texte_brut;;;;a hypocrite
+Prov;Proverbes;11;9;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;11;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h2611;2611;hypocrite
 Prov;Proverbes;11;9;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";3/h7843;7843;destroyeth
 Prov;Proverbes;11;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h7453;7453;"his neighbour;"
 Prov;Proverbes;11;9;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Absolute";5/h1847;1847;but through knowledge
@@ -2576,8 +2610,8 @@ Prov;Proverbes;11;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular 
 Prov;Proverbes;11;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h0376;376;but a man
 Prov;Proverbes;11;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";6/h8394;8394;of understanding
 Prov;Proverbes;11;12;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";7/h2790;2790;holdeth his peace.
-Prov;Proverbes;11;13;DBY90;en;texte_brut;;;;He that
-Prov;Proverbes;11;13;DBY90;en;texte_brut;;;;goeth about
+Prov;Proverbes;11;13;DBY90;en;texte_brut;;;;He that goeth
+Prov;Proverbes;11;13;DBY90;en;texte_brut;;;;about
 Prov;Proverbes;11;13;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";1/h1980;1980, 7400;talebearing
 Prov;Proverbes;11;13;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";2/h1540;1540;revealeth
 Prov;Proverbes;11;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h5475;5475;"secrets;"
@@ -2595,13 +2629,15 @@ Prov;Proverbes;11;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both 
 Prov;Proverbes;11;14;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";7/h3289;3289;of counsellors
 Prov;Proverbes;11;14;DBY90;en;texte_brut;;;;there is
 Prov;Proverbes;11;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";5/h8668;8668;safety.
-Prov;Proverbes;11;15;DBY90;en;texte_brut;;;;It goeth ill with him
-Prov;Proverbes;11;15;DBY90;en;reference;Conjunction;2/h3588;3588;that
+Prov;Proverbes;11;15;DBY90;en;texte_brut;;;;It goeth
+Prov;Proverbes;11;15;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";1/h7489;7489, 7451;ill
+Prov;Proverbes;11;15;DBY90;en;reference;Conjunction;2/h3588;3588;with him that
 Prov;Proverbes;11;15;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h6148;6148;is surety
-Prov;Proverbes;11;15;DBY90;en;texte_brut;;;;"for another; but"
+Prov;Proverbes;11;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h2114;2114;"for another;"
+Prov;Proverbes;11;15;DBY90;en;texte_brut;;;;but
 Prov;Proverbes;11;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h8130;8130;he that hateth
 Prov;Proverbes;11;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";6/h8628;8628;suretyship
-Prov;Proverbes;11;15;DBY90;en;texte_brut;;;;is secure.
+Prov;Proverbes;11;15;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";7/h0982;982;is secure.
 Prov;Proverbes;11;16;DBY90;en;texte_brut;;;;A
 Prov;Proverbes;11;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h2580;2580;gracious
 Prov;Proverbes;11;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";1/h0802;802;woman
@@ -2726,7 +2762,8 @@ Prov;Proverbes;11;27;DBY90;en;texte_brut;;;;is earnest after
 Prov;Proverbes;11;27;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h2896;2896;good
 Prov;Proverbes;11;27;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";1/h7836;7836;seeketh
 Prov;Proverbes;11;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h7522;7522;"favour;"
-Prov;Proverbes;11;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h1875;1875;but he that searcheth for
+Prov;Proverbes;11;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h1875;1875;but he that searcheth
+Prov;Proverbes;11;27;DBY90;en;texte_brut;;;;for
 Prov;Proverbes;11;27;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";6/h7451;7451;mischief,
 Prov;Proverbes;11;27;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0935;935;it shall come
 Prov;Proverbes;11;27;DBY90;en;texte_brut;;;;upon
@@ -2781,9 +2818,7 @@ Prov;Proverbes;12;2;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3
 Prov;Proverbes;12;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h7522;7522;favour
 Prov;Proverbes;12;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h3068;3068;"of Jehovah;"
 Prov;Proverbes;12;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h0376;376;but a man
-Prov;Proverbes;12;2;DBY90;en;texte_brut;;;;of
-Prov;Proverbes;12;2;DBY90;en;texte_brut;;;;mischievous
-Prov;Proverbes;12;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";6/h4209;4209;devices
+Prov;Proverbes;12;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";6/h4209;4209;of mischievous devices
 Prov;Proverbes;12;2;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";7/h7561;7561;will he condemn.
 Prov;Proverbes;12;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h0120;120;A man
 Prov;Proverbes;12;3;DBY90;en;texte_brut;;;;shall
@@ -2822,7 +2857,7 @@ Prov;Proverbes;12;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular A
 Prov;Proverbes;12;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h6310;6310;but the mouth
 Prov;Proverbes;12;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";6/h3477;3477;of the upright
 Prov;Proverbes;12;6;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";7/h5337;5337;shall deliver them.
-Prov;Proverbes;12;7;DBY90;en;texte_brut;;;;Overthrow
+Prov;Proverbes;12;7;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";1/h2015;2015;Overthrow
 Prov;Proverbes;12;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";2/h7563;7563;the wicked,
 Prov;Proverbes;12;7;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;12;7;DBY90;en;texte_brut;;;;they
@@ -2841,7 +2876,8 @@ Prov;Proverbes;12;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Partic
 Prov;Proverbes;12;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h3820;3820;heart
 Prov;Proverbes;12;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h1961;1961;shall be
 Prov;Proverbes;12;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";8/h0937;937;despised.
-Prov;Proverbes;12;9;DBY90;en;texte_brut;;;;Better is
+Prov;Proverbes;12;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";1/h2896;2896;Better
+Prov;Proverbes;12;9;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;12;9;DBY90;en;texte_brut;;;;he that is
 Prov;Proverbes;12;9;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";2/h7034;7034;lightly esteemed,
 Prov;Proverbes;12;9;DBY90;en;texte_brut;;;;and
@@ -2887,7 +2923,8 @@ Prov;Proverbes;12;13;DBY90;en;texte_brut;;;;is an
 Prov;Proverbes;12;13;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h7451;7451;evil
 Prov;Proverbes;12;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h4170;4170;"snare;"
 Prov;Proverbes;12;13;DBY90;en;texte_brut;;;;but
-Prov;Proverbes;12;13;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";7/h6662;6662;a righteous
+Prov;Proverbes;12;13;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;12;13;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";7/h6662;6662;righteous
 Prov;Proverbes;12;13;DBY90;en;mot_ajoute;;;;[man]
 Prov;Proverbes;12;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h3318;3318;shall go forth
 Prov;Proverbes;12;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";6/h6869;6869;out of trouble.
@@ -2909,10 +2946,13 @@ Prov;Proverbes;12;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascul
 Prov;Proverbes;12;15;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;12;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";3/h3477;3477;right
 Prov;Proverbes;12;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h5869;5869;"in his own eyes;"
-Prov;Proverbes;12;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h8085;8085;but he that is wise hearkeneth
+Prov;Proverbes;12;15;DBY90;en;texte_brut;;;;but he that is
+Prov;Proverbes;12;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";7/h2450;2450;wise
+Prov;Proverbes;12;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h8085;8085;hearkeneth
 Prov;Proverbes;12;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";6/h6098;6098;unto counsel.
-Prov;Proverbes;12;16;DBY90;en;texte_brut;;;;The vexation of the
-Prov;Proverbes;12;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";1/h0191;191;fool
+Prov;Proverbes;12;16;DBY90;en;texte_brut;;;;The
+Prov;Proverbes;12;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h3708;3708;vexation
+Prov;Proverbes;12;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";1/h0191;191;of the fool
 Prov;Proverbes;12;16;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;12;16;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";2/h3117;3117;presently
 Prov;Proverbes;12;16;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h3045;3045;"known;"
@@ -2962,7 +3002,9 @@ Prov;Proverbes;12;21;DBY90;en;texte_brut;;;;There shall
 Prov;Proverbes;12;21;DBY90;en;reference;"Particle ; Particle: Negative";1/h3808;3808;no
 Prov;Proverbes;12;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h0205;205;evil
 Prov;Proverbes;12;21;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";2/h0579;579;happen
-Prov;Proverbes;12;21;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";3/h6662;6662;to a righteous
+Prov;Proverbes;12;21;DBY90;en;texte_brut;;;;to
+Prov;Proverbes;12;21;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;12;21;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";3/h6662;6662;righteous
 Prov;Proverbes;12;21;DBY90;en;mot_ajoute;;;;"[man];"
 Prov;Proverbes;12;21;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Absolute";5/h7563;7563;but the wicked
 Prov;Proverbes;12;21;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";6/h4390;4390;shall be filled
@@ -3274,7 +3316,9 @@ Prov;Proverbes;14;2;DBY90;en;texte_brut;;;;he that is
 Prov;Proverbes;14;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Participle Active Masculine Singular Construct";5/h3868;3868;perverted
 Prov;Proverbes;14;2;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h1870;1870;in his ways
 Prov;Proverbes;14;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0959;959;despiseth him.
-Prov;Proverbes;14;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";1/h6310;6310;In the fool's mouth
+Prov;Proverbes;14;3;DBY90;en;texte_brut;;;;In the
+Prov;Proverbes;14;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h0191;191;fool's
+Prov;Proverbes;14;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";1/h6310;6310;mouth
 Prov;Proverbes;14;3;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;14;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h2415;2415;a rod
 Prov;Proverbes;14;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h1346;1346;"of pride;"
@@ -3412,9 +3456,7 @@ Prov;Proverbes;14;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Dual Abso
 Prov;Proverbes;14;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h6213;6213;dealeth
 Prov;Proverbes;14;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h0200;200;foolishly,
 Prov;Proverbes;14;17;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h0376;376;and a man
-Prov;Proverbes;14;17;DBY90;en;texte_brut;;;;of
-Prov;Proverbes;14;17;DBY90;en;texte_brut;;;;mischievous
-Prov;Proverbes;14;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";6/h4209;4209;devices
+Prov;Proverbes;14;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";6/h4209;4209;of mischievous devices
 Prov;Proverbes;14;17;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h8130;8130;is hated.
 Prov;Proverbes;14;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h6612;6612;The simple
 Prov;Proverbes;14;18;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";1/h5157;5157;inherit
@@ -3611,8 +3653,7 @@ Prov;Proverbes;15;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular A
 Prov;Proverbes;15;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Feminine Plural Absolute";5/h6822;6822;beholding
 Prov;Proverbes;15;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";6/h7451;7451;the evil
 Prov;Proverbes;15;3;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Absolute";7/h2896;2896;and the good.
-Prov;Proverbes;15;4;DBY90;en;texte_brut;;;;Gentleness
-Prov;Proverbes;15;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h4832;4832;of
+Prov;Proverbes;15;4;DBY90;en;texte_brut;;;;Gentleness of
 Prov;Proverbes;15;4;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";2/h3956;3956;tongue
 Prov;Proverbes;15;4;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;15;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h6086;6086;a tree
@@ -3631,7 +3672,9 @@ Prov;Proverbes;15;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Ab
 Prov;Proverbes;15;5;DBY90;en;texte_brut;;;;becometh
 Prov;Proverbes;15;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h6191;6191;prudent.
 Prov;Proverbes;15;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h1004;1004;In the house
-Prov;Proverbes;15;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;of a righteous
+Prov;Proverbes;15;6;DBY90;en;texte_brut;;;;of
+Prov;Proverbes;15;6;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;15;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;righteous
 Prov;Proverbes;15;6;DBY90;en;mot_ajoute;;;;[man]
 Prov;Proverbes;15;6;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;15;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h7227;7227;much
@@ -3668,7 +3711,8 @@ Prov;Proverbes;15;9;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;"
 Prov;Proverbes;15;9;DBY90;en;texte_brut;;;;but
 Prov;Proverbes;15;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Participle Active Masculine Singular Absolute";5/h7291;7291;him that pursueth
 Prov;Proverbes;15;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";6/h6666;6666;righteousness
-Prov;Proverbes;15;9;DBY90;en;texte_brut;;;;he loveth.
+Prov;Proverbes;15;9;DBY90;en;texte_brut;;;;he
+Prov;Proverbes;15;9;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h0157;157;loveth.
 Prov;Proverbes;15;10;DBY90;en;texte_brut;;;;Grievous
 Prov;Proverbes;15;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h4148;4148;correction
 Prov;Proverbes;15;10;DBY90;en;texte_brut;;;;is
@@ -3819,14 +3863,16 @@ Prov;Proverbes;15;23;DBY90;en;texte_brut;;;;is it!
 Prov;Proverbes;15;24;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";1/h0734;734;The path
 Prov;Proverbes;15;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h2416;2416;of life
 Prov;Proverbes;15;24;DBY90;en;texte_brut;;;;is
-Prov;Proverbes;15;24;DBY90;en;reference;"Adverb ; Preposition ; Suffix: Directional He";3/h4605;4605;upwards for
+Prov;Proverbes;15;24;DBY90;en;reference;"Adverb ; Preposition ; Suffix: Directional He";3/h4605;4605;upwards
+Prov;Proverbes;15;24;DBY90;en;texte_brut;;;;for
 Prov;Proverbes;15;24;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Participle Active Masculine Singular Absolute";4/h7919;7919;the wise,
 Prov;Proverbes;15;24;DBY90;en;reference;Preposition;5/h4616;4616;that
 Prov;Proverbes;15;24;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";6/h5493;5493;he may depart
 Prov;Proverbes;15;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";7/h7585;7585;from Sheol
 Prov;Proverbes;15;24;DBY90;en;reference;Adverb;8/h4295;4295;beneath.
 Prov;Proverbes;15;25;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;Jehovah
-Prov;Proverbes;15;25;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h5255;5255;plucketh up
+Prov;Proverbes;15;25;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h5255;5255;plucketh
+Prov;Proverbes;15;25;DBY90;en;texte_brut;;;;up
 Prov;Proverbes;15;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h1004;1004;the house
 Prov;Proverbes;15;25;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";2/h1343;1343;"of the proud;"
 Prov;Proverbes;15;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";5/h5324;5324;but he establisheth
@@ -3849,7 +3895,9 @@ Prov;Proverbes;15;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Particip
 Prov;Proverbes;15;27;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";6/h4979;4979;gifts
 Prov;Proverbes;15;27;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h2421;2421;shall live.
 Prov;Proverbes;15;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h3820;3820;The heart
-Prov;Proverbes;15;28;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;of a righteous
+Prov;Proverbes;15;28;DBY90;en;texte_brut;;;;of
+Prov;Proverbes;15;28;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;15;28;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;righteous
 Prov;Proverbes;15;28;DBY90;en;mot_ajoute;;;;[man]
 Prov;Proverbes;15;28;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h1897;1897;studieth
 Prov;Proverbes;15;28;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h6030;6030;"to answer;"
@@ -3993,7 +4041,8 @@ Prov;Proverbes;16;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Mascu
 Prov;Proverbes;16;11;DBY90;en;texte_brut;;;;The
 Prov;Proverbes;16;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h4941;4941;just
 Prov;Proverbes;16;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Dual Construct";2/h3976;3976;balance
-Prov;Proverbes;16;11;DBY90;en;texte_brut;;;;and scales
+Prov;Proverbes;16;11;DBY90;en;texte_brut;;;;and
+Prov;Proverbes;16;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h6425;6425;scales
 Prov;Proverbes;16;11;DBY90;en;texte_brut;;;;are
 Prov;Proverbes;16;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h3068;3068;"Jehovah's;"
 Prov;Proverbes;16;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h3605;3605;all
@@ -4114,7 +4163,7 @@ Prov;Proverbes;16;23;DBY90;en;texte_brut;;;;intelligent,
 Prov;Proverbes;16;23;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;16;23;DBY90;en;reference;"Preposition ; Conjunction";5/h5921;5921;upon
 Prov;Proverbes;16;23;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h8193;8193;his lips
-Prov;Proverbes;16;23;DBY90;en;texte_brut;;;;increaseth
+Prov;Proverbes;16;23;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";7/h3254;3254;increaseth
 Prov;Proverbes;16;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h3948;3948;learning.
 Prov;Proverbes;16;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h5278;5278;Pleasant
 Prov;Proverbes;16;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h0561;561;words
@@ -4254,7 +4303,8 @@ Prov;Proverbes;17;3;DBY90;en;texte_brut;;;;but
 Prov;Proverbes;17;3;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3068;3068;Jehovah
 Prov;Proverbes;17;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h0974;974;trieth
 Prov;Proverbes;17;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";6/h3826;3826;the hearts.
-Prov;Proverbes;17;4;DBY90;en;texte_brut;;;;The evil-doer
+Prov;Proverbes;17;4;DBY90;en;texte_brut;;;;The
+Prov;Proverbes;17;4;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";1/h7489;7489;evil-doer
 Prov;Proverbes;17;4;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";2/h7181;7181;giveth heed
 Prov;Proverbes;17;4;DBY90;en;reference;Preposition;3/h5921;5921;to
 Prov;Proverbes;17;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h0205;205;iniquitous
@@ -4313,9 +4363,11 @@ Prov;Proverbes;17;9;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masc
 Prov;Proverbes;17;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h6588;6588;transgression
 Prov;Proverbes;17;9;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";3/h1245;1245;seeketh
 Prov;Proverbes;17;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h0160;160;"love;"
-Prov;Proverbes;17;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h8138;8138;but he that bringeth
+Prov;Proverbes;17;9;DBY90;en;texte_brut;;;;but he that
+Prov;Proverbes;17;9;DBY90;en;texte_brut;;;;bringeth
 Prov;Proverbes;17;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";6/h1697;1697;a matter
-Prov;Proverbes;17;9;DBY90;en;texte_brut;;;;up again
+Prov;Proverbes;17;9;DBY90;en;texte_brut;;;;up
+Prov;Proverbes;17;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h8138;8138;again
 Prov;Proverbes;17;9;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";7/h6504;6504;separateth
 Prov;Proverbes;17;9;DBY90;en;texte_brut;;;;very
 Prov;Proverbes;17;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";8/h0441;441;friends.
@@ -4330,8 +4382,7 @@ Prov;Proverbes;17;11;DBY90;en;mot_ajoute;;;;[man]
 Prov;Proverbes;17;11;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";3/h1245;1245;seeketh
 Prov;Proverbes;17;11;DBY90;en;reference;"Particle ; Particle: Affirmation";1/h0389;389;only
 Prov;Proverbes;17;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h4805;4805;"rebellion;"
-Prov;Proverbes;17;11;DBY90;en;texte_brut;;;;but
-Prov;Proverbes;17;11;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;17;11;DBY90;en;texte_brut;;;;but a
 Prov;Proverbes;17;11;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";6/h0394;394;cruel
 Prov;Proverbes;17;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";5/h4397;4397;messenger
 Prov;Proverbes;17;11;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";7/h7971;7971;shall be sent
@@ -4374,8 +4425,7 @@ Prov;Proverbes;17;15;DBY90;en;texte_brut;;;;are
 Prov;Proverbes;17;15;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";5/h8441;8441;abomination
 Prov;Proverbes;17;15;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;to Jehovah.
 Prov;Proverbes;17;16;DBY90;en;texte_brut;;;;To
-Prov;Proverbes;17;16;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";1/h4100;4100;what
-Prov;Proverbes;17;16;DBY90;en;texte_brut;;;;purpose
+Prov;Proverbes;17;16;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";1/h4100;4100;what purpose
 Prov;Proverbes;17;16;DBY90;en;reference;;;2088;is there
 Prov;Proverbes;17;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h4242;4242;a price
 Prov;Proverbes;17;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";3/h3027;3027;in the hand
@@ -4471,7 +4521,8 @@ Prov;Proverbes;17;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Mascu
 Prov;Proverbes;17;25;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";5/h4470;4470;and bitterness
 Prov;Proverbes;17;25;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle Active Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h3205;3205;to her that bore him.
 Prov;Proverbes;17;26;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";2/h6064;6064;To punish
-Prov;Proverbes;17;26;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";3/h6662;6662;a righteous
+Prov;Proverbes;17;26;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;17;26;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";3/h6662;6662;righteous
 Prov;Proverbes;17;26;DBY90;en;mot_ajoute;;;;[man]
 Prov;Proverbes;17;26;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;17;26;DBY90;en;reference;"Particle ; Particle: Negative";4/h3808;3808;not
@@ -4501,8 +4552,7 @@ Prov;Proverbes;17;28;DBY90;en;mot_ajoute;;;;[and]
 Prov;Proverbes;17;28;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";6/h0331;331;he that shutteth
 Prov;Proverbes;17;28;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h8193;8193;his lips,
 Prov;Proverbes;17;28;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";8/h0995;995;intelligent.
-Prov;Proverbes;18;1;DBY90;en;texte_brut;;;;He
-Prov;Proverbes;18;1;DBY90;en;texte_brut;;;;that
+Prov;Proverbes;18;1;DBY90;en;texte_brut;;;;He that
 Prov;Proverbes;18;1;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";3/h6504;6504;separateth himself
 Prov;Proverbes;18;1;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";2/h1245;1245;seeketh
 Prov;Proverbes;18;1;DBY90;en;mot_ajoute;;;;[his]
@@ -4515,13 +4565,10 @@ Prov;Proverbes;18;2;DBY90;en;texte_brut;;;;hath
 Prov;Proverbes;18;2;DBY90;en;reference;"Particle ; Particle: Negative";1/h3808;3808;no
 Prov;Proverbes;18;2;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";2/h2654;2654;delight
 Prov;Proverbes;18;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";4/h8394;8394;in understanding,
-Prov;Proverbes;18;2;DBY90;en;reference;Conjunction;6/h0518;518;but
-Prov;Proverbes;18;2;DBY90;en;texte_brut;;;;only
+Prov;Proverbes;18;2;DBY90;en;reference;Conjunction;6/h0518;518;but only
 Prov;Proverbes;18;2;DBY90;en;reference;Conjunction;5/h3588;3588;that
 Prov;Proverbes;18;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h3820;3820;his heart
-Prov;Proverbes;18;2;DBY90;en;texte_brut;;;;may
-Prov;Proverbes;18;2;DBY90;en;texte_brut;;;;reveal
-Prov;Proverbes;18;2;DBY90;en;reference;"Verb ; Preposition ; Verb: Hithpael Infinitive Construct";7/h1540;1540;itself.
+Prov;Proverbes;18;2;DBY90;en;reference;"Verb ; Preposition ; Verb: Hithpael Infinitive Construct";7/h1540;1540;may reveal itself.
 Prov;Proverbes;18;3;DBY90;en;texte_brut;;;;When
 Prov;Proverbes;18;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h7563;7563;the wicked
 Prov;Proverbes;18;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";1/h0935;935;cometh,
@@ -4586,9 +4633,9 @@ Prov;Proverbes;18;9;DBY90;en;reference;"Verb ; Verb: Hithpael Participle Active 
 Prov;Proverbes;18;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h4399;4399;in his work
 Prov;Proverbes;18;9;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";5/h1931;1931;is
 Prov;Proverbes;18;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h0251;251;brother
-Prov;Proverbes;18;9;DBY90;en;texte_brut;;;;of
-Prov;Proverbes;18;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h1167;1167;the
-Prov;Proverbes;18;9;DBY90;en;texte_brut;;;;destroyer.
+Prov;Proverbes;18;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h1167;1167;of
+Prov;Proverbes;18;9;DBY90;en;texte_brut;;;;the
+Prov;Proverbes;18;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h7843;7843;destroyer.
 Prov;Proverbes;18;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h8034;8034;The name
 Prov;Proverbes;18;10;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;of Jehovah
 Prov;Proverbes;18;10;DBY90;en;texte_brut;;;;is
@@ -4715,7 +4762,8 @@ Prov;Proverbes;18;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name"
 Prov;Proverbes;18;23;DBY90;en;texte_brut;;;;He that is
 Prov;Proverbes;18;23;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";3/h7326;7326;poor
 Prov;Proverbes;18;23;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";2/h1696;1696;speaketh
-Prov;Proverbes;18;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";1/h8469;8469;with supplications,
+Prov;Proverbes;18;23;DBY90;en;texte_brut;;;;with
+Prov;Proverbes;18;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";1/h8469;8469;supplications,
 Prov;Proverbes;18;23;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Absolute";4/h6223;6223;but the rich
 Prov;Proverbes;18;23;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";5/h6030;6030;answereth
 Prov;Proverbes;18;23;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Plural Absolute";6/h5794;5794;roughly.
@@ -4723,8 +4771,7 @@ Prov;Proverbes;18;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular 
 Prov;Proverbes;18;24;DBY90;en;texte_brut;;;;of
 Prov;Proverbes;18;24;DBY90;en;mot_ajoute;;;;[many]
 Prov;Proverbes;18;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h7453;7453;friends
-Prov;Proverbes;18;24;DBY90;en;texte_brut;;;;will come
-Prov;Proverbes;18;24;DBY90;en;reference;"Verb ; Preposition ; Verb: Hithpolel Infinitive Construct";3/h7489;7489;to
+Prov;Proverbes;18;24;DBY90;en;texte_brut;;;;will come to
 Prov;Proverbes;18;24;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";4/h3426;3426;ruin but there is
 Prov;Proverbes;18;24;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";5/h0157;157;a friend
 Prov;Proverbes;18;24;DBY90;en;mot_ajoute;;;;[that]
@@ -4742,7 +4789,8 @@ Prov;Proverbes;19;1;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Persona
 Prov;Proverbes;19;1;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";8/h3684;3684;a fool.
 Prov;Proverbes;19;2;DBY90;en;reference;"Particle ; Particle: Affirmation";1/h1571;1571;Also
 Prov;Proverbes;19;2;DBY90;en;texte_brut;;;;that
-Prov;Proverbes;19;2;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";4/h5315;5315;a person
+Prov;Proverbes;19;2;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;19;2;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";4/h5315;5315;person
 Prov;Proverbes;19;2;DBY90;en;texte_brut;;;;be
 Prov;Proverbes;19;2;DBY90;en;reference;"Particle ; Preposition ; Particle: Negative";2/h3808;3808;without
 Prov;Proverbes;19;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";3/h1847;1847;knowledge
@@ -4789,8 +4837,7 @@ Prov;Proverbes;19;6;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construc
 Prov;Proverbes;19;6;DBY90;en;texte_brut;;;;of
 Prov;Proverbes;19;6;DBY90;en;texte_brut;;;;a
 Prov;Proverbes;19;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h5081;5081;"noble;"
-Prov;Proverbes;19;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h3605;3605;and every
-Prov;Proverbes;19;6;DBY90;en;texte_brut;;;;one
+Prov;Proverbes;19;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h3605;3605;and every one
 Prov;Proverbes;19;6;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;19;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h7453;7453;friend
 Prov;Proverbes;19;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";7/h0376;376;to a man
@@ -4811,7 +4858,7 @@ Prov;Proverbes;19;7;DBY90;en;texte_brut;;;;with
 Prov;Proverbes;19;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h0561;561;words,–
 Prov;Proverbes;19;7;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";12/h1992;1992;they
 Prov;Proverbes;19;7;DBY90;en;texte_brut;;;;are
-Prov;Proverbes;19;7;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";11/h3808;3808;not
+Prov;Proverbes;19;7;DBY90;en;texte_brut;;;;not
 Prov;Proverbes;19;7;DBY90;en;mot_ajoute;;;;[to be found].
 Prov;Proverbes;19;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";1/h7069;7069;He that getteth
 Prov;Proverbes;19;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h3820;3820;sense
@@ -4909,18 +4956,21 @@ Prov;Proverbes;19;17;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascul
 Prov;Proverbes;19;17;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Construct";1/h3867;3867;lendeth
 Prov;Proverbes;19;17;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;"unto Jehovah;"
 Prov;Proverbes;19;17;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h1576;1576;and what he hath bestowed
-Prov;Proverbes;19;17;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";6/h7999;7999;will he repay unto
+Prov;Proverbes;19;17;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";6/h7999;7999;will he repay
+Prov;Proverbes;19;17;DBY90;en;texte_brut;;;;unto
 Prov;Proverbes;19;17;DBY90;en;texte_brut;;;;him.
 Prov;Proverbes;19;18;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Singular";1/h3256;3256;Chasten
 Prov;Proverbes;19;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h1121;1121;thy son,
 Prov;Proverbes;19;18;DBY90;en;reference;Conjunction;3/h3588;3588;seeing
 Prov;Proverbes;19;18;DBY90;en;reference;"Particle ; Particle: Demonstrative";4/h3426;3426;there is
 Prov;Proverbes;19;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";5/h8615;8615;"hope;"
-Prov;Proverbes;19;18;DBY90;en;texte_brut;;;;but set
+Prov;Proverbes;19;18;DBY90;en;reference;"Preposition ; Conjunction";6/h0413;413;but
+Prov;Proverbes;19;18;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Singular";9/h5375;5375;set
 Prov;Proverbes;19;18;DBY90;en;reference;"Particle ; Particle: Negative";8/h0408;408;not
 Prov;Proverbes;19;18;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";10/h5315;5315;thy soul
-Prov;Proverbes;19;18;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Singular";9/h5375;5375;upon killing
-Prov;Proverbes;19;18;DBY90;en;reference;"Preposition ; Conjunction";6/h0413;413;him.
+Prov;Proverbes;19;18;DBY90;en;texte_brut;;;;upon
+Prov;Proverbes;19;18;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h4191;4191;killing
+Prov;Proverbes;19;18;DBY90;en;texte_brut;;;;him.
 Prov;Proverbes;19;19;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";1/h1419;1419;A man of great
 Prov;Proverbes;19;19;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";2/h2534;2534;wrath
 Prov;Proverbes;19;19;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";3/h5375;5375;shall suffer
@@ -4977,11 +5027,12 @@ Prov;Proverbes;19;24;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascul
 Prov;Proverbes;19;24;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";1/h2934;2934;burieth
 Prov;Proverbes;19;24;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h3027;3027;his hand
 Prov;Proverbes;19;24;DBY90;en;texte_brut;;;;in
-Prov;Proverbes;19;24;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";4/h6747;6747;the dish,
-Prov;Proverbes;19;24;DBY90;en;texte_brut;;;;and
+Prov;Proverbes;19;24;DBY90;en;texte_brut;;;;the
+Prov;Proverbes;19;24;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";4/h6747;6747;dish,
+Prov;Proverbes;19;24;DBY90;en;reference;"Particle ; Particle: Affirmation";5/h1571;1571;and
 Prov;Proverbes;19;24;DBY90;en;texte_brut;;;;will
 Prov;Proverbes;19;24;DBY90;en;reference;"Particle ; Particle: Negative";8/h3808;3808;not
-Prov;Proverbes;19;24;DBY90;en;reference;"Particle ; Particle: Affirmation";5/h1571;1571;even
+Prov;Proverbes;19;24;DBY90;en;texte_brut;;;;even
 Prov;Proverbes;19;24;DBY90;en;texte_brut;;;;bring it
 Prov;Proverbes;19;24;DBY90;en;reference;Preposition;6/h0413;413;to
 Prov;Proverbes;19;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h6310;6310;his mouth
@@ -5155,7 +5206,8 @@ Prov;Proverbes;20;13;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct
 Prov;Proverbes;20;13;DBY90;en;mot_ajoute;;;;[and]
 Prov;Proverbes;20;13;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";8/h7646;7646;thou shalt be satisfied
 Prov;Proverbes;20;13;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";9/h3899;3899;with bread.
-Prov;Proverbes;20;14;DBY90;en;texte_brut;;;;Bad! bad!
+Prov;Proverbes;20;14;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";1/h7451;7451;Bad!
+Prov;Proverbes;20;14;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h7451;7451;bad!
 Prov;Proverbes;20;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h0559;559;saith
 Prov;Proverbes;20;14;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";4/h7069;7069;"the buyer;"
 Prov;Proverbes;20;14;DBY90;en;texte_brut;;;;but when
@@ -5274,13 +5326,13 @@ Prov;Proverbes;20;26;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascul
 Prov;Proverbes;20;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h7725;7725;and bringeth
 Prov;Proverbes;20;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h0212;212;the wheel
 Prov;Proverbes;20;26;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";6/h5921;5921;over them.
-Prov;Proverbes;20;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h0120;120;Man's
+Prov;Proverbes;20;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h3605;3605;Man's
 Prov;Proverbes;20;27;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";3/h5397;5397;spirit
 Prov;Proverbes;20;27;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;20;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h5216;5216;the lamp
 Prov;Proverbes;20;27;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;of Jehovah,
 Prov;Proverbes;20;27;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";5/h2664;2664;searching
-Prov;Proverbes;20;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h3605;3605;all
+Prov;Proverbes;20;27;DBY90;en;texte_brut;;;;all
 Prov;Proverbes;20;27;DBY90;en;texte_brut;;;;the
 Prov;Proverbes;20;27;DBY90;en;texte_brut;;;;inner
 Prov;Proverbes;20;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";7/h2315;2315;parts
@@ -5304,7 +5356,8 @@ Prov;Proverbes;20;29;DBY90;en;texte_brut;;;;the
 Prov;Proverbes;20;29;DBY90;en;texte_brut;;;;grey
 Prov;Proverbes;20;29;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";6/h7872;7872;head.
 Prov;Proverbes;20;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h6482;6482;Wounding
-Prov;Proverbes;20;30;DBY90;en;texte_brut;;;;stripes purge
+Prov;Proverbes;20;30;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";1/h2250;2250;stripes
+Prov;Proverbes;20;30;DBY90;en;texte_brut;;;;purge
 Prov;Proverbes;20;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h8562;8562;away
 Prov;Proverbes;20;30;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Singular Absolute";4/h7451;7451;evil,
 Prov;Proverbes;20;30;DBY90;en;texte_brut;;;;and
@@ -5435,9 +5488,9 @@ Prov;Proverbes;21;13;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masc
 Prov;Proverbes;21;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h0241;241;his ears
 Prov;Proverbes;21;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";3/h2201;2201;at the cry
 Prov;Proverbes;21;13;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h1800;1800;of the poor,
-Prov;Proverbes;21;13;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";6/h1931;1931;he
+Prov;Proverbes;21;13;DBY90;en;texte_brut;;;;he
 Prov;Proverbes;21;13;DBY90;en;reference;"Particle ; Particle: Affirmation";5/h1571;1571;also
-Prov;Proverbes;21;13;DBY90;en;texte_brut;;;;himself
+Prov;Proverbes;21;13;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";6/h1931;1931;himself
 Prov;Proverbes;21;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h7121;7121;shall cry, and
 Prov;Proverbes;21;13;DBY90;en;texte_brut;;;;shall
 Prov;Proverbes;21;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";8/h3808;3808;not
@@ -5452,12 +5505,17 @@ Prov;Proverbes;21;14;DBY90;en;reference;"Adjective ; Adjective: Adjective Femini
 Prov;Proverbes;21;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h2534;2534;fury.
 Prov;Proverbes;21;15;DBY90;en;texte_brut;;;;It is
 Prov;Proverbes;21;15;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";1/h8057;8057;joy
-Prov;Proverbes;21;15;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;to a righteous
+Prov;Proverbes;21;15;DBY90;en;texte_brut;;;;to
+Prov;Proverbes;21;15;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;21;15;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;righteous
 Prov;Proverbes;21;15;DBY90;en;mot_ajoute;;;;[man]
 Prov;Proverbes;21;15;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";3/h6213;6213;to do
 Prov;Proverbes;21;15;DBY90;en;texte_brut;;;;what is
 Prov;Proverbes;21;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h4941;4941;"right;"
-Prov;Proverbes;21;15;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";5/h4288;4288;but it is ruin for
+Prov;Proverbes;21;15;DBY90;en;texte_brut;;;;but
+Prov;Proverbes;21;15;DBY90;en;texte_brut;;;;it is
+Prov;Proverbes;21;15;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";5/h4288;4288;ruin
+Prov;Proverbes;21;15;DBY90;en;texte_brut;;;;for
 Prov;Proverbes;21;15;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle Active Masculine Plural Construct";6/h6466;6466;the workers
 Prov;Proverbes;21;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h0205;205;of iniquity.
 Prov;Proverbes;21;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h0120;120;The man
@@ -5484,24 +5542,26 @@ Prov;Proverbes;21;18;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;21;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h3724;3724;a ransom
 Prov;Proverbes;21;18;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;for the righteous,
 Prov;Proverbes;21;18;DBY90;en;texte_brut;;;;and
-Prov;Proverbes;21;18;DBY90;en;texte_brut;;;;a treacherous
+Prov;Proverbes;21;18;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;21;18;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";6/h0898;898;treacherous
 Prov;Proverbes;21;18;DBY90;en;mot_ajoute;;;;[man]
-Prov;Proverbes;21;18;DBY90;en;texte_brut;;;;in the
+Prov;Proverbes;21;18;DBY90;en;texte_brut;;;;in
+Prov;Proverbes;21;18;DBY90;en;texte_brut;;;;the
 Prov;Proverbes;21;18;DBY90;en;reference;"Preposition ; Conjunction";4/h8478;8478;stead of
 Prov;Proverbes;21;18;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";5/h3477;3477;the upright.
 Prov;Proverbes;21;19;DBY90;en;texte_brut;;;;It is
 Prov;Proverbes;21;19;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";1/h2896;2896;better
 Prov;Proverbes;21;19;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";2/h3427;3427;to dwell
 Prov;Proverbes;21;19;DBY90;en;texte_brut;;;;in
-Prov;Proverbes;21;19;DBY90;en;texte_brut;;;;a desert
-Prov;Proverbes;21;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";3/h0776;776, 4057;land.
+Prov;Proverbes;21;19;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;21;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";3/h0776;776, 4057;desert land.
 Prov;Proverbes;21;19;DBY90;en;texte_brut;;;;than with
 Prov;Proverbes;21;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";5/h4079;4079;a contentious
 Prov;Proverbes;21;19;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";6/h3708;3708;and irritable
 Prov;Proverbes;21;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";4/h0802;802;woman.
 Prov;Proverbes;21;20;DBY90;en;texte_brut;;;;There is
-Prov;Proverbes;21;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h0214;214;costly
-Prov;Proverbes;21;20;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";2/h2530;2530;store
+Prov;Proverbes;21;20;DBY90;en;texte_brut;;;;costly
+Prov;Proverbes;21;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h0214;214;store
 Prov;Proverbes;21;20;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";3/h8081;8081;and oil
 Prov;Proverbes;21;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";4/h5116;5116;in the dwelling
 Prov;Proverbes;21;20;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";5/h2450;2450;of a wise
@@ -5547,7 +5607,7 @@ Prov;Proverbes;21;25;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 
 Prov;Proverbes;21;25;DBY90;en;reference;Conjunction;4/h3588;3588;for
 Prov;Proverbes;21;25;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h3027;3027;his hands
 Prov;Proverbes;21;25;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Common Plural";5/h3985;3985;refuse
-Prov;Proverbes;21;25;DBY90;en;texte_brut;;;;to work:
+Prov;Proverbes;21;25;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";7/h6213;6213;to work:
 Prov;Proverbes;21;26;DBY90;en;reference;"Verb ; Verb: Hithpael Perfect (qatal) 3rd Person Masculine Singular";3/h0183;183;He coveteth
 Prov;Proverbes;21;26;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h8378;8378;greedily
 Prov;Proverbes;21;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h3605;3605;all
@@ -5656,8 +5716,7 @@ Prov;Proverbes;22;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd 
 Prov;Proverbes;22;5;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";8/h1992;1992;from them.
 Prov;Proverbes;22;6;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";1/h2596;2596;Train up
 Prov;Proverbes;22;6;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";2/h5288;5288;the child
-Prov;Proverbes;22;6;DBY90;en;texte_brut;;;;according
-Prov;Proverbes;22;6;DBY90;en;reference;Preposition;3/h5921;5921, 6310;to
+Prov;Proverbes;22;6;DBY90;en;reference;Preposition;3/h5921;5921, 6310;according to
 Prov;Proverbes;22;6;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h1870;1870;the tenor of his way,
 Prov;Proverbes;22;6;DBY90;en;reference;"Particle ; Particle: Affirmation";5/h1571;1571;and
 Prov;Proverbes;22;6;DBY90;en;reference;Conjunction;6/h3588;3588;when
@@ -5680,7 +5739,9 @@ Prov;Proverbes;22;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd 
 Prov;Proverbes;22;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h0205;205;iniquity,
 Prov;Proverbes;22;8;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h7626;7626;and the rod
 Prov;Proverbes;22;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h5678;5678;of his wrath
-Prov;Proverbes;22;8;DBY90;en;texte_brut;;;;shall have an end.
+Prov;Proverbes;22;8;DBY90;en;texte_brut;;;;shall
+Prov;Proverbes;22;8;DBY90;en;texte_brut;;;;have an
+Prov;Proverbes;22;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h3615;3615;end.
 Prov;Proverbes;22;9;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";3/h1931;1931;He that hath
 Prov;Proverbes;22;9;DBY90;en;texte_brut;;;;a
 Prov;Proverbes;22;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";1/h2896;2896;bountiful
@@ -5692,11 +5753,10 @@ Prov;Proverbes;22;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both S
 Prov;Proverbes;22;9;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";8/h1800;1800;to the poor.
 Prov;Proverbes;22;10;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Singular";1/h1644;1644;Cast out
 Prov;Proverbes;22;10;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h3887;3887;the scorner,
-Prov;Proverbes;22;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h3318;3318;and
+Prov;Proverbes;22;10;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;22;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h4066;4066;contention
 Prov;Proverbes;22;10;DBY90;en;texte_brut;;;;will
-Prov;Proverbes;22;10;DBY90;en;texte_brut;;;;depart,
-Prov;Proverbes;22;10;DBY90;en;texte_brut;;;;and
+Prov;Proverbes;22;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h3318;3318;depart, and
 Prov;Proverbes;22;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h1779;1779;strife
 Prov;Proverbes;22;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";7/h7036;7036;and ignominy
 Prov;Proverbes;22;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";5/h7673;7673;shall cease.
@@ -5772,7 +5832,9 @@ Prov;Proverbes;22;18;DBY90;en;reference;Conjunction;3/h3588;3588;if
 Prov;Proverbes;22;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";4/h8104;8104;thou keep them
 Prov;Proverbes;22;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h0990;990;within thee:
 Prov;Proverbes;22;18;DBY90;en;texte_brut;;;;they shall
-Prov;Proverbes;22;18;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Plural";6/h3559;3559;be together fitted
+Prov;Proverbes;22;18;DBY90;en;texte_brut;;;;be
+Prov;Proverbes;22;18;DBY90;en;reference;Adverb;7/h3162;3162;together
+Prov;Proverbes;22;18;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Plural";6/h3559;3559;fitted
 Prov;Proverbes;22;18;DBY90;en;reference;Preposition;8/h5921;5921;on
 Prov;Proverbes;22;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 2nd Person Masculine Singular";9/h8193;8193;thy lips.
 Prov;Proverbes;22;19;DBY90;en;texte_brut;;;;That
@@ -5796,8 +5858,9 @@ Prov;Proverbes;22;21;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infin
 Prov;Proverbes;22;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h7189;7189;the certainty
 Prov;Proverbes;22;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";3/h0561;561;of the words
 Prov;Proverbes;22;21;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h0571;571;"of truth;"
-Prov;Proverbes;22;21;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";5/h7725;7725;that thou mightest
-Prov;Proverbes;22;21;DBY90;en;texte_brut;;;;carry back
+Prov;Proverbes;22;21;DBY90;en;texte_brut;;;;that thou mightest
+Prov;Proverbes;22;21;DBY90;en;texte_brut;;;;carry
+Prov;Proverbes;22;21;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";5/h7725;7725;back
 Prov;Proverbes;22;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";6/h0561;561;words
 Prov;Proverbes;22;21;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h0571;571;of truth
 Prov;Proverbes;22;21;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";8/h7971;7971;to them that send thee?
@@ -5826,7 +5889,9 @@ Prov;Proverbes;22;24;DBY90;en;reference;Preposition;3/h0854;854;with
 Prov;Proverbes;22;24;DBY90;en;texte_brut;;;;an
 Prov;Proverbes;22;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h0639;639;angry
 Prov;Proverbes;22;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h1167;1167;man,
-Prov;Proverbes;22;24;DBY90;en;reference;"Preposition ; Conjunction";6/h0854;854;and go not with
+Prov;Proverbes;22;24;DBY90;en;texte_brut;;;;and
+Prov;Proverbes;22;24;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";10/h0935;935;go
+Prov;Proverbes;22;24;DBY90;en;reference;"Preposition ; Conjunction";6/h0854;854;not with
 Prov;Proverbes;22;24;DBY90;en;texte_brut;;;;a
 Prov;Proverbes;22;24;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";8/h2534;2534;furious
 Prov;Proverbes;22;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h0376;376;"man;"
@@ -5859,8 +5924,7 @@ Prov;Proverbes;22;28;DBY90;en;reference;"Particle ; Particle: Relative";5/h0834;
 Prov;Proverbes;22;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";7/h0001;1;thy fathers
 Prov;Proverbes;22;28;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";6/h6213;6213;have set.
 Prov;Proverbes;22;29;DBY90;en;texte_brut;;;;Hast
-Prov;Proverbes;22;29;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";1/h2372;2372;thou
-Prov;Proverbes;22;29;DBY90;en;texte_brut;;;;seen
+Prov;Proverbes;22;29;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";1/h2372;2372;thou seen
 Prov;Proverbes;22;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h0376;376;a man
 Prov;Proverbes;22;29;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";3/h4106;4106;diligent
 Prov;Proverbes;22;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h4399;4399;in his work?
@@ -5911,7 +5975,9 @@ Prov;Proverbes;23;5;DBY90;en;texte_brut;;;;upon
 Prov;Proverbes;23;5;DBY90;en;texte_brut;;;;it, it
 Prov;Proverbes;23;5;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative ; Suffix: Pronominal 3rd Person Masculine Singular";3/h0369;369;"is gone;"
 Prov;Proverbes;23;5;DBY90;en;reference;Conjunction;4/h3588;3588;for
-Prov;Proverbes;23;5;DBY90;en;texte_brut;;;;indeed it maketh itself
+Prov;Proverbes;23;5;DBY90;en;texte_brut;;;;indeed it
+Prov;Proverbes;23;5;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";5/h6213;6213;maketh
+Prov;Proverbes;23;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";6/h6213;6213;itself
 Prov;Proverbes;23;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Absolute";7/h3671;3671;wings
 Prov;Proverbes;23;5;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;23;5;DBY90;en;texte_brut;;;;it
@@ -5938,8 +6004,7 @@ Prov;Proverbes;23;7;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person M
 Prov;Proverbes;23;7;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";7/h0398;398;Eat
 Prov;Proverbes;23;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";8/h8354;8354;and drink!
 Prov;Proverbes;23;7;DBY90;en;texte_brut;;;;will
-Prov;Proverbes;23;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h0559;559;he
-Prov;Proverbes;23;7;DBY90;en;texte_brut;;;;say
+Prov;Proverbes;23;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h0559;559;he say
 Prov;Proverbes;23;7;DBY90;en;texte_brut;;;;"unto thee;"
 Prov;Proverbes;23;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h3820;3820;but his heart
 Prov;Proverbes;23;7;DBY90;en;texte_brut;;;;is
@@ -6082,7 +6147,9 @@ Prov;Proverbes;23;23;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular A
 Prov;Proverbes;23;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";6/h4148;4148;and instruction,
 Prov;Proverbes;23;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";7/h0998;998;and intelligence.
 Prov;Proverbes;23;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h0001;1;The father
-Prov;Proverbes;23;24;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h6662;6662;of a righteous
+Prov;Proverbes;23;24;DBY90;en;texte_brut;;;;of
+Prov;Proverbes;23;24;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;23;24;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h6662;6662;righteous
 Prov;Proverbes;23;24;DBY90;en;mot_ajoute;;;;[man]
 Prov;Proverbes;23;24;DBY90;en;texte_brut;;;;shall
 Prov;Proverbes;23;24;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";1/h1524;1524;greatly
@@ -6095,7 +6162,8 @@ Prov;Proverbes;23;24;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Pe
 Prov;Proverbes;23;25;DBY90;en;texte_brut;;;;let
 Prov;Proverbes;23;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h0001;1;thy father
 Prov;Proverbes;23;25;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";3/h0517;517;and thy mother
-Prov;Proverbes;23;25;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";1/h8055;8055;have joy,
+Prov;Proverbes;23;25;DBY90;en;texte_brut;;;;have
+Prov;Proverbes;23;25;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";1/h8055;8055;joy,
 Prov;Proverbes;23;25;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;23;25;DBY90;en;texte_brut;;;;let her
 Prov;Proverbes;23;25;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h3205;3205;that bore thee
@@ -6159,8 +6227,8 @@ Prov;Proverbes;23;31;DBY90;en;reference;"Verb ; Verb: Hithpael Imperfect (yiqtol
 Prov;Proverbes;23;31;DBY90;en;reference;Conjunction;6/h3588;3588;when
 Prov;Proverbes;23;31;DBY90;en;texte_brut;;;;it sparkleth
 Prov;Proverbes;23;31;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";8/h3563;3563;in the cup,
-Prov;Proverbes;23;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";11/h4339;4339;and
-Prov;Proverbes;23;31;DBY90;en;texte_brut;;;;goeth down smoothly:
+Prov;Proverbes;23;31;DBY90;en;reference;"Verb ; Verb: Hithpael Imperfect (yiqtol) 3rd Person Masculine Singular";10/h1980;1980;and goeth down
+Prov;Proverbes;23;31;DBY90;en;texte_brut;;;;smoothly:
 Prov;Proverbes;23;32;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";1/h0319;319;at the last it
 Prov;Proverbes;23;32;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h5391;5391;biteth
 Prov;Proverbes;23;32;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";2/h5175;5175;like a serpent,
@@ -6260,9 +6328,8 @@ Prov;Proverbes;24;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; N
 Prov;Proverbes;24;8;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";1/h2803;2803;He that deviseth
 Prov;Proverbes;24;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";2/h7489;7489;to do evil
 Prov;Proverbes;24;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";5/h7121;7121;shall be called
-Prov;Proverbes;24;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1167;1167;a
-Prov;Proverbes;24;8;DBY90;en;texte_brut;;;;master
-Prov;Proverbes;24;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";4/h4209;4209;of
+Prov;Proverbes;24;8;DBY90;en;texte_brut;;;;a
+Prov;Proverbes;24;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1167;1167;master of
 Prov;Proverbes;24;8;DBY90;en;texte_brut;;;;intrigues.
 Prov;Proverbes;24;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";1/h2154;2154;The purpose
 Prov;Proverbes;24;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";2/h0200;200;of folly
@@ -6347,9 +6414,9 @@ Prov;Proverbes;24;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascul
 Prov;Proverbes;24;15;DBY90;en;mot_ajoute;;;;[man],
 Prov;Proverbes;24;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";4/h5116;5116;against the dwelling
 Prov;Proverbes;24;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";5/h6662;6662;"of the righteous;"
-Prov;Proverbes;24;15;DBY90;en;reference;"Verb ; Verb: Piel Jussive 2nd Person Masculine Singular";7/h7703;7703;lay
+Prov;Proverbes;24;15;DBY90;en;texte_brut;;;;lay
 Prov;Proverbes;24;15;DBY90;en;reference;"Particle ; Particle: Negative";6/h0408;408;not
-Prov;Proverbes;24;15;DBY90;en;texte_brut;;;;waste
+Prov;Proverbes;24;15;DBY90;en;reference;"Verb ; Verb: Piel Jussive 2nd Person Masculine Singular";7/h7703;7703;waste
 Prov;Proverbes;24;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h7258;7258;his resting-place.
 Prov;Proverbes;24;16;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Prov;Proverbes;24;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h6662;6662;the righteous
@@ -6375,7 +6442,9 @@ Prov;Proverbes;24;18;DBY90;en;reference;Conjunction;1/h6435;6435;lest
 Prov;Proverbes;24;18;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;Jehovah
 Prov;Proverbes;24;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";2/h7200;7200;see
 Prov;Proverbes;24;18;DBY90;en;texte_brut;;;;it,
-Prov;Proverbes;24;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";4/h7489;7489, 5869;and it be evil in his sight,
+Prov;Proverbes;24;18;DBY90;en;texte_brut;;;;and it
+Prov;Proverbes;24;18;DBY90;en;texte_brut;;;;be
+Prov;Proverbes;24;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";4/h7489;7489, 5869;evil in his sight,
 Prov;Proverbes;24;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) 3rd Person Masculine Singular";5/h7725;7725;and he turn away
 Prov;Proverbes;24;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0639;639;his anger
 Prov;Proverbes;24;18;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";6/h5921;5921;from him.
@@ -6507,7 +6576,8 @@ Prov;Proverbes;24;31;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Mascu
 Prov;Proverbes;24;31;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Feminine Singular";10/h2040;2040;was broken down.
 Prov;Proverbes;24;32;DBY90;en;texte_brut;;;;Then
 Prov;Proverbes;24;32;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";2/h0595;595;I
-Prov;Proverbes;24;32;DBY90;en;texte_brut;;;;looked, I took it to
+Prov;Proverbes;24;32;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";5/h7200;7200;looked,
+Prov;Proverbes;24;32;DBY90;en;texte_brut;;;;I took it to
 Prov;Proverbes;24;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";4/h3820;3820;"heart;"
 Prov;Proverbes;24;32;DBY90;en;texte_brut;;;;I
 Prov;Proverbes;24;32;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h2372;2372;saw,
@@ -6524,7 +6594,7 @@ Prov;Proverbes;24;33;DBY90;en;texte_brut;;;;a
 Prov;Proverbes;24;33;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h4592;4592;little
 Prov;Proverbes;24;33;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h2264;2264;folding
 Prov;Proverbes;24;33;DBY90;en;reference;"Noun ; Noun: Common Both Dual Absolute";7/h3027;3027;of the hands
-Prov;Proverbes;24;33;DBY90;en;texte_brut;;;;to rest!
+Prov;Proverbes;24;33;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";8/h7901;7901;to rest!
 Prov;Proverbes;24;34;DBY90;en;texte_brut;;;;So shall
 Prov;Proverbes;24;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";3/h7389;7389;thy poverty
 Prov;Proverbes;24;34;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h0935;935;come
@@ -6566,11 +6636,9 @@ Prov;Proverbes;25;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular A
 Prov;Proverbes;25;4;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";1/h1898;1898;Take away
 Prov;Proverbes;25;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h5509;5509;the dross
 Prov;Proverbes;25;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";3/h3701;3701;from the silver,
-Prov;Proverbes;25;4;DBY90;en;texte_brut;;;;and there
-Prov;Proverbes;25;4;DBY90;en;texte_brut;;;;cometh
-Prov;Proverbes;25;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h3318;3318;forth
+Prov;Proverbes;25;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h3318;3318;and there cometh forth
 Prov;Proverbes;25;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h3627;3627;a vessel
-Prov;Proverbes;25;4;DBY90;en;texte_brut;;;;for the refiner:
+Prov;Proverbes;25;4;DBY90;en;reference;"Verb ; Preposition: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";5/h6884;6884;for the refiner:
 Prov;Proverbes;25;5;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";1/h1898;1898;take away
 Prov;Proverbes;25;5;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h7563;7563;the wicked
 Prov;Proverbes;25;5;DBY90;en;texte_brut;;;;from
@@ -6623,7 +6691,8 @@ Prov;Proverbes;25;9;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person M
 Prov;Proverbes;25;9;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";1/h7379;7379;thy cause
 Prov;Proverbes;25;9;DBY90;en;reference;Preposition;3/h0854;854;with
 Prov;Proverbes;25;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";4/h7453;7453;thy neighbour,
-Prov;Proverbes;25;9;DBY90;en;texte_brut;;;;but reveal
+Prov;Proverbes;25;9;DBY90;en;texte_brut;;;;but
+Prov;Proverbes;25;9;DBY90;en;reference;"Verb ; Verb: Piel Jussive 2nd Person Masculine Singular";8/h1540;1540;reveal
 Prov;Proverbes;25;9;DBY90;en;reference;"Particle ; Particle: Negative";7/h0408;408;not
 Prov;Proverbes;25;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";5/h5475;5475;the secret
 Prov;Proverbes;25;9;DBY90;en;texte_brut;;;;of
@@ -6643,7 +6712,8 @@ Prov;Proverbes;25;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Femin
 Prov;Proverbes;25;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h3701;3701;of silver,
 Prov;Proverbes;25;11;DBY90;en;texte_brut;;;;is a
 Prov;Proverbes;25;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h1697;1697;word
-Prov;Proverbes;25;11;DBY90;en;texte_brut;;;;spoken in season.
+Prov;Proverbes;25;11;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";6/h1696;1696;spoken
+Prov;Proverbes;25;11;DBY90;en;texte_brut;;;;in season.
 Prov;Proverbes;25;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h5141;5141;An ear-ring
 Prov;Proverbes;25;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h2091;2091;of gold,
 Prov;Proverbes;25;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";3/h2481;2481;and an ornament
@@ -6673,7 +6743,7 @@ Prov;Proverbes;25;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Co
 Prov;Proverbes;25;14;DBY90;en;texte_brut;;;;Clouds
 Prov;Proverbes;25;14;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;25;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Singular Absolute";2/h7307;7307;wind
-Prov;Proverbes;25;14;DBY90;en;texte_brut;;;;without
+Prov;Proverbes;25;14;DBY90;en;reference;"Particle ; Particle: Negative";4/h0369;369;without
 Prov;Proverbes;25;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";3/h1653;1653;rain,
 Prov;Proverbes;25;14;DBY90;en;mot_ajoute;;;;[so]
 Prov;Proverbes;25;14;DBY90;en;texte_brut;;;;is
@@ -6702,7 +6772,7 @@ Prov;Proverbes;25;16;DBY90;en;texte_brut;;;;thou be
 Prov;Proverbes;25;16;DBY90;en;texte_brut;;;;surfeited
 Prov;Proverbes;25;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";6/h7646;7646;therewith,
 Prov;Proverbes;25;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Perfect (qatal) 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";7/h6958;6958;and vomit it.
-Prov;Proverbes;25;17;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Singular";1/h3365;3365;Let
+Prov;Proverbes;25;17;DBY90;en;texte_brut;;;;Let
 Prov;Proverbes;25;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h7272;7272;thy foot
 Prov;Proverbes;25;17;DBY90;en;texte_brut;;;;be seldom
 Prov;Proverbes;25;17;DBY90;en;texte_brut;;;;in
@@ -6712,12 +6782,22 @@ Prov;Proverbes;25;17;DBY90;en;reference;Conjunction;5/h6435;6435;lest
 Prov;Proverbes;25;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 2nd Person Masculine Singular";6/h7646;7646;he be weary of thee
 Prov;Proverbes;25;17;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;25;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 2nd Person Masculine Singular";7/h8130;8130;hate thee.
-Prov;Proverbes;25;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h0376;376;A maul, and a sword, and a sharp arrow, is a man
+Prov;Proverbes;25;18;DBY90;en;texte_brut;;;;A
+Prov;Proverbes;25;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h4650;4650;maul,
+Prov;Proverbes;25;18;DBY90;en;texte_brut;;;;and a
+Prov;Proverbes;25;18;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";2/h2719;2719;sword,
+Prov;Proverbes;25;18;DBY90;en;texte_brut;;;;and a
+Prov;Proverbes;25;18;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";4/h8150;8150;sharp
+Prov;Proverbes;25;18;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";3/h2671;2671;arrow,
+Prov;Proverbes;25;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h0376;376;is a man
 Prov;Proverbes;25;18;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";6/h6030;6030;that beareth
 Prov;Proverbes;25;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h8267;8267;false
 Prov;Proverbes;25;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h5707;5707;witness
 Prov;Proverbes;25;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h7453;7453;against his neighbour.
-Prov;Proverbes;25;19;DBY90;en;texte_brut;;;;A broken tooth, and a tottering
+Prov;Proverbes;25;19;DBY90;en;texte_brut;;;;A
+Prov;Proverbes;25;19;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Feminine Singular Absolute";2/h7465;7465;broken
+Prov;Proverbes;25;19;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";1/h8127;8127;tooth,
+Prov;Proverbes;25;19;DBY90;en;texte_brut;;;;and a tottering
 Prov;Proverbes;25;19;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";3/h7272;7272;foot,
 Prov;Proverbes;25;19;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;25;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h4009;4009;confidence
@@ -6727,7 +6807,7 @@ Prov;Proverbes;25;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Mascu
 Prov;Proverbes;25;19;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h6869;6869;of trouble.
 Prov;Proverbes;25;20;DBY90;en;mot_ajoute;;;;[As]
 Prov;Proverbes;25;20;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";1/h5710;5710;he that taketh
-Prov;Proverbes;25;20;DBY90;en;texte_brut;;;;off
+Prov;Proverbes;25;20;DBY90;en;reference;Preposition;10/h5921;5921;off
 Prov;Proverbes;25;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h0899;899;a garment
 Prov;Proverbes;25;20;DBY90;en;texte_brut;;;;in
 Prov;Proverbes;25;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h7135;7135;cold
@@ -6740,7 +6820,7 @@ Prov;Proverbes;25;20;DBY90;en;texte_brut;;;;so
 Prov;Proverbes;25;20;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;25;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";8/h7891;7891;he that singeth
 Prov;Proverbes;25;20;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Plural Absolute";9/h7892;7892;songs
-Prov;Proverbes;25;20;DBY90;en;reference;Preposition;10/h5921;5921;to
+Prov;Proverbes;25;20;DBY90;en;texte_brut;;;;to
 Prov;Proverbes;25;20;DBY90;en;texte_brut;;;;a sad
 Prov;Proverbes;25;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h3820;3820;heart.
 Prov;Proverbes;25;21;DBY90;en;reference;Conjunction;1/h0518;518;If
@@ -6766,7 +6846,8 @@ Prov;Proverbes;25;22;DBY90;en;texte_brut;;;;thee.
 Prov;Proverbes;25;23;DBY90;en;texte_brut;;;;The
 Prov;Proverbes;25;23;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";2/h6828;6828;north
 Prov;Proverbes;25;23;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";1/h7307;7307;wind
-Prov;Proverbes;25;23;DBY90;en;reference;"Verb ; Verb: Polel Imperfect (yiqtol) 3rd Person Feminine Singular";3/h2342;2342;bringeth forth
+Prov;Proverbes;25;23;DBY90;en;texte_brut;;;;bringeth
+Prov;Proverbes;25;23;DBY90;en;reference;"Verb ; Verb: Polel Imperfect (yiqtol) 3rd Person Feminine Singular";3/h2342;2342;forth
 Prov;Proverbes;25;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h1653;1653;rain,
 Prov;Proverbes;25;23;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;25;23;DBY90;en;texte_brut;;;;the
@@ -6801,7 +6882,12 @@ Prov;Proverbes;25;25;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Femin
 Prov;Proverbes;25;25;DBY90;en;texte_brut;;;;from a
 Prov;Proverbes;25;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h4801;4801;far
 Prov;Proverbes;25;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";8/h0776;776;country.
-Prov;Proverbes;25;26;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";5/h6662;6662;A troubled fountain, and a defiled well, is a righteous
+Prov;Proverbes;25;26;DBY90;en;texte_brut;;;;A
+Prov;Proverbes;25;26;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";2/h7515;7515;troubled
+Prov;Proverbes;25;26;DBY90;en;texte_brut;;;;fountain,
+Prov;Proverbes;25;26;DBY90;en;texte_brut;;;;and a defiled
+Prov;Proverbes;25;26;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";3/h4726;4726;well,
+Prov;Proverbes;25;26;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";5/h6662;6662;is a righteous
 Prov;Proverbes;25;26;DBY90;en;mot_ajoute;;;;[man]
 Prov;Proverbes;25;26;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";6/h4131;4131;that giveth way
 Prov;Proverbes;25;26;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";7/h6440;6440;before
@@ -6838,7 +6924,8 @@ Prov;Proverbes;26;1;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolu
 Prov;Proverbes;26;1;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";7/h5000;5000;beseemeth
 Prov;Proverbes;26;1;DBY90;en;reference;"Particle ; Particle: Negative";6/h3808;3808;not
 Prov;Proverbes;26;1;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Singular Absolute";8/h3684;3684;a fool.
-Prov;Proverbes;26;2;DBY90;en;texte_brut;;;;As the sparrow for flitting about,
+Prov;Proverbes;26;2;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";1/h6833;6833;As the sparrow
+Prov;Proverbes;26;2;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";2/h5110;5110;for flitting about,
 Prov;Proverbes;26;2;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";3/h1866;1866;as the swallow
 Prov;Proverbes;26;2;DBY90;en;texte_brut;;;;for
 Prov;Proverbes;26;2;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h5774;5774;flying,
@@ -6855,7 +6942,8 @@ Prov;Proverbes;26;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; N
 Prov;Proverbes;26;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";5/h7626;7626;and a rod
 Prov;Proverbes;26;3;DBY90;en;texte_brut;;;;for the
 Prov;Proverbes;26;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h1460;1460;back
-Prov;Proverbes;26;3;DBY90;en;texte_brut;;;;of fools.
+Prov;Proverbes;26;3;DBY90;en;texte_brut;;;;of
+Prov;Proverbes;26;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";7/h3684;3684;fools.
 Prov;Proverbes;26;4;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Singular";2/h6030;6030;Answer
 Prov;Proverbes;26;4;DBY90;en;reference;"Particle ; Particle: Negative";1/h0408;408;not
 Prov;Proverbes;26;4;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";3/h3684;3684;a fool
@@ -6908,8 +6996,8 @@ Prov;Proverbes;26;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Mascul
 Prov;Proverbes;26;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h6310;6310;in the mouth
 Prov;Proverbes;26;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";7/h3684;3684;of fools.
 Prov;Proverbes;26;10;DBY90;en;texte_brut;;;;A master roughly worketh
-Prov;Proverbes;26;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h3605;3605;every
-Prov;Proverbes;26;10;DBY90;en;texte_brut;;;;one: he
+Prov;Proverbes;26;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h3605;3605;every one:
+Prov;Proverbes;26;10;DBY90;en;texte_brut;;;;he
 Prov;Proverbes;26;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";4/h7936;7936;both
 Prov;Proverbes;26;10;DBY90;en;texte_brut;;;;hireth
 Prov;Proverbes;26;10;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";5/h3684;3684;the fool
@@ -6924,8 +7012,7 @@ Prov;Proverbes;26;11;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascul
 Prov;Proverbes;26;11;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";6/h8138;8138;repeateth
 Prov;Proverbes;26;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0200;200;his folly.
 Prov;Proverbes;26;12;DBY90;en;texte_brut;;;;Hast
-Prov;Proverbes;26;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";1/h7200;7200;thou
-Prov;Proverbes;26;12;DBY90;en;texte_brut;;;;seen
+Prov;Proverbes;26;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";1/h7200;7200;thou seen
 Prov;Proverbes;26;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h0376;376;a man
 Prov;Proverbes;26;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";3/h2450;2450;wise
 Prov;Proverbes;26;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h5869;5869;in his own eyes?
@@ -6956,7 +7043,8 @@ Prov;Proverbes;26;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascul
 Prov;Proverbes;26;15;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";1/h2934;2934;burieth
 Prov;Proverbes;26;15;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h3027;3027;his hand
 Prov;Proverbes;26;15;DBY90;en;texte_brut;;;;in
-Prov;Proverbes;26;15;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";4/h6747;6747;the dish:
+Prov;Proverbes;26;15;DBY90;en;texte_brut;;;;the
+Prov;Proverbes;26;15;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";4/h6747;6747;dish:
 Prov;Proverbes;26;15;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";5/h3811;3811;it wearieth him
 Prov;Proverbes;26;15;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct ; Suffix: Pronominal 3rd Person Feminine Singular";6/h7725;7725;to bring it again
 Prov;Proverbes;26;15;DBY90;en;reference;Preposition;7/h0413;413;to
@@ -6967,7 +7055,8 @@ Prov;Proverbes;26;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascul
 Prov;Proverbes;26;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h5869;5869;in his own eyes
 Prov;Proverbes;26;16;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Masculine Singular Absolute";4/h7651;7651;than seven
 Prov;Proverbes;26;16;DBY90;en;mot_ajoute;;;;[men]
-Prov;Proverbes;26;16;DBY90;en;texte_brut;;;;that answer discreetly.
+Prov;Proverbes;26;16;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Construct";5/h7725;7725;that answer
+Prov;Proverbes;26;16;DBY90;en;texte_brut;;;;discreetly.
 Prov;Proverbes;26;17;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";4/h5674;5674;He that passing by
 Prov;Proverbes;26;17;DBY90;en;reference;"Verb ; Verb: Hithpael Participle Active Masculine Singular Absolute";5/h5674;5674;vexeth himself
 Prov;Proverbes;26;17;DBY90;en;reference;Preposition;6/h5921;5921;with
@@ -7009,8 +7098,8 @@ Prov;Proverbes;26;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular 
 Prov;Proverbes;26;20;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h8367;8367;ceaseth.
 Prov;Proverbes;26;21;DBY90;en;mot_ajoute;;;;[As]
 Prov;Proverbes;26;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h6352;6352;coals
-Prov;Proverbes;26;21;DBY90;en;texte_brut;;;;for hot
-Prov;Proverbes;26;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Absolute";2/h1513;1513;coals,
+Prov;Proverbes;26;21;DBY90;en;texte_brut;;;;for
+Prov;Proverbes;26;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Absolute";2/h1513;1513;hot coals,
 Prov;Proverbes;26;21;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";3/h6086;6086;and wood
 Prov;Proverbes;26;21;DBY90;en;texte_brut;;;;for
 Prov;Proverbes;26;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Absolute";4/h0784;784;fire,
@@ -7190,7 +7279,7 @@ Prov;Proverbes;27;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular 
 Prov;Proverbes;27;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";2/h7463;7463;friend,
 Prov;Proverbes;27;10;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Singular";5/h5800;5800;forsake
 Prov;Proverbes;27;10;DBY90;en;reference;"Particle ; Particle: Negative";4/h0408;408;"not;"
-Prov;Proverbes;27;10;DBY90;en;reference;"Particle ; Particle: Negative";8/h0408;408;and
+Prov;Proverbes;27;10;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;27;10;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Singular";9/h0935;935;go not into
 Prov;Proverbes;27;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";7/h0251;251;thy brother's
 Prov;Proverbes;27;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";6/h1004;1004;house
@@ -7311,7 +7400,7 @@ Prov;Proverbes;27;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Mascu
 Prov;Proverbes;27;21;DBY90;en;texte_brut;;;;that
 Prov;Proverbes;27;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h4110;4110;praiseth
 Prov;Proverbes;27;21;DBY90;en;texte_brut;;;;him.
-Prov;Proverbes;27;22;DBY90;en;reference;Conjunction;1/h0518;518;If
+Prov;Proverbes;27;22;DBY90;en;texte_brut;;;;If
 Prov;Proverbes;27;22;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";2/h3806;3806;thou shouldest bray
 Prov;Proverbes;27;22;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";3/h0191;191;a fool
 Prov;Proverbes;27;22;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";4/h4388;4388;in a mortar
@@ -7340,7 +7429,8 @@ Prov;Proverbes;27;24;DBY90;en;mot_ajoute;;;;[endure]
 Prov;Proverbes;27;24;DBY90;en;texte_brut;;;;from generation
 Prov;Proverbes;27;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";7/h1755;1755;to generation?
 Prov;Proverbes;27;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h2682;2682;The hay
-Prov;Proverbes;27;25;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";1/h1540;1540;is removed,
+Prov;Proverbes;27;25;DBY90;en;texte_brut;;;;is
+Prov;Proverbes;27;25;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";1/h1540;1540;removed,
 Prov;Proverbes;27;25;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;27;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h1877;1877;the tender grass
 Prov;Proverbes;27;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";3/h7200;7200;sheweth itself,
@@ -7437,7 +7527,8 @@ Prov;Proverbes;28;7;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Ab
 Prov;Proverbes;28;7;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;28;7;DBY90;en;texte_brut;;;;a
 Prov;Proverbes;28;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h1121;1121;son
-Prov;Proverbes;28;7;DBY90;en;texte_brut;;;;"that hath understanding;"
+Prov;Proverbes;28;7;DBY90;en;texte_brut;;;;that hath
+Prov;Proverbes;28;7;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";4/h0995;995;"understanding;"
 Prov;Proverbes;28;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h7462;7462;but he that is a companion
 Prov;Proverbes;28;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";6/h2151;2151;of profligates bringeth
 Prov;Proverbes;28;7;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";7/h3637;3637;shame
@@ -7467,7 +7558,9 @@ Prov;Proverbes;28;10;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active M
 Prov;Proverbes;28;10;DBY90;en;texte_brut;;;;in an
 Prov;Proverbes;28;10;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h7451;7451;evil
 Prov;Proverbes;28;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";3/h1870;1870;way,
-Prov;Proverbes;28;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h5307;5307;shall himself fall
+Prov;Proverbes;28;10;DBY90;en;texte_brut;;;;shall
+Prov;Proverbes;28;10;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";6/h1931;1931;himself
+Prov;Proverbes;28;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h5307;5307;fall
 Prov;Proverbes;28;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h7816;7816;"into his own pit;"
 Prov;Proverbes;28;10;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Absolute";8/h8549;8549;but the perfect
 Prov;Proverbes;28;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";9/h5157;5157;shall inherit
@@ -7529,8 +7622,7 @@ Prov;Proverbes;28;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascul
 Prov;Proverbes;28;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h5971;5971;people.
 Prov;Proverbes;28;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h5057;5057;The prince
 Prov;Proverbes;28;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";2/h2638;2638;void
-Prov;Proverbes;28;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";3/h8394;8394;of
-Prov;Proverbes;28;16;DBY90;en;texte_brut;;;;intelligence
+Prov;Proverbes;28;16;DBY90;en;texte_brut;;;;of intelligence
 Prov;Proverbes;28;16;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;28;16;DBY90;en;texte_brut;;;;also
 Prov;Proverbes;28;16;DBY90;en;texte_brut;;;;a
@@ -7602,7 +7694,8 @@ Prov;Proverbes;28;22;DBY90;en;texte_brut;;;;hath
 Prov;Proverbes;28;22;DBY90;en;texte_brut;;;;an
 Prov;Proverbes;28;22;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";4/h7451;7451;evil
 Prov;Proverbes;28;22;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";5/h5869;5869;eye
-Prov;Proverbes;28;22;DBY90;en;texte_brut;;;;hasteth after
+Prov;Proverbes;28;22;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";1/h0926;926;hasteth
+Prov;Proverbes;28;22;DBY90;en;texte_brut;;;;after
 Prov;Proverbes;28;22;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";2/h1952;1952;wealth,
 Prov;Proverbes;28;22;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;28;22;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h3045;3045;knoweth
@@ -7629,9 +7722,10 @@ Prov;Proverbes;28;24;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person 
 Prov;Proverbes;28;24;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;28;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h2270;2270;the companion
 Prov;Proverbes;28;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";9/h0376;376, 7843;of a destroyer.
-Prov;Proverbes;28;25;DBY90;en;texte_brut;;;;He that is puffed
-Prov;Proverbes;28;25;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";3/h1624;1624;up
-Prov;Proverbes;28;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h4066;4066;"in soul exciteth contention;"
+Prov;Proverbes;28;25;DBY90;en;texte_brut;;;;He that is puffed up in
+Prov;Proverbes;28;25;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";2/h5315;5315;soul
+Prov;Proverbes;28;25;DBY90;en;texte_brut;;;;exciteth
+Prov;Proverbes;28;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h4066;4066;"contention;"
 Prov;Proverbes;28;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h0982;982;but he that relieth
 Prov;Proverbes;28;25;DBY90;en;reference;Preposition;6/h5921;5921;upon
 Prov;Proverbes;28;25;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3068;3068;Jehovah
@@ -7687,8 +7781,8 @@ Prov;Proverbes;29;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Ab
 Prov;Proverbes;29;3;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";4/h8055;8055;rejoiceth
 Prov;Proverbes;29;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h0001;1;"his father;"
 Prov;Proverbes;29;3;DBY90;en;texte_brut;;;;but he that
-Prov;Proverbes;29;3;DBY90;en;texte_brut;;;;is a
-Prov;Proverbes;29;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";6/h7462;7462;companion
+Prov;Proverbes;29;3;DBY90;en;texte_brut;;;;is
+Prov;Proverbes;29;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";6/h7462;7462;a companion
 Prov;Proverbes;29;3;DBY90;en;texte_brut;;;;of
 Prov;Proverbes;29;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Feminine Plural Absolute";7/h2181;2181;harlots
 Prov;Proverbes;29;3;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";8/h0006;6;destroyeth
@@ -7710,7 +7804,7 @@ Prov;Proverbes;29;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular C
 Prov;Proverbes;29;5;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";5/h6566;6566;spreadeth
 Prov;Proverbes;29;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h7568;7568;a net
 Prov;Proverbes;29;5;DBY90;en;reference;Preposition;6/h5921;5921;for
-Prov;Proverbes;29;5;DBY90;en;texte_brut;;;;his steps.
+Prov;Proverbes;29;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h6471;6471;his steps.
 Prov;Proverbes;29;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";1/h6588;6588;In the transgression
 Prov;Proverbes;29;6;DBY90;en;texte_brut;;;;of an
 Prov;Proverbes;29;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";3/h7451;7451;evil
@@ -7721,7 +7815,9 @@ Prov;Proverbes;29;6;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adj
 Prov;Proverbes;29;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";6/h7442;7442;shall sing
 Prov;Proverbes;29;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";7/h8055;8055;and rejoice.
 Prov;Proverbes;29;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;The righteous
-Prov;Proverbes;29;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";1/h3045;3045;taketh knowledge of
+Prov;Proverbes;29;7;DBY90;en;texte_brut;;;;taketh
+Prov;Proverbes;29;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";1/h3045;3045;knowledge
+Prov;Proverbes;29;7;DBY90;en;texte_brut;;;;of
 Prov;Proverbes;29;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1779;1779;the cause
 Prov;Proverbes;29;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";4/h1800;1800;"of the poor;"
 Prov;Proverbes;29;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";5/h7563;7563;the wicked
@@ -7743,7 +7839,7 @@ Prov;Proverbes;29;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular A
 Prov;Proverbes;29;9;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";3/h8199;8199;contendeth
 Prov;Proverbes;29;9;DBY90;en;reference;Preposition;4/h0854;854;with
 Prov;Proverbes;29;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h0376;376;a
-Prov;Proverbes;29;9;DBY90;en;texte_brut;;;;fool,
+Prov;Proverbes;29;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";6/h0191;191;fool,
 Prov;Proverbes;29;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";7/h7264;7264;whether he rage
 Prov;Proverbes;29;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";8/h7832;7832;or laugh,
 Prov;Proverbes;29;9;DBY90;en;mot_ajoute;;;;[he]
@@ -7808,7 +7904,7 @@ Prov;Proverbes;29;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd
 Prov;Proverbes;29;16;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Absolute";5/h6662;6662;but the righteous
 Prov;Proverbes;29;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";7/h7200;7200;shall see
 Prov;Proverbes;29;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";6/h4658;4658;their fall.
-Prov;Proverbes;29;17;DBY90;en;texte_brut;;;;Chasten
+Prov;Proverbes;29;17;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Singular";1/h3256;3256;Chasten
 Prov;Proverbes;29;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h1121;1121;thy son,
 Prov;Proverbes;29;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 2nd Person Masculine Singular";3/h5117;5117;and he shall give thee rest,
 Prov;Proverbes;29;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";4/h5414;5414;and shall give
@@ -7820,7 +7916,9 @@ Prov;Proverbes;29;18;DBY90;en;texte_brut;;;;no
 Prov;Proverbes;29;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h2377;2377;vision
 Prov;Proverbes;29;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h5971;5971;the people
 Prov;Proverbes;29;18;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h6544;6544;"cast off restraint;"
-Prov;Proverbes;29;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h8104;8104;but happy is he that keepeth
+Prov;Proverbes;29;18;DBY90;en;texte_brut;;;;but
+Prov;Proverbes;29;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0835;835;happy
+Prov;Proverbes;29;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h8104;8104;is he that keepeth
 Prov;Proverbes;29;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";6/h8451;8451;the law.
 Prov;Proverbes;29;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h5650;5650;A servant
 Prov;Proverbes;29;19;DBY90;en;texte_brut;;;;is
@@ -7833,8 +7931,7 @@ Prov;Proverbes;29;19;DBY90;en;texte_brut;;;;he will
 Prov;Proverbes;29;19;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";7/h0369;369;not
 Prov;Proverbes;29;19;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";8/h4617;4617;answer.
 Prov;Proverbes;29;20;DBY90;en;texte_brut;;;;Hast
-Prov;Proverbes;29;20;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";1/h2372;2372;thou
-Prov;Proverbes;29;20;DBY90;en;texte_brut;;;;seen
+Prov;Proverbes;29;20;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";1/h2372;2372;thou seen
 Prov;Proverbes;29;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h0376;376;a man
 Prov;Proverbes;29;20;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";3/h0213;213;hasty
 Prov;Proverbes;29;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h1697;1697;in his words?
@@ -7845,14 +7942,17 @@ Prov;Proverbes;29;20;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Pe
 Prov;Proverbes;29;21;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";1/h6445;6445;He that delicately bringeth up
 Prov;Proverbes;29;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h5650;5650;his servant
 Prov;Proverbes;29;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";2/h5290;5290;from a child,
-Prov;Proverbes;29;21;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";5/h1961;1961;shall in the end have
-Prov;Proverbes;29;21;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0319;319;him
+Prov;Proverbes;29;21;DBY90;en;texte_brut;;;;shall in the
+Prov;Proverbes;29;21;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0319;319;end
+Prov;Proverbes;29;21;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";5/h1961;1961;have
+Prov;Proverbes;29;21;DBY90;en;texte_brut;;;;him
 Prov;Proverbes;29;21;DBY90;en;texte_brut;;;;as a
 Prov;Proverbes;29;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h4497;4497;son.
 Prov;Proverbes;29;22;DBY90;en;texte_brut;;;;An
 Prov;Proverbes;29;22;DBY90;en;reference;"Particle ; Particle: Affirmation";2/h0639;639;angry
 Prov;Proverbes;29;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h0376;376;man
-Prov;Proverbes;29;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h4066;4066;"exciteth contention;"
+Prov;Proverbes;29;22;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";3/h1624;1624;exciteth
+Prov;Proverbes;29;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h4066;4066;"contention;"
 Prov;Proverbes;29;22;DBY90;en;texte_brut;;;;and a
 Prov;Proverbes;29;22;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";6/h2534;2534;furious
 Prov;Proverbes;29;22;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h1167;1167;man
@@ -7865,7 +7965,8 @@ Prov;Proverbes;29;23;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 
 Prov;Proverbes;29;23;DBY90;en;texte_brut;;;;but
 Prov;Proverbes;29;23;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Construct";4/h8217;8217;the humble
 Prov;Proverbes;29;23;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";5/h7307;7307;in spirit
-Prov;Proverbes;29;23;DBY90;en;texte_brut;;;;shall obtain honour.
+Prov;Proverbes;29;23;DBY90;en;texte_brut;;;;shall obtain
+Prov;Proverbes;29;23;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";7/h3519;3519;honour.
 Prov;Proverbes;29;24;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";1/h2505;2505;Whoso
 Prov;Proverbes;29;24;DBY90;en;texte_brut;;;;shareth
 Prov;Proverbes;29;24;DBY90;en;reference;Preposition;2/h5973;5973;with
@@ -7873,8 +7974,7 @@ Prov;Proverbes;29;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular 
 Prov;Proverbes;29;24;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";4/h8130;8130;hateth
 Prov;Proverbes;29;24;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h5315;5315;his own soul:
 Prov;Proverbes;29;24;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h8085;8085;he heareth
-Prov;Proverbes;29;24;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";6/h0423;423;the
-Prov;Proverbes;29;24;DBY90;en;texte_brut;;;;adjuration,
+Prov;Proverbes;29;24;DBY90;en;texte_brut;;;;the adjuration,
 Prov;Proverbes;29;24;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;29;24;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";9/h5046;5046;declareth
 Prov;Proverbes;29;24;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";8/h3808;3808;not.
@@ -7884,8 +7984,7 @@ Prov;Proverbes;29;25;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd
 Prov;Proverbes;29;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h4170;4170;"a snare;"
 Prov;Proverbes;29;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";5/h0982;982;but whoso putteth his confidence
 Prov;Proverbes;29;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h3068;3068;in Jehovah
-Prov;Proverbes;29;25;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";7/h7682;7682;is
-Prov;Proverbes;29;25;DBY90;en;texte_brut;;;;protected.
+Prov;Proverbes;29;25;DBY90;en;texte_brut;;;;is protected.
 Prov;Proverbes;29;26;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";1/h7227;7227;Many
 Prov;Proverbes;29;26;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Absolute";2/h1245;1245;seek
 Prov;Proverbes;29;26;DBY90;en;texte_brut;;;;the
@@ -7925,7 +8024,7 @@ Prov;Proverbes;30;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";
 Prov;Proverbes;30;1;DBY90;en;mot_ajoute;;;;[even]
 Prov;Proverbes;30;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";9/h0384;384;unto Ithiel
 Prov;Proverbes;30;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";10/h0401;401;and Ucal:
-Prov;Proverbes;30;2;DBY90;en;texte_brut;;;;Truly
+Prov;Proverbes;30;2;DBY90;en;reference;Conjunction;1/h3588;3588;Truly
 Prov;Proverbes;30;2;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";3/h0595;595;I
 Prov;Proverbes;30;2;DBY90;en;texte_brut;;;;am
 Prov;Proverbes;30;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h1198;1198;more
@@ -7938,7 +8037,7 @@ Prov;Proverbes;30;2;DBY90;en;texte_brut;;;;I
 Prov;Proverbes;30;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";8/h0589;589;have
 Prov;Proverbes;30;2;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";5/h3808;3808;not
 Prov;Proverbes;30;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h0120;120;a man's
-Prov;Proverbes;30;2;DBY90;en;texte_brut;;;;intelligence.
+Prov;Proverbes;30;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";6/h0998;998;intelligence.
 Prov;Proverbes;30;3;DBY90;en;texte_brut;;;;I
 Prov;Proverbes;30;3;DBY90;en;texte_brut;;;;have
 Prov;Proverbes;30;3;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";1/h3808;3808;neither
@@ -7974,7 +8073,7 @@ Prov;Proverbes;30;4;DBY90;en;texte_brut;;;;is
 Prov;Proverbes;30;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";22/h1121;1121;his son's
 Prov;Proverbes;30;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";21/h8034;8034;name,
 Prov;Proverbes;30;4;DBY90;en;reference;Conjunction;23/h3588;3588;if
-Prov;Proverbes;30;4;DBY90;en;texte_brut;;;;thou knowest?
+Prov;Proverbes;30;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";24/h3045;3045;thou knowest?
 Prov;Proverbes;30;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h3605;3605;Every
 Prov;Proverbes;30;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";2/h0565;565;word
 Prov;Proverbes;30;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h0433;433;of God
@@ -8015,8 +8114,7 @@ Prov;Proverbes;30;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular A
 Prov;Proverbes;30;8;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";6/h6239;6239;"nor riches;"
 Prov;Proverbes;30;8;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";10/h2963;2963;feed me
 Prov;Proverbes;30;8;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";11/h3899;3899;with the bread of
-Prov;Proverbes;30;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";12/h2706;2706;my
-Prov;Proverbes;30;8;DBY90;en;texte_brut;;;;daily need:
+Prov;Proverbes;30;8;DBY90;en;texte_brut;;;;my daily need:
 Prov;Proverbes;30;9;DBY90;en;reference;Conjunction;1/h6435;6435;lest
 Prov;Proverbes;30;9;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";2/h7646;7646;I be full
 Prov;Proverbes;30;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential Perfect (weqatal) First Person Common Singular";3/h3584;3584;and deny
@@ -8033,9 +8131,10 @@ Prov;Proverbes;30;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular C
 Prov;Proverbes;30;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";12/h0430;430;of my God.
 Prov;Proverbes;30;10;DBY90;en;texte_brut;;;;Speak
 Prov;Proverbes;30;10;DBY90;en;reference;"Particle ; Particle: Negative";1/h0408;408;not
-Prov;Proverbes;30;10;DBY90;en;texte_brut;;;;too much about
+Prov;Proverbes;30;10;DBY90;en;texte_brut;;;;too much
+Prov;Proverbes;30;10;DBY90;en;reference;Preposition;4/h0413;413;about
 Prov;Proverbes;30;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h5650;5650;a servant
-Prov;Proverbes;30;10;DBY90;en;reference;Preposition;4/h0413;413;to
+Prov;Proverbes;30;10;DBY90;en;texte_brut;;;;to
 Prov;Proverbes;30;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h0113;113;his master,
 Prov;Proverbes;30;10;DBY90;en;reference;Conjunction;6/h6435;6435;lest
 Prov;Proverbes;30;10;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 2nd Person Masculine Singular";7/h7043;7043;he curse thee,
@@ -8195,7 +8294,8 @@ Prov;Proverbes;30;23;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 
 Prov;Proverbes;30;23;DBY90;en;texte_brut;;;;and
 Prov;Proverbes;30;23;DBY90;en;texte_brut;;;;a
 Prov;Proverbes;30;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";5/h8198;8198;handmaid
-Prov;Proverbes;30;23;DBY90;en;reference;Conjunction;6/h3588;3588;when she
+Prov;Proverbes;30;23;DBY90;en;reference;Conjunction;6/h3588;3588;when
+Prov;Proverbes;30;23;DBY90;en;texte_brut;;;;she
 Prov;Proverbes;30;23;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";7/h3423;3423;is heir
 Prov;Proverbes;30;23;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";8/h1404;1404;to her mistress.
 Prov;Proverbes;30;24;DBY90;en;texte_brut;;;;There are
@@ -8211,8 +8311,7 @@ Prov;Proverbes;30;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Nou
 Prov;Proverbes;30;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h5971;5971;a people
 Prov;Proverbes;30;25;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;not
 Prov;Proverbes;30;25;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h5794;5794;strong,
-Prov;Proverbes;30;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h3559;3559;yet they
-Prov;Proverbes;30;25;DBY90;en;texte_brut;;;;provide
+Prov;Proverbes;30;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h3559;3559;yet they provide
 Prov;Proverbes;30;25;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h3899;3899;their food
 Prov;Proverbes;30;25;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";6/h7019;7019;"in the summer;"
 Prov;Proverbes;30;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";1/h8227;8227;the rock-badgers
@@ -8241,14 +8340,13 @@ Prov;Proverbes;30;28;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Mascu
 Prov;Proverbes;30;29;DBY90;en;texte_brut;;;;There are
 Prov;Proverbes;30;29;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";1/h7969;7969;three
 Prov;Proverbes;30;29;DBY90;en;mot_ajoute;;;;[things]
-Prov;Proverbes;30;29;DBY90;en;texte_brut;;;;which
-Prov;Proverbes;30;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h6806;6806;have a stately
-Prov;Proverbes;30;29;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Construct";3/h3190;3190;step,
+Prov;Proverbes;30;29;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Construct";3/h3190;3190;which
+Prov;Proverbes;30;29;DBY90;en;texte_brut;;;;have a stately
+Prov;Proverbes;30;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h6806;6806;step,
 Prov;Proverbes;30;29;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Masculine Singular Absolute";5/h0702;702;and four
 Prov;Proverbes;30;29;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Construct";6/h3190;3190;are comely
 Prov;Proverbes;30;29;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";7/h3212;3212;in going:
-Prov;Proverbes;30;30;DBY90;en;texte_brut;;;;The
-Prov;Proverbes;30;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h3918;3918;lion,
+Prov;Proverbes;30;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h3918;3918;The lion,
 Prov;Proverbes;30;30;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h1368;1368;mighty
 Prov;Proverbes;30;30;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";3/h0929;929;among beasts,
 Prov;Proverbes;30;30;DBY90;en;texte_brut;;;;which
@@ -8259,8 +8357,8 @@ Prov;Proverbes;30;30;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both 
 Prov;Proverbes;30;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h3605;3605;"any;"
 Prov;Proverbes;30;31;DBY90;en;texte_brut;;;;a
 Prov;Proverbes;30;31;DBY90;en;mot_ajoute;;;;[horse]
-Prov;Proverbes;30;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h2223;2223, 4975;girt
-Prov;Proverbes;30;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h8495;8495;"in the loins;"
+Prov;Proverbes;30;31;DBY90;en;texte_brut;;;;girt in
+Prov;Proverbes;30;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h2223;2223, 4975;"the loins;"
 Prov;Proverbes;30;31;DBY90;en;reference;Conjunction;2/h0176;176;or
 Prov;Proverbes;30;31;DBY90;en;texte_brut;;;;"the he-goat;"
 Prov;Proverbes;30;31;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";4/h4428;4428;and a king,
@@ -8274,7 +8372,7 @@ Prov;Proverbes;30;32;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Pe
 Prov;Proverbes;30;32;DBY90;en;mot_ajoute;;;;[lay]
 Prov;Proverbes;30;32;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";6/h3027;3027;the hand
 Prov;Proverbes;30;32;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";7/h6310;6310;upon thy mouth.
-Prov;Proverbes;30;33;DBY90;en;reference;Conjunction;1/h3588;3588;For
+Prov;Proverbes;30;33;DBY90;en;texte_brut;;;;For
 Prov;Proverbes;30;33;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h4330;4330;the pressing
 Prov;Proverbes;30;33;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h2461;2461;of milk
 Prov;Proverbes;30;33;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";4/h3318;3318;bringeth forth
@@ -8320,10 +8418,12 @@ Prov;Proverbes;31;4;DBY90;en;reference;"Particle ; Particle: Negative";4/h0408;4
 Prov;Proverbes;31;4;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";5/h4428;4428;for kings
 Prov;Proverbes;31;4;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";6/h8354;8354;to drink
 Prov;Proverbes;31;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h3196;3196;wine,
-Prov;Proverbes;31;4;DBY90;en;reference;"Particle ; Particle: Interrogative";9/h0335;335;nor
-Prov;Proverbes;31;4;DBY90;en;texte_brut;;;;for rulers
+Prov;Proverbes;31;4;DBY90;en;texte_brut;;;;nor
+Prov;Proverbes;31;4;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Participle Active Masculine Plural Absolute";8/h7336;7336;for rulers
 Prov;Proverbes;31;4;DBY90;en;mot_ajoute;;;;[to say],
-Prov;Proverbes;31;4;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Participle Active Masculine Plural Absolute";8/h7336;7336;Where is the
+Prov;Proverbes;31;4;DBY90;en;reference;"Particle ; Particle: Interrogative";9/h0335;335;Where
+Prov;Proverbes;31;4;DBY90;en;texte_brut;;;;is
+Prov;Proverbes;31;4;DBY90;en;texte_brut;;;;the
 Prov;Proverbes;31;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h7941;7941;strong drink?
 Prov;Proverbes;31;5;DBY90;en;reference;Conjunction;1/h6435;6435;–lest
 Prov;Proverbes;31;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";2/h8354;8354;they drink
@@ -8437,10 +8537,12 @@ Prov;Proverbes;31;18;DBY90;en;texte_brut;;;;out
 Prov;Proverbes;31;18;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";7/h3915;3915;by night.
 Prov;Proverbes;31;19;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Feminine Singular";2/h7971;7971;She putteth
 Prov;Proverbes;31;19;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct ; Suffix: Pronominal 3rd Person Feminine Singular";1/h3027;3027;her hands
-Prov;Proverbes;31;19;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";3/h3601;3601;to the distaff,
+Prov;Proverbes;31;19;DBY90;en;texte_brut;;;;to the
+Prov;Proverbes;31;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h6418;6418;distaff,
 Prov;Proverbes;31;19;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 3rd Person Feminine Singular";4/h3709;3709;and her hands
 Prov;Proverbes;31;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";5/h8551;8551;hold
-Prov;Proverbes;31;19;DBY90;en;texte_brut;;;;the spindle.
+Prov;Proverbes;31;19;DBY90;en;texte_brut;;;;the
+Prov;Proverbes;31;19;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";3/h3601;3601;spindle.
 Prov;Proverbes;31;20;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";2/h6566;6566;She stretcheth out
 Prov;Proverbes;31;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";1/h3709;3709;her hand
 Prov;Proverbes;31;20;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";3/h6041;6041;to the afflicted, and

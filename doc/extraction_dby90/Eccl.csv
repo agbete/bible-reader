@@ -14,12 +14,13 @@ Eccl;Ecclésiaste;1;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural A
 Eccl;Ecclésiaste;1;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h3605;3605;all
 Eccl;Ecclésiaste;1;2;DBY90;en;texte_brut;;;;is
 Eccl;Ecclésiaste;1;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h1892;1892;vanity.
-Eccl;Ecclésiaste;1;3;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h4100;4100;What
+Eccl;Ecclésiaste;1;3;DBY90;en;texte_brut;;;;What
 Eccl;Ecclésiaste;1;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h3504;3504;profit
 Eccl;Ecclésiaste;1;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";3/h0120;120;hath man
 Eccl;Ecclésiaste;1;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h3605;3605;of all
 Eccl;Ecclésiaste;1;3;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h5999;5999;his labour
-Eccl;Ecclésiaste;1;3;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";6/h5998;5998;wherewith he laboureth
+Eccl;Ecclésiaste;1;3;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h4100;4100;wherewith
+Eccl;Ecclésiaste;1;3;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";6/h5998;5998;he laboureth
 Eccl;Ecclésiaste;1;3;DBY90;en;reference;Preposition;7/h8478;8478;under
 Eccl;Ecclésiaste;1;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";8/h8121;8121;the sun?
 Eccl;Ecclésiaste;1;4;DBY90;en;mot_ajoute;;;;[One]
@@ -52,9 +53,7 @@ Eccl;Ecclésiaste;1;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular
 Eccl;Ecclésiaste;1;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";4/h5437;5437;and turneth about
 Eccl;Ecclésiaste;1;6;DBY90;en;reference;Preposition;5/h0413;413;towards
 Eccl;Ecclésiaste;1;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";6/h6828;6828;the north:
-Eccl;Ecclésiaste;1;6;DBY90;en;texte_brut;;;;it
-Eccl;Ecclésiaste;1;6;DBY90;en;texte_brut;;;;turneth
-Eccl;Ecclésiaste;1;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";7/h5437;5437, 5437, 1980;about continually,
+Eccl;Ecclésiaste;1;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";7/h5437;5437, 5437, 1980;it turneth about continually,
 Eccl;Ecclésiaste;1;6;DBY90;en;reference;"Preposition ; Conjunction";9/h5921;5921;and
 Eccl;Ecclésiaste;1;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";12/h7307;7307;the wind
 Eccl;Ecclésiaste;1;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";11/h7725;7725;returneth again
@@ -70,9 +69,9 @@ Eccl;Ecclésiaste;1;7;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definit
 Eccl;Ecclésiaste;1;7;DBY90;en;texte_brut;;;;is
 Eccl;Ecclésiaste;1;7;DBY90;en;reference;"Particle ; Particle: Negative ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0369;369;not
 Eccl;Ecclésiaste;1;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";8/h4392;4392;full:
-Eccl;Ecclésiaste;1;7;DBY90;en;reference;Preposition;9/h0413;413;unto
+Eccl;Ecclésiaste;1;7;DBY90;en;texte_brut;;;;unto
 Eccl;Ecclésiaste;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h4725;4725;the place
-Eccl;Ecclésiaste;1;7;DBY90;en;texte_brut;;;;whither
+Eccl;Ecclésiaste;1;7;DBY90;en;reference;Preposition;9/h0413;413;whither
 Eccl;Ecclésiaste;1;7;DBY90;en;reference;"Noun ; Particle: Relative ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";11/h5158;5158;the rivers
 Eccl;Ecclésiaste;1;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";12/h1980;1980;go,
 Eccl;Ecclésiaste;1;7;DBY90;en;reference;Adverb;13/h8033;8033;thither
@@ -83,7 +82,9 @@ Eccl;Ecclésiaste;1;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular
 Eccl;Ecclésiaste;1;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h1697;1697;things
 Eccl;Ecclésiaste;1;8;DBY90;en;texte_brut;;;;are
 Eccl;Ecclésiaste;1;8;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";3/h3023;3023;full of
-Eccl;Ecclésiaste;1;8;DBY90;en;texte_brut;;;;"toil; none can express"
+Eccl;Ecclésiaste;1;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h0376;376;"toil;"
+Eccl;Ecclésiaste;1;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";4/h3201;3201, 3808;none
+Eccl;Ecclésiaste;1;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";6/h1696;1696;can express
 Eccl;Ecclésiaste;1;8;DBY90;en;texte_brut;;;;it.
 Eccl;Ecclésiaste;1;8;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";9/h5869;5869;The eye
 Eccl;Ecclésiaste;1;8;DBY90;en;texte_brut;;;;is
@@ -196,7 +197,8 @@ Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singula
 Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";5/h0559;559;saying,
 Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Particle ; Particle: Demonstrative";7/h2009;2009;Lo,
 Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";6/h0589;589;I
-Eccl;Ecclésiaste;1;16;DBY90;en;texte_brut;;;;have become
+Eccl;Ecclésiaste;1;16;DBY90;en;texte_brut;;;;have
+Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";14/h1961;1961;become
 Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular";8/h1431;1431;great
 Eccl;Ecclésiaste;1;16;DBY90;en;texte_brut;;;;and have
 Eccl;Ecclésiaste;1;16;DBY90;en;texte_brut;;;;acquired
@@ -206,7 +208,7 @@ Eccl;Ecclésiaste;1;16;DBY90;en;reference;Preposition;11/h5921;5921;than
 Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h3605;3605;all
 Eccl;Ecclésiaste;1;16;DBY90;en;texte_brut;;;;they
 Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Particle ; Particle: Relative";13/h0834;834;that
-Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";14/h1961;1961;have been
+Eccl;Ecclésiaste;1;16;DBY90;en;texte_brut;;;;have been
 Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Singular";15/h6440;6440;before me
 Eccl;Ecclésiaste;1;16;DBY90;en;reference;Preposition;16/h5921;5921;over
 Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h3389;3389;"Jerusalem;"
@@ -219,21 +221,23 @@ Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular
 Eccl;Ecclésiaste;1;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";22/h1847;1847;and knowledge.
 Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Paragogic He";1/h5414;5414;And I applied
 Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";2/h3820;3820;my heart
-Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";3/h3045;3045;to the knowledge of
+Eccl;Ecclésiaste;1;17;DBY90;en;texte_brut;;;;to
+Eccl;Ecclésiaste;1;17;DBY90;en;texte_brut;;;;the
+Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";3/h3045;3045;knowledge
+Eccl;Ecclésiaste;1;17;DBY90;en;texte_brut;;;;of
 Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h2451;2451;wisdom,
-Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Infinitive Construct";5/h3045;3045;and to the knowledge of
+Eccl;Ecclésiaste;1;17;DBY90;en;texte_brut;;;;and to
+Eccl;Ecclésiaste;1;17;DBY90;en;texte_brut;;;;the
+Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Infinitive Construct";5/h3045;3045;knowledge
+Eccl;Ecclésiaste;1;17;DBY90;en;texte_brut;;;;of
 Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";6/h1947;1947;madness
 Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";7/h5531;5531;and folly:
 Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";8/h3045;3045;I perceived
 Eccl;Ecclésiaste;1;17;DBY90;en;texte_brut;;;;that
 Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";10/h2088;2088;this
 Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Adverb ; Particle: Relative";9/h1571;1571;also
-Eccl;Ecclésiaste;1;17;DBY90;en;texte_brut;;;;is
-Eccl;Ecclésiaste;1;17;DBY90;en;texte_brut;;;;a
-Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h7475;7475;striving
-Eccl;Ecclésiaste;1;17;DBY90;en;texte_brut;;;;after
-Eccl;Ecclésiaste;1;17;DBY90;en;texte_brut;;;;the
-Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";12/h7307;7307;wind.
+Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h7475;7475;is a striving after
+Eccl;Ecclésiaste;1;17;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";12/h7307;7307;the wind.
 Eccl;Ecclésiaste;1;18;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Eccl;Ecclésiaste;1;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";2/h7230;7230;in much
 Eccl;Ecclésiaste;1;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";3/h2451;2451;wisdom
@@ -268,27 +272,28 @@ Eccl;Ecclésiaste;2;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Fem
 Eccl;Ecclésiaste;2;2;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Singular";6/h2090;2090;it?
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";1/h8446;8446;I searched
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";2/h3820;3820;in my heart
-Eccl;Ecclésiaste;2;3;DBY90;en;texte_brut;;;;how
+Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Particle ; Particle: Interrogative";13/h0335;335;how
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";3/h4900;4900;to cherish
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";5/h1320;1320;my flesh
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";4/h3196;3196;with wine,
-Eccl;Ecclésiaste;2;3;DBY90;en;texte_brut;;;;while practising
-Eccl;Ecclésiaste;2;3;DBY90;en;texte_brut;;;;my
+Eccl;Ecclésiaste;2;3;DBY90;en;texte_brut;;;;while practising my
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";6/h3820;3820;heart
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";8/h2451;2451;"with wisdom;"
-Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Infinitive Construct";9/h0270;270;and how to lay hold
+Eccl;Ecclésiaste;2;3;DBY90;en;texte_brut;;;;and
+Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Particle ; Particle: Relative";18/h0834;834;how
+Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Infinitive Construct";9/h0270;270;to lay hold
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";10/h5531;5531;on folly,
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;Preposition;11/h5704;5704;till
 Eccl;Ecclésiaste;2;3;DBY90;en;texte_brut;;;;I
 Eccl;Ecclésiaste;2;3;DBY90;en;texte_brut;;;;should
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";12/h7200;7200;see
-Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Particle ; Particle: Interrogative";13/h0335;335;what
+Eccl;Ecclésiaste;2;3;DBY90;en;texte_brut;;;;what
 Eccl;Ecclésiaste;2;3;DBY90;en;texte_brut;;;;was
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";14/h2088;2088;that
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";15/h2896;2896;good
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";16/h1121;1121;for the children
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";17/h0120;120;of men
-Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Particle ; Particle: Relative";18/h0834;834;which
+Eccl;Ecclésiaste;2;3;DBY90;en;texte_brut;;;;which
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";19/h6213;6213;they should do
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;Preposition;20/h8478;8478;under
 Eccl;Ecclésiaste;2;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";21/h8064;8064;the heavens
@@ -360,9 +365,7 @@ Eccl;Ecclésiaste;2;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural C
 Eccl;Ecclésiaste;2;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h0120;120;of men,
 Eccl;Ecclésiaste;2;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";16/h7705;7705;a wife
 Eccl;Ecclésiaste;2;8;DBY90;en;texte_brut;;;;and concubines.
-Eccl;Ecclésiaste;2;9;DBY90;en;texte_brut;;;;And I
-Eccl;Ecclésiaste;2;9;DBY90;en;texte_brut;;;;became
-Eccl;Ecclésiaste;2;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) First Person Common Singular";1/h1431;1431;great,
+Eccl;Ecclésiaste;2;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) First Person Common Singular";1/h1431;1431;And I became great,
 Eccl;Ecclésiaste;2;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Perfect (qatal) First Person Common Singular";2/h3254;3254;and increased more
 Eccl;Ecclésiaste;2;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";3/h3605;3605;than all
 Eccl;Ecclésiaste;2;9;DBY90;en;texte_brut;;;;that had been
@@ -498,9 +501,9 @@ Eccl;Ecclésiaste;2;16;DBY90;en;reference;"Adjective ; Preposition: Definite Art
 Eccl;Ecclésiaste;2;16;DBY90;en;reference;Preposition;5/h5973;5973;more than
 Eccl;Ecclésiaste;2;16;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";6/h3684;3684;of the fool
 Eccl;Ecclésiaste;2;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";7/h5769;5769;"for ever;"
-Eccl;Ecclésiaste;2;16;DBY90;en;reference;"Adverb ; Preposition ; Particle: Relative";8/h3528;3528;because everything
+Eccl;Ecclésiaste;2;16;DBY90;en;texte_brut;;;;because everything
 Eccl;Ecclésiaste;2;16;DBY90;en;texte_brut;;;;is
-Eccl;Ecclésiaste;2;16;DBY90;en;texte_brut;;;;already
+Eccl;Ecclésiaste;2;16;DBY90;en;reference;"Adverb ; Preposition ; Particle: Relative";8/h3528;3528;already
 Eccl;Ecclésiaste;2;16;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";12/h7911;7911;forgotten
 Eccl;Ecclésiaste;2;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";9/h3117;3117;in the days
 Eccl;Ecclésiaste;2;16;DBY90;en;texte_brut;;;;which
@@ -571,7 +574,8 @@ Eccl;Ecclésiaste;2;20;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infin
 Eccl;Ecclésiaste;2;20;DBY90;en;reference;Preposition;5/h5921;5921;of
 Eccl;Ecclésiaste;2;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h3605;3605;all
 Eccl;Ecclésiaste;2;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";7/h5999;5999;the labour
-Eccl;Ecclésiaste;2;20;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Perfect (qatal) First Person Common Singular";8/h5998;5998;wherewith I had laboured
+Eccl;Ecclésiaste;2;20;DBY90;en;texte_brut;;;;wherewith
+Eccl;Ecclésiaste;2;20;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Perfect (qatal) First Person Common Singular";8/h5998;5998;I had laboured
 Eccl;Ecclésiaste;2;20;DBY90;en;reference;Preposition;9/h8478;8478;under
 Eccl;Ecclésiaste;2;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";10/h8121;8121;the sun.
 Eccl;Ecclésiaste;2;21;DBY90;en;reference;Conjunction;1/h3588;3588;For
@@ -583,7 +587,7 @@ Eccl;Ecclésiaste;2;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Fem
 Eccl;Ecclésiaste;2;21;DBY90;en;texte_brut;;;;and
 Eccl;Ecclésiaste;2;21;DBY90;en;texte_brut;;;;with
 Eccl;Ecclésiaste;2;21;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Absolute";6/h1847;1847;knowledge,
-Eccl;Ecclésiaste;2;21;DBY90;en;texte_brut;;;;and with skill, and who leaveth it
+Eccl;Ecclésiaste;2;21;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Absolute";7/h3788;3788;and with skill, and who leaveth it
 Eccl;Ecclésiaste;2;21;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Absolute";8/h0120;120;to a man
 Eccl;Ecclésiaste;2;21;DBY90;en;texte_brut;;;;that
 Eccl;Ecclésiaste;2;21;DBY90;en;texte_brut;;;;hath
@@ -600,7 +604,7 @@ Eccl;Ecclésiaste;2;21;DBY90;en;texte_brut;;;;and a
 Eccl;Ecclésiaste;2;21;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";17/h7227;7227;great
 Eccl;Ecclésiaste;2;21;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";16/h7451;7451;evil.
 Eccl;Ecclésiaste;2;22;DBY90;en;reference;Conjunction;1/h3588;3588;For
-Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Particle ; Particle: Interrogative";2/h4100;4100;what
+Eccl;Ecclésiaste;2;22;DBY90;en;texte_brut;;;;what
 Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";3/h1933;1933;will
 Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";4/h0120;120;man
 Eccl;Ecclésiaste;2;22;DBY90;en;texte_brut;;;;have
@@ -608,8 +612,9 @@ Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Mas
 Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h5999;5999;his labour
 Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";7/h7475;7475;and of the striving
 Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h3820;3820;of his heart,
-Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Pronoun ; Particle: Relative ; Pronoun: Personal 3rd Person Masculine Singular";9/h1931;1931;wherewith
-Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";10/h6001;6001;he hath wearied himself
+Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Particle ; Particle: Interrogative";2/h4100;4100;wherewith
+Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";10/h6001;6001;he hath wearied
+Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Pronoun ; Particle: Relative ; Pronoun: Personal 3rd Person Masculine Singular";9/h1931;1931;himself
 Eccl;Ecclésiaste;2;22;DBY90;en;reference;Preposition;11/h8478;8478;under
 Eccl;Ecclésiaste;2;22;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";12/h8121;8121;the sun?
 Eccl;Ecclésiaste;2;23;DBY90;en;reference;Conjunction;1/h3588;3588;For
@@ -620,8 +625,8 @@ Eccl;Ecclésiaste;2;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural 
 Eccl;Ecclésiaste;2;23;DBY90;en;texte_brut;;;;and
 Eccl;Ecclésiaste;2;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h6045;6045;his travail
 Eccl;Ecclésiaste;2;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";5/h3708;3708;vexation:
-Eccl;Ecclésiaste;2;23;DBY90;en;reference;"Particle ; Particle: Affirmation";7/h1571;1571;even
-Eccl;Ecclésiaste;2;23;DBY90;en;texte_brut;;;;in the
+Eccl;Ecclésiaste;2;23;DBY90;en;texte_brut;;;;even in
+Eccl;Ecclésiaste;2;23;DBY90;en;texte_brut;;;;the
 Eccl;Ecclésiaste;2;23;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";8/h3915;3915;night
 Eccl;Ecclésiaste;2;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h3820;3820;his heart
 Eccl;Ecclésiaste;2;23;DBY90;en;texte_brut;;;;taketh
@@ -674,9 +679,9 @@ Eccl;Ecclésiaste;2;26;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infini
 Eccl;Ecclésiaste;2;26;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Infinitive Construct";13/h3664;3664;and to heap up,
 Eccl;Ecclésiaste;2;26;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";14/h5414;5414;that he may give
 Eccl;Ecclésiaste;2;26;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Singular Absolute";15/h2896;2896;to him that is good
-Eccl;Ecclésiaste;2;26;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";16/h6440;6440;in
+Eccl;Ecclésiaste;2;26;DBY90;en;texte_brut;;;;in
 Eccl;Ecclésiaste;2;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";17/h0430;430;God's
-Eccl;Ecclésiaste;2;26;DBY90;en;texte_brut;;;;sight.
+Eccl;Ecclésiaste;2;26;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";16/h6440;6440;sight.
 Eccl;Ecclésiaste;2;26;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";19/h2088;2088;This
 Eccl;Ecclésiaste;2;26;DBY90;en;reference;"Particle ; Particle: Affirmation";18/h1571;1571;also
 Eccl;Ecclésiaste;2;26;DBY90;en;texte_brut;;;;is
@@ -789,7 +794,7 @@ Eccl;Ecclésiaste;3;11;DBY90;en;texte_brut;;;;the
 Eccl;Ecclésiaste;3;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";13/h4639;4639;work
 Eccl;Ecclésiaste;3;11;DBY90;en;texte_brut;;;;that
 Eccl;Ecclésiaste;3;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";16/h0430;430;God
-Eccl;Ecclésiaste;3;11;DBY90;en;texte_brut;;;;doeth.
+Eccl;Ecclésiaste;3;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";15/h6213;6213;doeth.
 Eccl;Ecclésiaste;3;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";1/h3045;3045;I know
 Eccl;Ecclésiaste;3;12;DBY90;en;reference;Conjunction;2/h3588;3588;that
 Eccl;Ecclésiaste;3;12;DBY90;en;texte_brut;;;;there is
@@ -840,17 +845,20 @@ Eccl;Ecclésiaste;3;14;DBY90;en;texte_brut;;;;that
 Eccl;Ecclésiaste;3;14;DBY90;en;mot_ajoute;;;;[men]
 Eccl;Ecclésiaste;3;14;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";17/h3372;3372;should fear
 Eccl;Ecclésiaste;3;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";18/h6440;6440;before him.
-Eccl;Ecclésiaste;3;15;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h4100;4100;That
+Eccl;Ecclésiaste;3;15;DBY90;en;texte_brut;;;;That
 Eccl;Ecclésiaste;3;15;DBY90;en;texte_brut;;;;which
 Eccl;Ecclésiaste;3;15;DBY90;en;texte_brut;;;;is
-Eccl;Ecclésiaste;3;15;DBY90;en;reference;Adverb;3/h3528;3528;was long ago,
+Eccl;Ecclésiaste;3;15;DBY90;en;texte_brut;;;;was
+Eccl;Ecclésiaste;3;15;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h4100;4100;long
+Eccl;Ecclésiaste;3;15;DBY90;en;reference;Adverb;3/h3528;3528;ago,
 Eccl;Ecclésiaste;3;15;DBY90;en;reference;"Particle ; Conjunction ; Particle: Relative";4/h0834;834;and that which
 Eccl;Ecclésiaste;3;15;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";5/h1961;1961;is to be
 Eccl;Ecclésiaste;3;15;DBY90;en;texte_brut;;;;hath
 Eccl;Ecclésiaste;3;15;DBY90;en;reference;Adverb;6/h3528;3528;already
-Eccl;Ecclésiaste;3;15;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";7/h1961;1961;"been;"
+Eccl;Ecclésiaste;3;15;DBY90;en;texte_brut;;;;"been;"
 Eccl;Ecclésiaste;3;15;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";8/h0430;430;and God
-Eccl;Ecclésiaste;3;15;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";9/h1245;1245;bringeth back again
+Eccl;Ecclésiaste;3;15;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";9/h1245;1245;bringeth back
+Eccl;Ecclésiaste;3;15;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";7/h1961;1961;again
 Eccl;Ecclésiaste;3;15;DBY90;en;reference;"Verb ; Verb: Niphal Participle Passive Masculine Singular Absolute";10/h7291;7291;that which is past.
 Eccl;Ecclésiaste;3;16;DBY90;en;reference;"Adverb ; Conjunction";1/h5750;5750;And moreover
 Eccl;Ecclésiaste;3;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";2/h7200;7200;I saw
@@ -961,7 +969,9 @@ Eccl;Ecclésiaste;3;21;DBY90;en;texte_brut;;;;doth it
 Eccl;Ecclésiaste;3;21;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Feminine Singular Absolute";9/h3381;3381;go
 Eccl;Ecclésiaste;3;21;DBY90;en;reference;"Adverb ; Preposition";10/h4295;4295;downwards
 Eccl;Ecclésiaste;3;21;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";11/h0776;776;to the earth?
-Eccl;Ecclésiaste;3;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) First Person Common Singular";1/h7200;7200;And I have seen
+Eccl;Ecclésiaste;3;22;DBY90;en;texte_brut;;;;And I
+Eccl;Ecclésiaste;3;22;DBY90;en;texte_brut;;;;have
+Eccl;Ecclésiaste;3;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) First Person Common Singular";1/h7200;7200;seen
 Eccl;Ecclésiaste;3;22;DBY90;en;reference;Conjunction;2/h3588;3588;that
 Eccl;Ecclésiaste;3;22;DBY90;en;texte_brut;;;;there is
 Eccl;Ecclésiaste;3;22;DBY90;en;reference;"Particle ; Particle: Negative";3/h0369;369;nothing
@@ -1018,8 +1028,9 @@ Eccl;Ecclésiaste;4;2;DBY90;en;reference;"Adjective ; Particle: Definite Article
 Eccl;Ecclésiaste;4;2;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;who are
 Eccl;Ecclésiaste;4;2;DBY90;en;reference;"Adverb ; Suffix: Paragogic He";10/h5728;5728;yet
 Eccl;Ecclésiaste;4;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";9/h2416;2416;"alive;"
-Eccl;Ecclésiaste;4;3;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Absolute";1/h2896;2896;and
-Eccl;Ecclésiaste;4;3;DBY90;en;texte_brut;;;;more fortunate
+Eccl;Ecclésiaste;4;3;DBY90;en;texte_brut;;;;and
+Eccl;Ecclésiaste;4;3;DBY90;en;reference;"Particle ; Particle: Negative";8/h3808;3808;more
+Eccl;Ecclésiaste;4;3;DBY90;en;texte_brut;;;;fortunate
 Eccl;Ecclésiaste;4;3;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Masculine Dual Construct ; Suffix: Pronominal 3rd Person Masculine Plural";2/h8147;8147;than both
 Eccl;Ecclésiaste;4;3;DBY90;en;texte_brut;;;;is he
 Eccl;Ecclésiaste;4;3;DBY90;en;reference;"Particle ; Particle: Relative";3/h0834;834;who
@@ -1029,7 +1040,7 @@ Eccl;Ecclésiaste;4;3;DBY90;en;reference;Adverb;4/h5728;5728;yet
 Eccl;Ecclésiaste;4;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";6/h1961;1961;been,
 Eccl;Ecclésiaste;4;3;DBY90;en;reference;"Particle ; Particle: Relative";7/h0834;834;who
 Eccl;Ecclésiaste;4;3;DBY90;en;texte_brut;;;;hath
-Eccl;Ecclésiaste;4;3;DBY90;en;reference;"Particle ; Particle: Negative";8/h3808;3808;not
+Eccl;Ecclésiaste;4;3;DBY90;en;texte_brut;;;;not
 Eccl;Ecclésiaste;4;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";9/h7200;7200;seen
 Eccl;Ecclésiaste;4;3;DBY90;en;texte_brut;;;;the
 Eccl;Ecclésiaste;4;3;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";11/h7451;7451;evil
@@ -1044,9 +1055,7 @@ Eccl;Ecclésiaste;4;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect
 Eccl;Ecclésiaste;4;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h3605;3605;all
 Eccl;Ecclésiaste;4;4;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";4/h5999;5999;labour,
 Eccl;Ecclésiaste;4;4;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";5/h0853;853;and
-Eccl;Ecclésiaste;4;4;DBY90;en;texte_brut;;;;all
-Eccl;Ecclésiaste;4;4;DBY90;en;texte_brut;;;;success
-Eccl;Ecclésiaste;4;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h3605;3605;of
+Eccl;Ecclésiaste;4;4;DBY90;en;texte_brut;;;;all success of
 Eccl;Ecclésiaste;4;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h4639;4639;work,
 Eccl;Ecclésiaste;4;4;DBY90;en;texte_brut;;;;that
 Eccl;Ecclésiaste;4;4;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Feminine Singular";10/h1931;1931;it
@@ -1092,7 +1101,7 @@ Eccl;Ecclésiaste;4;8;DBY90;en;mot_ajoute;;;;[alone]
 Eccl;Ecclésiaste;4;8;DBY90;en;texte_brut;;;;and
 Eccl;Ecclésiaste;4;8;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";3/h0369;369;without
 Eccl;Ecclésiaste;4;8;DBY90;en;reference;"Adjective ; Adjective: Ordinal Number Masculine Singular Absolute";4/h8145;8145;"a second;"
-Eccl;Ecclésiaste;4;8;DBY90;en;reference;"Particle ; Particle: Affirmation";5/h1571;1571;also
+Eccl;Ecclésiaste;4;8;DBY90;en;texte_brut;;;;also
 Eccl;Ecclésiaste;4;8;DBY90;en;texte_brut;;;;he hath
 Eccl;Ecclésiaste;4;8;DBY90;en;reference;"Particle ; Particle: Negative";8/h0369;369;neither
 Eccl;Ecclésiaste;4;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h1121;1121;son
@@ -1193,17 +1202,18 @@ Eccl;Ecclésiaste;4;13;DBY90;en;texte_brut;;;;than an
 Eccl;Ecclésiaste;4;13;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";6/h2205;2205;old
 Eccl;Ecclésiaste;4;13;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Absolute";7/h3684;3684;and foolish
 Eccl;Ecclésiaste;4;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";5/h4428;4428;king,
-Eccl;Ecclésiaste;4;13;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;who
+Eccl;Ecclésiaste;4;13;DBY90;en;texte_brut;;;;who
 Eccl;Ecclésiaste;4;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";10/h3045;3045;knoweth
 Eccl;Ecclésiaste;4;13;DBY90;en;reference;"Particle ; Particle: Negative";9/h3808;3808;no
 Eccl;Ecclésiaste;4;13;DBY90;en;reference;Adverb;12/h5750;5750;more
-Eccl;Ecclésiaste;4;13;DBY90;en;texte_brut;;;;how to
+Eccl;Ecclésiaste;4;13;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;how
+Eccl;Ecclésiaste;4;13;DBY90;en;texte_brut;;;;to
 Eccl;Ecclésiaste;4;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";11/h2094;2094;be admonished.
 Eccl;Ecclésiaste;4;14;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Eccl;Ecclésiaste;4;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h1004;1004, 631;out of the prison-house
 Eccl;Ecclésiaste;4;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h3318;3318;he came forth
 Eccl;Ecclésiaste;4;14;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h4427;4427;to reign,
-Eccl;Ecclésiaste;4;14;DBY90;en;texte_brut;;;;although
+Eccl;Ecclésiaste;4;14;DBY90;en;reference;Conjunction;5/h3588;3588;although
 Eccl;Ecclésiaste;4;14;DBY90;en;texte_brut;;;;he
 Eccl;Ecclésiaste;4;14;DBY90;en;texte_brut;;;;was
 Eccl;Ecclésiaste;4;14;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";8/h3205;3205;born
@@ -1244,12 +1254,8 @@ Eccl;Ecclésiaste;4;16;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masc
 Eccl;Ecclésiaste;4;16;DBY90;en;reference;Adverb;14/h1571;1571;also
 Eccl;Ecclésiaste;4;16;DBY90;en;texte_brut;;;;is
 Eccl;Ecclésiaste;4;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";16/h1892;1892;vanity
-Eccl;Ecclésiaste;4;16;DBY90;en;texte_brut;;;;and
-Eccl;Ecclésiaste;4;16;DBY90;en;texte_brut;;;;a
-Eccl;Ecclésiaste;4;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";17/h7475;7475;striving
-Eccl;Ecclésiaste;4;16;DBY90;en;texte_brut;;;;after
-Eccl;Ecclésiaste;4;16;DBY90;en;texte_brut;;;;the
-Eccl;Ecclésiaste;4;16;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";18/h7307;7307;wind.
+Eccl;Ecclésiaste;4;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";17/h7475;7475;and a striving after
+Eccl;Ecclésiaste;4;16;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";18/h7307;7307;the wind.
 Eccl;Ecclésiaste;5;1;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";1/h8104;8104;Keep
 Eccl;Ecclésiaste;5;1;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h7272;7272;thy foot
 Eccl;Ecclésiaste;5;1;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";3/h0834;834;when
@@ -1362,7 +1368,9 @@ Eccl;Ecclésiaste;5;6;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construc
 Eccl;Ecclésiaste;5;7;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Eccl;Ecclésiaste;5;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";2/h7230;7230;in the multitude
 Eccl;Ecclésiaste;5;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h2472;2472;of dreams
-Eccl;Ecclésiaste;5;7;DBY90;en;texte_brut;;;;"are vanities; so with"
+Eccl;Ecclésiaste;5;7;DBY90;en;texte_brut;;;;are
+Eccl;Ecclésiaste;5;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";4/h1892;1892;"vanities;"
+Eccl;Ecclésiaste;5;7;DBY90;en;texte_brut;;;;so with
 Eccl;Ecclésiaste;5;7;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Absolute";6/h7235;7235;many
 Eccl;Ecclésiaste;5;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";5/h1697;1697;words:
 Eccl;Ecclésiaste;5;7;DBY90;en;reference;Conjunction;7/h3588;3588;but
@@ -1385,7 +1393,8 @@ Eccl;Ecclésiaste;5;8;DBY90;en;texte_brut;;;;a
 Eccl;Ecclésiaste;5;8;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";14/h1364;1364;higher
 Eccl;Ecclésiaste;5;8;DBY90;en;reference;Preposition;15/h5921;5921;than
 Eccl;Ecclésiaste;5;8;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";16/h1364;1364;the high
-Eccl;Ecclésiaste;5;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";17/h8104;8104;is watching,
+Eccl;Ecclésiaste;5;8;DBY90;en;texte_brut;;;;is
+Eccl;Ecclésiaste;5;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";17/h8104;8104;watching,
 Eccl;Ecclésiaste;5;8;DBY90;en;texte_brut;;;;and there
 Eccl;Ecclésiaste;5;8;DBY90;en;texte_brut;;;;are
 Eccl;Ecclésiaste;5;8;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Absolute";18/h1364;1364;higher
@@ -1463,7 +1472,9 @@ Eccl;Ecclésiaste;5;14;DBY90;en;texte_brut;;;;by
 Eccl;Ecclésiaste;5;14;DBY90;en;texte_brut;;;;some
 Eccl;Ecclésiaste;5;14;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";5/h7451;7451;evil
 Eccl;Ecclésiaste;5;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";4/h6045;6045;circumstance,
-Eccl;Ecclésiaste;5;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";6/h3205;3205;and if he have begotten
+Eccl;Ecclésiaste;5;14;DBY90;en;texte_brut;;;;and if he
+Eccl;Ecclésiaste;5;14;DBY90;en;texte_brut;;;;have
+Eccl;Ecclésiaste;5;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";6/h3205;3205;begotten
 Eccl;Ecclésiaste;5;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h1121;1121;a son,
 Eccl;Ecclésiaste;5;14;DBY90;en;texte_brut;;;;there is
 Eccl;Ecclésiaste;5;14;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";8/h0369;369;nothing
@@ -1476,7 +1487,8 @@ Eccl;Ecclésiaste;5;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Fem
 Eccl;Ecclésiaste;5;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";5/h6174;6174;naked
 Eccl;Ecclésiaste;5;15;DBY90;en;texte_brut;;;;shall he
 Eccl;Ecclésiaste;5;15;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";7/h3212;3212;go
-Eccl;Ecclésiaste;5;15;DBY90;en;texte_brut;;;;away again
+Eccl;Ecclésiaste;5;15;DBY90;en;texte_brut;;;;away
+Eccl;Ecclésiaste;5;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";6/h7725;7725;again
 Eccl;Ecclésiaste;5;15;DBY90;en;reference;"Verb ; Preposition ; Particle: Relative ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";8/h0935;935;as he came,
 Eccl;Ecclésiaste;5;15;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";9/h3972;3972;and
 Eccl;Ecclésiaste;5;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";11/h5375;5375;shall take
@@ -1530,7 +1542,7 @@ Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Ve
 Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";10/h2896;2896;good
 Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";11/h3605;3605;in all
 Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h5999;5999;his labour
-Eccl;Ecclésiaste;5;18;DBY90;en;texte_brut;;;;wherewith
+Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Particle ; Particle: Relative";19/h0834;834;wherewith
 Eccl;Ecclésiaste;5;18;DBY90;en;mot_ajoute;;;;[man]
 Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";13/h5998;5998;laboureth
 Eccl;Ecclésiaste;5;18;DBY90;en;reference;Preposition;14/h8478;8478;under
@@ -1538,7 +1550,7 @@ Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; N
 Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h4557;4557;all
 Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";17/h3117;3117;the days
 Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";18/h2416;2416;of his life
-Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Particle ; Particle: Relative";19/h0834;834;which
+Eccl;Ecclésiaste;5;18;DBY90;en;texte_brut;;;;which
 Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";21/h0430;430;God
 Eccl;Ecclésiaste;5;18;DBY90;en;texte_brut;;;;hath
 Eccl;Ecclésiaste;5;18;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";20/h5414;5414;given
@@ -1564,8 +1576,7 @@ Eccl;Ecclésiaste;5;19;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Ve
 Eccl;Ecclésiaste;5;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";15/h5999;5999;in his labour:
 Eccl;Ecclésiaste;5;19;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Feminine Singular";18/h1931;1931;that
 Eccl;Ecclésiaste;5;19;DBY90;en;texte_brut;;;;is
-Eccl;Ecclésiaste;5;19;DBY90;en;texte_brut;;;;a
-Eccl;Ecclésiaste;5;19;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";16/h4991;4991;gift
+Eccl;Ecclésiaste;5;19;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";16/h4991;4991;a gift
 Eccl;Ecclésiaste;5;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";17/h0430;430;of God.
 Eccl;Ecclésiaste;5;20;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Eccl;Ecclésiaste;5;20;DBY90;en;texte_brut;;;;he will
@@ -1672,7 +1683,8 @@ Eccl;Ecclésiaste;6;5;DBY90;en;reference;"Particle ; Particle: Affirmation";1/h1
 Eccl;Ecclésiaste;6;5;DBY90;en;texte_brut;;;;it hath
 Eccl;Ecclésiaste;6;5;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;not
 Eccl;Ecclésiaste;6;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h7200;7200;seen
-Eccl;Ecclésiaste;6;5;DBY90;en;texte_brut;;;;nor known
+Eccl;Ecclésiaste;6;5;DBY90;en;texte_brut;;;;nor
+Eccl;Ecclésiaste;6;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";6/h3045;3045;known
 Eccl;Ecclésiaste;6;5;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";2/h8121;8121;the sun:
 Eccl;Ecclésiaste;6;5;DBY90;en;texte_brut;;;;this hath
 Eccl;Ecclésiaste;6;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h5183;5183;rest
@@ -1680,7 +1692,7 @@ Eccl;Ecclésiaste;6;5;DBY90;en;texte_brut;;;;rather
 Eccl;Ecclésiaste;6;5;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Demonstrative Masculine Singular";9/h2088;2088;than the other.
 Eccl;Ecclésiaste;6;6;DBY90;en;reference;Conjunction;1/h0432;432;Yea, though
 Eccl;Ecclésiaste;6;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h2421;2421;he live
-Eccl;Ecclésiaste;6;6;DBY90;en;texte_brut;;;;twice
+Eccl;Ecclésiaste;6;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Absolute";5/h6471;6471;twice
 Eccl;Ecclésiaste;6;6;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";3/h0505;505;a thousand
 Eccl;Ecclésiaste;6;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";4/h8141;8141;years,
 Eccl;Ecclésiaste;6;6;DBY90;en;texte_brut;;;;yet
@@ -1707,7 +1719,7 @@ Eccl;Ecclésiaste;6;8;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Eccl;Ecclésiaste;6;8;DBY90;en;reference;"Particle ; Particle: Interrogative";2/h4100;4100;what
 Eccl;Ecclésiaste;6;8;DBY90;en;texte_brut;;;;advantage
 Eccl;Ecclésiaste;6;8;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";4/h2450;2450;hath the wise
-Eccl;Ecclésiaste;6;8;DBY90;en;texte_brut;;;;above
+Eccl;Ecclésiaste;6;8;DBY90;en;reference;Preposition;5/h4480;4480;above
 Eccl;Ecclésiaste;6;8;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";6/h3684;3684;the fool?
 Eccl;Ecclésiaste;6;8;DBY90;en;reference;"Particle ; Particle: Interrogative";7/h4100;4100;what
 Eccl;Ecclésiaste;6;8;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";8/h6041;6041;hath the poor,
@@ -1729,7 +1741,9 @@ Eccl;Ecclésiaste;6;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Femi
 Eccl;Ecclésiaste;6;9;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";10/h7307;7307;of the wind.
 Eccl;Ecclésiaste;6;10;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h4100;4100;That which
 Eccl;Ecclésiaste;6;10;DBY90;en;texte_brut;;;;is
-Eccl;Ecclésiaste;6;10;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h1961;1961;hath already been
+Eccl;Ecclésiaste;6;10;DBY90;en;texte_brut;;;;hath
+Eccl;Ecclésiaste;6;10;DBY90;en;reference;Adverb;3/h3528;3528;already
+Eccl;Ecclésiaste;6;10;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h1961;1961;been
 Eccl;Ecclésiaste;6;10;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";4/h7121;7121, 8034;"named;"
 Eccl;Ecclésiaste;6;10;DBY90;en;texte_brut;;;;and
 Eccl;Ecclésiaste;6;10;DBY90;en;texte_brut;;;;what
@@ -1738,14 +1752,13 @@ Eccl;Ecclésiaste;6;10;DBY90;en;texte_brut;;;;is,
 Eccl;Ecclésiaste;6;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Participle Active Masculine Singular Absolute";5/h3045;3045;is known,
 Eccl;Ecclésiaste;6;10;DBY90;en;texte_brut;;;;and
 Eccl;Ecclésiaste;6;10;DBY90;en;reference;"Particle ; Particle: Relative";6/h0834;834;that
-Eccl;Ecclésiaste;6;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";10/h3201;3201;he
-Eccl;Ecclésiaste;6;10;DBY90;en;texte_brut;;;;cannot
+Eccl;Ecclésiaste;6;10;DBY90;en;texte_brut;;;;he
+Eccl;Ecclésiaste;6;10;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";9/h3808;3808;cannot
 Eccl;Ecclésiaste;6;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";11/h1777;1777;contend
 Eccl;Ecclésiaste;6;10;DBY90;en;reference;Preposition;12/h5973;5973;with
 Eccl;Ecclésiaste;6;10;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";13/h8623;8623;him that is mightier
 Eccl;Ecclésiaste;6;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";14/h4480;4480;than he.
-Eccl;Ecclésiaste;6;11;DBY90;en;reference;Conjunction;1/h3588;3588;For
-Eccl;Ecclésiaste;6;11;DBY90;en;texte_brut;;;;there are
+Eccl;Ecclésiaste;6;11;DBY90;en;texte_brut;;;;For there are
 Eccl;Ecclésiaste;6;11;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Absolute";4/h7235;7235;many
 Eccl;Ecclésiaste;6;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h1697;1697;things
 Eccl;Ecclésiaste;6;11;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Absolute";5/h7235;7235;that increase
@@ -1812,7 +1825,7 @@ Eccl;Ecclésiaste;7;2;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3r
 Eccl;Ecclésiaste;7;2;DBY90;en;texte_brut;;;;it
 Eccl;Ecclésiaste;7;2;DBY90;en;reference;Preposition;17/h0413;413;to
 Eccl;Ecclésiaste;7;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";18/h3820;3820;heart.
-Eccl;Ecclésiaste;7;3;DBY90;en;texte_brut;;;;Vexation
+Eccl;Ecclésiaste;7;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h3708;3708;Vexation
 Eccl;Ecclésiaste;7;3;DBY90;en;texte_brut;;;;is
 Eccl;Ecclésiaste;7;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";1/h2896;2896;better
 Eccl;Ecclésiaste;7;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";3/h7814;7814;"than laughter;"
@@ -1870,7 +1883,7 @@ Eccl;Ecclésiaste;7;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular
 Eccl;Ecclésiaste;7;8;DBY90;en;texte_brut;;;;than
 Eccl;Ecclésiaste;7;8;DBY90;en;texte_brut;;;;its
 Eccl;Ecclésiaste;7;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h7225;7225;"beginning;"
-Eccl;Ecclésiaste;7;8;DBY90;en;texte_brut;;;;better
+Eccl;Ecclésiaste;7;8;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";5/h2896;2896;better
 Eccl;Ecclésiaste;7;8;DBY90;en;texte_brut;;;;is
 Eccl;Ecclésiaste;7;8;DBY90;en;texte_brut;;;;a
 Eccl;Ecclésiaste;7;8;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";6/h0750;750;patient
@@ -2016,8 +2029,7 @@ Eccl;Ecclésiaste;7;18;DBY90;en;reference;"Noun ; Noun: Common Both Singular Con
 Eccl;Ecclésiaste;7;18;DBY90;en;reference;Conjunction;10/h3588;3588;for
 Eccl;Ecclésiaste;7;18;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";11/h3373;3373;he that feareth
 Eccl;Ecclésiaste;7;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";12/h0430;430;God
-Eccl;Ecclésiaste;7;18;DBY90;en;texte_brut;;;;cometh
-Eccl;Ecclésiaste;7;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";13/h3318;3318;forth
+Eccl;Ecclésiaste;7;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";13/h3318;3318;cometh forth
 Eccl;Ecclésiaste;7;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";14/h3605;3605;from them all.
 Eccl;Ecclésiaste;7;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";1/h2451;2451;Wisdom
 Eccl;Ecclésiaste;7;19;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";2/h5810;5810;strengtheneth
@@ -2030,7 +2042,7 @@ Eccl;Ecclésiaste;7;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd 
 Eccl;Ecclésiaste;7;19;DBY90;en;texte_brut;;;;in
 Eccl;Ecclésiaste;7;19;DBY90;en;texte_brut;;;;a
 Eccl;Ecclésiaste;7;19;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";8/h5892;5892;city.
-Eccl;Ecclésiaste;7;20;DBY90;en;texte_brut;;;;Surely
+Eccl;Ecclésiaste;7;20;DBY90;en;reference;Conjunction;1/h3588;3588;Surely
 Eccl;Ecclésiaste;7;20;DBY90;en;texte_brut;;;;there is
 Eccl;Ecclésiaste;7;20;DBY90;en;reference;"Particle ; Particle: Negative";3/h0369;369;not
 Eccl;Ecclésiaste;7;20;DBY90;en;texte_brut;;;;a
@@ -2111,7 +2123,8 @@ Eccl;Ecclésiaste;7;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; N
 Eccl;Ecclésiaste;7;26;DBY90;en;reference;"Particle ; Particle: Relative";6/h0834;834;whose
 Eccl;Ecclésiaste;7;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";9/h3820;3820;heart
 Eccl;Ecclésiaste;7;26;DBY90;en;texte_brut;;;;is
-Eccl;Ecclésiaste;7;26;DBY90;en;texte_brut;;;;nets and
+Eccl;Ecclésiaste;7;26;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";8/h2764;2764;nets
+Eccl;Ecclésiaste;7;26;DBY90;en;texte_brut;;;;and
 Eccl;Ecclésiaste;7;26;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";7/h4685;4685;snares,
 Eccl;Ecclésiaste;7;26;DBY90;en;mot_ajoute;;;;[and]
 Eccl;Ecclésiaste;7;26;DBY90;en;texte_brut;;;;whose
@@ -2138,12 +2151,12 @@ Eccl;Ecclésiaste;7;27;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infini
 Eccl;Ecclésiaste;7;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h2808;2808;"the reason;"
 Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Particle ; Particle: Relative";1/h0834;834;which
 Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";4/h5315;5315;my soul
-Eccl;Ecclésiaste;7;28;DBY90;en;reference;Adverb;2/h5750;5750;yet
+Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Particle ; Particle: Negative";14/h3808;3808;yet
 Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Feminine Singular";3/h1245;1245;seeketh,
 Eccl;Ecclésiaste;7;28;DBY90;en;texte_brut;;;;and
 Eccl;Ecclésiaste;7;28;DBY90;en;texte_brut;;;;I have
 Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";5/h3808;3808;not
-Eccl;Ecclésiaste;7;28;DBY90;en;texte_brut;;;;found:
+Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";6/h4672;4672;found:
 Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";8/h0259;259;one
 Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h0120;120;man
 Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Both Singular Absolute";9/h0505;505;among a thousand
@@ -2152,7 +2165,7 @@ Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Fem
 Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";12/h3605;3605;among all
 Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";13/h0428;428;those
 Eccl;Ecclésiaste;7;28;DBY90;en;texte_brut;;;;have I
-Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Particle ; Particle: Negative";14/h3808;3808;not
+Eccl;Ecclésiaste;7;28;DBY90;en;texte_brut;;;;not
 Eccl;Ecclésiaste;7;28;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";15/h4672;4672;found.
 Eccl;Ecclésiaste;7;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";1/h0905;905;Only
 Eccl;Ecclésiaste;7;29;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";2/h7200;7200;see
@@ -2230,14 +2243,14 @@ Eccl;Ecclésiaste;8;5;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascu
 Eccl;Ecclésiaste;8;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h3820;3820;heart
 Eccl;Ecclésiaste;8;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h3045;3045;knoweth
 Eccl;Ecclésiaste;8;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Singular Absolute";7/h6256;6256;time
-Eccl;Ecclésiaste;8;5;DBY90;en;texte_brut;;;;and manner.
+Eccl;Ecclésiaste;8;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";8/h4941;4941;and manner.
 Eccl;Ecclésiaste;8;6;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Eccl;Ecclésiaste;8;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h3605;3605;to every
 Eccl;Ecclésiaste;8;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h2656;2656;purpose
 Eccl;Ecclésiaste;8;6;DBY90;en;reference;"Particle ; Particle: Demonstrative";4/h3426;3426;there is
 Eccl;Ecclésiaste;8;6;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";5/h6256;6256;time
 Eccl;Ecclésiaste;8;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";6/h4941;4941;and manner.
-Eccl;Ecclésiaste;8;6;DBY90;en;reference;Conjunction;7/h3588;3588;For
+Eccl;Ecclésiaste;8;6;DBY90;en;texte_brut;;;;For
 Eccl;Ecclésiaste;8;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";8/h7451;7451;the misery
 Eccl;Ecclésiaste;8;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h0120;120;of man
 Eccl;Ecclésiaste;8;6;DBY90;en;texte_brut;;;;is
@@ -2262,8 +2275,7 @@ Eccl;Ecclésiaste;8;8;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascu
 Eccl;Ecclésiaste;8;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";4/h7307;7307;over the spirit
 Eccl;Ecclésiaste;8;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";5/h3607;3607;to retain
 Eccl;Ecclésiaste;8;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";6/h7307;7307;"the spirit;"
-Eccl;Ecclésiaste;8;8;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";7/h0369;369;and no
-Eccl;Ecclésiaste;8;8;DBY90;en;texte_brut;;;;one
+Eccl;Ecclésiaste;8;8;DBY90;en;texte_brut;;;;and no one
 Eccl;Ecclésiaste;8;8;DBY90;en;texte_brut;;;;hath
 Eccl;Ecclésiaste;8;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h7983;7983;control over
 Eccl;Ecclésiaste;8;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";9/h3117;3117;the day
@@ -2299,20 +2311,23 @@ Eccl;Ecclésiaste;8;9;DBY90;en;texte_brut;;;;to
 Eccl;Ecclésiaste;8;9;DBY90;en;texte_brut;;;;his
 Eccl;Ecclésiaste;8;9;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Singular Absolute";17/h7451;7451;hurt.
 Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;And
-Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;I have
-Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;also
+Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;I
+Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;have also
 Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";2/h7200;7200;seen
 Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";3/h7563;7563;the wicked
 Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Absolute";4/h6912;6912;buried
-Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;"and going away; and such as had"
+Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;"and going away; and"
+Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";15/h2088;2088;such
+Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;as had
 Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;acted rightly
 Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural";8/h1980;1980;went
 Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;from
 Eccl;Ecclésiaste;8;10;DBY90;en;mot_ajoute;;;;[the]
-Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";6/h4725;4725;holy place,
+Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";7/h6918;6918;holy
+Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";6/h4725;4725;place,
 Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Imperfect (yiqtol) 3rd Person Masculine Plural";9/h7911;7911;and were forgotten
 Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";10/h5892;5892;in the city.
-Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";15/h2088;2088;This
+Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;This
 Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;also
 Eccl;Ecclésiaste;8;10;DBY90;en;texte_brut;;;;is
 Eccl;Ecclésiaste;8;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";16/h1892;1892;vanity.
@@ -2404,7 +2419,10 @@ Eccl;Ecclésiaste;8;15;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Per
 Eccl;Ecclésiaste;8;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Perfect (qatal) First Person Common Singular";1/h7623;7623;commended
 Eccl;Ecclésiaste;8;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h8057;8057;mirth,
 Eccl;Ecclésiaste;8;15;DBY90;en;reference;"Particle ; Particle: Relative";4/h0834;834;because
-Eccl;Ecclésiaste;8;15;DBY90;en;texte_brut;;;;there is nothing better for
+Eccl;Ecclésiaste;8;15;DBY90;en;texte_brut;;;;there is
+Eccl;Ecclésiaste;8;15;DBY90;en;reference;"Particle ; Particle: Negative";5/h0369;369;nothing
+Eccl;Ecclésiaste;8;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";6/h2896;2896;better
+Eccl;Ecclésiaste;8;15;DBY90;en;texte_brut;;;;for
 Eccl;Ecclésiaste;8;15;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";7/h0120;120;man
 Eccl;Ecclésiaste;8;15;DBY90;en;reference;Preposition;8/h8478;8478;under
 Eccl;Ecclésiaste;8;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";9/h8121;8121;the sun
@@ -2473,8 +2491,7 @@ Eccl;Ecclésiaste;8;17;DBY90;en;texte_brut;;;;doth he
 Eccl;Ecclésiaste;8;17;DBY90;en;texte_brut;;;;not
 Eccl;Ecclésiaste;8;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";20/h4672;4672;find
 Eccl;Ecclésiaste;8;17;DBY90;en;mot_ajoute;;;;"[it];"
-Eccl;Ecclésiaste;8;17;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";21/h1571;1571;and even,
-Eccl;Ecclésiaste;8;17;DBY90;en;reference;Conjunction;22/h0518;518;if
+Eccl;Ecclésiaste;8;17;DBY90;en;texte_brut;;;;and even, if
 Eccl;Ecclésiaste;8;17;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";24/h2450;2450;a wise
 Eccl;Ecclésiaste;8;17;DBY90;en;mot_ajoute;;;;[man]
 Eccl;Ecclésiaste;8;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";23/h0559;559;think
@@ -2547,8 +2564,9 @@ Eccl;Ecclésiaste;9;3;DBY90;en;reference;Preposition;6/h8478;8478;under
 Eccl;Ecclésiaste;9;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";7/h8121;8121;the sun,
 Eccl;Ecclésiaste;9;3;DBY90;en;reference;Conjunction;8/h3588;3588;that
 Eccl;Ecclésiaste;9;3;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";10/h0259;259;one
-Eccl;Ecclésiaste;9;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h4745;4745;thing befalleth
-Eccl;Ecclésiaste;9;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";11/h3605;3605;all:
+Eccl;Ecclésiaste;9;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";11/h3605;3605;thing
+Eccl;Ecclésiaste;9;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h4745;4745;befalleth
+Eccl;Ecclésiaste;9;3;DBY90;en;texte_brut;;;;all:
 Eccl;Ecclésiaste;9;3;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";12/h1571;1571;yea, also
 Eccl;Ecclésiaste;9;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";13/h3820;3820;the heart
 Eccl;Ecclésiaste;9;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";14/h1121;1121;of the children
@@ -2627,7 +2645,8 @@ Eccl;Ecclésiaste;9;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Mascu
 Eccl;Ecclésiaste;9;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h3820;3820;"heart;"
 Eccl;Ecclésiaste;9;7;DBY90;en;reference;Conjunction;9/h3588;3588;for
 Eccl;Ecclésiaste;9;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";12/h0430;430;God
-Eccl;Ecclésiaste;9;7;DBY90;en;reference;Adverb;10/h3528;3528;hath already
+Eccl;Ecclésiaste;9;7;DBY90;en;texte_brut;;;;hath
+Eccl;Ecclésiaste;9;7;DBY90;en;reference;Adverb;10/h3528;3528;already
 Eccl;Ecclésiaste;9;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";11/h7521;7521;accepted
 Eccl;Ecclésiaste;9;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";13/h4639;4639;thy works.
 Eccl;Ecclésiaste;9;8;DBY90;en;texte_brut;;;;Let
@@ -2667,7 +2686,8 @@ Eccl;Ecclésiaste;9;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ;
 Eccl;Ecclésiaste;9;9;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Both Singular Construct";22/h5999;5999;and in thy labour
 Eccl;Ecclésiaste;9;9;DBY90;en;reference;"Particle ; Particle: Relative";23/h0834;834;wherein
 Eccl;Ecclésiaste;9;9;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";24/h0859;859;thou
-Eccl;Ecclésiaste;9;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";25/h6001;6001;art labouring
+Eccl;Ecclésiaste;9;9;DBY90;en;texte_brut;;;;art
+Eccl;Ecclésiaste;9;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";25/h6001;6001;labouring
 Eccl;Ecclésiaste;9;9;DBY90;en;reference;Preposition;26/h8478;8478;under
 Eccl;Ecclésiaste;9;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";27/h8121;8121;the sun.
 Eccl;Ecclésiaste;9;10;DBY90;en;texte_brut;;;;Whatever
@@ -2712,8 +2732,7 @@ Eccl;Ecclésiaste;9;11;DBY90;en;reference;"Verb ; Preposition: Definite Article 
 Eccl;Ecclésiaste;9;11;DBY90;en;reference;"Particle ; Particle: Negative";21/h3808;3808;nor
 Eccl;Ecclésiaste;9;11;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";20/h1571;1571;yet
 Eccl;Ecclésiaste;9;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";23/h2580;2580;favour
-Eccl;Ecclésiaste;9;11;DBY90;en;reference;"Verb ; Preposition: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";22/h3045;3045;to men of
-Eccl;Ecclésiaste;9;11;DBY90;en;texte_brut;;;;"knowledge;"
+Eccl;Ecclésiaste;9;11;DBY90;en;reference;"Verb ; Preposition: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";22/h3045;3045;"to men of knowledge;"
 Eccl;Ecclésiaste;9;11;DBY90;en;reference;Conjunction;24/h3588;3588;but
 Eccl;Ecclésiaste;9;11;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";25/h6256;6256;time
 Eccl;Ecclésiaste;9;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";26/h6294;6294;and chance
@@ -2734,8 +2753,7 @@ Eccl;Ecclésiaste;9;12;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; No
 Eccl;Ecclésiaste;9;12;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Passive Feminine Plural Absolute";12/h0270;270;that are taken
 Eccl;Ecclésiaste;9;12;DBY90;en;texte_brut;;;;with
 Eccl;Ecclésiaste;9;12;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";13/h6341;6341;the snare,
-Eccl;Ecclésiaste;9;12;DBY90;en;texte_brut;;;;like
-Eccl;Ecclésiaste;9;12;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Personal 3rd Person Masculine Plural";14/h1992;1992;them
+Eccl;Ecclésiaste;9;12;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Personal 3rd Person Masculine Plural";14/h1992;1992;like them
 Eccl;Ecclésiaste;9;12;DBY90;en;texte_brut;;;;are
 Eccl;Ecclésiaste;9;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";16/h1121;1121;the children
 Eccl;Ecclésiaste;9;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";17/h0120;120;of men
@@ -2947,13 +2965,13 @@ Eccl;Ecclésiaste;10;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Singula
 Eccl;Ecclésiaste;10;10;DBY90;en;texte_brut;;;;is
 Eccl;Ecclésiaste;10;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";10/h3504;3504;profitable
 Eccl;Ecclésiaste;10;10;DBY90;en;texte_brut;;;;to give success.
-Eccl;Ecclésiaste;10;11;DBY90;en;reference;Conjunction;1/h0518;518;If
+Eccl;Ecclésiaste;10;11;DBY90;en;texte_brut;;;;If
 Eccl;Ecclésiaste;10;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h5175;5175;the serpent
 Eccl;Ecclésiaste;10;11;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";2/h5391;5391;bite
 Eccl;Ecclésiaste;10;11;DBY90;en;texte_brut;;;;before
 Eccl;Ecclésiaste;10;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h3908;3908;enchantment,
 Eccl;Ecclésiaste;10;11;DBY90;en;texte_brut;;;;then
-Eccl;Ecclésiaste;10;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";8/h1167;1167, 3956;the
+Eccl;Ecclésiaste;10;11;DBY90;en;texte_brut;;;;the
 Eccl;Ecclésiaste;10;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h3504;3504;charmer hath
 Eccl;Ecclésiaste;10;11;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";6/h0369;369;no
 Eccl;Ecclésiaste;10;11;DBY90;en;texte_brut;;;;advantage.
@@ -2982,8 +3000,8 @@ Eccl;Ecclésiaste;10;14;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqto
 Eccl;Ecclésiaste;10;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h1697;1697;words:
 Eccl;Ecclésiaste;10;14;DBY90;en;mot_ajoute;;;;[yet]
 Eccl;Ecclésiaste;10;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h0120;120;man
-Eccl;Ecclésiaste;10;14;DBY90;en;texte_brut;;;;knoweth
-Eccl;Ecclésiaste;10;14;DBY90;en;reference;"Particle ; Particle: Negative";4/h3808;3808;not
+Eccl;Ecclésiaste;10;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";5/h3045;3045;knoweth
+Eccl;Ecclésiaste;10;14;DBY90;en;texte_brut;;;;not
 Eccl;Ecclésiaste;10;14;DBY90;en;reference;"Particle ; Particle: Interrogative";7/h4100;4100;what
 Eccl;Ecclésiaste;10;14;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";8/h1961;1961;"shall be;"
 Eccl;Ecclésiaste;10;14;DBY90;en;reference;"Particle ; Conjunction ; Particle: Relative";9/h0834;834;and what
@@ -3147,11 +3165,12 @@ Eccl;Ecclésiaste;11;6;DBY90;en;reference;Conjunction;8/h3588;3588;for
 Eccl;Ecclésiaste;11;6;DBY90;en;texte_brut;;;;thou
 Eccl;Ecclésiaste;11;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";10/h3045;3045;knowest
 Eccl;Ecclésiaste;11;6;DBY90;en;reference;"Particle ; Particle: Negative ; Suffix: Pronominal 2nd Person Masculine Singular";9/h0369;369;not
-Eccl;Ecclésiaste;11;6;DBY90;en;reference;"Particle ; Particle: Interrogative";11/h0335;335;which
+Eccl;Ecclésiaste;11;6;DBY90;en;texte_brut;;;;which
 Eccl;Ecclésiaste;11;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";13/h3787;3787;shall prosper,
-Eccl;Ecclésiaste;11;6;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";12/h2088;2088;whether this
+Eccl;Ecclésiaste;11;6;DBY90;en;reference;Conjunction;15/h0176;176;whether
+Eccl;Ecclésiaste;11;6;DBY90;en;texte_brut;;;;this
 Eccl;Ecclésiaste;11;6;DBY90;en;reference;"Pronoun ; Particle: Interrogative ; Pronoun: Demonstrative Masculine Singular";14/h2088;2088;or that,
-Eccl;Ecclésiaste;11;6;DBY90;en;reference;Conjunction;15/h0176;176;or
+Eccl;Ecclésiaste;11;6;DBY90;en;texte_brut;;;;or
 Eccl;Ecclésiaste;11;6;DBY90;en;reference;Conjunction;16/h0518;518;whether
 Eccl;Ecclésiaste;11;6;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Dual Construct ; Suffix: Pronominal 3rd Person Masculine Plural";17/h8147;8147;they both
 Eccl;Ecclésiaste;11;6;DBY90;en;texte_brut;;;;shall be
@@ -3312,9 +3331,7 @@ Eccl;Ecclésiaste;12;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; N
 Eccl;Ecclésiaste;12;5;DBY90;en;texte_brut;;;;is
 Eccl;Ecclésiaste;12;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Imperfect (yiqtol) 3rd Person Masculine Singular";8/h5445;5445;a burden,
 Eccl;Ecclésiaste;12;5;DBY90;en;texte_brut;;;;and
-Eccl;Ecclésiaste;12;5;DBY90;en;texte_brut;;;;the caper-berry
-Eccl;Ecclésiaste;12;5;DBY90;en;texte_brut;;;;is
-Eccl;Ecclésiaste;12;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";11/h0035;35;without
+Eccl;Ecclésiaste;12;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";11/h0035;35;the caper-berry is without
 Eccl;Ecclésiaste;12;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Feminine Singular";10/h6565;6565;"effect;"
 Eccl;Ecclésiaste;12;5;DBY90;en;reference;Conjunction;12/h3588;3588;(for
 Eccl;Ecclésiaste;12;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h0120;120;man
@@ -3406,7 +3423,8 @@ Eccl;Ecclésiaste;12;11;DBY90;en;reference;"Adjective ; Adjective: Cardinal Numb
 Eccl;Ecclésiaste;12;11;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle Active Masculine Singular Absolute";9/h7462;7462;shepherd.
 Eccl;Ecclésiaste;12;12;DBY90;en;texte_brut;;;;And besides,
 Eccl;Ecclésiaste;12;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";3/h1121;1121;my son,
-Eccl;Ecclésiaste;12;12;DBY90;en;reference;"Verb ; Verb: Niphal Imperative 2nd Person Masculine Singular";4/h2094;2094;be warned by them:
+Eccl;Ecclésiaste;12;12;DBY90;en;reference;"Verb ; Verb: Niphal Imperative 2nd Person Masculine Singular";4/h2094;2094;be warned
+Eccl;Ecclésiaste;12;12;DBY90;en;texte_brut;;;;by them:
 Eccl;Ecclésiaste;12;12;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";5/h6213;6213;of making
 Eccl;Ecclésiaste;12;12;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Absolute";7/h7235;7235;many
 Eccl;Ecclésiaste;12;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";6/h5612;5612;books

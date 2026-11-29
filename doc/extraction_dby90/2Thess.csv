@@ -58,12 +58,13 @@
 2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;Conjunction;1/g5620;5620;so
 2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Plural";2/g2248;2248;that we
 2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Plural";3/g0846;846;ourselves
-2Thess;2 Thessaloniciens;1;4;DBY90;en;texte_brut;;;;make our
+2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Plural";8/g3588;3588;make
+2Thess;2 Thessaloniciens;1;4;DBY90;en;texte_brut;;;;our
 2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Infinitive";6/g2744;2744;boast
 2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;Preposition;4/g1722;1722;in
 2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";5/g5213;5213;you
 2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;Preposition;7/g1722;1722;in
-2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Plural";8/g3588;3588;the
+2Thess;2 Thessaloniciens;1;4;DBY90;en;texte_brut;;;;the
 2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";9/g1577;1577;assemblies
 2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";10/g2316;2316;of God
 2Thess;2 Thessaloniciens;1;4;DBY90;en;reference;Preposition;11/g5228;5228;for
@@ -84,22 +85,23 @@
 2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";3/g1342;1342;righteous
 2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";4/g2920;2920;judgment
 2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";5/g2316;2316;of God,
-2Thess;2 Thessaloniciens;1;5;DBY90;en;texte_brut;;;;to the end
-2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;Preposition;6/g1519;1519;that
+2Thess;2 Thessaloniciens;1;5;DBY90;en;texte_brut;;;;to the
+2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;Preposition;6/g1519;1519;end that
 2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";8/g5209;5209;ye
 2Thess;2 Thessaloniciens;1;5;DBY90;en;texte_brut;;;;should
 2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;"Verb ; Aorist ; Passive ; Infinitive";7/g2661;2661;be counted worthy
 2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";9/g3588;3588;of the
 2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g0932;932;kingdom
 2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";11/g2316;2316;of God,
-2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;Preposition;12/g5228;5228;for
-2Thess;2 Thessaloniciens;1;5;DBY90;en;texte_brut;;;;the sake of
+2Thess;2 Thessaloniciens;1;5;DBY90;en;texte_brut;;;;for
+2Thess;2 Thessaloniciens;1;5;DBY90;en;texte_brut;;;;the
+2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;Preposition;12/g5228;5228;sake
+2Thess;2 Thessaloniciens;1;5;DBY90;en;texte_brut;;;;of
 2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Singular";13/g3739;3739;which
 2Thess;2 Thessaloniciens;1;5;DBY90;en;texte_brut;;;;ye
 2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;Conjunction;14/g2532;2532;also
 2Thess;2 Thessaloniciens;1;5;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";15/g3958;3958;"suffer;"
-2Thess;2 Thessaloniciens;1;6;DBY90;en;reference;Conditional Particle or Conjunction;1/g1512;1512;if
-2Thess;2 Thessaloniciens;1;6;DBY90;en;texte_brut;;;;at least
+2Thess;2 Thessaloniciens;1;6;DBY90;en;texte_brut;;;;if at least
 2Thess;2 Thessaloniciens;1;6;DBY90;en;mot_ajoute;;;;[it is a]
 2Thess;2 Thessaloniciens;1;6;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";2/g1342;1342;righteous thing
 2Thess;2 Thessaloniciens;1;6;DBY90;en;reference;Preposition;3/g3844;3844;with
@@ -181,15 +183,15 @@
 2Thess;2 Thessaloniciens;1;10;DBY90;en;reference;Conjunction;13/g3754;3754;(for
 2Thess;2 Thessaloniciens;1;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";16/g2257;2257;our
 2Thess;2 Thessaloniciens;1;10;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";15/g3142;3142;testimony
-2Thess;2 Thessaloniciens;1;10;DBY90;en;reference;Preposition;17/g1909;1909;to
+2Thess;2 Thessaloniciens;1;10;DBY90;en;texte_brut;;;;to
 2Thess;2 Thessaloniciens;1;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";18/g5209;5209;you
 2Thess;2 Thessaloniciens;1;10;DBY90;en;texte_brut;;;;has been
 2Thess;2 Thessaloniciens;1;10;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";14/g4100;4100;believed,)
 2Thess;2 Thessaloniciens;1;10;DBY90;en;reference;Preposition;19/g1722;1722;in
 2Thess;2 Thessaloniciens;1;10;DBY90;en;reference;"Demonstrative Pronoun ; Dative ; Feminine ; Singular";21/g1565;1565;that
 2Thess;2 Thessaloniciens;1;10;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";20/g2250;2250;day.
-2Thess;2 Thessaloniciens;1;11;DBY90;en;reference;Preposition;1/g1519;1519, 3739;To which
-2Thess;2 Thessaloniciens;1;11;DBY90;en;texte_brut;;;;end we
+2Thess;2 Thessaloniciens;1;11;DBY90;en;reference;Preposition;1/g1519;1519, 3739;To which end
+2Thess;2 Thessaloniciens;1;11;DBY90;en;texte_brut;;;;we
 2Thess;2 Thessaloniciens;1;11;DBY90;en;reference;Conjunction;2/g2532;2532;also
 2Thess;2 Thessaloniciens;1;11;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Plural";3/g4336;4336;pray
 2Thess;2 Thessaloniciens;1;11;DBY90;en;reference;Adverb;4/g3842;3842;always
@@ -299,7 +301,9 @@
 2Thess;2 Thessaloniciens;2;3;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";7/g5158;5158;manner,
 2Thess;2 Thessaloniciens;2;3;DBY90;en;reference;Conjunction;8/g3754;3754;because
 2Thess;2 Thessaloniciens;2;3;DBY90;en;mot_ajoute;;;;[it will not be]
-2Thess;2 Thessaloniciens;2;3;DBY90;en;texte_brut;;;;unless the apostasy have first come,
+2Thess;2 Thessaloniciens;2;3;DBY90;en;texte_brut;;;;unless the apostasy have
+2Thess;2 Thessaloniciens;2;3;DBY90;en;reference;Adverb;13/g4412;4412;first
+2Thess;2 Thessaloniciens;2;3;DBY90;en;texte_brut;;;;come,
 2Thess;2 Thessaloniciens;2;3;DBY90;en;reference;Conjunction;14/g2532;2532;and
 2Thess;2 Thessaloniciens;2;3;DBY90;en;texte_brut;;;;the
 2Thess;2 Thessaloniciens;2;3;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";16/g0444;444;man
@@ -322,9 +326,8 @@
 2Thess;2 Thessaloniciens;2;4;DBY90;en;reference;Particle, Disjunctive Particle;9/g2228;2228;or
 2Thess;2 Thessaloniciens;2;4;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";10/g4574;4574;"object of veneration;"
 2Thess;2 Thessaloniciens;2;4;DBY90;en;reference;Conjunction;11/g5620;5620;so
-2Thess;2 Thessaloniciens;2;4;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";12/g0846;846;that he
-2Thess;2 Thessaloniciens;2;4;DBY90;en;reference;Adverb;17/g5613;5613;himself
-2Thess;2 Thessaloniciens;2;4;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";18/g2316;2316;sits
+2Thess;2 Thessaloniciens;2;4;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";12/g0846;846;that he himself
+2Thess;2 Thessaloniciens;2;4;DBY90;en;texte_brut;;;;sits
 2Thess;2 Thessaloniciens;2;4;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";19/g2523;2523;down
 2Thess;2 Thessaloniciens;2;4;DBY90;en;reference;Preposition;13/g1519;1519;in
 2Thess;2 Thessaloniciens;2;4;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";14/g3588;3588;the
@@ -355,8 +358,7 @@
 2Thess;2 Thessaloniciens;2;6;DBY90;en;texte_brut;;;;should
 2Thess;2 Thessaloniciens;2;6;DBY90;en;reference;"Verb ; Aorist ; Passive ; Infinitive";7/g0601;601;be revealed
 2Thess;2 Thessaloniciens;2;6;DBY90;en;reference;Preposition;9/g1722;1722;in
-2Thess;2 Thessaloniciens;2;6;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Genitive ; Masculine ; Singular";10/g1438;1438;his
-2Thess;2 Thessaloniciens;2;6;DBY90;en;texte_brut;;;;own
+2Thess;2 Thessaloniciens;2;6;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Genitive ; Masculine ; Singular";10/g1438;1438;his own
 2Thess;2 Thessaloniciens;2;6;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";11/g2540;2540;time.
 2Thess;2 Thessaloniciens;2;7;DBY90;en;reference;Conjunction;2/g1063;1063;For
 2Thess;2 Thessaloniciens;2;7;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Singular";1/g3588;3588;the
@@ -373,7 +375,7 @@
 2Thess;2 Thessaloniciens;2;8;DBY90;en;reference;Adverb;2/g5119;5119;then
 2Thess;2 Thessaloniciens;2;8;DBY90;en;texte_brut;;;;the
 2Thess;2 Thessaloniciens;2;8;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";5/g0459;459;lawless
-2Thess;2 Thessaloniciens;2;8;DBY90;en;texte_brut;;;;one
+2Thess;2 Thessaloniciens;2;8;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";19/g0846;846;one
 2Thess;2 Thessaloniciens;2;8;DBY90;en;texte_brut;;;;shall
 2Thess;2 Thessaloniciens;2;8;DBY90;en;reference;"Verb ; Future ; Passive ; Indicative ; 3rd Person ; Singular";3/g0601;601;be revealed,
 2Thess;2 Thessaloniciens;2;8;DBY90;en;reference;"Relative Pronoun ; Accusative ; Masculine ; Singular";6/g3739;3739;whom
@@ -389,7 +391,7 @@
 2Thess;2 Thessaloniciens;2;8;DBY90;en;texte_brut;;;;shall annul by
 2Thess;2 Thessaloniciens;2;8;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Singular";16/g3588;3588;the
 2Thess;2 Thessaloniciens;2;8;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";17/g2015;2015;appearing
-2Thess;2 Thessaloniciens;2;8;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";19/g0846;846;of his
+2Thess;2 Thessaloniciens;2;8;DBY90;en;texte_brut;;;;of his
 2Thess;2 Thessaloniciens;2;8;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";18/g3952;3952;"coming;"
 2Thess;2 Thessaloniciens;2;9;DBY90;en;reference;"Relative Pronoun ; Genitive ; Masculine ; Singular";1/g3739;3739;whose
 2Thess;2 Thessaloniciens;2;9;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g3952;3952;coming
@@ -404,7 +406,8 @@
 2Thess;2 Thessaloniciens;2;9;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";11/g4592;4592;signs
 2Thess;2 Thessaloniciens;2;9;DBY90;en;reference;Conjunction;12/g2532;2532;and
 2Thess;2 Thessaloniciens;2;9;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";13/g5059;5059;wonders
-2Thess;2 Thessaloniciens;2;9;DBY90;en;texte_brut;;;;of falsehood,
+2Thess;2 Thessaloniciens;2;9;DBY90;en;texte_brut;;;;of
+2Thess;2 Thessaloniciens;2;9;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";14/g5579;5579;falsehood,
 2Thess;2 Thessaloniciens;2;10;DBY90;en;reference;Conjunction;1/g2532;2532;and
 2Thess;2 Thessaloniciens;2;10;DBY90;en;reference;Preposition;2/g1722;1722;in
 2Thess;2 Thessaloniciens;2;10;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";3/g3956;3956;all
@@ -429,7 +432,8 @@
 2Thess;2 Thessaloniciens;2;11;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd Person ; Singular";4/g3992;3992;sends
 2Thess;2 Thessaloniciens;2;11;DBY90;en;texte_brut;;;;to
 2Thess;2 Thessaloniciens;2;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Plural";5/g0846;846;them
-2Thess;2 Thessaloniciens;2;11;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g1753;1753;a working
+2Thess;2 Thessaloniciens;2;11;DBY90;en;texte_brut;;;;a
+2Thess;2 Thessaloniciens;2;11;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g1753;1753;working
 2Thess;2 Thessaloniciens;2;11;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";8/g4106;4106;of error,
 2Thess;2 Thessaloniciens;2;11;DBY90;en;reference;Preposition;9/g1519;1519;that
 2Thess;2 Thessaloniciens;2;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Plural";11/g0846;846;they
@@ -463,8 +467,9 @@
 2Thess;2 Thessaloniciens;2;13;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";12/g2962;2962;Lord,
 2Thess;2 Thessaloniciens;2;13;DBY90;en;reference;Conjunction;13/g3754;3754;that
 2Thess;2 Thessaloniciens;2;13;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";16/g2316;2316;God
-2Thess;2 Thessaloniciens;2;13;DBY90;en;reference;"Verb ; Second Aorist ; Middle ; Indicative ; 3rd Person ; Singular";14/g0138;138;has
-2Thess;2 Thessaloniciens;2;13;DBY90;en;texte_brut;;;;chosen you
+2Thess;2 Thessaloniciens;2;13;DBY90;en;texte_brut;;;;has
+2Thess;2 Thessaloniciens;2;13;DBY90;en;reference;"Verb ; Second Aorist ; Middle ; Indicative ; 3rd Person ; Singular";14/g0138;138;chosen
+2Thess;2 Thessaloniciens;2;13;DBY90;en;texte_brut;;;;you
 2Thess;2 Thessaloniciens;2;13;DBY90;en;reference;Preposition;17/g0575;575;from
 2Thess;2 Thessaloniciens;2;13;DBY90;en;mot_ajoute;;;;[the]
 2Thess;2 Thessaloniciens;2;13;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";18/g0746;746;beginning
@@ -496,7 +501,7 @@
 2Thess;2 Thessaloniciens;2;14;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";10/g2962;2962;Lord
 2Thess;2 Thessaloniciens;2;14;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";12/g2424;2424;Jesus
 2Thess;2 Thessaloniciens;2;14;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";13/g5547;5547;Christ.
-2Thess;2 Thessaloniciens;2;15;DBY90;en;reference;Particle, Disjunctive Particle;1/g0686;686, 3767;So then,
+2Thess;2 Thessaloniciens;2;15;DBY90;en;texte_brut;;;;So then,
 2Thess;2 Thessaloniciens;2;15;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";2/g0080;80;brethren,
 2Thess;2 Thessaloniciens;2;15;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Plural";3/g4739;4739;stand
 2Thess;2 Thessaloniciens;2;15;DBY90;en;texte_brut;;;;firm,
@@ -513,8 +518,8 @@
 2Thess;2 Thessaloniciens;2;15;DBY90;en;reference;Conjunction;13/g1535;1535;or
 2Thess;2 Thessaloniciens;2;15;DBY90;en;texte_brut;;;;by
 2Thess;2 Thessaloniciens;2;15;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";15/g2257;2257;our
-2Thess;2 Thessaloniciens;2;15;DBY90;en;texte_brut;;;;letter.
-2Thess;2 Thessaloniciens;2;16;DBY90;en;reference;Conjunction;2/g1161;1161;But
+2Thess;2 Thessaloniciens;2;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";14/g1992;1992;letter.
+2Thess;2 Thessaloniciens;2;16;DBY90;en;texte_brut;;;;But
 2Thess;2 Thessaloniciens;2;16;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";4/g2257;2257;our
 2Thess;2 Thessaloniciens;2;16;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3/g2962;2962;Lord
 2Thess;2 Thessaloniciens;2;16;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";5/g2424;2424;Jesus
@@ -550,7 +555,7 @@
 2Thess;2 Thessaloniciens;2;17;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";11/g2041;2041;work
 2Thess;2 Thessaloniciens;2;17;DBY90;en;texte_brut;;;;and
 2Thess;2 Thessaloniciens;2;17;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";9/g3056;3056;word.
-2Thess;2 Thessaloniciens;3;1;DBY90;en;texte_brut;;;;For the rest,
+2Thess;2 Thessaloniciens;3;1;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";1/g3063;3063;For the rest,
 2Thess;2 Thessaloniciens;3;1;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";3/g0080;80;brethren,
 2Thess;2 Thessaloniciens;3;1;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Imperative ; 2nd Person ; Plural";2/g4336;4336;pray
 2Thess;2 Thessaloniciens;3;1;DBY90;en;reference;Preposition;4/g4012;4012;for
@@ -599,11 +604,12 @@
 2Thess;2 Thessaloniciens;3;4;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 1st Person ; Plural";1/g3982;3982;we trust
 2Thess;2 Thessaloniciens;3;4;DBY90;en;reference;Preposition;3/g1722;1722;in
 2Thess;2 Thessaloniciens;3;4;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";4/g2962;2962;the Lord
-2Thess;2 Thessaloniciens;3;4;DBY90;en;texte_brut;;;;as
-2Thess;2 Thessaloniciens;3;4;DBY90;en;reference;Preposition;5/g1909;1909;to
+2Thess;2 Thessaloniciens;3;4;DBY90;en;texte_brut;;;;as to
 2Thess;2 Thessaloniciens;3;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";6/g5209;5209;you,
 2Thess;2 Thessaloniciens;3;4;DBY90;en;reference;Conjunction;7/g3754;3754;that
-2Thess;2 Thessaloniciens;3;4;DBY90;en;texte_brut;;;;the things which we
+2Thess;2 Thessaloniciens;3;4;DBY90;en;texte_brut;;;;the
+2Thess;2 Thessaloniciens;3;4;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Plural";8/g3739;3739;things
+2Thess;2 Thessaloniciens;3;4;DBY90;en;texte_brut;;;;which we
 2Thess;2 Thessaloniciens;3;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";9/g3853;3853;enjoin,
 2Thess;2 Thessaloniciens;3;4;DBY90;en;reference;Conjunction;11/g2532;2532;ye both
 2Thess;2 Thessaloniciens;3;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";12/g4160;4160;do
@@ -663,18 +669,18 @@
 2Thess;2 Thessaloniciens;3;7;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Plural";10/g0812;812;disorderly
 2Thess;2 Thessaloniciens;3;7;DBY90;en;reference;Preposition;11/g1722;1722;among
 2Thess;2 Thessaloniciens;3;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";12/g5213;5213;"you;"
-2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;Adverb;1/g3761;3761;nor
-2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 1st Person ; Plural";4/g5315;5315;have we eaten
+2Thess;2 Thessaloniciens;3;8;DBY90;en;texte_brut;;;;nor have
+2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 1st Person ; Plural";4/g5315;5315;we eaten
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";3/g0740;740;bread
 2Thess;2 Thessaloniciens;3;8;DBY90;en;texte_brut;;;;from
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Indefinite Pronoun ; Genitive ; Masculine ; Singular";5/g5100;5100;any one
-2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;Adverb;2/g1432;1432;without
-2Thess;2 Thessaloniciens;3;8;DBY90;en;texte_brut;;;;"cost;"
+2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;Adverb;2/g1432;1432;"without cost;"
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;Conjunction;6/g0235;235;but
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;Preposition;7/g1722;1722;in
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";8/g2873;2873;toil
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;Conjunction;9/g2532;2532;and
-2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";10/g3449;3449;hardship working
+2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";10/g3449;3449;hardship
+2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Plural";14/g2038;2038;working
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";11/g3571;3571;night
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;Conjunction;12/g2532;2532;and
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";13/g2250;2250;day
@@ -682,7 +688,7 @@
 2Thess;2 Thessaloniciens;3;8;DBY90;en;texte_brut;;;;to
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";17/g1912;1912;be chargeable
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Indefinite Pronoun ; Accusative ; Masculine ; Singular";18/g5100;5100;to any
-2Thess;2 Thessaloniciens;3;8;DBY90;en;texte_brut;;;;one
+2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;Preposition;15/g4314;4314;one
 2Thess;2 Thessaloniciens;3;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";19/g5216;5216;of you:
 2Thess;2 Thessaloniciens;3;9;DBY90;en;reference;Particle, Disjunctive Particle;1/g3756;3756;not
 2Thess;2 Thessaloniciens;3;9;DBY90;en;reference;Conjunction;2/g3754;3754;that
@@ -715,8 +721,9 @@
 2Thess;2 Thessaloniciens;3;10;DBY90;en;reference;Conjunction;10/g3754;3754;that
 2Thess;2 Thessaloniciens;3;10;DBY90;en;reference;Conditional Particle or Conjunction;11/g1487;1487;if
 2Thess;2 Thessaloniciens;3;10;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";12/g5100;5100;any
-2Thess;2 Thessaloniciens;3;10;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";14/g2309;2309;man does
-2Thess;2 Thessaloniciens;3;10;DBY90;en;reference;Particle, Disjunctive Particle;13/g3756;3756;not
+2Thess;2 Thessaloniciens;3;10;DBY90;en;reference;Particle, Disjunctive Particle;13/g3756;3756;man
+2Thess;2 Thessaloniciens;3;10;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";14/g2309;2309;does
+2Thess;2 Thessaloniciens;3;10;DBY90;en;texte_brut;;;;not
 2Thess;2 Thessaloniciens;3;10;DBY90;en;texte_brut;;;;like to
 2Thess;2 Thessaloniciens;3;10;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Infinitive";15/g2038;2038;work,
 2Thess;2 Thessaloniciens;3;10;DBY90;en;reference;Conjunction;16/g3366;3366;neither
@@ -776,12 +783,13 @@
 2Thess;2 Thessaloniciens;3;14;DBY90;en;reference;Particle, Disjunctive Particle;14/g3361;3361;not
 2Thess;2 Thessaloniciens;3;14;DBY90;en;texte_brut;;;;keep
 2Thess;2 Thessaloniciens;3;14;DBY90;en;reference;"Verb ; Present ; Middle ; Imperative ; 2nd Person ; Plural";15/g4874;4874;company with
-2Thess;2 Thessaloniciens;3;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";16/g0846;846;him,
+2Thess;2 Thessaloniciens;3;14;DBY90;en;texte_brut;;;;him,
 2Thess;2 Thessaloniciens;3;14;DBY90;en;reference;Conjunction;17/g2443;2443;that
 2Thess;2 Thessaloniciens;3;14;DBY90;en;reference;"Verb ; Second Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";18/g1788;1788;he may be ashamed
-2Thess;2 Thessaloniciens;3;14;DBY90;en;texte_brut;;;;"of himself;"
-2Thess;2 Thessaloniciens;3;15;DBY90;en;reference;Conjunction;1/g2532;2532;and
-2Thess;2 Thessaloniciens;3;15;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Imperative ; 2nd Person ; Plural";5/g2233;2233;do not esteem
+2Thess;2 Thessaloniciens;3;14;DBY90;en;texte_brut;;;;of
+2Thess;2 Thessaloniciens;3;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";16/g0846;846;"himself;"
+2Thess;2 Thessaloniciens;3;15;DBY90;en;texte_brut;;;;and do not
+2Thess;2 Thessaloniciens;3;15;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Imperative ; 2nd Person ; Plural";5/g2233;2233;esteem
 2Thess;2 Thessaloniciens;3;15;DBY90;en;texte_brut;;;;him
 2Thess;2 Thessaloniciens;3;15;DBY90;en;reference;Adverb;3/g5613;5613;as
 2Thess;2 Thessaloniciens;3;15;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";4/g2190;2190;an enemy,
@@ -790,7 +798,7 @@
 2Thess;2 Thessaloniciens;3;15;DBY90;en;mot_ajoute;;;;[him]
 2Thess;2 Thessaloniciens;3;15;DBY90;en;reference;Adverb;8/g5613;5613;as
 2Thess;2 Thessaloniciens;3;15;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";9/g0080;80;a brother.
-2Thess;2 Thessaloniciens;3;16;DBY90;en;reference;Conjunction;2/g1161;1161;But
+2Thess;2 Thessaloniciens;3;16;DBY90;en;texte_brut;;;;But
 2Thess;2 Thessaloniciens;3;16;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";3/g3588;3588;the
 2Thess;2 Thessaloniciens;3;16;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g2962;2962;Lord
 2Thess;2 Thessaloniciens;3;16;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g1515;1515;of peace

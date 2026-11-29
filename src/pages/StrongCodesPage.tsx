@@ -50,10 +50,13 @@ const listSummary = (item: StrongCode) => {
 };
 
 /** tone="dark" : titre posé sur le fond foncé de la carte du code */
-const SectionTitle: React.FC<{ icon: React.ReactNode; children: React.ReactNode; aside?: React.ReactNode; tone?: 'light' | 'dark' }> = ({ icon, children, aside, tone = 'light' }) => (
+/** copperplate : police Copperplate Gothic Bold, en gras, majuscule au premier mot seulement (« Nombre d’emplois… ») */
+const SectionTitle: React.FC<{ icon: React.ReactNode; children: React.ReactNode; aside?: React.ReactNode; tone?: 'light' | 'dark'; copperplate?: boolean }> = ({ icon, children, aside, tone = 'light', copperplate = false }) => (
   <div className={`flex items-center gap-2 ${tone === 'dark' ? 'mb-2' : 'mb-3'}`}>
     <span className={tone === 'dark' ? 'text-amber-300' : 'text-amber-700 dark:text-amber-400'}>{icon}</span>
-    <h3 className={`text-[11px] font-bold uppercase tracking-[0.2em] ${tone === 'dark' ? 'text-amber-200' : 'text-amber-800 dark:text-amber-300'}`}>{children}</h3>
+    <h3 className={`${copperplate ? 'font-copperplate font-bold text-[15px] normal-case tracking-wide' : 'text-[11px] font-bold uppercase tracking-[0.2em]'} ${
+      tone === 'dark' ? 'text-amber-200' : copperplate ? 'text-[#860000] dark:text-red-300' : 'text-amber-800 dark:text-amber-300'
+    }`}>{children}</h3>
     <span className={`flex-1 h-px bg-gradient-to-r to-transparent ${tone === 'dark' ? 'from-amber-200/40' : 'from-amber-300/70 dark:from-amber-700/60'}`} />
     {aside}
   </div>
@@ -192,10 +195,11 @@ const StrongCodesPage: React.FC = () => {
     getLsgVersion().then(setLsgVersion).catch(() => setLsgVersion(null));
   }, []);
   const lsgLabel = lsgVersion?.code_display?.trim() || lsgVersion?.code || 'LSG';
-  // Liste de versets ouverte : un mot, ou le code (tous les mots) ; réinitialisée à chaque changement de code
-  const [selectedWord, setSelectedWord] = useState<string | null>(null);
-  useEffect(() => { setSelectedWord(null); }, [serie, currentCode]);
+  // Liste de versets ouverte : un mot, ou le code (tous les mots). À chaque changement de code, la concordance
+  // de tout le code (ex. « H1 (LSG) 1 213 ») est ouverte par défaut
   const CODE_SELECTION = '__code__';
+  const [selectedWord, setSelectedWord] = useState<string | null>(CODE_SELECTION);
+  useEffect(() => { setSelectedWord(CODE_SELECTION); }, [serie, currentCode]);
   const selectedOccurrences = !wordForms || !selectedWord ? null
     : selectedWord === CODE_SELECTION ? wordForms.flatMap(f => f.occurrences)
       : wordForms.find(f => f.word === selectedWord)?.occurrences ?? null;
@@ -458,7 +462,7 @@ const StrongCodesPage: React.FC = () => {
 
               {/* Définition */}
               <section className="rounded-xl border border-border bg-card px-5 sm:px-8 py-5">
-                <SectionTitle icon={<ScrollText className="w-4 h-4" />}>Définition</SectionTitle>
+                <SectionTitle icon={<ScrollText className="w-4 h-4" />} copperplate>Définition</SectionTitle>
                 <div
                   className="strong-content font-cambria text-[17px] leading-relaxed"
                   onClick={onDefinitionClick}
@@ -468,7 +472,7 @@ const StrongCodesPage: React.FC = () => {
 
               {/* Mots de la Segond 1910 portant ce code, avec leur nombre d'occurrences ; clic = versets */}
               <section className="rounded-xl border border-border bg-card px-5 sm:px-8 py-5">
-                <SectionTitle icon={<Languages className="w-4 h-4" />}>
+                <SectionTitle icon={<Languages className="w-4 h-4" />} copperplate>
                   Nombre d’emplois des mots associés dans la version {lsgVersion?.name ?? lsgLabel}
                 </SectionTitle>
                 <div className="flex flex-wrap items-center gap-2 font-cambria">
@@ -529,7 +533,7 @@ const StrongCodesPage: React.FC = () => {
                 {selectedWord && selectedOccurrences && (
                   <StrongTermVerses
                     key={selectedWord}
-                    title={selectedWord === CODE_SELECTION ? currentLabel : `« ${selectedWord} »`}
+                    title={`Concordances de ${selectedWord === CODE_SELECTION ? currentLabel : `« ${selectedWord} »`}`}
                     words={selectedWord === CODE_SELECTION ? wordForms!.map(f => f.word) : [selectedWord]}
                     occurrences={selectedOccurrences}
                     versionLabel={lsgLabel}

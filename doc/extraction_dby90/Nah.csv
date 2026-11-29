@@ -7,7 +7,8 @@ Nah;Nahum;1;1;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h5151;5151;of Nahu
 Nah;Nahum;1;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";6/h0512;512;the Elkoshite.
 Nah;Nahum;1;2;DBY90;en;texte_brut;;;;A
 Nah;Nahum;1;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h7072;7072;jealous
-Nah;Nahum;1;2;DBY90;en;texte_brut;;;;and avenging
+Nah;Nahum;1;2;DBY90;en;texte_brut;;;;and
+Nah;Nahum;1;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";5/h5358;5358;avenging
 Nah;Nahum;1;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h0410;410;God
 Nah;Nahum;1;2;DBY90;en;texte_brut;;;;is
 Nah;Nahum;1;2;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;Jehovah:
@@ -121,17 +122,21 @@ Nah;Nahum;1;9;DBY90;en;texte_brut;;;;shall
 Nah;Nahum;1;9;DBY90;en;reference;"Particle ; Particle: Negative";8/h3808;3808;not
 Nah;Nahum;1;9;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";9/h6965;6965;rise up
 Nah;Nahum;1;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Absolute";10/h6471;6471;the second time.
-Nah;Nahum;1;10;DBY90;en;texte_brut;;;;Though
+Nah;Nahum;1;10;DBY90;en;reference;Conjunction;1/h3588;3588;Though
 Nah;Nahum;1;10;DBY90;en;texte_brut;;;;they be
 Nah;Nahum;1;10;DBY90;en;texte_brut;;;;tangled
 Nah;Nahum;1;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Absolute";4/h5440;5440;together
 Nah;Nahum;1;10;DBY90;en;mot_ajoute;;;;[as]
 Nah;Nahum;1;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";3/h5518;5518;thorns,
-Nah;Nahum;1;10;DBY90;en;texte_brut;;;;and be
+Nah;Nahum;1;10;DBY90;en;texte_brut;;;;and
+Nah;Nahum;1;10;DBY90;en;texte_brut;;;;be
 Nah;Nahum;1;10;DBY90;en;texte_brut;;;;as
-Nah;Nahum;1;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Absolute";6/h5433;5433;drenched from their drink,
+Nah;Nahum;1;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Absolute";6/h5433;5433;drenched from their
+Nah;Nahum;1;10;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";5/h5435;5435;drink,
 Nah;Nahum;1;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";7/h0398;398;they shall be devoured
-Nah;Nahum;1;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";8/h7179;7179;as dry stubble,
+Nah;Nahum;1;10;DBY90;en;texte_brut;;;;as
+Nah;Nahum;1;10;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";9/h3002;3002;dry
+Nah;Nahum;1;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";8/h7179;7179;stubble,
 Nah;Nahum;1;10;DBY90;en;texte_brut;;;;completely.
 Nah;Nahum;1;11;DBY90;en;texte_brut;;;;Out
 Nah;Nahum;1;11;DBY90;en;texte_brut;;;;of thee
@@ -151,12 +156,9 @@ Nah;Nahum;1;12;DBY90;en;texte_brut;;;;they be
 Nah;Nahum;1;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";5/h8003;8003;complete in number,
 Nah;Nahum;1;12;DBY90;en;texte_brut;;;;and
 Nah;Nahum;1;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";7/h7227;7227;many
-Nah;Nahum;1;12;DBY90;en;texte_brut;;;;as they be, even
-Nah;Nahum;1;12;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";8/h3651;3651;so
+Nah;Nahum;1;12;DBY90;en;texte_brut;;;;as they be, even so
 Nah;Nahum;1;12;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Common Plural";9/h1494;1494;shall they be cut down,
-Nah;Nahum;1;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";10/h5674;5674;and he shall pass
-Nah;Nahum;1;12;DBY90;en;texte_brut;;;;"away;"
-Nah;Nahum;1;12;DBY90;en;texte_brut;;;;and
+Nah;Nahum;1;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";10/h5674;5674;"and he shall pass away; and"
 Nah;Nahum;1;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Perfect (qatal) First Person Common Singular ; Suffix: Pronominal 2nd Person Feminine Singular";11/h6031;6031;though I have afflicted thee,
 Nah;Nahum;1;12;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) First Person Common Singular ; Suffix: Pronominal 2nd Person Feminine Singular";13/h6031;6031;I will afflict thee
 Nah;Nahum;1;12;DBY90;en;reference;"Particle ; Particle: Negative";12/h3808;3808;no
@@ -166,9 +168,9 @@ Nah;Nahum;1;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Per
 Nah;Nahum;1;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h4132;4132;his yoke
 Nah;Nahum;1;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Feminine Singular";4/h5921;5921;from off thee,
 Nah;Nahum;1;13;DBY90;en;texte_brut;;;;and
-Nah;Nahum;1;13;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) First Person Common Singular";6/h5423;5423;will burst
+Nah;Nahum;1;13;DBY90;en;texte_brut;;;;will burst
 Nah;Nahum;1;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Plural Construct ; Suffix: Pronominal 2nd Person Feminine Singular";5/h4147;4147;thy bonds
-Nah;Nahum;1;13;DBY90;en;texte_brut;;;;asunder.
+Nah;Nahum;1;13;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) First Person Common Singular";6/h5423;5423;asunder.
 Nah;Nahum;1;14;DBY90;en;texte_brut;;;;And
 Nah;Nahum;1;14;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;Jehovah
 Nah;Nahum;1;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";1/h6680;6680;hath given commandment
@@ -230,9 +232,7 @@ Nah;Nahum;2;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolut
 Nah;Nahum;2;1;DBY90;en;reference;Adverb;13/h3966;3966;mightily.
 Nah;Nahum;2;2;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Nah;Nahum;2;2;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;Jehovah
-Nah;Nahum;2;2;DBY90;en;texte_brut;;;;hath
-Nah;Nahum;2;2;DBY90;en;texte_brut;;;;brought
-Nah;Nahum;2;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h7725;7725;again
+Nah;Nahum;2;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h7725;7725;hath brought again
 Nah;Nahum;2;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h1347;1347;the glory
 Nah;Nahum;2;2;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3290;3290;of Jacob,
 Nah;Nahum;2;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h1347;1347;as the glory
@@ -282,8 +282,7 @@ Nah;Nahum;2;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Comm
 Nah;Nahum;2;6;DBY90;en;texte_brut;;;;are
 Nah;Nahum;2;6;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Common Plural";3/h6605;6605;opened,
 Nah;Nahum;2;6;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h1964;1964;and the palace
-Nah;Nahum;2;6;DBY90;en;texte_brut;;;;melteth
-Nah;Nahum;2;6;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";5/h4127;4127;away.
+Nah;Nahum;2;6;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";5/h4127;4127;melteth away.
 Nah;Nahum;2;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";1/h5324;5324;And it is decreed: she shall be uncovered, she
 Nah;Nahum;2;7;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Feminine Singular";2/h1540;1540;shall be led away,
 Nah;Nahum;2;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";4/h0519;519;and her maids
@@ -310,13 +309,13 @@ Nah;Nahum;2;9;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculi
 Nah;Nahum;2;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h3701;3701;silver,
 Nah;Nahum;2;9;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";3/h0962;962;plunder the
 Nah;Nahum;2;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h2091;2091;"gold;"
-Nah;Nahum;2;9;DBY90;en;texte_brut;;;;for
+Nah;Nahum;2;9;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";5/h0369;369;for
 Nah;Nahum;2;9;DBY90;en;texte_brut;;;;there is
-Nah;Nahum;2;9;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";5/h0369;369;no
+Nah;Nahum;2;9;DBY90;en;texte_brut;;;;no
 Nah;Nahum;2;9;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";6/h7097;7097;end
 Nah;Nahum;2;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";7/h8498;8498;of the splendid store
 Nah;Nahum;2;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";9/h3605;3605;of all
-Nah;Nahum;2;9;DBY90;en;texte_brut;;;;precious
+Nah;Nahum;2;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";11/h2532;2532;precious
 Nah;Nahum;2;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h3627;3627;vessels.
 Nah;Nahum;2;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";1/h0950;950;She is empty,
 Nah;Nahum;2;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";2/h4003;4003;and void,
@@ -349,7 +348,7 @@ Nah;Nahum;2;11;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";9
 Nah;Nahum;2;11;DBY90;en;mot_ajoute;;;;[and]
 Nah;Nahum;2;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h0738;738;the lion's
 Nah;Nahum;2;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h1482;1482;whelp
-Nah;Nahum;2;11;DBY90;en;texte_brut;;;;walked,
+Nah;Nahum;2;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";7/h1980;1980;walked,
 Nah;Nahum;2;11;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";12/h0369;369;and none
 Nah;Nahum;2;11;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";13/h2729;2729;made them afraid?
 Nah;Nahum;2;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h0738;738;The lion
@@ -424,8 +423,8 @@ Nah;Nahum;3;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Singula
 Nah;Nahum;3;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";8/h2491;2491;of slain,
 Nah;Nahum;3;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";9/h3514;3514;and a mass
 Nah;Nahum;3;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h6297;6297;of carcases,
-Nah;Nahum;3;3;DBY90;en;texte_brut;;;;and
-Nah;Nahum;3;3;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";11/h0369;369;no
+Nah;Nahum;3;3;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";11/h0369;369;and
+Nah;Nahum;3;3;DBY90;en;texte_brut;;;;no
 Nah;Nahum;3;3;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";12/h7097;7097;end
 Nah;Nahum;3;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";13/h1472;1472;of corpses:
 Nah;Nahum;3;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";14/h3782;3782;they stumble
@@ -601,7 +600,9 @@ Nah;Nahum;3;16;DBY90;en;texte_brut;;;;more than
 Nah;Nahum;3;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";3/h3556;3556;the stars
 Nah;Nahum;3;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";4/h8064;8064;"of the heavens;"
 Nah;Nahum;3;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h3218;3218;the cankerworm
-Nah;Nahum;3;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";6/h6584;6584;spreadeth himself out
+Nah;Nahum;3;16;DBY90;en;texte_brut;;;;spreadeth
+Nah;Nahum;3;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";6/h6584;6584;himself
+Nah;Nahum;3;16;DBY90;en;texte_brut;;;;out
 Nah;Nahum;3;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h5774;5774;and flieth away.
 Nah;Nahum;3;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Feminine Singular";1/h4502;4502;Thy chosen men
 Nah;Nahum;3;17;DBY90;en;texte_brut;;;;are

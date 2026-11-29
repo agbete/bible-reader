@@ -27,8 +27,7 @@ Hab;Habakuk;1;3;DBY90;en;texte_brut;;;;me
 Hab;Habakuk;1;3;DBY90;en;texte_brut;;;;to see
 Hab;Habakuk;1;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h0205;205;iniquity,
 Hab;Habakuk;1;3;DBY90;en;texte_brut;;;;and
-Hab;Habakuk;1;3;DBY90;en;texte_brut;;;;lookest
-Hab;Habakuk;1;3;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Singular";5/h5027;5027;thou
+Hab;Habakuk;1;3;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Singular";5/h5027;5027;lookest thou
 Hab;Habakuk;1;3;DBY90;en;texte_brut;;;;upon
 Hab;Habakuk;1;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Singular Absolute";4/h5999;5999;grievance?
 Hab;Habakuk;1;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";6/h7701;7701;For spoiling
@@ -53,8 +52,7 @@ Hab;Habakuk;1;4;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Mascul
 Hab;Habakuk;1;4;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";10/h6662;6662;"the righteous;"
 Hab;Habakuk;1;4;DBY90;en;reference;Preposition;11/h5921;5921, 3651;therefore
 Hab;Habakuk;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h4941;4941;judgment
-Hab;Habakuk;1;4;DBY90;en;texte_brut;;;;goeth
-Hab;Habakuk;1;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";12/h3318;3318;forth
+Hab;Habakuk;1;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";12/h3318;3318;goeth forth
 Hab;Habakuk;1;4;DBY90;en;texte_brut;;;;perverted.
 Hab;Habakuk;1;5;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";1/h7200;7200;See ye
 Hab;Habakuk;1;5;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";2/h1471;1471;among the nations,
@@ -115,7 +113,7 @@ Hab;Habakuk;1;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Pers
 Hab;Habakuk;1;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";13/h5404;5404;as an eagle
 Hab;Habakuk;1;8;DBY90;en;texte_brut;;;;that
 Hab;Habakuk;1;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";14/h2363;2363;hasteth
-Hab;Habakuk;1;8;DBY90;en;texte_brut;;;;to devour.
+Hab;Habakuk;1;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";15/h0398;398;to devour.
 Hab;Habakuk;1;9;DBY90;en;texte_brut;;;;They
 Hab;Habakuk;1;9;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h0935;935;come
 Hab;Habakuk;1;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";1/h3605;3605;all
@@ -127,8 +125,7 @@ Hab;Habakuk;1;9;DBY90;en;texte_brut;;;;is forwards,
 Hab;Habakuk;1;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h0622;622;and they gather
 Hab;Habakuk;1;9;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";9/h7628;7628;captives
 Hab;Habakuk;1;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";8/h2344;2344;as the sand.
-Hab;Habakuk;1;10;DBY90;en;texte_brut;;;;Yea,
-Hab;Habakuk;1;10;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";1/h1931;1931;he
+Hab;Habakuk;1;10;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";1/h1931;1931;Yea, he
 Hab;Habakuk;1;10;DBY90;en;reference;"Verb ; Verb: Hithpael Imperfect (yiqtol) 3rd Person Masculine Singular";3/h7046;7046;scoffeth
 Hab;Habakuk;1;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";2/h4428;4428;at kings,
 Hab;Habakuk;1;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Absolute";4/h7336;7336;and princes
@@ -194,12 +191,10 @@ Hab;Habakuk;1;13;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrog
 Hab;Habakuk;1;13;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Singular";11/h5027;5027;lookest thou
 Hab;Habakuk;1;13;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";12/h0898;898;upon them that deal treacherously,
 Hab;Habakuk;1;13;DBY90;en;mot_ajoute;;;;[and]
-Hab;Habakuk;1;13;DBY90;en;texte_brut;;;;keepest
-Hab;Habakuk;1;13;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Singular";13/h2790;2790;silence
+Hab;Habakuk;1;13;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Singular";13/h2790;2790;keepest silence
 Hab;Habakuk;1;13;DBY90;en;texte_brut;;;;when
 Hab;Habakuk;1;13;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";15/h7563;7563;the wicked
-Hab;Habakuk;1;13;DBY90;en;texte_brut;;;;swalloweth
-Hab;Habakuk;1;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";14/h1104;1104;up
+Hab;Habakuk;1;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";14/h1104;1104;swalloweth up
 Hab;Habakuk;1;13;DBY90;en;texte_brut;;;;a
 Hab;Habakuk;1;13;DBY90;en;mot_ajoute;;;;[man]
 Hab;Habakuk;1;13;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";16/h6662;6662;more righteous
@@ -213,10 +208,10 @@ Hab;Habakuk;1;14;DBY90;en;texte_brut;;;;that have
 Hab;Habakuk;1;14;DBY90;en;reference;"Particle ; Particle: Negative";6/h3808;3808;no
 Hab;Habakuk;1;14;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";7/h4910;4910;ruler
 Hab;Habakuk;1;14;DBY90;en;texte_brut;;;;over them.
-Hab;Habakuk;1;15;DBY90;en;texte_brut;;;;He taketh
-Hab;Habakuk;1;15;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";3/h5927;5927;up
+Hab;Habakuk;1;15;DBY90;en;texte_brut;;;;He taketh up
 Hab;Habakuk;1;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";1/h3605;3605;all of them
-Hab;Habakuk;1;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";2/h2443;2443;with the hook, he
+Hab;Habakuk;1;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";2/h2443;2443;with the hook,
+Hab;Habakuk;1;15;DBY90;en;texte_brut;;;;he
 Hab;Habakuk;1;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";4/h1641;1641;catcheth them
 Hab;Habakuk;1;15;DBY90;en;texte_brut;;;;in
 Hab;Habakuk;1;15;DBY90;en;texte_brut;;;;his
@@ -325,30 +320,30 @@ Hab;Habakuk;2;4;DBY90;en;texte_brut;;;;him:
 Hab;Habakuk;2;4;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Absolute";6/h6662;6662;but the just
 Hab;Habakuk;2;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";8/h2421;2421;shall live
 Hab;Habakuk;2;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0530;530;by his faith.
-Hab;Habakuk;2;5;DBY90;en;reference;"Adverb ; Conjunction";1/h0637;637;And
-Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;moreover,
-Hab;Habakuk;2;5;DBY90;en;reference;Conjunction;2/h3588;3588;the
-Hab;Habakuk;2;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h3196;3196;wine
-Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;is treacherous:
+Hab;Habakuk;2;5;DBY90;en;reference;"Adverb ; Conjunction";1/h0637;637;And moreover,
+Hab;Habakuk;2;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h3196;3196;the wine
+Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;is
+Hab;Habakuk;2;5;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";4/h0898;898;treacherous:
 Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;he is
 Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;a
 Hab;Habakuk;2;5;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";6/h3093;3093;proud
 Hab;Habakuk;2;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h1397;1397;man,
-Hab;Habakuk;2;5;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";7/h3808;3808;and
+Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;and
 Hab;Habakuk;2;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";8/h5115;5115;keepeth not at
-Hab;Habakuk;2;5;DBY90;en;reference;"Particle ; Particle: Relative";9/h0834;834;rest, he
+Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;rest, he
 Hab;Habakuk;2;5;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";10/h7337;7337;enlargeth
 Hab;Habakuk;2;5;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h5315;5315;his desire
 Hab;Habakuk;2;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";11/h7585;7585;as Sheol,
 Hab;Habakuk;2;5;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";13/h1931;1931;and
 Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;he
 Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;is
-Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;like
+Hab;Habakuk;2;5;DBY90;en;reference;"Particle ; Particle: Relative";9/h0834;834;like
 Hab;Habakuk;2;5;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";14/h4194;4194;death
 Hab;Habakuk;2;5;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";15/h3808;3808;and cannot
 Hab;Habakuk;2;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";16/h7646;7646;"be satisfied;"
-Hab;Habakuk;2;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";17/h0622;622;and
-Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;he assembleth
+Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;and
+Hab;Habakuk;2;5;DBY90;en;texte_brut;;;;he
+Hab;Habakuk;2;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";17/h0622;622;assembleth
 Hab;Habakuk;2;5;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";18/h0413;413;unto him
 Hab;Habakuk;2;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";19/h3605;3605;all
 Hab;Habakuk;2;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";20/h1471;1471;nations,
@@ -410,8 +405,9 @@ Hab;Habakuk;2;8;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine 
 Hab;Habakuk;2;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";16/h3427;3427;that dwell
 Hab;Habakuk;2;8;DBY90;en;texte_brut;;;;therein.
 Hab;Habakuk;2;9;DBY90;en;reference;"Particle ; Particle: Interjection";1/h1945;1945;Woe
-Hab;Habakuk;2;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";2/h1214;1214;to him that getteth iniquitous
-Hab;Habakuk;2;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h1215;1215;gain
+Hab;Habakuk;2;9;DBY90;en;texte_brut;;;;to him that
+Hab;Habakuk;2;9;DBY90;en;texte_brut;;;;getteth iniquitous
+Hab;Habakuk;2;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";2/h1214;1214;gain
 Hab;Habakuk;2;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h1004;1004;to his house,
 Hab;Habakuk;2;9;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";6/h7760;7760;that he may set
 Hab;Habakuk;2;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h7064;7064;his nest
@@ -419,8 +415,7 @@ Hab;Habakuk;2;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun:
 Hab;Habakuk;2;9;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";9/h5337;5337;that he may be delivered
 Hab;Habakuk;2;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";10/h3709;3709;from the grasp
 Hab;Habakuk;2;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";11/h7451;7451;of evil!
-Hab;Habakuk;2;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";1/h3289;3289;Thou hast
-Hab;Habakuk;2;10;DBY90;en;texte_brut;;;;devised
+Hab;Habakuk;2;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";1/h3289;3289;Thou hast devised
 Hab;Habakuk;2;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";2/h1322;1322;shame
 Hab;Habakuk;2;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";3/h1004;1004;to thy house,
 Hab;Habakuk;2;10;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";4/h7096;7096;by cutting off
@@ -681,7 +676,8 @@ Hab;Habakuk;3;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolu
 Hab;Habakuk;3;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";3/h7198;7198;Thy bow
 Hab;Habakuk;3;9;DBY90;en;texte_brut;;;;was made
 Hab;Habakuk;3;9;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Feminine Singular";2/h5783;5783;naked,
-Hab;Habakuk;3;9;DBY90;en;texte_brut;;;;The rods
+Hab;Habakuk;3;9;DBY90;en;texte_brut;;;;The
+Hab;Habakuk;3;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";5/h4294;4294;rods
 Hab;Habakuk;3;9;DBY90;en;mot_ajoute;;;;[of discipline]
 Hab;Habakuk;3;9;DBY90;en;texte_brut;;;;sworn
 Hab;Habakuk;3;9;DBY90;en;texte_brut;;;;according
@@ -694,7 +690,9 @@ Hab;Habakuk;3;9;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";
 Hab;Habakuk;3;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";8/h5104;5104;with rivers.
 Hab;Habakuk;3;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h2022;2022;The mountains
 Hab;Habakuk;3;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural ; Suffix: Pronominal 2nd Person Masculine Singular";1/h7200;7200;saw thee,
-Hab;Habakuk;3;10;DBY90;en;texte_brut;;;;they were in travail:
+Hab;Habakuk;3;10;DBY90;en;texte_brut;;;;they
+Hab;Habakuk;3;10;DBY90;en;texte_brut;;;;were in
+Hab;Habakuk;3;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";2/h2342;2342;travail:
 Hab;Habakuk;3;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h2230;2230;Torrents
 Hab;Habakuk;3;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";5/h4325;4325;of waters
 Hab;Habakuk;3;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";6/h5674;5674;"passed by;"
@@ -713,7 +711,8 @@ Hab;Habakuk;3;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person
 Hab;Habakuk;3;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute ; Suffix: Directional He";4/h2073;2073;in their habitation,
 Hab;Habakuk;3;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";5/h0216;216;At the light
 Hab;Habakuk;3;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";6/h2671;2671;of thine arrows
-Hab;Habakuk;3;11;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural";7/h1980;1980;which shot forth,–
+Hab;Habakuk;3;11;DBY90;en;texte_brut;;;;which shot
+Hab;Habakuk;3;11;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural";7/h1980;1980;forth,–
 Hab;Habakuk;3;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";8/h5051;5051;At the shining
 Hab;Habakuk;3;11;DBY90;en;texte_brut;;;;of
 Hab;Habakuk;3;11;DBY90;en;texte_brut;;;;thy
@@ -779,18 +778,19 @@ Hab;Habakuk;3;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Per
 Hab;Habakuk;3;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal First Person Common Singular";9/h6106;6106;into my bones,
 Hab;Habakuk;3;16;DBY90;en;texte_brut;;;;and
 Hab;Habakuk;3;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";11/h7264;7264;I trembled
-Hab;Habakuk;3;16;DBY90;en;reference;"Preposition ; Conjunction ; Suffix: Pronominal First Person Common Singular";10/h8478;8478;in my place,
-Hab;Habakuk;3;16;DBY90;en;reference;"Particle ; Particle: Relative";12/h0834;834;That
+Hab;Habakuk;3;16;DBY90;en;texte_brut;;;;in
+Hab;Habakuk;3;16;DBY90;en;texte_brut;;;;my
+Hab;Habakuk;3;16;DBY90;en;reference;"Preposition ; Conjunction ; Suffix: Pronominal First Person Common Singular";10/h8478;8478;place,
+Hab;Habakuk;3;16;DBY90;en;texte_brut;;;;That
 Hab;Habakuk;3;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";13/h5117;5117;I might rest
 Hab;Habakuk;3;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";14/h3117;3117;in the day
 Hab;Habakuk;3;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";15/h6869;6869;of distress,
 Hab;Habakuk;3;16;DBY90;en;texte_brut;;;;When
 Hab;Habakuk;3;16;DBY90;en;texte_brut;;;;their invader shall
 Hab;Habakuk;3;16;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";16/h5927;5927;come up
-Hab;Habakuk;3;16;DBY90;en;texte_brut;;;;against
+Hab;Habakuk;3;16;DBY90;en;reference;"Particle ; Particle: Relative";12/h0834;834;against
 Hab;Habakuk;3;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";17/h5971;5971;the people.
-Hab;Habakuk;3;17;DBY90;en;reference;Conjunction;1/h3588;3588;For
-Hab;Habakuk;3;17;DBY90;en;texte_brut;;;;though
+Hab;Habakuk;3;17;DBY90;en;reference;Conjunction;1/h3588;3588;For though
 Hab;Habakuk;3;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";2/h8384;8384;the fig-tree
 Hab;Habakuk;3;17;DBY90;en;texte_brut;;;;shall
 Hab;Habakuk;3;17;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;not

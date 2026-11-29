@@ -11,7 +11,8 @@ import {
   Database,
   BookMarked,
   BookText,
-  Hash
+  Hash,
+  CalendarDays
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
@@ -143,6 +144,19 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <Hash className="w-3.5 h-3.5" />
               <span>Code Strong</span>
+            </Link>
+
+            {/* Onglet CALENDRIER (hébreu) */}
+            <Link
+              to="/calendrier"
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-colors whitespace-nowrap ${
+                location.pathname.startsWith('/calendrier')
+                  ? 'bg-white/20 text-white font-bold'
+                  : 'text-white/80 hover:text-white hover:bg-white/10'
+              }`}
+            >
+              <CalendarDays className="w-3.5 h-3.5" />
+              <span>Calendrier</span>
             </Link>
           </nav>
 

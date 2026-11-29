@@ -4,7 +4,7 @@ Gal;Galates;1;1;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";2/
 Gal;Galates;1;1;DBY90;en;reference;Particle, Disjunctive Particle;3/g3756;3756;not
 Gal;Galates;1;1;DBY90;en;reference;Preposition;4/g0575;575;from
 Gal;Galates;1;1;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";5/g0444;444;men
-Gal;Galates;1;1;DBY90;en;reference;Adverb;6/g3761;3761;nor
+Gal;Galates;1;1;DBY90;en;texte_brut;;;;nor
 Gal;Galates;1;1;DBY90;en;reference;Preposition;7/g1223;1223;through
 Gal;Galates;1;1;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";8/g0444;444;man,
 Gal;Galates;1;1;DBY90;en;reference;Conjunction;9/g0235;235;but
@@ -18,8 +18,7 @@ Gal;Galates;1;1;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";15/g
 Gal;Galates;1;1;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";16/g3588;3588;who
 Gal;Galates;1;1;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Genitive ; Masculine ; Singular";17/g1453;1453;raised
 Gal;Galates;1;1;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";18/g0846;846;him
-Gal;Galates;1;1;DBY90;en;reference;Preposition;19/g1537;1537;from
-Gal;Galates;1;1;DBY90;en;texte_brut;;;;among
+Gal;Galates;1;1;DBY90;en;reference;Preposition;19/g1537;1537;from among
 Gal;Galates;1;1;DBY90;en;mot_ajoute;;;;[the]
 Gal;Galates;1;1;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";20/g3498;3498;dead,
 Gal;Galates;1;2;DBY90;en;reference;Conjunction;1/g2532;2532;and
@@ -70,8 +69,10 @@ Gal;Galates;1;5;DBY90;en;reference;"Relative Pronoun ; Dative ; Masculine ; Sing
 Gal;Galates;1;5;DBY90;en;mot_ajoute;;;;[be]
 Gal;Galates;1;5;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";2/g1391;1391;glory
 Gal;Galates;1;5;DBY90;en;reference;Preposition;3/g1519;1519;to
-Gal;Galates;1;5;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";4/g0165;165;the
-Gal;Galates;1;5;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";5/g0165;165;ages of ages.
+Gal;Galates;1;5;DBY90;en;texte_brut;;;;the
+Gal;Galates;1;5;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";4/g0165;165;ages
+Gal;Galates;1;5;DBY90;en;texte_brut;;;;of
+Gal;Galates;1;5;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";5/g0165;165;ages.
 Gal;Galates;1;5;DBY90;en;reference;Hebrew transliterated word (indeclinable);6/g0281;281;Amen.
 Gal;Galates;1;6;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";1/g2296;2296;I wonder
 Gal;Galates;1;6;DBY90;en;reference;Conjunction;2/g3754;3754;that
@@ -101,28 +102,27 @@ Gal;Galates;1;7;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; 
 Gal;Galates;1;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";9/g5015;5015;trouble
 Gal;Galates;1;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";10/g5209;5209;you,
 Gal;Galates;1;7;DBY90;en;reference;Conjunction;11/g2532;2532;and
-Gal;Galates;1;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";12/g2309;2309;desire to
+Gal;Galates;1;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";12/g2309;2309;desire
+Gal;Galates;1;7;DBY90;en;texte_brut;;;;to
 Gal;Galates;1;7;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";13/g3344;3344;pervert
 Gal;Galates;1;7;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";14/g3588;3588;the
 Gal;Galates;1;7;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";15/g2098;2098;glad tidings
 Gal;Galates;1;7;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";16/g5547;5547;of the Christ.
 Gal;Galates;1;8;DBY90;en;reference;Conjunction;1/g0235;235;But
-Gal;Galates;1;8;DBY90;en;reference;Conjunction;2/g2532;2532, 1437;if
-Gal;Galates;1;8;DBY90;en;texte_brut;;;;even
+Gal;Galates;1;8;DBY90;en;texte_brut;;;;if even
 Gal;Galates;1;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Plural";3/g2249;2249;we
 Gal;Galates;1;8;DBY90;en;reference;Particle, Disjunctive Particle;4/g2228;2228;or
 Gal;Galates;1;8;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";5/g0032;32;an angel
 Gal;Galates;1;8;DBY90;en;reference;Preposition;6/g1537;1537;out of
 Gal;Galates;1;8;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g3772;3772;heaven
-Gal;Galates;1;8;DBY90;en;texte_brut;;;;announce
-Gal;Galates;1;8;DBY90;en;texte_brut;;;;as
+Gal;Galates;1;8;DBY90;en;texte_brut;;;;announce as
 Gal;Galates;1;8;DBY90;en;reference;"Verb ; Present ; Middle ; Subjunctive ; 3rd Person ; Singular";8/g2097;2097;glad tidings
 Gal;Galates;1;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";9/g5213;5213;to you
 Gal;Galates;1;8;DBY90;en;mot_ajoute;;;;[anything]
 Gal;Galates;1;8;DBY90;en;reference;Preposition;10/g3844;3844;besides
 Gal;Galates;1;8;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Singular";11/g3739;3739;what
-Gal;Galates;1;8;DBY90;en;texte_brut;;;;we have announced
-Gal;Galates;1;8;DBY90;en;texte_brut;;;;as
+Gal;Galates;1;8;DBY90;en;texte_brut;;;;we have
+Gal;Galates;1;8;DBY90;en;texte_brut;;;;announced as
 Gal;Galates;1;8;DBY90;en;reference;"Verb ; Aorist ; Middle ; Indicative ; 1st Person ; Plural";12/g2097;2097;glad tidings
 Gal;Galates;1;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";13/g5213;5213;to you,
 Gal;Galates;1;8;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Imperative ; 3rd Person ; Singular";15/g2077;2077;let him be
@@ -137,9 +137,10 @@ Gal;Galates;1;9;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st P
 Gal;Galates;1;9;DBY90;en;reference;Conditional Particle or Conjunction;7/g1487;1487;If
 Gal;Galates;1;9;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";8/g5100;5100;any
 Gal;Galates;1;9;DBY90;en;texte_brut;;;;one
-Gal;Galates;1;9;DBY90;en;reference;"Verb ; Present ; Middle ; Indicative ; 3rd Person ; Singular";10/g2097;2097;announce
+Gal;Galates;1;9;DBY90;en;texte_brut;;;;announce
 Gal;Galates;1;9;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";9/g5209;5209;to you
-Gal;Galates;1;9;DBY90;en;texte_brut;;;;as glad tidings
+Gal;Galates;1;9;DBY90;en;texte_brut;;;;as glad
+Gal;Galates;1;9;DBY90;en;reference;"Verb ; Present ; Middle ; Indicative ; 3rd Person ; Singular";10/g2097;2097;tidings
 Gal;Galates;1;9;DBY90;en;mot_ajoute;;;;[anything]
 Gal;Galates;1;9;DBY90;en;reference;Preposition;11/g3844;3844;besides
 Gal;Galates;1;9;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Singular";12/g3739;3739;what
@@ -168,19 +169,20 @@ Gal;Galates;1;10;DBY90;en;reference;Particle, Disjunctive Particle;18/g3756;3756
 Gal;Galates;1;10;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";16/g5547;5547;Christ's
 Gal;Galates;1;10;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";17/g1401;1401;bondman.
 Gal;Galates;1;11;DBY90;en;reference;Conjunction;2/g1161;1161;But
-Gal;Galates;1;11;DBY90;en;texte_brut;;;;I let
+Gal;Galates;1;11;DBY90;en;texte_brut;;;;I
+Gal;Galates;1;11;DBY90;en;texte_brut;;;;let
 Gal;Galates;1;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";3/g5213;5213;you
-Gal;Galates;1;11;DBY90;en;texte_brut;;;;know,
+Gal;Galates;1;11;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";1/g1107;1107;know,
 Gal;Galates;1;11;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";4/g0080;80;brethren,
 Gal;Galates;1;11;DBY90;en;mot_ajoute;;;;[as to]
 Gal;Galates;1;11;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";5/g3588;3588;the
 Gal;Galates;1;11;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";6/g2098;2098;glad tidings
 Gal;Galates;1;11;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";7/g3588;3588;which
-Gal;Galates;1;11;DBY90;en;texte_brut;;;;were
-Gal;Galates;1;11;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Accusative ; Neuter ; Singular";8/g2097;2097;announced
+Gal;Galates;1;11;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Accusative ; Neuter ; Singular";8/g2097;2097;were announced
 Gal;Galates;1;11;DBY90;en;reference;Preposition;9/g5259;5259;by
 Gal;Galates;1;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";10/g1700;1700;me,
-Gal;Galates;1;11;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";13/g2076;2076;that they are
+Gal;Galates;1;11;DBY90;en;texte_brut;;;;that they
+Gal;Galates;1;11;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";13/g2076;2076;are
 Gal;Galates;1;11;DBY90;en;reference;Particle, Disjunctive Particle;12/g3756;3756;not
 Gal;Galates;1;11;DBY90;en;reference;Preposition;14/g2596;2596;according to
 Gal;Galates;1;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";15/g0444;444;man.
@@ -204,8 +206,7 @@ Gal;Galates;1;13;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd P
 Gal;Galates;1;13;DBY90;en;mot_ajoute;;;;[what was]
 Gal;Galates;1;13;DBY90;en;reference;"Possessive Pronoun ; 1st Person ; Accusative ; Feminine ; Singular";3/g1699;1699;my
 Gal;Galates;1;13;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g0391;391;conversation
-Gal;Galates;1;13;DBY90;en;texte_brut;;;;formerly in Judaism,
-Gal;Galates;1;13;DBY90;en;reference;Conjunction;9/g3754;3754;that
+Gal;Galates;1;13;DBY90;en;texte_brut;;;;formerly in Judaism, that
 Gal;Galates;1;13;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 1st Person ; Singular";12/g1377;1377;I excessively persecuted
 Gal;Galates;1;13;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";13/g3588;3588;the
 Gal;Galates;1;13;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";14/g1577;1577;assembly
@@ -216,12 +217,13 @@ Gal;Galates;1;13;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative 
 Gal;Galates;1;14;DBY90;en;reference;Conjunction;1/g2532;2532;and
 Gal;Galates;1;14;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 1st Person ; Singular";2/g4298;4298;advanced
 Gal;Galates;1;14;DBY90;en;reference;Preposition;3/g1722;1722;in
-Gal;Galates;1;14;DBY90;en;texte_brut;;;;Judaism beyond
+Gal;Galates;1;14;DBY90;en;texte_brut;;;;Judaism
+Gal;Galates;1;14;DBY90;en;reference;Preposition;6/g5228;5228;beyond
 Gal;Galates;1;14;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";7/g4183;4183;many
 Gal;Galates;1;14;DBY90;en;mot_ajoute;;;;[my]
 Gal;Galates;1;14;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";8/g4915;4915;contemporaries
 Gal;Galates;1;14;DBY90;en;reference;Preposition;9/g1722;1722;in
-Gal;Galates;1;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";11/g3450;3450;my
+Gal;Galates;1;14;DBY90;en;texte_brut;;;;my
 Gal;Galates;1;14;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";10/g1085;1085;nation,
 Gal;Galates;1;14;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";14/g5225;5225;being
 Gal;Galates;1;14;DBY90;en;reference;Adverb;12/g4056;4056;exceedingly
@@ -255,10 +257,10 @@ Gal;Galates;1;16;DBY90;en;reference;Preposition;4/g1722;1722;in
 Gal;Galates;1;16;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Dative ; Singular";5/g1698;1698;me,
 Gal;Galates;1;16;DBY90;en;reference;Conjunction;6/g2443;2443;that
 Gal;Galates;1;16;DBY90;en;texte_brut;;;;I
-Gal;Galates;1;16;DBY90;en;texte_brut;;;;may
-Gal;Galates;1;16;DBY90;en;reference;"Verb ; Present ; Middle ; Subjunctive ; 1st Person ; Singular";7/g2097;2097;announce
+Gal;Galates;1;16;DBY90;en;texte_brut;;;;may announce
 Gal;Galates;1;16;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";8/g0846;846;him
-Gal;Galates;1;16;DBY90;en;texte_brut;;;;as glad tidings
+Gal;Galates;1;16;DBY90;en;texte_brut;;;;as glad
+Gal;Galates;1;16;DBY90;en;reference;"Verb ; Present ; Middle ; Subjunctive ; 1st Person ; Singular";7/g2097;2097;tidings
 Gal;Galates;1;16;DBY90;en;reference;Preposition;9/g1722;1722;among
 Gal;Galates;1;16;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Plural";10/g3588;3588;the
 Gal;Galates;1;16;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";11/g1484;1484;nations,
@@ -269,7 +271,7 @@ Gal;Galates;1;16;DBY90;en;texte_brut;;;;counsel
 Gal;Galates;1;16;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";15/g4561;4561;with flesh
 Gal;Galates;1;16;DBY90;en;reference;Conjunction;16/g2532;2532;and
 Gal;Galates;1;16;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";17/g0129;129;blood,
-Gal;Galates;1;17;DBY90;en;reference;Adverb;1/g3761;3761;nor
+Gal;Galates;1;17;DBY90;en;texte_brut;;;;nor
 Gal;Galates;1;17;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 1st Person ; Singular";2/g0424;424;went I up
 Gal;Galates;1;17;DBY90;en;reference;Preposition;3/g1519;1519;to
 Gal;Galates;1;17;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g2414;2414;Jerusalem
@@ -293,9 +295,11 @@ Gal;Galates;1;18;DBY90;en;reference;Preposition;2/g3326;3326;after
 Gal;Galates;1;18;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";4/g5140;5140;three
 Gal;Galates;1;18;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";3/g2094;2094;years
 Gal;Galates;1;18;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 1st Person ; Singular";5/g0424;424;I went up
-Gal;Galates;1;18;DBY90;en;reference;Preposition;6/g1519;1519;to
+Gal;Galates;1;18;DBY90;en;texte_brut;;;;to
 Gal;Galates;1;18;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g2414;2414;Jerusalem
-Gal;Galates;1;18;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";8/g2477;2477;to make acquaintance with
+Gal;Galates;1;18;DBY90;en;texte_brut;;;;to
+Gal;Galates;1;18;DBY90;en;reference;Preposition;6/g1519;1519;make
+Gal;Galates;1;18;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";8/g2477;2477;acquaintance with
 Gal;Galates;1;18;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";9/g4074;4074;Peter,
 Gal;Galates;1;18;DBY90;en;reference;Conjunction;10/g2532;2532;and
 Gal;Galates;1;18;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";11/g1961;1961;I remained
@@ -306,25 +310,25 @@ Gal;Galates;1;18;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";14/g
 Gal;Galates;1;19;DBY90;en;reference;Conjunction;2/g1161;1161;but
 Gal;Galates;1;19;DBY90;en;texte_brut;;;;I
 Gal;Galates;1;19;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 1st Person ; Singular";6/g3708;3708;saw
-Gal;Galates;1;19;DBY90;en;texte_brut;;;;none
+Gal;Galates;1;19;DBY90;en;reference;Particle, Disjunctive Particle;5/g3756;3756;none
 Gal;Galates;1;19;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";1/g2087;2087;other
 Gal;Galates;1;19;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";3/g3588;3588;of the
 Gal;Galates;1;19;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";4/g0652;652;apostles,
-Gal;Galates;1;19;DBY90;en;reference;Particle, Disjunctive Particle;7/g3361;3361, 1487;but
+Gal;Galates;1;19;DBY90;en;texte_brut;;;;but
 Gal;Galates;1;19;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";8/g2385;2385;James
 Gal;Galates;1;19;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";9/g3588;3588;the
 Gal;Galates;1;19;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";10/g0080;80;brother
 Gal;Galates;1;19;DBY90;en;texte_brut;;;;of the
 Gal;Galates;1;19;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";11/g2962;2962;Lord.
 Gal;Galates;1;20;DBY90;en;reference;Conjunction;2/g1161;1161;Now
-Gal;Galates;1;20;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Plural";1/g3739;3739;what
+Gal;Galates;1;20;DBY90;en;texte_brut;;;;what
 Gal;Galates;1;20;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";3/g1125;1125;I write
 Gal;Galates;1;20;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";4/g5213;5213;to you,
 Gal;Galates;1;20;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Imperative ; 2nd Person ; Singular";5/g2400;2400;behold,
 Gal;Galates;1;20;DBY90;en;reference;Adverb;6/g1799;1799;before
 Gal;Galates;1;20;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g2316;2316;God,
 Gal;Galates;1;20;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";9/g5574;5574;I do not lie.
-Gal;Galates;1;21;DBY90;en;reference;Adverb;1/g1899;1899;Then
+Gal;Galates;1;21;DBY90;en;texte_brut;;;;Then
 Gal;Galates;1;21;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 1st Person ; Singular";2/g2064;2064;I came
 Gal;Galates;1;21;DBY90;en;reference;Preposition;3/g1519;1519;into
 Gal;Galates;1;21;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";4/g3588;3588;the
@@ -345,7 +349,8 @@ Gal;Galates;1;22;DBY90;en;mot_ajoute;;;;[are]
 Gal;Galates;1;22;DBY90;en;reference;Preposition;9/g1722;1722;in
 Gal;Galates;1;22;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";10/g5547;5547;"Christ;"
 Gal;Galates;1;23;DBY90;en;reference;Adverb;1/g3440;3440;only
-Gal;Galates;1;23;DBY90;en;texte_brut;;;;they were hearing
+Gal;Galates;1;23;DBY90;en;texte_brut;;;;they were
+Gal;Galates;1;23;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";3/g0191;191;hearing
 Gal;Galates;1;23;DBY90;en;reference;Conjunction;5/g3754;3754;that
 Gal;Galates;1;23;DBY90;en;texte_brut;;;;he who
 Gal;Galates;1;23;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";7/g1377;1377;persecuted
@@ -457,12 +462,14 @@ Gal;Galates;2;5;DBY90;en;reference;Preposition;13/g4314;4314;with
 Gal;Galates;2;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";14/g5209;5209;you.
 Gal;Galates;2;6;DBY90;en;reference;Conjunction;2/g1161;1161;But
 Gal;Galates;2;6;DBY90;en;reference;Preposition;1/g0575;575;from
-Gal;Galates;2;6;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";3/g3588;3588;those who
+Gal;Galates;2;6;DBY90;en;texte_brut;;;;those
+Gal;Galates;2;6;DBY90;en;texte_brut;;;;who
 Gal;Galates;2;6;DBY90;en;texte_brut;;;;were conspicuous as being
 Gal;Galates;2;6;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Neuter ; Singular";6/g5100;5100;somewhat–
 Gal;Galates;2;6;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";7/g3697;3697;whatsoever
 Gal;Galates;2;6;DBY90;en;reference;"Verb ; Imperfect ; (No voice stated) ; Indicative ; 3rd Person ; Plural";8/g2258;2258;they were,
-Gal;Galates;2;6;DBY90;en;texte_brut;;;;it makes
+Gal;Galates;2;6;DBY90;en;texte_brut;;;;it
+Gal;Galates;2;6;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";3/g3588;3588;makes
 Gal;Galates;2;6;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";9/g3762;3762;no
 Gal;Galates;2;6;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";11/g1308;1308;difference
 Gal;Galates;2;6;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Dative ; Singular";10/g3427;3427;to me:
@@ -472,7 +479,9 @@ Gal;Galates;2;6;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd P
 Gal;Galates;2;6;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";14/g0444;444;man's
 Gal;Galates;2;6;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";12/g4383;4383;"person;"
 Gal;Galates;2;6;DBY90;en;reference;Conjunction;18/g1063;1063;for
-Gal;Galates;2;6;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Plural";19/g3588;3588;to me those who
+Gal;Galates;2;6;DBY90;en;texte_brut;;;;to
+Gal;Galates;2;6;DBY90;en;texte_brut;;;;me those
+Gal;Galates;2;6;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Plural";19/g3588;3588;who
 Gal;Galates;2;6;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";20/g1380;1380;were conspicuous
 Gal;Galates;2;6;DBY90;en;reference;"Verb ; Second Aorist ; Middle ; Indicative ; 3rd Person ; Plural";22/g4323;4323;communicated
 Gal;Galates;2;6;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";21/g3762;3762;"nothing;"
@@ -546,7 +555,8 @@ Gal;Galates;2;10;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; P
 Gal;Galates;2;10;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";3/g4434;4434;poor,
 Gal;Galates;2;10;DBY90;en;texte_brut;;;;which
 Gal;Galates;2;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Neuter ; Singular";9/g0846;846;same
-Gal;Galates;2;10;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Singular";6/g3739;3739;thing also
+Gal;Galates;2;10;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Singular";6/g3739;3739;thing
+Gal;Galates;2;10;DBY90;en;texte_brut;;;;also
 Gal;Galates;2;10;DBY90;en;texte_brut;;;;I
 Gal;Galates;2;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";8/g4704;4704;was diligent
 Gal;Galates;2;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";10/g4160;4160;to do.
@@ -563,7 +573,7 @@ Gal;Galates;2;11;DBY90;en;mot_ajoute;;;;[the]
 Gal;Galates;2;11;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";8/g4383;4383;face,
 Gal;Galates;2;11;DBY90;en;reference;Conjunction;11/g3754;3754;because
 Gal;Galates;2;11;DBY90;en;reference;"Verb ; Imperfect ; (No voice stated) ; Indicative ; 3rd Person ; Singular";13/g2258;2258;he was
-Gal;Galates;2;11;DBY90;en;texte_brut;;;;to be condemned:
+Gal;Galates;2;11;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Nominative ; Masculine ; Singular";12/g2607;2607;to be condemned:
 Gal;Galates;2;12;DBY90;en;reference;Conjunction;2/g1063;1063;for
 Gal;Galates;2;12;DBY90;en;reference;Preposition;1/g4253;4253;before
 Gal;Galates;2;12;DBY90;en;reference;"Indefinite Pronoun ; Accusative ; Masculine ; Plural";4/g5100;5100;that certain
@@ -578,7 +588,9 @@ Gal;Galates;2;12;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";9/g1484;
 Gal;Galates;2;12;DBY90;en;reference;Conjunction;12/g1161;1161;but
 Gal;Galates;2;12;DBY90;en;reference;Adverb;11/g3753;3753;when
 Gal;Galates;2;12;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Plural";13/g2064;2064;they came,
-Gal;Galates;2;12;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Singular";14/g5288;5288;he drew back
+Gal;Galates;2;12;DBY90;en;texte_brut;;;;he
+Gal;Galates;2;12;DBY90;en;texte_brut;;;;drew
+Gal;Galates;2;12;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Singular";14/g5288;5288;back
 Gal;Galates;2;12;DBY90;en;reference;Conjunction;15/g2532;2532;and
 Gal;Galates;2;12;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Singular";16/g0873;873;separated
 Gal;Galates;2;12;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Singular";17/g1438;1438;himself,
@@ -589,16 +601,20 @@ Gal;Galates;2;12;DBY90;en;mot_ajoute;;;;[the]
 Gal;Galates;2;12;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";21/g4061;4061;"circumcision;"
 Gal;Galates;2;13;DBY90;en;reference;Conjunction;1/g2532;2532;and
 Gal;Galates;2;13;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Plural";5/g3588;3588;the
-Gal;Galates;2;13;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";6/g3062;3062;rest of the
+Gal;Galates;2;13;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";6/g3062;3062;rest
+Gal;Galates;2;13;DBY90;en;texte_brut;;;;of
+Gal;Galates;2;13;DBY90;en;texte_brut;;;;the
 Gal;Galates;2;13;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";7/g2453;2453;Jews
-Gal;Galates;2;13;DBY90;en;texte_brut;;;;also played the same
+Gal;Galates;2;13;DBY90;en;texte_brut;;;;also played the
+Gal;Galates;2;13;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";12/g0846;846;same
 Gal;Galates;2;13;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Plural";2/g4942;4942;dissembling
 Gal;Galates;2;13;DBY90;en;reference;Conjunction;4/g2532;2532;part
 Gal;Galates;2;13;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";3/g0846;846;"with him;"
-Gal;Galates;2;13;DBY90;en;reference;Conjunction;8/g5620;5620;so
+Gal;Galates;2;13;DBY90;en;texte_brut;;;;so
 Gal;Galates;2;13;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";10/g0921;921;that even Barnabas
 Gal;Galates;2;13;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";11/g4879;4879;was carried away
-Gal;Galates;2;13;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";12/g0846;846;too by their
+Gal;Galates;2;13;DBY90;en;texte_brut;;;;too by
+Gal;Galates;2;13;DBY90;en;texte_brut;;;;their
 Gal;Galates;2;13;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";13/g5272;5272;dissimulation.
 Gal;Galates;2;14;DBY90;en;reference;Conjunction;1/g0235;235;But
 Gal;Galates;2;14;DBY90;en;reference;Adverb;2/g3753;3753;when
@@ -624,7 +640,8 @@ Gal;Galates;2;14;DBY90;en;reference;Adverb;20/g1483;1483;as the nations
 Gal;Galates;2;14;DBY90;en;reference;Conjunction;22/g2532;2532;and
 Gal;Galates;2;14;DBY90;en;reference;Particle, Disjunctive Particle;23/g3756;3756;not
 Gal;Galates;2;14;DBY90;en;reference;Adverb;24/g2452;2452;as the Jews,
-Gal;Galates;2;14;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Accusative ; Neuter ; Singular";25/g5101;5101;how dost thou
+Gal;Galates;2;14;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Accusative ; Neuter ; Singular";25/g5101;5101;how
+Gal;Galates;2;14;DBY90;en;texte_brut;;;;dost thou
 Gal;Galates;2;14;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Singular";28/g0315;315;compel
 Gal;Galates;2;14;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";26/g3588;3588;the
 Gal;Galates;2;14;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";27/g1484;1484;nations
@@ -699,23 +716,25 @@ Gal;Galates;2;17;DBY90;en;mot_ajoute;;;;[is]
 Gal;Galates;2;17;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";12/g5547;5547;Christ
 Gal;Galates;2;17;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";14/g1249;1249;minister
 Gal;Galates;2;17;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";13/g0266;266;of sin?
-Gal;Galates;2;17;DBY90;en;texte_brut;;;;Far
-Gal;Galates;2;17;DBY90;en;reference;Particle, Disjunctive Particle;15/g3361;3361, 1096;be
-Gal;Galates;2;17;DBY90;en;texte_brut;;;;the thought.
+Gal;Galates;2;17;DBY90;en;texte_brut;;;;Far be the thought.
 Gal;Galates;2;18;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Gal;Galates;2;18;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;if
 Gal;Galates;2;18;DBY90;en;texte_brut;;;;the
-Gal;Galates;2;18;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Plural";5/g5023;5023;things
-Gal;Galates;2;18;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";7/g3618;3618;I have thrown down, these I build
+Gal;Galates;2;18;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Plural";3/g3739;3739;things
+Gal;Galates;2;18;DBY90;en;texte_brut;;;;I have thrown
+Gal;Galates;2;18;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";4/g2647;2647;down,
+Gal;Galates;2;18;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";7/g3618;3618;these I build
 Gal;Galates;2;18;DBY90;en;reference;Adverb;6/g3825;3825;again,
-Gal;Galates;2;18;DBY90;en;texte_brut;;;;I constitute
+Gal;Galates;2;18;DBY90;en;texte_brut;;;;I
+Gal;Galates;2;18;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";10/g4921;4921;constitute
 Gal;Galates;2;18;DBY90;en;reference;"Reflexive Pronoun ; 1st Person ; Accusative ; Masculine ; Singular";9/g1683;1683;myself
 Gal;Galates;2;18;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";8/g3848;3848;a transgressor.
 Gal;Galates;2;19;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Gal;Galates;2;19;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Singular";1/g1473;1473;I,
 Gal;Galates;2;19;DBY90;en;reference;Preposition;3/g1223;1223;through
 Gal;Galates;2;19;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";4/g3551;3551;law,
-Gal;Galates;2;19;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 1st Person ; Singular";6/g0599;599;have died
+Gal;Galates;2;19;DBY90;en;texte_brut;;;;have
+Gal;Galates;2;19;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 1st Person ; Singular";6/g0599;599;died
 Gal;Galates;2;19;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";5/g3551;3551;to law,
 Gal;Galates;2;19;DBY90;en;reference;Conjunction;7/g2443;2443;that
 Gal;Galates;2;19;DBY90;en;texte_brut;;;;I
@@ -724,8 +743,7 @@ Gal;Galates;2;19;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 1st 
 Gal;Galates;2;19;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";8/g2316;2316;to God.
 Gal;Galates;2;20;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 1st Person ; Singular";2/g4957;4957;I am crucified
 Gal;Galates;2;20;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";1/g5547;5547;with Christ,
-Gal;Galates;2;20;DBY90;en;reference;Conjunction;4/g1161;1161;and
-Gal;Galates;2;20;DBY90;en;texte_brut;;;;no
+Gal;Galates;2;20;DBY90;en;texte_brut;;;;and no
 Gal;Galates;2;20;DBY90;en;reference;Adverb;5/g3765;3765;longer
 Gal;Galates;2;20;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";3/g2198;2198;live,
 Gal;Galates;2;20;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Singular";6/g1473;1473;I,
@@ -760,7 +778,7 @@ Gal;Galates;2;20;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative
 Gal;Galates;2;20;DBY90;en;reference;Preposition;30/g5228;5228;for
 Gal;Galates;2;20;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";31/g1700;1700;me.
 Gal;Galates;2;21;DBY90;en;texte_brut;;;;I do
-Gal;Galates;2;21;DBY90;en;reference;Particle, Disjunctive Particle;1/g3756;3756;not
+Gal;Galates;2;21;DBY90;en;texte_brut;;;;not
 Gal;Galates;2;21;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular ; Comparative";2/g0114;114;set aside
 Gal;Galates;2;21;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";3/g3588;3588;the
 Gal;Galates;2;21;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g5485;5485;grace
@@ -775,14 +793,16 @@ Gal;Galates;2;21;DBY90;en;reference;Particle, Disjunctive Particle;11/g0686;686;
 Gal;Galates;2;21;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";12/g5547;5547;Christ
 Gal;Galates;2;21;DBY90;en;texte_brut;;;;has
 Gal;Galates;2;21;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";14/g0599;599;died
-Gal;Galates;2;21;DBY90;en;texte_brut;;;;for nothing.
+Gal;Galates;2;21;DBY90;en;texte_brut;;;;for
+Gal;Galates;2;21;DBY90;en;reference;Particle, Disjunctive Particle;1/g3756;3756;nothing.
 Gal;Galates;3;1;DBY90;en;reference;Interjection;1/g5599;5599;O
 Gal;Galates;3;1;DBY90;en;reference;"Adjective ; Vocative ; Masculine ; Plural";2/g0453;453;senseless
 Gal;Galates;3;1;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";3/g1052;1052;Galatians,
 Gal;Galates;3;1;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Nominative ; Masculine ; Singular";4/g5101;5101;who
 Gal;Galates;3;1;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";6/g0940;940;has bewitched
 Gal;Galates;3;1;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";5/g5209;5209;"you;"
-Gal;Galates;3;1;DBY90;en;texte_brut;;;;to whom, as
+Gal;Galates;3;1;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Singular";7/g3588;3588;to
+Gal;Galates;3;1;DBY90;en;texte_brut;;;;whom, as
 Gal;Galates;3;1;DBY90;en;reference;Preposition;12/g2596;2596;before
 Gal;Galates;3;1;DBY90;en;reference;"Relative Pronoun ; Dative ; Masculine ; Plural";11/g3739;3739;your very
 Gal;Galates;3;1;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";13/g3788;3788;eyes,
@@ -822,8 +842,7 @@ Gal;Galates;3;4;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ;
 Gal;Galates;3;4;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Plural";1/g5118;5118;so many things
 Gal;Galates;3;4;DBY90;en;reference;Adverb;3/g1500;1500;in vain,
 Gal;Galates;3;4;DBY90;en;reference;Conditional Particle or Conjunction;4/g1489;1489;if
-Gal;Galates;3;4;DBY90;en;texte_brut;;;;indeed
-Gal;Galates;3;4;DBY90;en;reference;Conjunction;5/g2532;2532;also
+Gal;Galates;3;4;DBY90;en;reference;Conjunction;5/g2532;2532;indeed also
 Gal;Galates;3;4;DBY90;en;reference;Adverb;6/g1500;1500;in vain?
 Gal;Galates;3;5;DBY90;en;reference;Conjunction;1/g3767;3767;He therefore
 Gal;Galates;3;5;DBY90;en;texte_brut;;;;who
@@ -854,12 +873,12 @@ Gal;Galates;3;6;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Mas
 Gal;Galates;3;6;DBY90;en;reference;Preposition;8/g1519;1519;as
 Gal;Galates;3;6;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";9/g1343;1343;righteousness.
 Gal;Galates;3;7;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";1/g1097;1097;Know
-Gal;Galates;3;7;DBY90;en;reference;Particle, Disjunctive Particle;2/g0686;686;then
+Gal;Galates;3;7;DBY90;en;texte_brut;;;;then
 Gal;Galates;3;7;DBY90;en;reference;Conjunction;3/g3754;3754;that
 Gal;Galates;3;7;DBY90;en;texte_brut;;;;they that
 Gal;Galates;3;7;DBY90;en;reference;Preposition;5/g1537;1537;are on the principle of
 Gal;Galates;3;7;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g4102;4102;faith,
-Gal;Galates;3;7;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculine ; Plural";7/g3778;3778;these
+Gal;Galates;3;7;DBY90;en;texte_brut;;;;these
 Gal;Galates;3;7;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Plural";8/g1526;1526;are
 Gal;Galates;3;7;DBY90;en;reference;Indeclinable Proper Noun;10/g0011;11;Abraham's
 Gal;Galates;3;7;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";9/g5207;5207;"sons;"
@@ -931,7 +950,7 @@ Gal;Galates;3;11;DBY90;en;texte_brut;;;;by
 Gal;Galates;3;11;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";4/g3551;3551;law
 Gal;Galates;3;11;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";5/g3762;3762;no one
 Gal;Galates;3;11;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";6/g1344;1344;is justified
-Gal;Galates;3;11;DBY90;en;reference;Preposition;7/g3844;3844;with
+Gal;Galates;3;11;DBY90;en;texte_brut;;;;with
 Gal;Galates;3;11;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";8/g2316;2316;God
 Gal;Galates;3;11;DBY90;en;mot_ajoute;;;;[is]
 Gal;Galates;3;11;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";9/g1212;1212;evident,
@@ -953,10 +972,11 @@ Gal;Galates;3;12;DBY90;en;reference;Preposition;6/g1537;1537;of
 Gal;Galates;3;12;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";7/g4102;4102;"faith;"
 Gal;Galates;3;12;DBY90;en;reference;Conjunction;8/g0235;235;but,
 Gal;Galates;3;12;DBY90;en;texte_brut;;;;He
-Gal;Galates;3;12;DBY90;en;texte_brut;;;;that
-Gal;Galates;3;12;DBY90;en;texte_brut;;;;shall have
+Gal;Galates;3;12;DBY90;en;texte_brut;;;;that shall
+Gal;Galates;3;12;DBY90;en;texte_brut;;;;have
 Gal;Galates;3;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";9/g4160;4160;done
-Gal;Galates;3;12;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Neuter ; Plural";10/g0846;846;these things
+Gal;Galates;3;12;DBY90;en;texte_brut;;;;these
+Gal;Galates;3;12;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Neuter ; Plural";10/g0846;846;things
 Gal;Galates;3;12;DBY90;en;reference;"Verb ; Future ; Middle Deponent ; Indicative ; 3rd Person ; Singular";12/g2198;2198;shall live
 Gal;Galates;3;12;DBY90;en;reference;Preposition;13/g1722;1722;by
 Gal;Galates;3;12;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Neuter ; Plural";14/g0846;846;them.
@@ -1004,16 +1024,16 @@ Gal;Galates;3;15;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";1/g00
 Gal;Galates;3;15;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";4/g3004;3004;(I speak
 Gal;Galates;3;15;DBY90;en;reference;Preposition;2/g2596;2596;according to
 Gal;Galates;3;15;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";3/g0444;444;man,)
-Gal;Galates;3;15;DBY90;en;reference;Conjunction;5/g3676;3676;even
+Gal;Galates;3;15;DBY90;en;texte_brut;;;;even
 Gal;Galates;3;15;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";6/g0444;444;man's
-Gal;Galates;3;15;DBY90;en;texte_brut;;;;confirmed
+Gal;Galates;3;15;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Accusative ; Feminine ; Singular";7/g2964;2964;confirmed
 Gal;Galates;3;15;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g1242;1242;covenant
 Gal;Galates;3;15;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";9/g3762;3762;no one
 Gal;Galates;3;15;DBY90;en;texte_brut;;;;sets
 Gal;Galates;3;15;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";10/g0114;114;aside,
 Gal;Galates;3;15;DBY90;en;reference;Particle, Disjunctive Particle;11/g2228;2228;or
 Gal;Galates;3;15;DBY90;en;texte_brut;;;;adds other dispositions to.
-Gal;Galates;3;16;DBY90;en;reference;Conjunction;1/g1161;1161;But
+Gal;Galates;3;16;DBY90;en;texte_brut;;;;But
 Gal;Galates;3;16;DBY90;en;reference;Indeclinable Proper Noun;2/g0011;11;to Abraham
 Gal;Galates;3;16;DBY90;en;texte_brut;;;;were the
 Gal;Galates;3;16;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Plural";5/g1860;1860;promises
@@ -1022,10 +1042,9 @@ Gal;Galates;3;16;DBY90;en;reference;Conjunction;6/g2532;2532;and
 Gal;Galates;3;16;DBY90;en;texte_brut;;;;to
 Gal;Galates;3;16;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";8/g0846;846;his
 Gal;Galates;3;16;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";7/g4690;4690;seed:
-Gal;Galates;3;16;DBY90;en;texte_brut;;;;he
-Gal;Galates;3;16;DBY90;en;texte_brut;;;;does
+Gal;Galates;3;16;DBY90;en;texte_brut;;;;he does
 Gal;Galates;3;16;DBY90;en;reference;Particle, Disjunctive Particle;9/g3756;3756;not
-Gal;Galates;3;16;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";10/g3004;3004;say,
+Gal;Galates;3;16;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";24/g2076;2076;say,
 Gal;Galates;3;16;DBY90;en;reference;Conjunction;11/g2532;2532;And
 Gal;Galates;3;16;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";12/g4690;4690;to seeds,
 Gal;Galates;3;16;DBY90;en;reference;Adverb;13/g5613;5613;as
@@ -1039,28 +1058,28 @@ Gal;Galates;3;16;DBY90;en;reference;Conjunction;20/g2532;2532;And
 Gal;Galates;3;16;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Singular";22/g4675;4675;to thy
 Gal;Galates;3;16;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";21/g4690;4690;"seed;"
 Gal;Galates;3;16;DBY90;en;reference;"Relative Pronoun ; Nominative ; Masculine ; Singular";23/g3739;3739;which
-Gal;Galates;3;16;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";24/g2076;2076;is
+Gal;Galates;3;16;DBY90;en;texte_brut;;;;is
 Gal;Galates;3;16;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";25/g5547;5547;Christ.
 Gal;Galates;3;17;DBY90;en;reference;Conjunction;2/g1161;1161;Now
 Gal;Galates;3;17;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";3/g3004;3004;I say
-Gal;Galates;3;17;DBY90;en;texte_brut;;;;this, A
-Gal;Galates;3;17;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g1242;1242;covenant
+Gal;Galates;3;17;DBY90;en;texte_brut;;;;this,
+Gal;Galates;3;17;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g1242;1242;A covenant
 Gal;Galates;3;17;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Accusative ; Feminine ; Singular";5/g4300;4300;confirmed beforehand
 Gal;Galates;3;17;DBY90;en;reference;Preposition;6/g5259;5259;by
 Gal;Galates;3;17;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g2316;2316;God,
 Gal;Galates;3;17;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";16/g3551;3551;the law,
-Gal;Galates;3;17;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Participle ; Nominative ; Masculine ; Singular";15/g1096;1096;which took place
+Gal;Galates;3;17;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Participle ; Nominative ; Masculine ; Singular";15/g1096;1096;which took
+Gal;Galates;3;17;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";21/g3588;3588;place
 Gal;Galates;3;17;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";12/g5071;5071;four hundred
 Gal;Galates;3;17;DBY90;en;reference;Conjunction;13/g2532;2532;and
 Gal;Galates;3;17;DBY90;en;reference;Indeclinable Numeral (Adjective);14/g5144;5144;thirty
 Gal;Galates;3;17;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";11/g2094;2094;years
 Gal;Galates;3;17;DBY90;en;reference;Preposition;10/g3326;3326;after,
-Gal;Galates;3;17;DBY90;en;texte_brut;;;;does
-Gal;Galates;3;17;DBY90;en;reference;Particle, Disjunctive Particle;17/g3756;3756;not
+Gal;Galates;3;17;DBY90;en;texte_brut;;;;does not
 Gal;Galates;3;17;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";18/g0208;208;annul, so as
 Gal;Galates;3;17;DBY90;en;reference;Preposition;19/g1519;1519;to
 Gal;Galates;3;17;DBY90;en;texte_brut;;;;make
-Gal;Galates;3;17;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";21/g3588;3588;the
+Gal;Galates;3;17;DBY90;en;texte_brut;;;;the
 Gal;Galates;3;17;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";22/g1860;1860;promise
 Gal;Galates;3;17;DBY90;en;texte_brut;;;;of
 Gal;Galates;3;17;DBY90;en;texte_brut;;;;no
@@ -1091,7 +1110,9 @@ Gal;Galates;3;19;DBY90;en;reference;Conjunction;2/g3767;3767;then
 Gal;Galates;3;19;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";3/g3588;3588;the
 Gal;Galates;3;19;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g3551;3551;law?
 Gal;Galates;3;19;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";7/g4369;4369;It was added
-Gal;Galates;3;19;DBY90;en;reference;Adverb;6/g5484;5484;for the sake of
+Gal;Galates;3;19;DBY90;en;texte_brut;;;;for
+Gal;Galates;3;19;DBY90;en;texte_brut;;;;the
+Gal;Galates;3;19;DBY90;en;reference;Adverb;6/g5484;5484;sake of
 Gal;Galates;3;19;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";5/g3847;3847;transgressions,
 Gal;Galates;3;19;DBY90;en;reference;Preposition;8/g0891;891;until
 Gal;Galates;3;19;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Singular";10/g3588;3588;the
@@ -1106,7 +1127,7 @@ Gal;Galates;3;19;DBY90;en;reference;Preposition;17/g1722;1722;in
 Gal;Galates;3;19;DBY90;en;mot_ajoute;;;;[the]
 Gal;Galates;3;19;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";18/g5495;5495;hand
 Gal;Galates;3;19;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";19/g3316;3316;of a mediator.
-Gal;Galates;3;20;DBY90;en;reference;Conjunction;1/g1161;1161;But
+Gal;Galates;3;20;DBY90;en;texte_brut;;;;But
 Gal;Galates;3;20;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";2/g3316;3316;a mediator
 Gal;Galates;3;20;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";5/g2076;2076;is
 Gal;Galates;3;20;DBY90;en;reference;Particle, Disjunctive Particle;4/g3756;3756;not
@@ -1123,16 +1144,16 @@ Gal;Galates;3;21;DBY90;en;reference;Preposition;4/g2596;2596;against
 Gal;Galates;3;21;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Plural";5/g3588;3588;the
 Gal;Galates;3;21;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";6/g1860;1860;promises
 Gal;Galates;3;21;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g2316;2316;of God?
-Gal;Galates;3;21;DBY90;en;texte_brut;;;;Far
-Gal;Galates;3;21;DBY90;en;reference;Particle, Disjunctive Particle;8/g3361;3361, 1096;be
-Gal;Galates;3;21;DBY90;en;texte_brut;;;;the thought.
+Gal;Galates;3;21;DBY90;en;texte_brut;;;;Far be the thought.
 Gal;Galates;3;21;DBY90;en;reference;Conjunction;10/g1063;1063;For
 Gal;Galates;3;21;DBY90;en;reference;Conditional Particle or Conjunction;9/g1487;1487;if
 Gal;Galates;3;21;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";12/g3551;3551;a law
 Gal;Galates;3;21;DBY90;en;texte_brut;;;;had been
 Gal;Galates;3;21;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";11/g1325;1325;given
 Gal;Galates;3;21;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Singular";14/g1410;1410;able
-Gal;Galates;3;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";15/g2227;2227;to quicken, then
+Gal;Galates;3;21;DBY90;en;texte_brut;;;;to
+Gal;Galates;3;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";15/g2227;2227;quicken,
+Gal;Galates;3;21;DBY90;en;texte_brut;;;;then
 Gal;Galates;3;21;DBY90;en;reference;Adverb;16/g3689;3689;indeed
 Gal;Galates;3;21;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";20/g1343;1343;righteousness
 Gal;Galates;3;21;DBY90;en;reference;"Verb ; Imperfect ; (No voice stated) ; Indicative ; 3rd Person ; Singular";19/g2258;2258;were
@@ -1143,7 +1164,7 @@ Gal;Galates;3;22;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; 
 Gal;Galates;3;22;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";4/g1124;1124;scripture
 Gal;Galates;3;22;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";2/g4788;4788;has shut up
 Gal;Galates;3;22;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";5/g3956;3956;all
-Gal;Galates;3;22;DBY90;en;texte_brut;;;;things
+Gal;Galates;3;22;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Plural";16/g3588;3588;things
 Gal;Galates;3;22;DBY90;en;reference;Preposition;6/g5259;5259;under
 Gal;Galates;3;22;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g0266;266;sin,
 Gal;Galates;3;22;DBY90;en;reference;Conjunction;8/g2443;2443;that
@@ -1157,7 +1178,8 @@ Gal;Galates;3;22;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";13/
 Gal;Galates;3;22;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";14/g5547;5547;Christ,
 Gal;Galates;3;22;DBY90;en;texte_brut;;;;should
 Gal;Galates;3;22;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";15/g1325;1325;be given
-Gal;Galates;3;22;DBY90;en;texte_brut;;;;to those
+Gal;Galates;3;22;DBY90;en;texte_brut;;;;to
+Gal;Galates;3;22;DBY90;en;texte_brut;;;;those
 Gal;Galates;3;22;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Plural";17/g4100;4100;that believe.
 Gal;Galates;3;23;DBY90;en;reference;Conjunction;2/g1161;1161;But
 Gal;Galates;3;23;DBY90;en;reference;Preposition;1/g4253;4253;before
@@ -1172,7 +1194,7 @@ Gal;Galates;3;23;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12
 Gal;Galates;3;23;DBY90;en;mot_ajoute;;;;[which was]
 Gal;Galates;3;23;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Feminine ; Singular";11/g3195;3195;about to
 Gal;Galates;3;23;DBY90;en;reference;"Verb ; Aorist ; Passive ; Infinitive";13/g0601;601;be revealed.
-Gal;Galates;3;24;DBY90;en;reference;Conjunction;1/g5620;5620;So that
+Gal;Galates;3;24;DBY90;en;texte_brut;;;;So that
 Gal;Galates;3;24;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";2/g3588;3588;the
 Gal;Galates;3;24;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3/g3551;3551;law
 Gal;Galates;3;24;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Singular";6/g1096;1096;has been
@@ -1193,7 +1215,7 @@ Gal;Galates;3;25;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle 
 Gal;Galates;3;25;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 1st Person ; Plural";7/g2070;2070;we are
 Gal;Galates;3;25;DBY90;en;reference;Adverb;4/g3765;3765;no longer
 Gal;Galates;3;25;DBY90;en;reference;Preposition;5/g5259;5259;under
-Gal;Galates;3;25;DBY90;en;texte_brut;;;;"a tutor;"
+Gal;Galates;3;25;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";6/g3807;3807;"a tutor;"
 Gal;Galates;3;26;DBY90;en;reference;Conjunction;2/g1063;1063;for
 Gal;Galates;3;26;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 2nd Person ; Plural";5/g2075;2075;ye are
 Gal;Galates;3;26;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";1/g3956;3956;all
@@ -1213,17 +1235,17 @@ Gal;Galates;3;27;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";4
 Gal;Galates;3;27;DBY90;en;reference;"Verb ; Aorist ; Middle ; Indicative ; 2nd Person ; Plural";7/g1746;1746;have put on
 Gal;Galates;3;27;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";6/g5547;5547;Christ.
 Gal;Galates;3;28;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";2/g1762;1762;There is
-Gal;Galates;3;28;DBY90;en;reference;Particle, Disjunctive Particle;1/g3756;3756;no
+Gal;Galates;3;28;DBY90;en;texte_brut;;;;no
 Gal;Galates;3;28;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";3/g2453;2453;Jew
 Gal;Galates;3;28;DBY90;en;reference;Adverb;4/g3761;3761;nor
 Gal;Galates;3;28;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";5/g1672;1672;"Greek;"
 Gal;Galates;3;28;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";7/g1762;1762;there is
-Gal;Galates;3;28;DBY90;en;reference;Particle, Disjunctive Particle;6/g3756;3756;no
+Gal;Galates;3;28;DBY90;en;texte_brut;;;;no
 Gal;Galates;3;28;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";8/g1401;1401;bondman
 Gal;Galates;3;28;DBY90;en;reference;Adverb;9/g3761;3761;nor
 Gal;Galates;3;28;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";10/g1658;1658;"freeman;"
 Gal;Galates;3;28;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";12/g1762;1762;there is
-Gal;Galates;3;28;DBY90;en;reference;Particle, Disjunctive Particle;11/g3756;3756;no
+Gal;Galates;3;28;DBY90;en;texte_brut;;;;no
 Gal;Galates;3;28;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";13/g0730;730;male
 Gal;Galates;3;28;DBY90;en;reference;Conjunction;14/g2532;2532;and
 Gal;Galates;3;28;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";15/g2338;2338;"female;"
@@ -1305,9 +1327,7 @@ Gal;Galates;4;4;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";14/g1
 Gal;Galates;4;4;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Participle ; Accusative ; Masculine ; Singular";15/g1096;1096;come
 Gal;Galates;4;4;DBY90;en;reference;Preposition;16/g5259;5259;under
 Gal;Galates;4;4;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";17/g3551;3551;law,
-Gal;Galates;4;5;DBY90;en;texte_brut;;;;that
-Gal;Galates;4;5;DBY90;en;texte_brut;;;;he
-Gal;Galates;4;5;DBY90;en;reference;Conjunction;1/g2443;2443;might
+Gal;Galates;4;5;DBY90;en;reference;Conjunction;1/g2443;2443;that he might
 Gal;Galates;4;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";5/g1805;1805;redeem
 Gal;Galates;4;5;DBY90;en;texte_brut;;;;those
 Gal;Galates;4;5;DBY90;en;reference;Preposition;3/g5259;5259;under
@@ -1331,7 +1351,7 @@ Gal;Galates;4;6;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";12/g2
 Gal;Galates;4;6;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Neuter ; Singular";14/g2896;2896;crying,
 Gal;Galates;4;6;DBY90;en;reference;Indeclinable Proper Noun;15/g0005;5;Abba,
 Gal;Galates;4;6;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";16/g3962;3962;Father.
-Gal;Galates;4;7;DBY90;en;reference;Conjunction;1/g5620;5620;So
+Gal;Galates;4;7;DBY90;en;texte_brut;;;;So
 Gal;Galates;4;7;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 2nd Person ; Singular";3/g1488;1488;thou art
 Gal;Galates;4;7;DBY90;en;reference;Adverb;2/g3765;3765;no longer
 Gal;Galates;4;7;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g1401;1401;bondman,
@@ -1343,11 +1363,11 @@ Gal;Galates;4;7;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";9/
 Gal;Galates;4;7;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";11/g2818;2818;heir
 Gal;Galates;4;7;DBY90;en;texte_brut;;;;also through
 Gal;Galates;4;7;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";12/g2316;2316;God.
-Gal;Galates;4;8;DBY90;en;reference;Conjunction;1/g0235;235;But
+Gal;Galates;4;8;DBY90;en;texte_brut;;;;But
 Gal;Galates;4;8;DBY90;en;reference;Adverb;2/g5119;5119;then
-Gal;Galates;4;8;DBY90;en;reference;"Verb ; Perfect ; Active ; Participle ; Nominative ; Masculine ; Plural";4/g1492;1492;indeed,
+Gal;Galates;4;8;DBY90;en;texte_brut;;;;indeed,
 Gal;Galates;4;8;DBY90;en;reference;Particle, Disjunctive Particle;3/g3756;3756;not
-Gal;Galates;4;8;DBY90;en;texte_brut;;;;knowing
+Gal;Galates;4;8;DBY90;en;reference;"Verb ; Perfect ; Active ; Participle ; Nominative ; Masculine ; Plural";4/g1492;1492;knowing
 Gal;Galates;4;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";5/g2316;2316;God,
 Gal;Galates;4;8;DBY90;en;texte_brut;;;;ye
 Gal;Galates;4;8;DBY90;en;texte_brut;;;;were
@@ -1377,7 +1397,7 @@ Gal;Galates;4;9;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";15
 Gal;Galates;4;9;DBY90;en;reference;Conjunction;16/g2532;2532;and
 Gal;Galates;4;9;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";17/g4434;4434;beggarly
 Gal;Galates;4;9;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";18/g4747;4747;principles
-Gal;Galates;4;9;DBY90;en;reference;"Relative Pronoun ; Dative ; Neuter ; Plural";19/g3739;3739;to which
+Gal;Galates;4;9;DBY90;en;texte_brut;;;;to which
 Gal;Galates;4;9;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";22/g2309;2309;ye desire
 Gal;Galates;4;9;DBY90;en;texte_brut;;;;to be
 Gal;Galates;4;9;DBY90;en;reference;Adverb;20/g3825;3825;again
@@ -1411,17 +1431,21 @@ Gal;Galates;4;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person 
 Gal;Galates;4;12;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";8/g0080;80;brethren,
 Gal;Galates;4;12;DBY90;en;texte_brut;;;;I
 Gal;Galates;4;12;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";9/g1189;1189;beseech
-Gal;Galates;4;12;DBY90;en;texte_brut;;;;you: ye have not
+Gal;Galates;4;12;DBY90;en;texte_brut;;;;you:
+Gal;Galates;4;12;DBY90;en;texte_brut;;;;ye have not
 Gal;Galates;4;12;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";11/g3762;3762;at all
-Gal;Galates;4;12;DBY90;en;texte_brut;;;;wronged me.
+Gal;Galates;4;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd Person ; Plural";13/g0091;91;wronged
+Gal;Galates;4;12;DBY90;en;texte_brut;;;;me.
 Gal;Galates;4;13;DBY90;en;texte_brut;;;;But
 Gal;Galates;4;13;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 2nd Person ; Plural";1/g1492;1492;ye know
-Gal;Galates;4;13;DBY90;en;reference;Conjunction;2/g3754;3754;that
+Gal;Galates;4;13;DBY90;en;texte_brut;;;;that
 Gal;Galates;4;13;DBY90;en;reference;Preposition;3/g1223;1223;in
 Gal;Galates;4;13;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g0769;769;weakness
 Gal;Galates;4;13;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";5/g3588;3588;of the
 Gal;Galates;4;13;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g4561;4561;flesh
-Gal;Galates;4;13;DBY90;en;reference;"Verb ; Aorist ; Middle ; Indicative ; 1st Person ; Singular";7/g2097;2097;I announced the glad tidings
+Gal;Galates;4;13;DBY90;en;texte_brut;;;;I
+Gal;Galates;4;13;DBY90;en;texte_brut;;;;announced
+Gal;Galates;4;13;DBY90;en;reference;"Verb ; Aorist ; Middle ; Indicative ; 1st Person ; Singular";7/g2097;2097;the glad tidings
 Gal;Galates;4;13;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";8/g5213;5213;to you
 Gal;Galates;4;13;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";9/g3588;3588;at the
 Gal;Galates;4;13;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";10/g4386;4386;"first;"
@@ -1449,7 +1473,7 @@ Gal;Galates;4;14;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";15/
 Gal;Galates;4;14;DBY90;en;reference;Adverb;18/g5613;5613;as
 Gal;Galates;4;14;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";19/g5547;5547;Christ
 Gal;Galates;4;14;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";20/g2424;2424;Jesus.
-Gal;Galates;4;15;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Nominative ; Masculine ; Singular";1/g5101;5101;What
+Gal;Galates;4;15;DBY90;en;texte_brut;;;;What
 Gal;Galates;4;15;DBY90;en;reference;Conjunction;2/g3767;3767;then
 Gal;Galates;4;15;DBY90;en;mot_ajoute;;;;[was]
 Gal;Galates;4;15;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";4/g3588;3588;your
@@ -1481,8 +1505,8 @@ Gal;Galates;4;17;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd 
 Gal;Galates;4;17;DBY90;en;texte_brut;;;;after
 Gal;Galates;4;17;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";2/g5209;5209;you,
 Gal;Galates;4;17;DBY90;en;texte_brut;;;;but
-Gal;Galates;4;17;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";8/g2309;2309;desire to
-Gal;Galates;4;17;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";6/g1576;1576;shut
+Gal;Galates;4;17;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";8/g2309;2309;desire
+Gal;Galates;4;17;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";6/g1576;1576;to shut
 Gal;Galates;4;17;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";7/g5209;5209;you
 Gal;Galates;4;17;DBY90;en;texte_brut;;;;out
 Gal;Galates;4;17;DBY90;en;mot_ajoute;;;;[from us],
@@ -1510,7 +1534,9 @@ Gal;Galates;4;18;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person 
 Gal;Galates;4;19;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";2/g3450;3450;my
 Gal;Galates;4;19;DBY90;en;reference;"Noun ; Vocative ; Neuter ; Plural";1/g5040;5040;children,
 Gal;Galates;4;19;DBY90;en;reference;"Relative Pronoun ; Accusative ; Masculine ; Plural";3/g3739;3739;of whom
-Gal;Galates;4;19;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";5/g5605;5605;I again travail in birth
+Gal;Galates;4;19;DBY90;en;texte_brut;;;;I
+Gal;Galates;4;19;DBY90;en;reference;Adverb;4/g3825;3825;again
+Gal;Galates;4;19;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";5/g5605;5605;travail in birth
 Gal;Galates;4;19;DBY90;en;reference;Preposition;6/g0891;891;until
 Gal;Galates;4;19;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";8/g5547;5547;Christ
 Gal;Galates;4;19;DBY90;en;texte_brut;;;;shall have been
@@ -1528,7 +1554,10 @@ Gal;Galates;4;20;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";7/g023
 Gal;Galates;4;20;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";9/g3450;3450;my
 Gal;Galates;4;20;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g5456;5456;voice,
 Gal;Galates;4;20;DBY90;en;reference;Conjunction;10/g3754;3754;for
-Gal;Galates;4;20;DBY90;en;texte_brut;;;;I am perplexed as to
+Gal;Galates;4;20;DBY90;en;texte_brut;;;;I
+Gal;Galates;4;20;DBY90;en;texte_brut;;;;am
+Gal;Galates;4;20;DBY90;en;reference;"Verb ; Present ; Middle ; Indicative ; 1st Person ; Singular";11/g0639;639;perplexed
+Gal;Galates;4;20;DBY90;en;reference;Preposition;12/g1722;1722;as to
 Gal;Galates;4;20;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";13/g5213;5213;you.
 Gal;Galates;4;21;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Plural";1/g3004;3004;Tell
 Gal;Galates;4;21;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Dative ; Singular";2/g3427;3427;me,
@@ -1538,10 +1567,9 @@ Gal;Galates;4;21;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nomi
 Gal;Galates;4;21;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";7/g1511;1511;of being
 Gal;Galates;4;21;DBY90;en;reference;Preposition;4/g5259;5259;under
 Gal;Galates;4;21;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";5/g3551;3551;law,
-Gal;Galates;4;21;DBY90;en;texte_brut;;;;do ye
+Gal;Galates;4;21;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";11/g0191;191;do ye
 Gal;Galates;4;21;DBY90;en;reference;Particle, Disjunctive Particle;10/g3756;3756;not
-Gal;Galates;4;21;DBY90;en;texte_brut;;;;listen
-Gal;Galates;4;21;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";11/g0191;191;to
+Gal;Galates;4;21;DBY90;en;texte_brut;;;;listen to
 Gal;Galates;4;21;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";8/g3588;3588;the
 Gal;Galates;4;21;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";9/g3551;3551;law?
 Gal;Galates;4;22;DBY90;en;reference;Conjunction;2/g1063;1063;For
@@ -1553,7 +1581,9 @@ Gal;Galates;4;22;DBY90;en;reference;Indeclinable Numeral (Adjective);5/g1417;141
 Gal;Galates;4;22;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";6/g5207;5207;"sons;"
 Gal;Galates;4;22;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";12/g1520;1520;one
 Gal;Galates;4;22;DBY90;en;texte_brut;;;;of
-Gal;Galates;4;22;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";8/g1520;1520;the maid servant, and one
+Gal;Galates;4;22;DBY90;en;texte_brut;;;;the
+Gal;Galates;4;22;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";11/g3814;3814;maid
+Gal;Galates;4;22;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";8/g1520;1520;servant, and one
 Gal;Galates;4;22;DBY90;en;reference;Preposition;9/g1537;1537;of
 Gal;Galates;4;22;DBY90;en;texte_brut;;;;the
 Gal;Galates;4;22;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";15/g1658;1658;free
@@ -1563,7 +1593,8 @@ Gal;Galates;4;23;DBY90;en;reference;Particle, Disjunctive Particle;2/g3303;3303;
 Gal;Galates;4;23;DBY90;en;mot_ajoute;;;;[that was]
 Gal;Galates;4;23;DBY90;en;reference;Preposition;3/g1537;1537;of
 Gal;Galates;4;23;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";4/g3588;3588;the
-Gal;Galates;4;23;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g3814;3814;maid servant
+Gal;Galates;4;23;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g3814;3814;maid
+Gal;Galates;4;23;DBY90;en;texte_brut;;;;servant
 Gal;Galates;4;23;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 3rd Person ; Singular";8/g1080;1080;was born
 Gal;Galates;4;23;DBY90;en;reference;Preposition;6/g2596;2596;according to
 Gal;Galates;4;23;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g4561;4561;flesh,
@@ -1655,7 +1686,7 @@ Gal;Galates;4;27;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Si
 Gal;Galates;4;27;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Feminine ; Singular";22/g2192;2192;has
 Gal;Galates;4;27;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";23/g3588;3588;a
 Gal;Galates;4;27;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";24/g0435;435;husband.
-Gal;Galates;4;28;DBY90;en;reference;Conjunction;2/g1161;1161;But
+Gal;Galates;4;28;DBY90;en;texte_brut;;;;But
 Gal;Galates;4;28;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Plural";1/g2249;2249;ye,
 Gal;Galates;4;28;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";3/g0080;80;brethren,
 Gal;Galates;4;28;DBY90;en;reference;Preposition;4/g2596;2596;after the pattern of
@@ -1678,22 +1709,24 @@ Gal;Galates;4;29;DBY90;en;reference;Adverb;12/g3779;3779;so
 Gal;Galates;4;29;DBY90;en;texte_brut;;;;also
 Gal;Galates;4;29;DBY90;en;mot_ajoute;;;;[it is]
 Gal;Galates;4;29;DBY90;en;reference;Adverb;14/g3568;3568;now.
-Gal;Galates;4;30;DBY90;en;reference;Conjunction;1/g0235;235;But
+Gal;Galates;4;30;DBY90;en;texte_brut;;;;But
 Gal;Galates;4;30;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Accusative ; Neuter ; Singular";2/g5101;5101;what
 Gal;Galates;4;30;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";3/g3004;3004;says
 Gal;Galates;4;30;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";4/g3588;3588;the
 Gal;Galates;4;30;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";5/g1124;1124;scripture?
 Gal;Galates;4;30;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Imperative ; 2nd Person ; Singular";6/g1544;1544;Cast out
 Gal;Galates;4;30;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";7/g3588;3588;the
-Gal;Galates;4;30;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g3814;3814;maid servant
+Gal;Galates;4;30;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g3814;3814;maid
+Gal;Galates;4;30;DBY90;en;texte_brut;;;;servant
 Gal;Galates;4;30;DBY90;en;reference;Conjunction;9/g2532;2532;and
-Gal;Galates;4;30;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Feminine ; Singular";11/g0846;846;her
+Gal;Galates;4;30;DBY90;en;texte_brut;;;;her
 Gal;Galates;4;30;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";10/g5207;5207;"son;"
 Gal;Galates;4;30;DBY90;en;reference;Conjunction;12/g1063;1063;for
 Gal;Galates;4;30;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";15/g3588;3588;the
 Gal;Galates;4;30;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";16/g5207;5207;son
 Gal;Galates;4;30;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";17/g3588;3588;of the
-Gal;Galates;4;30;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";18/g3814;3814;maid servant
+Gal;Galates;4;30;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";18/g3814;3814;maid
+Gal;Galates;4;30;DBY90;en;texte_brut;;;;servant
 Gal;Galates;4;30;DBY90;en;texte_brut;;;;shall
 Gal;Galates;4;30;DBY90;en;reference;Particle, Disjunctive Particle;13/g3361;3361;not
 Gal;Galates;4;30;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";14/g2816;2816;inherit
@@ -1702,7 +1735,7 @@ Gal;Galates;4;30;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; S
 Gal;Galates;4;30;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";21/g5207;5207;son
 Gal;Galates;4;30;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";22/g3588;3588;of the
 Gal;Galates;4;30;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";23/g1658;1658;free
-Gal;Galates;4;30;DBY90;en;texte_brut;;;;woman.
+Gal;Galates;4;30;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Feminine ; Singular";11/g0846;846;woman.
 Gal;Galates;4;31;DBY90;en;reference;Particle, Disjunctive Particle;1/g0686;686;So then,
 Gal;Galates;4;31;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";2/g0080;80;brethren,
 Gal;Galates;4;31;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 1st Person ; Plural";4/g2070;2070;we are
@@ -1827,8 +1860,7 @@ Gal;Galates;5;10;DBY90;en;reference;Preposition;3/g1519;1519;in
 Gal;Galates;5;10;DBY90;en;mot_ajoute;;;;[the]
 Gal;Galates;5;10;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";6/g2962;2962;Lord,
 Gal;Galates;5;10;DBY90;en;reference;Conjunction;7/g3754;3754;that
-Gal;Galates;5;10;DBY90;en;texte_brut;;;;ye will have
-Gal;Galates;5;10;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";8/g3762;3762;no
+Gal;Galates;5;10;DBY90;en;texte_brut;;;;ye will have no
 Gal;Galates;5;10;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";9/g0243;243;other
 Gal;Galates;5;10;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 2nd Person ; Plural";10/g5426;5426;"mind;"
 Gal;Galates;5;10;DBY90;en;reference;Conjunction;12/g1161;1161;and
@@ -1858,7 +1890,8 @@ Gal;Galates;5;11;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Si
 Gal;Galates;5;11;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";14/g4625;4625;scandal
 Gal;Galates;5;11;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";15/g3588;3588;of the
 Gal;Galates;5;11;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";16/g4716;4716;cross
-Gal;Galates;5;11;DBY90;en;texte_brut;;;;has been done away.
+Gal;Galates;5;11;DBY90;en;texte_brut;;;;has been
+Gal;Galates;5;11;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 3rd Person ; Singular";12/g2673;2673;done away.
 Gal;Galates;5;12;DBY90;en;reference;Interjection;1/g3785;3785;I would
 Gal;Galates;5;12;DBY90;en;texte_brut;;;;that they would
 Gal;Galates;5;12;DBY90;en;reference;Conjunction;2/g2532;2532;even
@@ -1887,7 +1920,9 @@ Gal;Galates;5;13;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";16/g
 Gal;Galates;5;13;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Plural";17/g1398;1398;serve
 Gal;Galates;5;13;DBY90;en;reference;"Reciprocal Pronoun ; Dative ; Masculine ; Plural";18/g0240;240;one another.
 Gal;Galates;5;14;DBY90;en;reference;Conjunction;1/g1063;1063;For
-Gal;Galates;5;14;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3/g3551;3551;the whole law
+Gal;Galates;5;14;DBY90;en;texte_brut;;;;the
+Gal;Galates;5;14;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";2/g3956;3956;whole
+Gal;Galates;5;14;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3/g3551;3551;law
 Gal;Galates;5;14;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";7/g4137;4137;is fulfilled
 Gal;Galates;5;14;DBY90;en;reference;Preposition;4/g1722;1722;in
 Gal;Galates;5;14;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Singular";5/g1520;1520;one
@@ -2109,7 +2144,8 @@ Gal;Galates;6;4;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";2/g20
 Gal;Galates;6;4;DBY90;en;reference;Conjunction;6/g2532;2532;and
 Gal;Galates;6;4;DBY90;en;reference;Adverb;7/g5119;5119;then
 Gal;Galates;6;4;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd Person ; Singular";12/g2192;2192;he will have
-Gal;Galates;6;4;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";11/g2745;2745;his boast
+Gal;Galates;6;4;DBY90;en;texte_brut;;;;his
+Gal;Galates;6;4;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";11/g2745;2745;boast
 Gal;Galates;6;4;DBY90;en;reference;Preposition;8/g1519;1519;in
 Gal;Galates;6;4;DBY90;en;texte_brut;;;;what belongs to
 Gal;Galates;6;4;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Singular";9/g1438;1438;himself
@@ -2145,7 +2181,8 @@ Gal;Galates;6;7;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd 
 Gal;Galates;6;7;DBY90;en;reference;Conjunction;7/g1063;1063;for
 Gal;Galates;6;7;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Singular";6/g3739;3739;whatever
 Gal;Galates;6;7;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";9/g0444;444;a man
-Gal;Galates;6;7;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 3rd Person ; Singular";8/g4687;4687;shall sow,
+Gal;Galates;6;7;DBY90;en;texte_brut;;;;shall
+Gal;Galates;6;7;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 3rd Person ; Singular";8/g4687;4687;sow,
 Gal;Galates;6;7;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";10/g5124;5124;that
 Gal;Galates;6;7;DBY90;en;texte_brut;;;;also
 Gal;Galates;6;7;DBY90;en;texte_brut;;;;shall he
@@ -2154,8 +2191,7 @@ Gal;Galates;6;8;DBY90;en;reference;Conjunction;1/g3754;3754;For
 Gal;Galates;6;8;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";2/g3588;3588;he that
 Gal;Galates;6;8;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";3/g4687;4687;sows
 Gal;Galates;6;8;DBY90;en;reference;Preposition;4/g1519;1519;to
-Gal;Galates;6;8;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Genitive ; Masculine ; Singular";6/g1438;1438;his
-Gal;Galates;6;8;DBY90;en;texte_brut;;;;own
+Gal;Galates;6;8;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Genitive ; Masculine ; Singular";6/g1438;1438;his own
 Gal;Galates;6;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";5/g4561;4561;flesh,
 Gal;Galates;6;8;DBY90;en;texte_brut;;;;shall
 Gal;Galates;6;8;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd Person ; Singular";10/g2325;2325;reap
@@ -2185,7 +2221,8 @@ Gal;Galates;6;9;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";
 Gal;Galates;6;9;DBY90;en;reference;Conjunction;7/g1063;1063;for
 Gal;Galates;6;9;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Singular";8/g2398;2398;in due
 Gal;Galates;6;9;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";6/g2540;2540;time,
-Gal;Galates;6;9;DBY90;en;texte_brut;;;;if we do not faint,
+Gal;Galates;6;9;DBY90;en;texte_brut;;;;if we do not
+Gal;Galates;6;9;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";11/g1590;1590;faint,
 Gal;Galates;6;9;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 1st Person ; Plural";9/g2325;2325;we shall reap.
 Gal;Galates;6;10;DBY90;en;texte_brut;;;;So then,
 Gal;Galates;6;10;DBY90;en;reference;Adverb;2/g5613;5613;as
@@ -2195,8 +2232,9 @@ Gal;Galates;6;10;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent
 Gal;Galates;6;10;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";6/g0018;18;good
 Gal;Galates;6;10;DBY90;en;reference;Preposition;7/g4314;4314;towards
 Gal;Galates;6;10;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";8/g3956;3956;all,
-Gal;Galates;6;10;DBY90;en;reference;Adverb;9/g3122;3122;and specially
-Gal;Galates;6;10;DBY90;en;texte_brut;;;;towards
+Gal;Galates;6;10;DBY90;en;texte_brut;;;;and
+Gal;Galates;6;10;DBY90;en;reference;Adverb;9/g3122;3122;specially
+Gal;Galates;6;10;DBY90;en;reference;Preposition;10/g4314;4314;towards
 Gal;Galates;6;10;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";12/g3609;3609;those of the household
 Gal;Galates;6;10;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";13/g4102;4102;of faith.
 Gal;Galates;6;11;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Imperative ; 2nd Person ; Plural";1/g3708;3708;See
@@ -2221,7 +2259,7 @@ Gal;Galates;6;12;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd 
 Gal;Galates;6;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";8/g5209;5209;you
 Gal;Galates;6;12;DBY90;en;reference;"Verb ; Present ; Passive ; Infinitive";9/g4059;4059;to be circumcised,
 Gal;Galates;6;12;DBY90;en;reference;Adverb;10/g3440;3440;only
-Gal;Galates;6;12;DBY90;en;reference;Particle, Disjunctive Particle;11/g3361;3361, 2443;that
+Gal;Galates;6;12;DBY90;en;texte_brut;;;;that
 Gal;Galates;6;12;DBY90;en;texte_brut;;;;they
 Gal;Galates;6;12;DBY90;en;texte_brut;;;;may not be
 Gal;Galates;6;12;DBY90;en;reference;"Verb ; Present ; Passive ; Subjunctive ; 3rd Person ; Plural";15/g1377;1377;persecuted
@@ -2231,15 +2269,15 @@ Gal;Galates;6;12;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";13/g4
 Gal;Galates;6;12;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";14/g5547;5547;of Christ.
 Gal;Galates;6;13;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Gal;Galates;6;13;DBY90;en;reference;Adverb;1/g3761;3761;neither
-Gal;Galates;6;13;DBY90;en;texte_brut;;;;do they
+Gal;Galates;6;13;DBY90;en;texte_brut;;;;do
+Gal;Galates;6;13;DBY90;en;texte_brut;;;;they
 Gal;Galates;6;13;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Plural";3/g3588;3588;that
 Gal;Galates;6;13;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";4/g4059;4059;are circumcised
-Gal;Galates;6;13;DBY90;en;texte_brut;;;;themselves
+Gal;Galates;6;13;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Plural";5/g0846;846;themselves
 Gal;Galates;6;13;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";7/g5442;5442;keep
 Gal;Galates;6;13;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";6/g3551;3551;"the law;"
 Gal;Galates;6;13;DBY90;en;reference;Conjunction;8/g0235;235;but
-Gal;Galates;6;13;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";9/g2309;2309;they
-Gal;Galates;6;13;DBY90;en;texte_brut;;;;wish you to be
+Gal;Galates;6;13;DBY90;en;texte_brut;;;;they wish you to be
 Gal;Galates;6;13;DBY90;en;reference;"Verb ; Present ; Passive ; Infinitive";11/g4059;4059;circumcised,
 Gal;Galates;6;13;DBY90;en;reference;Conjunction;12/g2443;2443;that
 Gal;Galates;6;13;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Subjunctive ; 3rd Person ; Plural";16/g2744;2744;they may boast
@@ -2247,9 +2285,7 @@ Gal;Galates;6;13;DBY90;en;reference;Preposition;13/g1722;1722;in
 Gal;Galates;6;13;DBY90;en;reference;"Possessive Pronoun ; 2nd Person ; Dative ; Feminine ; Plural";14/g5212;5212;your
 Gal;Galates;6;13;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";15/g4561;4561;flesh.
 Gal;Galates;6;14;DBY90;en;reference;Conjunction;2/g1161;1161;But
-Gal;Galates;6;14;DBY90;en;texte_brut;;;;far
-Gal;Galates;6;14;DBY90;en;reference;Particle, Disjunctive Particle;3/g3361;3361, 1096;be it
-Gal;Galates;6;14;DBY90;en;texte_brut;;;;from
+Gal;Galates;6;14;DBY90;en;texte_brut;;;;far be it from
 Gal;Galates;6;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Dative ; Singular";1/g1698;1698;me to
 Gal;Galates;6;14;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Infinitive";4/g2744;2744;boast
 Gal;Galates;6;14;DBY90;en;reference;Particle, Disjunctive Particle;5/g3361;3361, 1487;save
@@ -2297,11 +2333,10 @@ Gal;Galates;6;16;DBY90;en;reference;Preposition;12/g1909;1909;upon
 Gal;Galates;6;16;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";13/g3588;3588;the
 Gal;Galates;6;16;DBY90;en;reference;Indeclinable Proper Noun;14/g2474;2474;Israel
 Gal;Galates;6;16;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";15/g2316;2316;of God.
-Gal;Galates;6;17;DBY90;en;texte_brut;;;;For
-Gal;Galates;6;17;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Singular";1/g3064;3064;the
-Gal;Galates;6;17;DBY90;en;texte_brut;;;;rest
+Gal;Galates;6;17;DBY90;en;texte_brut;;;;For the rest
 Gal;Galates;6;17;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 3rd Person ; Singular";5/g3930;3930;let
-Gal;Galates;6;17;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";4/g3367;3367;no one
+Gal;Galates;6;17;DBY90;en;texte_brut;;;;no
+Gal;Galates;6;17;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";10/g3588;3588;one
 Gal;Galates;6;17;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";2/g2873;2873;trouble
 Gal;Galates;6;17;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Dative ; Singular";3/g3427;3427;me,
 Gal;Galates;6;17;DBY90;en;reference;Conjunction;7/g1063;1063;for
@@ -2312,7 +2347,7 @@ Gal;Galates;6;17;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person 
 Gal;Galates;6;17;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";14/g4983;4983;body
 Gal;Galates;6;17;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";8/g3588;3588;the
 Gal;Galates;6;17;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";9/g4742;4742;brands
-Gal;Galates;6;17;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";10/g3588;3588;of the
+Gal;Galates;6;17;DBY90;en;texte_brut;;;;of the
 Gal;Galates;6;17;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";11/g2962;2962;Lord
 Gal;Galates;6;17;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";12/g2424;2424;Jesus.
 Gal;Galates;6;18;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";1/g3588;3588;The

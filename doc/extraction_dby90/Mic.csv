@@ -100,8 +100,7 @@ Mic;Michée;1;7;DBY90;en;texte_brut;;;;her
 Mic;Michée;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";2/h6456;6456;graven images
 Mic;Michée;1;7;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Plural";3/h3807;3807;shall be beaten to pieces,
 Mic;Michée;1;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";4/h3605;3605;and all
-Mic;Michée;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";5/h0868;868;her
-Mic;Michée;1;7;DBY90;en;texte_brut;;;;harlot-gifts
+Mic;Michée;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";5/h0868;868;her harlot-gifts
 Mic;Michée;1;7;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Plural";6/h8313;8313;shall be burned
 Mic;Michée;1;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";7/h0784;784;with fire,
 Mic;Michée;1;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";8/h3605;3605;and all
@@ -121,9 +120,9 @@ Mic;Michée;1;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Feminine 
 Mic;Michée;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";17/h0868;868;hire
 Mic;Michée;1;7;DBY90;en;texte_brut;;;;shall
 Mic;Michée;1;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";19/h7725;7725;they return.
-Mic;Michée;1;8;DBY90;en;texte_brut;;;;For this
-Mic;Michée;1;8;DBY90;en;texte_brut;;;;will I lament,
-Mic;Michée;1;8;DBY90;en;reference;Preposition;1/h5921;5921, 2063;and
+Mic;Michée;1;8;DBY90;en;texte_brut;;;;For this will I
+Mic;Michée;1;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";2/h5594;5594;lament,
+Mic;Michée;1;8;DBY90;en;texte_brut;;;;and
 Mic;Michée;1;8;DBY90;en;texte_brut;;;;I will
 Mic;Michée;1;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Cohortative First Person Common Singular";3/h3213;3213;"howl;"
 Mic;Michée;1;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";4/h3212;3212;I will go
@@ -133,7 +132,8 @@ Mic;Michée;1;8;DBY90;en;reference;"Verb ; Verb: Qal Cohortative First Person Co
 Mic;Michée;1;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h4553;4553;a wailing
 Mic;Michée;1;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";9/h8577;8577;like the jackals,
 Mic;Michée;1;8;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";10/h0060;60;and mourning
-Mic;Michée;1;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct";11/h1323;1323, 3284;like the ostriches.
+Mic;Michée;1;8;DBY90;en;reference;Preposition;1/h5921;5921, 2063;like
+Mic;Michée;1;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct";11/h1323;1323, 3284;the ostriches.
 Mic;Michée;1;9;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Mic;Michée;1;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";3/h4347;4347;her wounds
 Mic;Michée;1;9;DBY90;en;texte_brut;;;;are
@@ -143,7 +143,8 @@ Mic;Michée;1;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person 
 Mic;Michée;1;9;DBY90;en;texte_brut;;;;even
 Mic;Michée;1;9;DBY90;en;reference;Preposition;6/h5704;5704;unto
 Mic;Michée;1;9;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3063;3063;Judah,
-Mic;Michée;1;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";8/h5060;5060;it reacheth
+Mic;Michée;1;9;DBY90;en;texte_brut;;;;it
+Mic;Michée;1;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";8/h5060;5060;reacheth
 Mic;Michée;1;9;DBY90;en;reference;Preposition;9/h5704;5704;unto
 Mic;Michée;1;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h8179;8179;the gate
 Mic;Michée;1;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";11/h5971;5971;of my people,
@@ -237,9 +238,10 @@ Mic;Michée;1;15;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h5725;5725;Adul
 Mic;Michée;1;16;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Feminine Singular";1/h7139;7139;Make thee bald,
 Mic;Michée;1;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Feminine Singular";2/h1494;1494;and poll thee
 Mic;Michée;1;16;DBY90;en;reference;Preposition;3/h5921;5921;for
-Mic;Michée;1;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Feminine Singular";5/h8588;8588;the
+Mic;Michée;1;16;DBY90;en;texte_brut;;;;the
 Mic;Michée;1;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";4/h1121;1121;children
-Mic;Michée;1;16;DBY90;en;texte_brut;;;;"of thy delights;"
+Mic;Michée;1;16;DBY90;en;texte_brut;;;;of thy
+Mic;Michée;1;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Feminine Singular";5/h8588;8588;"delights;"
 Mic;Michée;1;16;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Feminine Singular";6/h7337;7337;enlarge
 Mic;Michée;1;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Feminine Singular";7/h7144;7144;thy baldness
 Mic;Michée;1;16;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";8/h5404;5404;as the eagle,
@@ -331,7 +333,10 @@ Mic;Michée;2;5;DBY90;en;texte_brut;;;;thou
 Mic;Michée;2;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h1961;1961;shalt have
 Mic;Michée;2;5;DBY90;en;reference;"Particle ; Particle: Negative";2/h3808;3808;none
 Mic;Michée;2;5;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";4/h7993;7993;that shall cast
-Mic;Michée;2;5;DBY90;en;texte_brut;;;;the measuring line upon a
+Mic;Michée;2;5;DBY90;en;texte_brut;;;;the measuring
+Mic;Michée;2;5;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";5/h2256;2256;line
+Mic;Michée;2;5;DBY90;en;texte_brut;;;;upon
+Mic;Michée;2;5;DBY90;en;texte_brut;;;;a
 Mic;Michée;2;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";6/h1486;1486;lot,
 Mic;Michée;2;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";7/h6951;6951;in the congregation
 Mic;Michée;2;5;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3068;3068;of Jehovah.
@@ -423,7 +428,8 @@ Mic;Michée;2;12;DBY90;en;texte_brut;;;;I will
 Mic;Michée;2;12;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";1/h0622;622;surely
 Mic;Michée;2;12;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";2/h0622;622;assemble,
 Mic;Michée;2;12;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3290;3290;O Jacob,
-Mic;Michée;2;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Feminine Singular";4/h3605;3605;"the whole of thee;"
+Mic;Michée;2;12;DBY90;en;texte_brut;;;;the
+Mic;Michée;2;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Feminine Singular";4/h3605;3605;"whole of thee;"
 Mic;Michée;2;12;DBY90;en;texte_brut;;;;I will
 Mic;Michée;2;12;DBY90;en;reference;"Verb ; Verb: Piel Infinitive Absolute";5/h6908;6908;surely
 Mic;Michée;2;12;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) First Person Common Singular";6/h6908;6908;gather
@@ -445,8 +451,7 @@ Mic;Michée;2;13;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Q
 Mic;Michée;2;13;DBY90;en;texte_brut;;;;through
 Mic;Michée;2;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";1/h5927;5927;is gone up
 Mic;Michée;2;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h6440;6440;before them:
-Mic;Michée;2;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h6555;6555;they have broken
-Mic;Michée;2;13;DBY90;en;texte_brut;;;;forth,
+Mic;Michée;2;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h6555;6555;they have broken forth,
 Mic;Michée;2;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h5674;5674;and have passed
 Mic;Michée;2;13;DBY90;en;texte_brut;;;;on
 Mic;Michée;2;13;DBY90;en;texte_brut;;;;to
@@ -482,7 +487,7 @@ Mic;Michée;3;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Ac
 Mic;Michée;3;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h7451;7451;"evil;"
 Mic;Michée;3;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";5/h1497;1497;who pluck off
 Mic;Michée;3;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";6/h5785;5785;their skin
-Mic;Michée;3;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";7/h5921;5921;from them,
+Mic;Michée;3;2;DBY90;en;texte_brut;;;;from them,
 Mic;Michée;3;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";8/h7607;7607;and their flesh
 Mic;Michée;3;2;DBY90;en;reference;Preposition;9/h5921;5921;from off
 Mic;Michée;3;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";10/h6106;6106;"their bones;"
@@ -519,8 +524,7 @@ Mic;Michée;3;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person 
 Mic;Michée;3;4;DBY90;en;texte_brut;;;;at
 Mic;Michée;3;4;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Feminine Singular";12/h1931;1931;that
 Mic;Michée;3;4;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";11/h6256;6256;time,
-Mic;Michée;3;4;DBY90;en;texte_brut;;;;according
-Mic;Michée;3;4;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";13/h0834;834;as
+Mic;Michée;3;4;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";13/h0834;834;according as
 Mic;Michée;3;4;DBY90;en;texte_brut;;;;they have
 Mic;Michée;3;4;DBY90;en;texte_brut;;;;wrought
 Mic;Michée;3;4;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";14/h7489;7489;evil
@@ -639,7 +643,7 @@ Mic;Michée;3;11;DBY90;en;texte_brut;;;;Is
 Mic;Michée;3;11;DBY90;en;reference;"Particle ; Particle: Interrogative ; Particle: Negative";14/h3808;3808;not
 Mic;Michée;3;11;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3068;3068;Jehovah
 Mic;Michée;3;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Plural";16/h7130;7130;in the midst of us?
-Mic;Michée;3;11;DBY90;en;reference;"Particle ; Particle: Negative";17/h3808;3808;no
+Mic;Michée;3;11;DBY90;en;texte_brut;;;;no
 Mic;Michée;3;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";20/h7451;7451;evil
 Mic;Michée;3;11;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";18/h0935;935;shall come
 Mic;Michée;3;11;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";19/h5921;5921;upon us.
@@ -699,11 +703,11 @@ Mic;Michée;4;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plura
 Mic;Michée;4;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Cohortative First Person Common Plural";16/h3212;3212;and we will walk
 Mic;Michée;4;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";17/h0734;734;in his paths.
 Mic;Michée;4;2;DBY90;en;reference;Conjunction;18/h3588;3588;For
-Mic;Michée;4;2;DBY90;en;texte_brut;;;;out
-Mic;Michée;4;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";21/h8451;8451;of
+Mic;Michée;4;2;DBY90;en;texte_brut;;;;out of
 Mic;Michée;4;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";19/h6726;6726;Zion
 Mic;Michée;4;2;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";20/h3318;3318;shall go forth
-Mic;Michée;4;2;DBY90;en;texte_brut;;;;the law,
+Mic;Michée;4;2;DBY90;en;texte_brut;;;;the
+Mic;Michée;4;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";21/h8451;8451;law,
 Mic;Michée;4;2;DBY90;en;texte_brut;;;;and
 Mic;Michée;4;2;DBY90;en;reference;"Noun ; Noun: Proper Name";23/h3068;3068;Jehovah's
 Mic;Michée;4;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";22/h1697;1697;word
@@ -793,7 +797,7 @@ Mic;Michée;4;7;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h6726;6726;Zion
 Mic;Michée;4;7;DBY90;en;reference;"Adverb ; Preposition";12/h6258;6258;from henceforth
 Mic;Michée;4;7;DBY90;en;reference;"Preposition ; Conjunction";13/h5704;5704;even for
 Mic;Michée;4;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h5769;5769;ever.
-Mic;Michée;4;8;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Singular";1/h0859;859;And thou,
+Mic;Michée;4;8;DBY90;en;texte_brut;;;;And thou,
 Mic;Michée;4;8;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";2/h4026;4026;O tower
 Mic;Michée;4;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h5739;5739;of the flock,
 Mic;Michée;4;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h6076;6076;hill
@@ -801,7 +805,7 @@ Mic;Michée;4;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Constr
 Mic;Michée;4;8;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h6726;6726;of Zion,
 Mic;Michée;4;8;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";7/h5704;5704;unto thee
 Mic;Michée;4;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";8/h0857;857;shall it come,
-Mic;Michée;4;8;DBY90;en;texte_brut;;;;yea,
+Mic;Michée;4;8;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Singular";1/h0859;859;yea,
 Mic;Michée;4;8;DBY90;en;texte_brut;;;;the
 Mic;Michée;4;8;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Feminine Singular Absolute";11/h7223;7223;first
 Mic;Michée;4;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";10/h4475;4475;dominion
@@ -1284,18 +1288,19 @@ Mic;Michée;6;13;DBY90;en;texte_brut;;;;make
 Mic;Michée;6;13;DBY90;en;mot_ajoute;;;;[thee]
 Mic;Michée;6;13;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular";3/h2470;2470;sick
 Mic;Michée;6;13;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Construct ; Suffix: Pronominal 2nd Person Masculine Singular";4/h5221;5221;"in smiting thee;"
-Mic;Michée;6;13;DBY90;en;texte_brut;;;;I
-Mic;Michée;6;13;DBY90;en;texte_brut;;;;will
+Mic;Michée;6;13;DBY90;en;texte_brut;;;;I will
 Mic;Michée;6;13;DBY90;en;texte_brut;;;;make
 Mic;Michée;6;13;DBY90;en;mot_ajoute;;;;[thee]
 Mic;Michée;6;13;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Absolute";5/h8074;8074;desolate
 Mic;Michée;6;13;DBY90;en;reference;Preposition;6/h5921;5921;because
 Mic;Michée;6;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";7/h2403;2403;of thy sins.
-Mic;Michée;6;14;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";1/h0859;859;Thou
+Mic;Michée;6;14;DBY90;en;texte_brut;;;;Thou
 Mic;Michée;6;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";2/h0398;398;shalt eat,
 Mic;Michée;6;14;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";3/h3808;3808;and not
 Mic;Michée;6;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";4/h7646;7646;be satisfied,
-Mic;Michée;6;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h3445;3445;and thine emptiness
+Mic;Michée;6;14;DBY90;en;texte_brut;;;;and
+Mic;Michée;6;14;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";1/h0859;859;thine
+Mic;Michée;6;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h3445;3445;emptiness
 Mic;Michée;6;14;DBY90;en;mot_ajoute;;;;[shall remain]
 Mic;Michée;6;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";6/h7130;7130;"in the midst of thee;"
 Mic;Michée;6;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Singular";7/h5253;5253;and thou shalt take away,
@@ -1358,7 +1363,8 @@ Mic;Michée;7;1;DBY90;en;texte_brut;;;;There is
 Mic;Michée;7;1;DBY90;en;reference;"Particle ; Particle: Negative";9/h0369;369;no
 Mic;Michée;7;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h0811;811;cluster
 Mic;Michée;7;1;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";11/h0398;398;"to eat;"
-Mic;Michée;7;1;DBY90;en;texte_brut;;;;there is no early fruit
+Mic;Michée;7;1;DBY90;en;texte_brut;;;;there is no early
+Mic;Michée;7;1;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";12/h1063;1063;fruit
 Mic;Michée;7;1;DBY90;en;mot_ajoute;;;;[which]
 Mic;Michée;7;1;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";14/h5315;5315;my soul
 Mic;Michée;7;1;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Feminine Singular";13/h0183;183;desired.
@@ -1383,7 +1389,8 @@ Mic;Michée;7;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absol
 Mic;Michée;7;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Absolute";3/h3709;3709;Both hands
 Mic;Michée;7;3;DBY90;en;texte_brut;;;;are for
 Mic;Michée;7;3;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";2/h7451;7451;evil,
-Mic;Michée;7;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";4/h3190;3190;to do it well.
+Mic;Michée;7;3;DBY90;en;texte_brut;;;;to
+Mic;Michée;7;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";4/h3190;3190;do it well.
 Mic;Michée;7;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h8269;8269;The prince
 Mic;Michée;7;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";6/h7592;7592;asketh,
 Mic;Michée;7;3;DBY90;en;reference;"Verb ; Conjunction ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";7/h8199;8199;and the judge
@@ -1417,7 +1424,9 @@ Mic;Michée;7;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine 
 Mic;Michée;7;5;DBY90;en;texte_brut;;;;put
 Mic;Michée;7;5;DBY90;en;reference;"Particle ; Particle: Negative";4/h0408;408;not
 Mic;Michée;7;5;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Plural";5/h0982;982;confidence
-Mic;Michée;7;5;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Singular Absolute";6/h0441;441;in a familiar friend:
+Mic;Michée;7;5;DBY90;en;texte_brut;;;;in a
+Mic;Michée;7;5;DBY90;en;texte_brut;;;;familiar
+Mic;Michée;7;5;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Singular Absolute";6/h0441;441;friend:
 Mic;Michée;7;5;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";9/h8104;8104;keep
 Mic;Michée;7;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";10/h6607;6607;the doors
 Mic;Michée;7;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";11/h6310;6310;of thy mouth
@@ -1437,8 +1446,7 @@ Mic;Michée;7;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine
 Mic;Michée;7;6;DBY90;en;texte_brut;;;;are
 Mic;Michée;7;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";12/h0376;376;the men
 Mic;Michée;7;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";13/h1004;1004;of his own household.
-Mic;Michée;7;7;DBY90;en;texte_brut;;;;But as
-Mic;Michée;7;7;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";1/h0589;589;for me, I
+Mic;Michée;7;7;DBY90;en;texte_brut;;;;But as for me, I
 Mic;Michée;7;7;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) First Person Common Singular";3/h6822;6822;will look
 Mic;Michée;7;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";2/h3068;3068;"unto Jehovah;"
 Mic;Michée;7;7;DBY90;en;reference;"Verb ; Verb: Hiphil Cohortative First Person Common Singular";4/h3176;3176;I will wait
@@ -1579,7 +1587,10 @@ Mic;Michée;7;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle A
 Mic;Michée;7;17;DBY90;en;texte_brut;;;;crawling things
 Mic;Michée;7;17;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";5/h0776;776;of the earth,
 Mic;Michée;7;17;DBY90;en;texte_brut;;;;they shall
-Mic;Michée;7;17;DBY90;en;texte_brut;;;;come trembling forth from their close places.
+Mic;Michée;7;17;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";13/h4480;4480;come
+Mic;Michée;7;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";6/h7264;7264;trembling
+Mic;Michée;7;17;DBY90;en;texte_brut;;;;forth from their close
+Mic;Michée;7;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h4526;4526;places.
 Mic;Michée;7;17;DBY90;en;texte_brut;;;;They shall
 Mic;Michée;7;17;DBY90;en;texte_brut;;;;turn with
 Mic;Michée;7;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";11/h6342;6342;fear
@@ -1587,7 +1598,7 @@ Mic;Michée;7;17;DBY90;en;reference;Preposition;8/h0413;413;to
 Mic;Michée;7;17;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3068;3068;Jehovah
 Mic;Michée;7;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";10/h0430;430;our God,
 Mic;Michée;7;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";12/h3372;3372;and shall be afraid
-Mic;Michée;7;17;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";13/h4480;4480;because of thee.
+Mic;Michée;7;17;DBY90;en;texte_brut;;;;because of thee.
 Mic;Michée;7;18;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h4310;4310;Who
 Mic;Michée;7;18;DBY90;en;texte_brut;;;;is
 Mic;Michée;7;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h0410;410;a God

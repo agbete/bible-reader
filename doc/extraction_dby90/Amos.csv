@@ -364,7 +364,8 @@ Amos;Amos;2;8;DBY90;en;texte_brut;;;;And
 Amos;Amos;2;8;DBY90;en;texte_brut;;;;they lay
 Amos;Amos;2;8;DBY90;en;mot_ajoute;;;;[themselves]
 Amos;Amos;2;8;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Plural";4/h5186;5186;down
-Amos;Amos;2;8;DBY90;en;texte_brut;;;;by every
+Amos;Amos;2;8;DBY90;en;texte_brut;;;;by
+Amos;Amos;2;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h3605;3605;every
 Amos;Amos;2;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h4196;4196;altar
 Amos;Amos;2;8;DBY90;en;reference;"Preposition ; Conjunction";1/h5921;5921;upon
 Amos;Amos;2;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h0899;899;clothes
@@ -377,9 +378,9 @@ Amos;Amos;2;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constru
 Amos;Amos;2;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";12/h0430;430;of their God
 Amos;Amos;2;8;DBY90;en;texte_brut;;;;the
 Amos;Amos;2;8;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";8/h3196;3196;wine
-Amos;Amos;2;8;DBY90;en;texte_brut;;;;of the condemned.
-Amos;Amos;2;9;DBY90;en;texte_brut;;;;But
-Amos;Amos;2;9;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";1/h0595;595;I
+Amos;Amos;2;8;DBY90;en;texte_brut;;;;of the
+Amos;Amos;2;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h6064;6064;condemned.
+Amos;Amos;2;9;DBY90;en;texte_brut;;;;But I
 Amos;Amos;2;9;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular";2/h8045;8045;destroyed
 Amos;Amos;2;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";3/h0567;567;the Amorite
 Amos;Amos;2;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h6440;6440;before them,
@@ -648,7 +649,7 @@ Amos;Amos;3;11;DBY90;en;texte_brut;;;;shall be pillaged.
 Amos;Amos;3;12;DBY90;en;reference;Adverb;1/h3541;3541;Thus
 Amos;Amos;3;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h0559;559;saith
 Amos;Amos;3;12;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;Jehovah:
-Amos;Amos;3;12;DBY90;en;texte_brut;;;;Like
+Amos;Amos;3;12;DBY90;en;reference;"Particle ; Particle: Demonstrative";14/h3651;3651;Like
 Amos;Amos;3;12;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";4/h0834;834;as
 Amos;Amos;3;12;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";6/h7462;7462;the shepherd
 Amos;Amos;3;12;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";5/h5337;5337;rescueth out
@@ -659,7 +660,7 @@ Amos;Amos;3;12;DBY90;en;reference;"Noun ; Noun: Common Both Dual Absolute";10/h3
 Amos;Amos;3;12;DBY90;en;reference;Conjunction;11/h0176;176;or
 Amos;Amos;3;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h0915;915;a piece
 Amos;Amos;3;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";13/h0241;241;"of an ear;"
-Amos;Amos;3;12;DBY90;en;reference;"Particle ; Particle: Demonstrative";14/h3651;3651;so
+Amos;Amos;3;12;DBY90;en;texte_brut;;;;so
 Amos;Amos;3;12;DBY90;en;texte_brut;;;;shall
 Amos;Amos;3;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";16/h1121;1121;the children
 Amos;Amos;3;12;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h3478;3478;of Israel
@@ -754,12 +755,10 @@ Amos;Amos;4;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person
 Amos;Amos;4;3;DBY90;en;texte_brut;;;;by
 Amos;Amos;4;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";1/h6556;6556;the breaches,
 Amos;Amos;4;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";3/h0802;802;every
-Amos;Amos;4;3;DBY90;en;texte_brut;;;;one straight
-Amos;Amos;4;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";4/h5048;5048;before her,
+Amos;Amos;4;3;DBY90;en;texte_brut;;;;one
+Amos;Amos;4;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";4/h5048;5048;straight before her,
 Amos;Amos;4;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) 2nd Person Feminine Plural";5/h7993;7993;and ye shall be cast
-Amos;Amos;4;3;DBY90;en;texte_brut;;;;out
-Amos;Amos;4;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name ; Suffix: Directional He";6/h2038;2038;to
-Amos;Amos;4;3;DBY90;en;texte_brut;;;;Harmon,
+Amos;Amos;4;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name ; Suffix: Directional He";6/h2038;2038;out to Harmon,
 Amos;Amos;4;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h5002;5002;saith
 Amos;Amos;4;3;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3068;3068;Jehovah.
 Amos;Amos;4;4;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";1/h0935;935;Come
@@ -866,7 +865,9 @@ Amos;Amos;4;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: C
 Amos;Amos;4;9;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";4/h3420;3420;"and mildew;"
 Amos;Amos;4;9;DBY90;en;texte_brut;;;;the
 Amos;Amos;4;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h1501;1501;palmer-worm
-Amos;Amos;4;9;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Construct";5/h7235;7235;hath devoured the multitude of
+Amos;Amos;4;9;DBY90;en;texte_brut;;;;hath
+Amos;Amos;4;9;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";10/h0398;398;devoured
+Amos;Amos;4;9;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Construct";5/h7235;7235;the multitude of
 Amos;Amos;4;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";6/h1593;1593;your gardens,
 Amos;Amos;4;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";7/h3754;3754;and your vineyards,
 Amos;Amos;4;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";8/h8384;8384;and your fig-trees
@@ -907,7 +908,8 @@ Amos;Amos;4;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person
 Amos;Amos;4;11;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Plural";2/h0859;859;among you,
 Amos;Amos;4;11;DBY90;en;texte_brut;;;;like
 Amos;Amos;4;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";4/h0430;430;God's
-Amos;Amos;4;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";3/h4114;4114;overthrow of
+Amos;Amos;4;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";3/h4114;4114;overthrow
+Amos;Amos;4;11;DBY90;en;texte_brut;;;;of
 Amos;Amos;4;11;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h5467;5467;Sodom
 Amos;Amos;4;11;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";6/h0853;853;and
 Amos;Amos;4;11;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h6017;6017;Gomorrah,
@@ -1021,8 +1023,8 @@ Amos;Amos;5;5;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine 
 Amos;Amos;5;5;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";1/h0408;408;not
 Amos;Amos;5;5;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1008;1008, 1008;Bethel,
 Amos;Amos;5;5;DBY90;en;reference;"Particle ; Particle: Negative";5/h3808;3808;neither
-Amos;Amos;5;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";6/h0935;935;go to
-Amos;Amos;5;5;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Proper Name";4/h1537;1537;Gilgal,
+Amos;Amos;5;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";6/h0935;935;go
+Amos;Amos;5;5;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Proper Name";4/h1537;1537;to Gilgal,
 Amos;Amos;5;5;DBY90;en;texte_brut;;;;and
 Amos;Amos;5;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";9/h5674;5674;pass
 Amos;Amos;5;5;DBY90;en;reference;"Particle ; Particle: Negative";8/h3808;3808;not
@@ -1055,7 +1057,8 @@ Amos;Amos;5;7;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal 
 Amos;Amos;5;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h4941;4941;judgment
 Amos;Amos;5;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";2/h3939;3939;to wormwood,
 Amos;Amos;5;7;DBY90;en;texte_brut;;;;and
-Amos;Amos;5;7;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";6/h3240;3240;cast down
+Amos;Amos;5;7;DBY90;en;texte_brut;;;;cast
+Amos;Amos;5;7;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";6/h3240;3240;down
 Amos;Amos;5;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";4/h6666;6666;righteousness
 Amos;Amos;5;7;DBY90;en;texte_brut;;;;to
 Amos;Amos;5;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";5/h0776;776;the earth,
@@ -1087,7 +1090,7 @@ Amos;Amos;5;9;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiph
 Amos;Amos;5;9;DBY90;en;texte_brut;;;;the
 Amos;Amos;5;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h5794;5794;strong,
 Amos;Amos;5;9;DBY90;en;texte_brut;;;;and
-Amos;Amos;5;9;DBY90;en;texte_brut;;;;bringeth
+Amos;Amos;5;9;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";8/h0935;935;bringeth
 Amos;Amos;5;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";5/h7701;7701;destruction
 Amos;Amos;5;9;DBY90;en;texte_brut;;;;upon
 Amos;Amos;5;9;DBY90;en;texte_brut;;;;the
@@ -1126,9 +1129,9 @@ Amos;Amos;5;11;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";
 Amos;Amos;5;11;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";19/h8354;8354;drink
 Amos;Amos;5;11;DBY90;en;texte_brut;;;;the
 Amos;Amos;5;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";20/h3196;3196;wine of them.
-Amos;Amos;5;12;DBY90;en;reference;Conjunction;1/h3588;3588;For
+Amos;Amos;5;12;DBY90;en;texte_brut;;;;For
 Amos;Amos;5;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";2/h3045;3045;I know
-Amos;Amos;5;12;DBY90;en;texte_brut;;;;how
+Amos;Amos;5;12;DBY90;en;reference;Conjunction;1/h3588;3588;how
 Amos;Amos;5;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";3/h7227;7227;manifold
 Amos;Amos;5;12;DBY90;en;texte_brut;;;;are your
 Amos;Amos;5;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";4/h6588;6588;transgressions
@@ -1189,7 +1192,7 @@ Amos;Amos;5;15;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Constru
 Amos;Amos;5;15;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3130;3130;of Joseph.
 Amos;Amos;5;16;DBY90;en;reference;"Adverb ; Preposition";1/h3651;3651;Therefore
 Amos;Amos;5;16;DBY90;en;reference;Adverb;2/h3541;3541;thus
-Amos;Amos;5;16;DBY90;en;texte_brut;;;;saith
+Amos;Amos;5;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h0559;559;saith
 Amos;Amos;5;16;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;Jehovah,
 Amos;Amos;5;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";5/h0430;430;the God
 Amos;Amos;5;16;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";6/h6635;6635;of hosts,
@@ -1271,8 +1274,7 @@ Amos;Amos;5;21;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";
 Amos;Amos;5;21;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular";5/h7306;7306;smell
 Amos;Amos;5;21;DBY90;en;mot_ajoute;;;;[a sweet odour]
 Amos;Amos;5;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";6/h6116;6116;in your solemn assemblies.
-Amos;Amos;5;22;DBY90;en;reference;Conjunction;1/h3588;3588;For
-Amos;Amos;5;22;DBY90;en;texte_brut;;;;if
+Amos;Amos;5;22;DBY90;en;texte_brut;;;;For if
 Amos;Amos;5;22;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Plural";2/h5927;5927;ye offer
 Amos;Amos;5;22;DBY90;en;texte_brut;;;;up unto
 Amos;Amos;5;22;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";3/h0589;589;me
@@ -1285,7 +1287,9 @@ Amos;Amos;5;22;DBY90;en;mot_ajoute;;;;"[them];"
 Amos;Amos;5;22;DBY90;en;reference;"Particle ; Particle: Negative";10/h3808;3808;neither
 Amos;Amos;5;22;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular";11/h5027;5027;will I regard
 Amos;Amos;5;22;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";8/h8002;8002;the peace-offerings
-Amos;Amos;5;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";9/h4806;4806;of your fatted beasts.
+Amos;Amos;5;22;DBY90;en;texte_brut;;;;of your
+Amos;Amos;5;22;DBY90;en;texte_brut;;;;fatted
+Amos;Amos;5;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";9/h4806;4806;beasts.
 Amos;Amos;5;23;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Singular";1/h5493;5493;Take away
 Amos;Amos;5;23;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";2/h5921;5921;from me
 Amos;Amos;5;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1995;1995;the noise
@@ -1301,7 +1305,8 @@ Amos;Amos;5;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolu
 Amos;Amos;5;24;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";1/h1556;1556;roll down
 Amos;Amos;5;24;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";2/h4325;4325;as waters,
 Amos;Amos;5;24;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";4/h6666;6666;and righteousness
-Amos;Amos;5;24;DBY90;en;texte_brut;;;;as an ever-flowing
+Amos;Amos;5;24;DBY90;en;texte_brut;;;;as an
+Amos;Amos;5;24;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";6/h0386;386;ever-flowing
 Amos;Amos;5;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";5/h5158;5158;stream.
 Amos;Amos;5;25;DBY90;en;texte_brut;;;;Did
 Amos;Amos;5;25;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 2nd Person Masculine Plural";3/h5066;5066;ye bring
@@ -1313,10 +1318,11 @@ Amos;Amos;5;25;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both P
 Amos;Amos;5;25;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h8141;8141;years,
 Amos;Amos;5;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h1004;1004;O house
 Amos;Amos;5;25;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3478;3478;of Israel?
-Amos;Amos;5;26;DBY90;en;texte_brut;;;;Yea, ye took up
+Amos;Amos;5;26;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";4/h0853;853;Yea,
+Amos;Amos;5;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";1/h5375;5375;ye took up
 Amos;Amos;5;26;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h5522;5522;the tabernacle
 Amos;Amos;5;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Plural";3/h4432;4432;of your Moloch,
-Amos;Amos;5;26;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";4/h0853;853;and
+Amos;Amos;5;26;DBY90;en;texte_brut;;;;and
 Amos;Amos;5;26;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3594;3594;Chiun
 Amos;Amos;5;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";6/h6754;6754;your images,
 Amos;Amos;5;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h3556;3556;the star
@@ -1342,7 +1348,9 @@ Amos;Amos;6;1;DBY90;en;texte_brut;;;;to them
 Amos;Amos;6;1;DBY90;en;texte_brut;;;;that are
 Amos;Amos;6;1;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";2/h7600;7600;at ease
 Amos;Amos;6;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h6726;6726;in Zion
-Amos;Amos;6;1;DBY90;en;texte_brut;;;;and that are secure
+Amos;Amos;6;1;DBY90;en;texte_brut;;;;and that
+Amos;Amos;6;1;DBY90;en;texte_brut;;;;are
+Amos;Amos;6;1;DBY90;en;reference;"Verb ; Conjunction ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";4/h0982;982;secure
 Amos;Amos;6;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";5/h2022;2022;in the mountain
 Amos;Amos;6;1;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h8111;8111;of Samaria,
 Amos;Amos;6;1;DBY90;en;texte_brut;;;;the
@@ -1462,7 +1470,9 @@ Amos;Amos;6;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Si
 Amos;Amos;6;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Common Plural";8/h4191;4191;that they shall die.
 Amos;Amos;6;10;DBY90;en;texte_brut;;;;And
 Amos;Amos;6;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h1730;1730;a man's uncle,
-Amos;Amos;6;10;DBY90;en;texte_brut;;;;and he that should burn him,
+Amos;Amos;6;10;DBY90;en;texte_brut;;;;and he that should
+Amos;Amos;6;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Participle Active Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h5635;5635;burn
+Amos;Amos;6;10;DBY90;en;texte_brut;;;;him,
 Amos;Amos;6;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";1/h5375;5375;shall take him up
 Amos;Amos;6;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";4/h3318;3318;to bring out
 Amos;Amos;6;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";5/h6106;6106;the bones
@@ -1541,15 +1551,19 @@ Amos;Amos;6;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constr
 Amos;Amos;6;14;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3068;3068;Jehovah
 Amos;Amos;6;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";9/h0430;430;the God
 Amos;Amos;6;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Plural Absolute";10/h6635;6635;of hosts,
-Amos;Amos;6;14;DBY90;en;texte_brut;;;;I will raise up against you a
+Amos;Amos;6;14;DBY90;en;texte_brut;;;;I will
+Amos;Amos;6;14;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";3/h6965;6965;raise
+Amos;Amos;6;14;DBY90;en;texte_brut;;;;up
+Amos;Amos;6;14;DBY90;en;reference;Preposition;16/h5704;5704;against
+Amos;Amos;6;14;DBY90;en;texte_brut;;;;you a
 Amos;Amos;6;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h1471;1471;"nation;"
 Amos;Amos;6;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Common Plural";12/h3905;3905;and they shall afflict
 Amos;Amos;6;14;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 2nd Person Masculine Plural";13/h0853;853;you
 Amos;Amos;6;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";14/h0935;935;from the entering in
 Amos;Amos;6;14;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h2574;2574;of Hamath
-Amos;Amos;6;14;DBY90;en;reference;Preposition;16/h5704;5704;unto
+Amos;Amos;6;14;DBY90;en;texte_brut;;;;unto
 Amos;Amos;6;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";17/h5158;5158;the torrent
-Amos;Amos;6;14;DBY90;en;texte_brut;;;;of the Arabah.
+Amos;Amos;6;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";18/h6160;6160;of the Arabah.
 Amos;Amos;7;1;DBY90;en;reference;Adverb;1/h3541;3541;Thus
 Amos;Amos;7;1;DBY90;en;texte_brut;;;;did
 Amos;Amos;7;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";3/h0136;136;the Lord
@@ -1579,11 +1593,11 @@ Amos;Amos;7;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct
 Amos;Amos;7;2;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3069;3069;Jehovah,
 Amos;Amos;7;2;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";10/h5545;5545;forgive,
 Amos;Amos;7;2;DBY90;en;reference;"Particle ; Particle: Exhortation";11/h4994;4994;I beseech thee!
-Amos;Amos;7;2;DBY90;en;reference;"Particle ; Particle: Interrogative";12/h4310;4310;How
+Amos;Amos;7;2;DBY90;en;reference;Conjunction;15/h3588;3588;How
 Amos;Amos;7;2;DBY90;en;texte_brut;;;;shall
 Amos;Amos;7;2;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3290;3290;Jacob
 Amos;Amos;7;2;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";13/h6965;6965;arise?
-Amos;Amos;7;2;DBY90;en;reference;Conjunction;15/h3588;3588;for
+Amos;Amos;7;2;DBY90;en;texte_brut;;;;for
 Amos;Amos;7;2;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";17/h1931;1931;he
 Amos;Amos;7;2;DBY90;en;texte_brut;;;;is
 Amos;Amos;7;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";16/h6996;6996;small.
@@ -1612,18 +1626,17 @@ Amos;Amos;7;4;DBY90;en;texte_brut;;;;the
 Amos;Amos;7;4;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";13/h7227;7227;great
 Amos;Amos;7;4;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";12/h8415;8415;deep,
 Amos;Amos;7;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Feminine Singular";14/h0398;398;and ate up
-Amos;Amos;7;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h2506;2506;the
-Amos;Amos;7;4;DBY90;en;texte_brut;;;;inheritance.
+Amos;Amos;7;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h2506;2506;the inheritance.
 Amos;Amos;7;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h0559;559;Then said I,
 Amos;Amos;7;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";2/h0136;136;O Lord
 Amos;Amos;7;5;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3069;3069;Jehovah,
 Amos;Amos;7;5;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";4/h2308;2308;cease,
 Amos;Amos;7;5;DBY90;en;reference;"Particle ; Particle: Exhortation";5/h4994;4994;I beseech thee!
-Amos;Amos;7;5;DBY90;en;reference;"Particle ; Particle: Interrogative";6/h4310;4310;How
+Amos;Amos;7;5;DBY90;en;reference;Conjunction;9/h3588;3588;How
 Amos;Amos;7;5;DBY90;en;texte_brut;;;;shall
 Amos;Amos;7;5;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3290;3290;Jacob
 Amos;Amos;7;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h6965;6965;arise?
-Amos;Amos;7;5;DBY90;en;reference;Conjunction;9/h3588;3588;for
+Amos;Amos;7;5;DBY90;en;texte_brut;;;;for
 Amos;Amos;7;5;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";11/h1931;1931;he
 Amos;Amos;7;5;DBY90;en;texte_brut;;;;is
 Amos;Amos;7;5;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";10/h6996;6996;small.
@@ -1661,9 +1674,9 @@ Amos;Amos;7;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine S
 Amos;Amos;7;8;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";5/h0859;859;thou?
 Amos;Amos;7;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";8/h0559;559;And I said,
 Amos;Amos;7;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h0594;594;A plumb-line.
-Amos;Amos;7;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";10/h0559;559;And
+Amos;Amos;7;8;DBY90;en;texte_brut;;;;And
 Amos;Amos;7;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";11/h0136;136;the Lord
-Amos;Amos;7;8;DBY90;en;texte_brut;;;;said,
+Amos;Amos;7;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";10/h0559;559;said,
 Amos;Amos;7;8;DBY90;en;reference;"Particle ; Particle: Demonstrative ; Suffix: Pronominal First Person Common Singular";12/h2005;2005;Behold, I
 Amos;Amos;7;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";13/h7760;7760;will set
 Amos;Amos;7;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h0594;594;a plumb-line
@@ -1711,7 +1724,7 @@ Amos;Amos;7;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Perso
 Amos;Amos;7;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";19/h3557;3557;to bear
 Amos;Amos;7;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";20/h3605;3605;all
 Amos;Amos;7;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";21/h1697;1697;his words.
-Amos;Amos;7;11;DBY90;en;reference;Conjunction;1/h3588;3588;For
+Amos;Amos;7;11;DBY90;en;texte_brut;;;;For
 Amos;Amos;7;11;DBY90;en;reference;Adverb;2/h3541;3541;thus
 Amos;Amos;7;11;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h5986;5986;Amos
 Amos;Amos;7;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h0559;559;saith:
@@ -1720,7 +1733,8 @@ Amos;Amos;7;11;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Perso
 Amos;Amos;7;11;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";5/h2719;2719;by the sword,
 Amos;Amos;7;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";8/h3478;3478;and Israel
 Amos;Amos;7;11;DBY90;en;texte_brut;;;;shall
-Amos;Amos;7;11;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";9/h1540;1540;certainly go into
+Amos;Amos;7;11;DBY90;en;reference;Conjunction;1/h3588;3588;certainly
+Amos;Amos;7;11;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";9/h1540;1540;go into
 Amos;Amos;7;11;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";10/h1540;1540;captivity
 Amos;Amos;7;11;DBY90;en;reference;Preposition;11/h5921;5921;out of
 Amos;Amos;7;11;DBY90;en;texte_brut;;;;his
@@ -1760,8 +1774,8 @@ Amos;Amos;7;13;DBY90;en;texte_brut;;;;and
 Amos;Amos;7;13;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";12/h1931;1931;it
 Amos;Amos;7;13;DBY90;en;texte_brut;;;;is
 Amos;Amos;7;13;DBY90;en;texte_brut;;;;the
-Amos;Amos;7;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";10/h1004;1004;house of the
-Amos;Amos;7;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";11/h4467;4467;kingdom.
+Amos;Amos;7;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";10/h1004;1004;house
+Amos;Amos;7;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";11/h4467;4467;of the kingdom.
 Amos;Amos;7;14;DBY90;en;texte_brut;;;;And
 Amos;Amos;7;14;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h5986;5986;Amos
 Amos;Amos;7;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6030;6030;answered
@@ -1783,7 +1797,9 @@ Amos;Amos;7;14;DBY90;en;texte_brut;;;;was
 Amos;Amos;7;14;DBY90;en;texte_brut;;;;a
 Amos;Amos;7;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h0951;951;herdman,
 Amos;Amos;7;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Construct";16/h1103;1103;and a gatherer
-Amos;Amos;7;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";17/h8256;8256;of sycamore fruit.
+Amos;Amos;7;14;DBY90;en;texte_brut;;;;of
+Amos;Amos;7;14;DBY90;en;texte_brut;;;;sycamore
+Amos;Amos;7;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";17/h8256;8256;fruit.
 Amos;Amos;7;15;DBY90;en;texte_brut;;;;And
 Amos;Amos;7;15;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;Jehovah
 Amos;Amos;7;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";1/h3947;3947;took me
@@ -1841,8 +1857,7 @@ Amos;Amos;7;17;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";20/h3
 Amos;Amos;7;17;DBY90;en;texte_brut;;;;shall
 Amos;Amos;7;17;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";21/h1540;1540;certainly
 Amos;Amos;7;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";22/h1540;1540;go into captivity,
-Amos;Amos;7;17;DBY90;en;texte_brut;;;;out
-Amos;Amos;7;17;DBY90;en;reference;Preposition;23/h5921;5921;of
+Amos;Amos;7;17;DBY90;en;texte_brut;;;;out of
 Amos;Amos;7;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";24/h0127;127;his land.
 Amos;Amos;8;1;DBY90;en;reference;Adverb;1/h3541;3541;Thus
 Amos;Amos;8;1;DBY90;en;texte_brut;;;;did
@@ -1884,9 +1899,10 @@ Amos;Amos;8;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: C
 Amos;Amos;8;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h5002;5002;saith
 Amos;Amos;8;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";7/h0136;136;the Lord
 Amos;Amos;8;3;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3069;3069;Jehovah.
-Amos;Amos;8;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";9/h7227;7227;The
+Amos;Amos;8;3;DBY90;en;texte_brut;;;;The
 Amos;Amos;8;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";10/h6297;6297;dead bodies
-Amos;Amos;8;3;DBY90;en;texte_brut;;;;"shall be many;"
+Amos;Amos;8;3;DBY90;en;texte_brut;;;;shall be
+Amos;Amos;8;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";9/h7227;7227;"many;"
 Amos;Amos;8;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";11/h3605;3605;in every
 Amos;Amos;8;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h4725;4725;place
 Amos;Amos;8;3;DBY90;en;texte_brut;;;;they shall be cast
@@ -1897,8 +1913,7 @@ Amos;Amos;8;4;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Sing
 Amos;Amos;8;4;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";3/h7602;7602;ye that pant
 Amos;Amos;8;4;DBY90;en;texte_brut;;;;after
 Amos;Amos;8;4;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h0034;34;the needy,
-Amos;Amos;8;4;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Hiphil Infinitive Construct";5/h7673;7673;even to cause to
-Amos;Amos;8;4;DBY90;en;texte_brut;;;;fail
+Amos;Amos;8;4;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Hiphil Infinitive Construct";5/h7673;7673;even to cause to fail
 Amos;Amos;8;4;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Construct";6/h6041;6041;the poor
 Amos;Amos;8;4;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";7/h0776;776;of the land,
 Amos;Amos;8;5;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";1/h0559;559;saying,
@@ -1947,14 +1962,16 @@ Amos;Amos;8;8;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;no
 Amos;Amos;8;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";5/h0776;776;the land
 Amos;Amos;8;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";4/h7264;7264;tremble
 Amos;Amos;8;8;DBY90;en;reference;"Preposition ; Particle: Interrogative";1/h5921;5921;for
-Amos;Amos;8;8;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Singular";2/h2063;2063;this,
+Amos;Amos;8;8;DBY90;en;texte_brut;;;;this,
 Amos;Amos;8;8;DBY90;en;texte_brut;;;;and
 Amos;Amos;8;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h3605;3605;every one
 Amos;Amos;8;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";6/h0056;56;mourn
 Amos;Amos;8;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";8/h3427;3427;that dwelleth
 Amos;Amos;8;8;DBY90;en;texte_brut;;;;therein?
-Amos;Amos;8;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Feminine Singular";9/h5927;5927;And it shall wholly rise up
-Amos;Amos;8;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";11/h3605;3605;like
+Amos;Amos;8;8;DBY90;en;texte_brut;;;;And it shall
+Amos;Amos;8;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";11/h3605;3605;wholly
+Amos;Amos;8;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Feminine Singular";9/h5927;5927;rise up
+Amos;Amos;8;8;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Singular";2/h2063;2063;like
 Amos;Amos;8;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Proper Name";10/h2975;2975;"the Nile;"
 Amos;Amos;8;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential Perfect (weqatal) 3rd Person Feminine Singular";12/h1644;1644;and it shall surge
 Amos;Amos;8;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential Perfect (weqatal) 3rd Person Feminine Singular";13/h8257;8257;and sink down,
@@ -2075,7 +2092,9 @@ Amos;Amos;9;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Comm
 Amos;Amos;9;1;DBY90;en;texte_brut;;;;that
 Amos;Amos;9;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";10/h5592;5592;the thresholds
 Amos;Amos;9;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";9/h7493;7493;"may shake;"
-Amos;Amos;9;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";11/h1214;1214;and break all of them
+Amos;Amos;9;1;DBY90;en;texte_brut;;;;and
+Amos;Amos;9;1;DBY90;en;texte_brut;;;;break all of
+Amos;Amos;9;1;DBY90;en;texte_brut;;;;them
 Amos;Amos;9;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";12/h7218;7218;"in pieces, in the head;"
 Amos;Amos;9;1;DBY90;en;texte_brut;;;;and
 Amos;Amos;9;1;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";16/h2026;2026;I will slay
@@ -2085,7 +2104,7 @@ Amos;Amos;9;1;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person
 Amos;Amos;9;1;DBY90;en;texte_brut;;;;of them
 Amos;Amos;9;1;DBY90;en;texte_brut;;;;shall
 Amos;Amos;9;1;DBY90;en;reference;"Particle ; Particle: Negative";17/h3808;3808;not
-Amos;Amos;9;1;DBY90;en;texte_brut;;;;get
+Amos;Amos;9;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";11/h1214;1214;get
 Amos;Amos;9;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";19/h5127;5127;away
 Amos;Amos;9;1;DBY90;en;texte_brut;;;;by flight,
 Amos;Amos;9;1;DBY90;en;texte_brut;;;;and
@@ -2154,7 +2173,9 @@ Amos;Amos;9;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constru
 Amos;Amos;9;5;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";9/h3427;3427;that dwell
 Amos;Amos;9;5;DBY90;en;texte_brut;;;;therein
 Amos;Amos;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";7/h0056;56;"shall mourn;"
-Amos;Amos;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";10/h5927;5927;and it shall wholly rise up
+Amos;Amos;9;5;DBY90;en;texte_brut;;;;and it shall
+Amos;Amos;9;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";12/h3605;3605;wholly
+Amos;Amos;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";10/h5927;5927;rise up
 Amos;Amos;9;5;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Proper Name";11/h2975;2975;like the Nile,
 Amos;Amos;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";13/h8257;8257;and sink down
 Amos;Amos;9;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";14/h2975;2975;as the river
@@ -2228,7 +2249,8 @@ Amos;Amos;9;9;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine 
 Amos;Amos;9;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Perfect (qatal) First Person Common Singular";5/h5128;5128;and I will shake
 Amos;Amos;9;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h1004;1004;the house
 Amos;Amos;9;9;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3478;3478;of Israel
-Amos;Amos;9;9;DBY90;en;texte_brut;;;;to and fro
+Amos;Amos;9;9;DBY90;en;texte_brut;;;;to and
+Amos;Amos;9;9;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";11/h5128;5128;fro
 Amos;Amos;9;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h3605;3605;among all
 Amos;Amos;9;9;DBY90;en;texte_brut;;;;the
 Amos;Amos;9;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";7/h1471;1471;nations,

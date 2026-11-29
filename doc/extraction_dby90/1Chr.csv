@@ -315,7 +315,7 @@
 1Chr;1 Chroniques;1;42;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h1787;1787;of Dishan:
 1Chr;1 Chroniques;1;42;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h5780;5780;Uz
 1Chr;1 Chroniques;1;42;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";9/h0765;765;and Aran.
-1Chr;1 Chroniques;1;43;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Common Plural";1/h0428;428;And these
+1Chr;1 Chroniques;1;43;DBY90;en;texte_brut;;;;And these
 1Chr;1 Chroniques;1;43;DBY90;en;texte_brut;;;;are
 1Chr;1 Chroniques;1;43;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h4428;4428;the kings
 1Chr;1 Chroniques;1;43;DBY90;en;reference;"Particle ; Particle: Relative";3/h0834;834;that
@@ -971,7 +971,7 @@
 1Chr;1 Chroniques;2;55;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h0001;1;the father
 1Chr;1 Chroniques;2;55;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";13/h1004;1004;of the house
 1Chr;1 Chroniques;2;55;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h7394;7394;of Rechab.
-1Chr;1 Chroniques;3;1;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Common Plural";1/h0428;428;And these
+1Chr;1 Chroniques;3;1;DBY90;en;texte_brut;;;;And these
 1Chr;1 Chroniques;3;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h1961;1961;are
 1Chr;1 Chroniques;3;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";3/h1121;1121;the sons
 1Chr;1 Chroniques;3;1;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h1732;1732;of David,
@@ -1260,8 +1260,7 @@
 1Chr;1 Chroniques;4;9;DBY90;en;texte_brut;;;;And
 1Chr;1 Chroniques;4;9;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3258;3258;Jabez
 1Chr;1 Chroniques;4;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;was
-1Chr;1 Chroniques;4;9;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";3/h3513;3513;more
-1Chr;1 Chroniques;4;9;DBY90;en;texte_brut;;;;honoured
+1Chr;1 Chroniques;4;9;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";3/h3513;3513;more honoured
 1Chr;1 Chroniques;4;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0251;251;"than his brethren;"
 1Chr;1 Chroniques;4;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h0517;517;and his mother
 1Chr;1 Chroniques;4;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";6/h7121;7121;called
@@ -1397,7 +1396,8 @@
 1Chr;1 Chroniques;4;19;DBY90;en;texte_brut;;;;of
 1Chr;1 Chroniques;4;19;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;4;19;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";2/h0802;802;wife
-1Chr;1 Chroniques;4;19;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1940;1940;of Hodijah,
+1Chr;1 Chroniques;4;19;DBY90;en;texte_brut;;;;of
+1Chr;1 Chroniques;4;19;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1940;1940;Hodijah,
 1Chr;1 Chroniques;4;19;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";4/h0269;269;the sister
 1Chr;1 Chroniques;4;19;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h5163;5163;of Naham:
 1Chr;1 Chroniques;4;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h0001;1;the father
@@ -1436,7 +1436,7 @@
 1Chr;1 Chroniques;4;22;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";4/h3101;3101;and Joash,
 1Chr;1 Chroniques;4;22;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";5/h8315;8315;and Saraph,
 1Chr;1 Chroniques;4;22;DBY90;en;reference;"Particle ; Particle: Relative";6/h0834;834;who
-1Chr;1 Chroniques;4;22;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";7/h1166;1166;ruled over
+1Chr;1 Chroniques;4;22;DBY90;en;texte_brut;;;;ruled over
 1Chr;1 Chroniques;4;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";8/h4124;4124;Moab,
 1Chr;1 Chroniques;4;22;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";9/h3433;3433, 3433;and Jashubi-lehem.
 1Chr;1 Chroniques;4;22;DBY90;en;texte_brut;;;;And
@@ -1528,7 +1528,7 @@
 1Chr;1 Chroniques;4;33;DBY90;en;reference;"Particle ; Particle: Relative";3/h0834;834;that
 1Chr;1 Chroniques;4;33;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;4;33;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";4/h5439;5439;round about
-1Chr;1 Chroniques;4;33;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Common Plural";6/h0428;428;these
+1Chr;1 Chroniques;4;33;DBY90;en;texte_brut;;;;these
 1Chr;1 Chroniques;4;33;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";5/h5892;5892;cities,
 1Chr;1 Chroniques;4;33;DBY90;en;reference;Preposition;7/h5704;5704;as far as
 1Chr;1 Chroniques;4;33;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h1168;1168;Baal.
@@ -1578,7 +1578,7 @@
 1Chr;1 Chroniques;4;38;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";5/h4940;4940;"in their families;"
 1Chr;1 Chroniques;4;38;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;4;38;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h0001;1;their fathers'
-1Chr;1 Chroniques;4;38;DBY90;en;texte_brut;;;;houses
+1Chr;1 Chroniques;4;38;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";6/h1004;1004;houses
 1Chr;1 Chroniques;4;38;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";8/h6555;6555;increased
 1Chr;1 Chroniques;4;38;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Absolute";9/h7230;7230;greatly.
 1Chr;1 Chroniques;4;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h3212;3212;And they went
@@ -1669,12 +1669,12 @@
 1Chr;1 Chroniques;5;1;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h7205;7205;of Reuben
 1Chr;1 Chroniques;5;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1060;1060;the firstborn
 1Chr;1 Chroniques;5;1;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3478;3478;of Israel
-1Chr;1 Chroniques;5;1;DBY90;en;reference;Conjunction;5/h3588;3588;(for
+1Chr;1 Chroniques;5;1;DBY90;en;texte_brut;;;;(for
 1Chr;1 Chroniques;5;1;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";6/h1931;1931;he
 1Chr;1 Chroniques;5;1;DBY90;en;texte_brut;;;;was
 1Chr;1 Chroniques;5;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h1060;1060;"the firstborn;"
 1Chr;1 Chroniques;5;1;DBY90;en;texte_brut;;;;but,
-1Chr;1 Chroniques;5;1;DBY90;en;texte_brut;;;;inasmuch
+1Chr;1 Chroniques;5;1;DBY90;en;reference;Conjunction;5/h3588;3588;inasmuch
 1Chr;1 Chroniques;5;1;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Piel Infinitive Construct";8/h2490;2490;as he defiled
 1Chr;1 Chroniques;5;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h0001;1;his father's
 1Chr;1 Chroniques;5;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";9/h3326;3326;bed,
@@ -1692,10 +1692,10 @@
 1Chr;1 Chroniques;5;2;DBY90;en;reference;Conjunction;1/h3588;3588;for
 1Chr;1 Chroniques;5;2;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3063;3063;Judah
 1Chr;1 Chroniques;5;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h1396;1396;prevailed
-1Chr;1 Chroniques;5;2;DBY90;en;texte_brut;;;;among
+1Chr;1 Chroniques;5;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";6/h4480;4480;among
 1Chr;1 Chroniques;5;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0251;251;his brethren,
 1Chr;1 Chroniques;5;2;DBY90;en;texte_brut;;;;and
-1Chr;1 Chroniques;5;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";6/h4480;4480;of him
+1Chr;1 Chroniques;5;2;DBY90;en;texte_brut;;;;of him
 1Chr;1 Chroniques;5;2;DBY90;en;texte_brut;;;;was
 1Chr;1 Chroniques;5;2;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Absolute";5/h5057;5057;the prince,
 1Chr;1 Chroniques;5;2;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Both Singular Absolute";7/h1062;1062;but the birthright
@@ -1760,13 +1760,15 @@
 1Chr;1 Chroniques;5;8;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";13/h1186;1186;"and Baal-meon;"
 1Chr;1 Chroniques;5;9;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";1/h4217;4217;and eastward
 1Chr;1 Chroniques;5;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h3427;3427;he dwelt
-1Chr;1 Chroniques;5;9;DBY90;en;texte_brut;;;;as far as
+1Chr;1 Chroniques;5;9;DBY90;en;texte_brut;;;;as
+1Chr;1 Chroniques;5;9;DBY90;en;reference;Preposition;6/h4480;4480;far
+1Chr;1 Chroniques;5;9;DBY90;en;texte_brut;;;;as
 1Chr;1 Chroniques;5;9;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;5;9;DBY90;en;texte_brut;;;;entrance
 1Chr;1 Chroniques;5;9;DBY90;en;reference;Preposition;3/h5704;5704;to
 1Chr;1 Chroniques;5;9;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;5;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute ; Suffix: Directional He";5/h4057;4057;wilderness
-1Chr;1 Chroniques;5;9;DBY90;en;reference;Preposition;6/h4480;4480;from
+1Chr;1 Chroniques;5;9;DBY90;en;texte_brut;;;;from
 1Chr;1 Chroniques;5;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h5104;5104;the river
 1Chr;1 Chroniques;5;9;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h6578;6578;"Euphrates;"
 1Chr;1 Chroniques;5;9;DBY90;en;reference;Conjunction;9/h3588;3588;for
@@ -1778,7 +1780,7 @@
 1Chr;1 Chroniques;5;10;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h7586;7586;of Saul
 1Chr;1 Chroniques;5;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";3/h6213;6213;they made
 1Chr;1 Chroniques;5;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h4421;4421;war
-1Chr;1 Chroniques;5;10;DBY90;en;reference;Preposition;5/h5973;5973;with
+1Chr;1 Chroniques;5;10;DBY90;en;texte_brut;;;;with
 1Chr;1 Chroniques;5;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";6/h1905;1905;the Hagarites,
 1Chr;1 Chroniques;5;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";7/h5307;5307;who fell
 1Chr;1 Chroniques;5;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";8/h3027;3027;"by their hand;"
@@ -1786,7 +1788,7 @@
 1Chr;1 Chroniques;5;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";10/h0168;168;in their tents
 1Chr;1 Chroniques;5;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h3605;3605, 5921, 6440;throughout
 1Chr;1 Chroniques;5;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h4217;4217;the east
-1Chr;1 Chroniques;5;10;DBY90;en;texte_brut;;;;side
+1Chr;1 Chroniques;5;10;DBY90;en;reference;Preposition;5/h5973;5973;side
 1Chr;1 Chroniques;5;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Proper Name";13/h1568;1568;of Gilead.
 1Chr;1 Chroniques;5;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";1/h1121;1121;And the children
 1Chr;1 Chroniques;5;11;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1410;1410;of Gad
@@ -1807,10 +1809,9 @@
 1Chr;1 Chroniques;5;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";6/h8202;8202;and Shaphat
 1Chr;1 Chroniques;5;12;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Proper Name";7/h1316;1316;in Bashan.
 1Chr;1 Chroniques;5;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";1/h0251;251;And their brethren
-1Chr;1 Chroniques;5;13;DBY90;en;texte_brut;;;;according
-1Chr;1 Chroniques;5;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h1004;1004;to
+1Chr;1 Chroniques;5;13;DBY90;en;texte_brut;;;;according to
 1Chr;1 Chroniques;5;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h0001;1;their fathers'
-1Chr;1 Chroniques;5;13;DBY90;en;texte_brut;;;;houses
+1Chr;1 Chroniques;5;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h1004;1004;houses
 1Chr;1 Chroniques;5;13;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;5;13;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h4317;4317;Michael,
 1Chr;1 Chroniques;5;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";5/h4918;4918;and Meshullam,
@@ -1881,7 +1882,8 @@
 1Chr;1 Chroniques;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h2428;2428;valiant
 1Chr;1 Chroniques;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";8/h1121;1121;men,
 1Chr;1 Chroniques;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h0582;582;men
-1Chr;1 Chroniques;5;18;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";11/h5375;5375;who carried
+1Chr;1 Chroniques;5;18;DBY90;en;texte_brut;;;;who
+1Chr;1 Chroniques;5;18;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";11/h5375;5375;carried
 1Chr;1 Chroniques;5;18;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";12/h4043;4043;shield
 1Chr;1 Chroniques;5;18;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";13/h2719;2719;and sword,
 1Chr;1 Chroniques;5;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Construct";14/h1869;1869;drawing
@@ -1937,7 +1939,8 @@
 1Chr;1 Chroniques;5;21;DBY90;en;texte_brut;;;;and a
 1Chr;1 Chroniques;5;21;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";13/h3967;3967;hundred
 1Chr;1 Chroniques;5;21;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";14/h0505;505;thousand
-1Chr;1 Chroniques;5;21;DBY90;en;texte_brut;;;;human souls.
+1Chr;1 Chroniques;5;21;DBY90;en;texte_brut;;;;human
+1Chr;1 Chroniques;5;21;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Singular Construct";12/h5315;5315, 120;souls.
 1Chr;1 Chroniques;5;22;DBY90;en;reference;Conjunction;1/h3588;3588;For
 1Chr;1 Chroniques;5;22;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h5307;5307;there fell down
 1Chr;1 Chroniques;5;22;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";3/h7227;7227;many
@@ -1962,13 +1965,14 @@
 1Chr;1 Chroniques;5;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";10/h8149;8149;and Senir,
 1Chr;1 Chroniques;5;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";11/h2022;2022;and mount
 1Chr;1 Chroniques;5;23;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h2768;2768;"Hermon;"
-1Chr;1 Chroniques;5;23;DBY90;en;texte_brut;;;;they were many.
+1Chr;1 Chroniques;5;23;DBY90;en;texte_brut;;;;they were
+1Chr;1 Chroniques;5;23;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";14/h7235;7235;many.
 1Chr;1 Chroniques;5;24;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Common Plural";1/h0428;428;And these
 1Chr;1 Chroniques;5;24;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;5;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h7218;7218;the heads
 1Chr;1 Chroniques;5;24;DBY90;en;texte_brut;;;;of
 1Chr;1 Chroniques;5;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h0001;1;their fathers'
-1Chr;1 Chroniques;5;24;DBY90;en;texte_brut;;;;houses:
+1Chr;1 Chroniques;5;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1004;1004;houses:
 1Chr;1 Chroniques;5;24;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";5/h6081;6081;Epher,
 1Chr;1 Chroniques;5;24;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";6/h3469;3469;and Jishi,
 1Chr;1 Chroniques;5;24;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";7/h0447;447;and Eliel,
@@ -1984,7 +1988,7 @@
 1Chr;1 Chroniques;5;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";17/h7218;7218;heads
 1Chr;1 Chroniques;5;24;DBY90;en;texte_brut;;;;of
 1Chr;1 Chroniques;5;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";19/h0001;1;their fathers'
-1Chr;1 Chroniques;5;24;DBY90;en;texte_brut;;;;houses.
+1Chr;1 Chroniques;5;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";18/h1004;1004;houses.
 1Chr;1 Chroniques;5;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h4603;4603;And they transgressed
 1Chr;1 Chroniques;5;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";2/h0430;430;against the God
 1Chr;1 Chroniques;5;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h0001;1;of their fathers,
@@ -2448,11 +2452,10 @@
 1Chr;1 Chroniques;6;53;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h1121;1121;his son,
 1Chr;1 Chroniques;6;53;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h0290;290;Ahimaaz
 1Chr;1 Chroniques;6;53;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h1121;1121;his son.
-1Chr;1 Chroniques;6;54;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Common Plural";1/h0428;428;And these
+1Chr;1 Chroniques;6;54;DBY90;en;texte_brut;;;;And these
 1Chr;1 Chroniques;6;54;DBY90;en;texte_brut;;;;are
 1Chr;1 Chroniques;6;54;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";2/h4186;4186;their dwelling-places
-1Chr;1 Chroniques;6;54;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h2918;2918;according to their encampments,
-1Chr;1 Chroniques;6;54;DBY90;en;texte_brut;;;;within
+1Chr;1 Chroniques;6;54;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h2918;2918;according to their encampments, within
 1Chr;1 Chroniques;6;54;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h1366;1366;their borders.
 1Chr;1 Chroniques;6;54;DBY90;en;texte_brut;;;;For
 1Chr;1 Chroniques;6;54;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";5/h1121;1121;the sons
@@ -2538,15 +2541,17 @@
 1Chr;1 Chroniques;6;60;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";12/h0853;853;and
 1Chr;1 Chroniques;6;60;DBY90;en;texte_brut;;;;its
 1Chr;1 Chroniques;6;60;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";13/h4054;4054;suburbs:
-1Chr;1 Chroniques;6;60;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3605;3605;all
+1Chr;1 Chroniques;6;60;DBY90;en;texte_brut;;;;all
 1Chr;1 Chroniques;6;60;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";15/h5892;5892;their cities,
 1Chr;1 Chroniques;6;60;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";16/h7969;7969, 6240;thirteen
 1Chr;1 Chroniques;6;60;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";17/h5892;5892;cities,
-1Chr;1 Chroniques;6;60;DBY90;en;texte_brut;;;;according to their
+1Chr;1 Chroniques;6;60;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3605;3605;according
+1Chr;1 Chroniques;6;60;DBY90;en;texte_brut;;;;to their
 1Chr;1 Chroniques;6;60;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";18/h4940;4940;families.
 1Chr;1 Chroniques;6;61;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Plural Construct";1/h1121;1121;And to the children
 1Chr;1 Chroniques;6;61;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h6955;6955;of Kohath
-1Chr;1 Chroniques;6;61;DBY90;en;texte_brut;;;;that remained
+1Chr;1 Chroniques;6;61;DBY90;en;texte_brut;;;;that
+1Chr;1 Chroniques;6;61;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Niphal Participle Active Masculine Plural Absolute";3/h3498;3498;remained
 1Chr;1 Chroniques;6;61;DBY90;en;mot_ajoute;;;;[were given]
 1Chr;1 Chroniques;6;61;DBY90;en;texte_brut;;;;by
 1Chr;1 Chroniques;6;61;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";10/h1486;1486;lot
@@ -2673,7 +2678,8 @@
 1Chr;1 Chroniques;6;70;DBY90;en;texte_brut;;;;of the
 1Chr;1 Chroniques;6;70;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";12/h1121;1121;children of
 1Chr;1 Chroniques;6;70;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h6955;6955;Kohath
-1Chr;1 Chroniques;6;70;DBY90;en;texte_brut;;;;that remained.
+1Chr;1 Chroniques;6;70;DBY90;en;texte_brut;;;;that
+1Chr;1 Chroniques;6;70;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Niphal Participle Active Masculine Plural Absolute";14/h3498;3498;remained.
 1Chr;1 Chroniques;6;71;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";1/h1121;1121;To the children
 1Chr;1 Chroniques;6;71;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1647;1647;of Gershom
 1Chr;1 Chroniques;6;71;DBY90;en;mot_ajoute;;;;[were given]
@@ -2753,7 +2759,8 @@
 1Chr;1 Chroniques;6;77;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;6;77;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";1/h1121;1121;children
 1Chr;1 Chroniques;6;77;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h4847;4847;of Merari
-1Chr;1 Chroniques;6;77;DBY90;en;texte_brut;;;;that remained
+1Chr;1 Chroniques;6;77;DBY90;en;texte_brut;;;;that
+1Chr;1 Chroniques;6;77;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Niphal Participle Active Masculine Plural Absolute";3/h3498;3498;remained
 1Chr;1 Chroniques;6;77;DBY90;en;mot_ajoute;;;;[were given]
 1Chr;1 Chroniques;6;77;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h4294;4294;out of the tribe
 1Chr;1 Chroniques;6;77;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h2074;2074;of Zebulun,
@@ -2866,10 +2873,10 @@
 1Chr;1 Chroniques;7;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";11/h7218;7218;chief men.
 1Chr;1 Chroniques;7;4;DBY90;en;reference;"Preposition ; Conjunction ; Suffix: Pronominal 3rd Person Masculine Plural";1/h5921;5921;And with them
 1Chr;1 Chroniques;7;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";2/h8435;8435;by their generations,
-1Chr;1 Chroniques;7;4;DBY90;en;texte_brut;;;;according
-1Chr;1 Chroniques;7;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h1004;1004;to
+1Chr;1 Chroniques;7;4;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Masculine Singular Absolute";9/h8337;8337;according
+1Chr;1 Chroniques;7;4;DBY90;en;texte_brut;;;;to
 1Chr;1 Chroniques;7;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h0001;1;their fathers'
-1Chr;1 Chroniques;7;4;DBY90;en;texte_brut;;;;houses,
+1Chr;1 Chroniques;7;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h1004;1004;houses,
 1Chr;1 Chroniques;7;4;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;7;4;DBY90;en;texte_brut;;;;military
 1Chr;1 Chroniques;7;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";5/h1416;1416;bands
@@ -2907,7 +2914,7 @@
 1Chr;1 Chroniques;7;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";9/h7218;7218;heads
 1Chr;1 Chroniques;7;7;DBY90;en;texte_brut;;;;of
 1Chr;1 Chroniques;7;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";11/h0001;1;fathers'
-1Chr;1 Chroniques;7;7;DBY90;en;texte_brut;;;;houses,
+1Chr;1 Chroniques;7;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h1004;1004;houses,
 1Chr;1 Chroniques;7;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Construct";12/h1368;1368;mighty
 1Chr;1 Chroniques;7;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";13/h2428;2428;"men of valour;"
 1Chr;1 Chroniques;7;7;DBY90;en;texte_brut;;;;and they were
@@ -2941,7 +2948,7 @@
 1Chr;1 Chroniques;7;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";3/h7218;7218;heads
 1Chr;1 Chroniques;7;9;DBY90;en;texte_brut;;;;of
 1Chr;1 Chroniques;7;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";5/h0001;1;their fathers'
-1Chr;1 Chroniques;7;9;DBY90;en;texte_brut;;;;houses,
+1Chr;1 Chroniques;7;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h1004;1004;houses,
 1Chr;1 Chroniques;7;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Construct";6/h1368;1368;mighty men
 1Chr;1 Chroniques;7;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h2428;2428;of valour,
 1Chr;1 Chroniques;7;9;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";8/h6242;6242;twenty
@@ -2996,7 +3003,9 @@
 1Chr;1 Chroniques;7;14;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h0844;844;Asriel,
 1Chr;1 Chroniques;7;14;DBY90;en;reference;"Particle ; Particle: Relative";4/h0834;834;...whom
 1Chr;1 Chroniques;7;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";5/h3205;3205;"she bore;"
-1Chr;1 Chroniques;7;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h6370;6370;his Syrian concubine
+1Chr;1 Chroniques;7;14;DBY90;en;texte_brut;;;;his
+1Chr;1 Chroniques;7;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Feminine Singular Absolute";7/h0761;761;Syrian
+1Chr;1 Chroniques;7;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h6370;6370;concubine
 1Chr;1 Chroniques;7;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";8/h3205;3205;bore
 1Chr;1 Chroniques;7;14;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h4353;4353;Machir
 1Chr;1 Chroniques;7;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h0001;1;the father
@@ -3115,10 +3124,10 @@
 1Chr;1 Chroniques;7;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h7121;7121;and he called
 1Chr;1 Chroniques;7;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h8034;8034;his name
 1Chr;1 Chroniques;7;23;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h1283;1283;Beriah,
-1Chr;1 Chroniques;7;23;DBY90;en;reference;Conjunction;10/h3588;3588;for
+1Chr;1 Chroniques;7;23;DBY90;en;texte_brut;;;;for
 1Chr;1 Chroniques;7;23;DBY90;en;mot_ajoute;;;;[he was born]
-1Chr;1 Chroniques;7;23;DBY90;en;texte_brut;;;;when calamity
-1Chr;1 Chroniques;7;23;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";12/h1961;1961;was
+1Chr;1 Chroniques;7;23;DBY90;en;reference;Conjunction;10/h3588;3588;when
+1Chr;1 Chroniques;7;23;DBY90;en;texte_brut;;;;calamity was
 1Chr;1 Chroniques;7;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";13/h1004;1004;in his house.
 1Chr;1 Chroniques;7;24;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";1/h1323;1323;And his daughter
 1Chr;1 Chroniques;7;24;DBY90;en;texte_brut;;;;was
@@ -3132,7 +3141,9 @@
 1Chr;1 Chroniques;7;24;DBY90;en;texte_brut;;;;Uzzen-sheerah.
 1Chr;1 Chroniques;7;25;DBY90;en;texte_brut;;;;And
 1Chr;1 Chroniques;7;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h1121;1121;his son
-1Chr;1 Chroniques;7;25;DBY90;en;texte_brut;;;;was Rephah, and
+1Chr;1 Chroniques;7;25;DBY90;en;texte_brut;;;;was
+1Chr;1 Chroniques;7;25;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h7506;7506;Rephah,
+1Chr;1 Chroniques;7;25;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;7;25;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";3/h7566;7566;Resheph,
 1Chr;1 Chroniques;7;25;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";4/h8520;8520;and Telah
 1Chr;1 Chroniques;7;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h1121;1121;his son,
@@ -3157,9 +3168,7 @@
 1Chr;1 Chroniques;7;28;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h5295;5295;Naaran,
 1Chr;1 Chroniques;7;28;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";7/h4628;4628;and westward
 1Chr;1 Chroniques;7;28;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h1507;1507;Gezer
-1Chr;1 Chroniques;7;28;DBY90;en;texte_brut;;;;and
-1Chr;1 Chroniques;7;28;DBY90;en;texte_brut;;;;its dependent villages,
-1Chr;1 Chroniques;7;28;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";9/h1323;1323;and
+1Chr;1 Chroniques;7;28;DBY90;en;texte_brut;;;;and its dependent villages, and
 1Chr;1 Chroniques;7;28;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";10/h7927;7927;Shechem
 1Chr;1 Chroniques;7;28;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";11/h1323;1323;and its dependent villages as far as
 1Chr;1 Chroniques;7;28;DBY90;en;reference;Preposition;12/h5704;5704;to
@@ -3256,7 +3265,7 @@
 1Chr;1 Chroniques;7;39;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";4/h2592;2592;and Hanniel,
 1Chr;1 Chroniques;7;39;DBY90;en;texte_brut;;;;and Rizia.
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h3605;3605;All
-1Chr;1 Chroniques;7;40;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";2/h0428;428;these
+1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;these
 1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";3/h1121;1121;the sons
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h0836;836;of Asher,
@@ -3265,7 +3274,7 @@
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";7/h0001;1;fathers'
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h1004;1004;houses,
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Absolute";8/h1305;1305;choice
-1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;men,
+1Chr;1 Chroniques;7;40;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";2/h0428;428;men,
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Construct";9/h1368;1368;mighty
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h2428;2428;of valour,
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";11/h7218;7218;chiefs
@@ -3273,9 +3282,12 @@
 1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;And
 1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;their
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";16/h4557;4557;number
-1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;according to their
-1Chr;1 Chroniques;7;40;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";13/h3187;3187;genealogy,
-1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;registered as fit for service for
+1Chr;1 Chroniques;7;40;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Masculine Singular Absolute";19/h8337;8337;according
+1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;to
+1Chr;1 Chroniques;7;40;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";13/h3187;3187;their genealogy,
+1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;registered as fit for
+1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;service
+1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;for
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";14/h6635;6635;war,
 1Chr;1 Chroniques;7;40;DBY90;en;texte_brut;;;;was
 1Chr;1 Chroniques;7;40;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";18/h6242;6242;twenty-six
@@ -3382,8 +3394,7 @@
 1Chr;1 Chroniques;8;12;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h0207;207;Ono,
 1Chr;1 Chroniques;8;12;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";9/h0853;853;and
 1Chr;1 Chroniques;8;12;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3850;3850;Lod
-1Chr;1 Chroniques;8;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";11/h1323;1323;and
-1Chr;1 Chroniques;8;12;DBY90;en;texte_brut;;;;"its dependent villages;"
+1Chr;1 Chroniques;8;12;DBY90;en;texte_brut;;;;"and its dependent villages;"
 1Chr;1 Chroniques;8;13;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;8;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h1283;1283;Beriah,
 1Chr;1 Chroniques;8;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";2/h8087;8087;and Shema,
@@ -3456,7 +3467,9 @@
 1Chr;1 Chroniques;8;27;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3395;3395;of Jeroham.
 1Chr;1 Chroniques;8;28;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";1/h0428;428;These
 1Chr;1 Chroniques;8;28;DBY90;en;texte_brut;;;;were
-1Chr;1 Chroniques;8;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h0001;1;the chief fathers,
+1Chr;1 Chroniques;8;28;DBY90;en;texte_brut;;;;the
+1Chr;1 Chroniques;8;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h7218;7218;chief
+1Chr;1 Chroniques;8;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h0001;1;fathers,
 1Chr;1 Chroniques;8;28;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h8435;8435;according to their generations,
 1Chr;1 Chroniques;8;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";5/h7218;7218;principal
 1Chr;1 Chroniques;8;28;DBY90;en;texte_brut;;;;"men;"
@@ -3704,7 +3717,7 @@
 1Chr;1 Chroniques;9;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";11/h0001;1;fathers
 1Chr;1 Chroniques;9;9;DBY90;en;texte_brut;;;;in
 1Chr;1 Chroniques;9;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";13/h0001;1;their fathers'
-1Chr;1 Chroniques;9;9;DBY90;en;texte_brut;;;;houses.
+1Chr;1 Chroniques;9;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";12/h1004;1004;houses.
 1Chr;1 Chroniques;9;10;DBY90;en;reference;"Preposition ; Conjunction";1/h4480;4480;And of
 1Chr;1 Chroniques;9;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h3548;3548;the priests:
 1Chr;1 Chroniques;9;10;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3048;3048;Jedaiah,
@@ -3748,7 +3761,7 @@
 1Chr;1 Chroniques;9;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h7218;7218;heads
 1Chr;1 Chroniques;9;13;DBY90;en;texte_brut;;;;of
 1Chr;1 Chroniques;9;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h0001;1;their fathers'
-1Chr;1 Chroniques;9;13;DBY90;en;texte_brut;;;;houses,
+1Chr;1 Chroniques;9;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h1004;1004;houses,
 1Chr;1 Chroniques;9;13;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";5/h0505;505;a thousand
 1Chr;1 Chroniques;9;13;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Feminine Singular Absolute";6/h7651;7651;and seven
 1Chr;1 Chroniques;9;13;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";7/h3967;3967;hundred
@@ -3864,7 +3877,7 @@
 1Chr;1 Chroniques;9;21;DBY90;en;texte_brut;;;;to
 1Chr;1 Chroniques;9;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h0168;168;the tent
 1Chr;1 Chroniques;9;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h4150;4150;of meeting.
-1Chr;1 Chroniques;9;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";1/h3605;3605;All these
+1Chr;1 Chroniques;9;22;DBY90;en;texte_brut;;;;All these
 1Chr;1 Chroniques;9;22;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Passive Masculine Plural Absolute";2/h1305;1305;chosen
 1Chr;1 Chroniques;9;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";3/h7778;7778;to be doorkeepers
 1Chr;1 Chroniques;9;22;DBY90;en;texte_brut;;;;at
@@ -3876,7 +3889,8 @@
 1Chr;1 Chroniques;9;22;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;9;22;DBY90;en;texte_brut;;;;registered
 1Chr;1 Chroniques;9;22;DBY90;en;reference;"Verb ; Verb: Hithpael Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";9/h3187;3187;by genealogy
-1Chr;1 Chroniques;9;22;DBY90;en;texte_brut;;;;according to
+1Chr;1 Chroniques;9;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";1/h3605;3605;according
+1Chr;1 Chroniques;9;22;DBY90;en;texte_brut;;;;to
 1Chr;1 Chroniques;9;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";8/h2691;2691;their villages:
 1Chr;1 Chroniques;9;22;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h1732;1732;David
 1Chr;1 Chroniques;9;22;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";13/h8050;8050;and Samuel
@@ -3891,7 +3905,8 @@
 1Chr;1 Chroniques;9;23;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;of Jehovah,
 1Chr;1 Chroniques;9;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";7/h1004;1004;the house
 1Chr;1 Chroniques;9;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h0168;168;of the tent,
-1Chr;1 Chroniques;9;23;DBY90;en;texte_brut;;;;to keep watch there.
+1Chr;1 Chroniques;9;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Absolute";9/h4931;4931;to keep watch
+1Chr;1 Chroniques;9;23;DBY90;en;texte_brut;;;;there.
 1Chr;1 Chroniques;9;24;DBY90;en;texte_brut;;;;At
 1Chr;1 Chroniques;9;24;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Feminine Singular Absolute";1/h0702;702;the four
 1Chr;1 Chroniques;9;24;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";2/h7307;7307;quarters
@@ -3935,11 +3950,13 @@
 1Chr;1 Chroniques;9;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h1004;1004;house
 1Chr;1 Chroniques;9;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";15/h0430;430;"of God;"
 1Chr;1 Chroniques;9;27;DBY90;en;texte_brut;;;;for
-1Chr;1 Chroniques;9;27;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";4/h3885;3885;they stayed
+1Chr;1 Chroniques;9;27;DBY90;en;texte_brut;;;;they
+1Chr;1 Chroniques;9;27;DBY90;en;texte_brut;;;;stayed
 1Chr;1 Chroniques;9;27;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Plural Construct";1/h5439;5439;round about
 1Chr;1 Chroniques;9;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h1004;1004;the house
 1Chr;1 Chroniques;9;27;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";3/h0430;430;of God
-1Chr;1 Chroniques;9;27;DBY90;en;texte_brut;;;;during the night,
+1Chr;1 Chroniques;9;27;DBY90;en;texte_brut;;;;during the
+1Chr;1 Chroniques;9;27;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";4/h3885;3885;night,
 1Chr;1 Chroniques;9;27;DBY90;en;reference;Conjunction;5/h3588;3588;because
 1Chr;1 Chroniques;9;27;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h4931;4931;the charge
 1Chr;1 Chroniques;9;27;DBY90;en;texte_brut;;;;was
@@ -3954,9 +3971,9 @@
 1Chr;1 Chroniques;9;28;DBY90;en;mot_ajoute;;;;[part]
 1Chr;1 Chroniques;9;28;DBY90;en;texte_brut;;;;of them
 1Chr;1 Chroniques;9;28;DBY90;en;reference;Preposition;1/h5921;5921;had the charge
-1Chr;1 Chroniques;9;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h3627;3627;of
+1Chr;1 Chroniques;9;28;DBY90;en;texte_brut;;;;of
 1Chr;1 Chroniques;9;28;DBY90;en;texte_brut;;;;the
-1Chr;1 Chroniques;9;28;DBY90;en;texte_brut;;;;instruments
+1Chr;1 Chroniques;9;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h3627;3627;instruments
 1Chr;1 Chroniques;9;28;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h5656;5656;of service,
 1Chr;1 Chroniques;9;28;DBY90;en;reference;Conjunction;4/h3588;3588;for
 1Chr;1 Chroniques;9;28;DBY90;en;texte_brut;;;;by
@@ -3965,18 +3982,22 @@
 1Chr;1 Chroniques;9;28;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;9;28;DBY90;en;texte_brut;;;;by
 1Chr;1 Chroniques;9;28;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";5/h4557;4557;number
-1Chr;1 Chroniques;9;28;DBY90;en;texte_brut;;;;they brought them
-1Chr;1 Chroniques;9;28;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal 3rd Person Masculine Plural";8/h3318;3318;out.
+1Chr;1 Chroniques;9;28;DBY90;en;texte_brut;;;;they
+1Chr;1 Chroniques;9;28;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal 3rd Person Masculine Plural";8/h3318;3318;brought
+1Chr;1 Chroniques;9;28;DBY90;en;texte_brut;;;;them
+1Chr;1 Chroniques;9;28;DBY90;en;texte_brut;;;;out.
 1Chr;1 Chroniques;9;29;DBY90;en;mot_ajoute;;;;[Part]
 1Chr;1 Chroniques;9;29;DBY90;en;texte_brut;;;;of them also
 1Chr;1 Chroniques;9;29;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;9;29;DBY90;en;reference;"Verb ; Verb: Pael Participle Passive Masculine Plural Absolute";1/h4487;4487;appointed
-1Chr;1 Chroniques;9;29;DBY90;en;reference;Preposition;2/h5921;5921;over
+1Chr;1 Chroniques;9;29;DBY90;en;texte_brut;;;;over
 1Chr;1 Chroniques;9;29;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";3/h3627;3627;the vessels,
 1Chr;1 Chroniques;9;29;DBY90;en;reference;"Preposition ; Conjunction";4/h5921;5921;and
 1Chr;1 Chroniques;9;29;DBY90;en;texte_brut;;;;over
 1Chr;1 Chroniques;9;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h3605;3605;all
-1Chr;1 Chroniques;9;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";6/h3627;3627;the holy instruments,
+1Chr;1 Chroniques;9;29;DBY90;en;texte_brut;;;;the
+1Chr;1 Chroniques;9;29;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h6944;6944;holy
+1Chr;1 Chroniques;9;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";6/h3627;3627;instruments,
 1Chr;1 Chroniques;9;29;DBY90;en;reference;"Preposition ; Conjunction";8/h5921;5921;and
 1Chr;1 Chroniques;9;29;DBY90;en;texte_brut;;;;over
 1Chr;1 Chroniques;9;29;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";9/h5560;5560;the fine flour,
@@ -4000,9 +4021,7 @@
 1Chr;1 Chroniques;9;31;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h1060;1060;the firstborn
 1Chr;1 Chroniques;9;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h7967;7967;of Shallum
 1Chr;1 Chroniques;9;31;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";7/h7145;7145;the Korahite,
-1Chr;1 Chroniques;9;31;DBY90;en;texte_brut;;;;was
-1Chr;1 Chroniques;9;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";8/h0530;530;in
-1Chr;1 Chroniques;9;31;DBY90;en;texte_brut;;;;trust
+1Chr;1 Chroniques;9;31;DBY90;en;texte_brut;;;;was in trust
 1Chr;1 Chroniques;9;31;DBY90;en;reference;Preposition;9/h5921;5921;over
 1Chr;1 Chroniques;9;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h4639;4639;the things that were made
 1Chr;1 Chroniques;9;31;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";11/h2281;2281;in the pans.
@@ -4286,9 +4305,7 @@
 1Chr;1 Chroniques;10;9;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Plural Absolute";8/h6430;6430;of the Philistines
 1Chr;1 Chroniques;10;9;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";9/h5439;5439;round about,
 1Chr;1 Chroniques;10;9;DBY90;en;texte_brut;;;;to
-1Chr;1 Chroniques;10;9;DBY90;en;texte_brut;;;;announce
-1Chr;1 Chroniques;10;9;DBY90;en;texte_brut;;;;the
-1Chr;1 Chroniques;10;9;DBY90;en;texte_brut;;;;glad
+1Chr;1 Chroniques;10;9;DBY90;en;texte_brut;;;;announce the glad
 1Chr;1 Chroniques;10;9;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";10/h1319;1319;tidings
 1Chr;1 Chroniques;10;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";11/h6091;6091;to their idols,
 1Chr;1 Chroniques;10;9;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";12/h0853;853;and
@@ -4317,7 +4334,7 @@
 1Chr;1 Chroniques;10;12;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;10;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h2428;2428;valiant
 1Chr;1 Chroniques;10;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h0376;376;men
-1Chr;1 Chroniques;10;12;DBY90;en;texte_brut;;;;arose,
+1Chr;1 Chroniques;10;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h6965;6965;arose,
 1Chr;1 Chroniques;10;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h5375;5375;and took up
 1Chr;1 Chroniques;10;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";6/h1480;1480;the body
 1Chr;1 Chroniques;10;12;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h7586;7586;of Saul
@@ -4348,7 +4365,9 @@
 1Chr;1 Chroniques;10;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";12/h8104;8104;he kept
 1Chr;1 Chroniques;10;13;DBY90;en;reference;"Particle ; Particle: Negative";11/h3808;3808;not,
 1Chr;1 Chroniques;10;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";13/h1571;1571;and also
-1Chr;1 Chroniques;10;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";14/h7592;7592;for having inquired of the spirit of Python, asking
+1Chr;1 Chroniques;10;13;DBY90;en;texte_brut;;;;for having inquired of the
+1Chr;1 Chroniques;10;13;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";15/h0178;178;spirit
+1Chr;1 Chroniques;10;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";14/h7592;7592;of Python, asking
 1Chr;1 Chroniques;10;13;DBY90;en;texte_brut;;;;counsel
 1Chr;1 Chroniques;10;13;DBY90;en;texte_brut;;;;of
 1Chr;1 Chroniques;10;13;DBY90;en;texte_brut;;;;"it;"
@@ -4378,7 +4397,7 @@
 1Chr;1 Chroniques;11;1;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";9/h6106;6106;thy bone
 1Chr;1 Chroniques;11;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";10/h1320;1320;and thy flesh.
 1Chr;1 Chroniques;11;2;DBY90;en;reference;"Particle ; Particle: Affirmation";1/h1571;1571;Even
-1Chr;1 Chroniques;11;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h8032;8032;aforetime,
+1Chr;1 Chroniques;11;2;DBY90;en;reference;Adverb;2/h8543;8543;aforetime,
 1Chr;1 Chroniques;11;2;DBY90;en;reference;"Particle ; Particle: Affirmation";5/h1571;1571;even
 1Chr;1 Chroniques;11;2;DBY90;en;texte_brut;;;;when
 1Chr;1 Chroniques;11;2;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h7586;7586;Saul
@@ -4404,11 +4423,11 @@
 1Chr;1 Chroniques;11;2;DBY90;en;reference;Preposition;23/h5921;5921;over
 1Chr;1 Chroniques;11;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";24/h5971;5971;my people
 1Chr;1 Chroniques;11;2;DBY90;en;reference;"Noun ; Noun: Proper Name";25/h3478;3478;Israel.
-1Chr;1 Chroniques;11;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0935;935;And
+1Chr;1 Chroniques;11;3;DBY90;en;texte_brut;;;;And
 1Chr;1 Chroniques;11;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;all
 1Chr;1 Chroniques;11;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Construct";3/h2205;2205;the elders
 1Chr;1 Chroniques;11;3;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3478;3478;of Israel
-1Chr;1 Chroniques;11;3;DBY90;en;texte_brut;;;;came
+1Chr;1 Chroniques;11;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0935;935;came
 1Chr;1 Chroniques;11;3;DBY90;en;reference;Preposition;5/h0413;413;to
 1Chr;1 Chroniques;11;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h4428;4428;the king
 1Chr;1 Chroniques;11;3;DBY90;en;reference;"Noun ; Noun: Proper Name ; Suffix: Directional He";7/h2275;2275;"to Hebron;"
@@ -4573,9 +4592,7 @@
 1Chr;1 Chroniques;11;13;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";6/h6430;6430;the Philistines
 1Chr;1 Chroniques;11;13;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Common Plural";7/h0622;622;were gathered together
 1Chr;1 Chroniques;11;13;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";9/h4421;4421;"to battle;"
-1Chr;1 Chroniques;11;13;DBY90;en;texte_brut;;;;and
-1Chr;1 Chroniques;11;13;DBY90;en;texte_brut;;;;there
-1Chr;1 Chroniques;11;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";10/h1961;1961;was
+1Chr;1 Chroniques;11;13;DBY90;en;texte_brut;;;;and there was
 1Chr;1 Chroniques;11;13;DBY90;en;mot_ajoute;;;;[there]
 1Chr;1 Chroniques;11;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";11/h2513;2513;a plot
 1Chr;1 Chroniques;11;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";12/h7704;7704;of ground
@@ -4676,7 +4693,7 @@
 1Chr;1 Chroniques;11;19;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";9/h8354;8354;I drink
 1Chr;1 Chroniques;11;19;DBY90;en;reference;"Noun ; Particle: Interrogative ; Noun: Common Masculine Singular Construct";6/h1818;1818;the blood
 1Chr;1 Chroniques;11;19;DBY90;en;texte_brut;;;;of
-1Chr;1 Chroniques;11;19;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Common Plural";8/h0428;428;these
+1Chr;1 Chroniques;11;19;DBY90;en;texte_brut;;;;these
 1Chr;1 Chroniques;11;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";7/h0376;376;men
 1Chr;1 Chroniques;11;19;DBY90;en;mot_ajoute;;;;[who went]
 1Chr;1 Chroniques;11;19;DBY90;en;texte_brut;;;;at
@@ -4698,7 +4715,7 @@
 1Chr;1 Chroniques;11;19;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;11;19;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Construct";19/h7969;7969;three
 1Chr;1 Chroniques;11;19;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";20/h1368;1368;mighty
-1Chr;1 Chroniques;11;19;DBY90;en;texte_brut;;;;men.
+1Chr;1 Chroniques;11;19;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Common Plural";8/h0428;428;men.
 1Chr;1 Chroniques;11;20;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h0052;52;And Abishai
 1Chr;1 Chroniques;11;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h0251;251;the brother
 1Chr;1 Chroniques;11;20;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3097;3097;of Joab,
@@ -4787,7 +4804,7 @@
 1Chr;1 Chroniques;11;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";18/h3027;3027;hand,
 1Chr;1 Chroniques;11;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";20/h2026;2026;and slew him
 1Chr;1 Chroniques;11;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";21/h2595;2595;with his own spear.
-1Chr;1 Chroniques;11;24;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";1/h0428;428;These
+1Chr;1 Chroniques;11;24;DBY90;en;texte_brut;;;;These
 1Chr;1 Chroniques;11;24;DBY90;en;texte_brut;;;;things
 1Chr;1 Chroniques;11;24;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h6213;6213;did
 1Chr;1 Chroniques;11;24;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1141;1141;Benaiah
@@ -4800,7 +4817,7 @@
 1Chr;1 Chroniques;11;24;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;11;24;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Masculine Singular Absolute";7/h7969;7969;three
 1Chr;1 Chroniques;11;24;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";8/h1368;1368;mighty
-1Chr;1 Chroniques;11;24;DBY90;en;texte_brut;;;;men.
+1Chr;1 Chroniques;11;24;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";1/h0428;428;men.
 1Chr;1 Chroniques;11;25;DBY90;en;reference;"Particle ; Particle: Interjection ; Suffix: Pronominal 3rd Person Masculine Singular";3/h2005;2005;Behold,
 1Chr;1 Chroniques;11;25;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";5/h1931;1931;he
 1Chr;1 Chroniques;11;25;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";4/h3513;3513;was honoured
@@ -4959,9 +4976,7 @@
 1Chr;1 Chroniques;12;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h6860;6860;to Ziklag,
 1Chr;1 Chroniques;12;1;DBY90;en;reference;Adverb;6/h5750;5750;while
 1Chr;1 Chroniques;12;1;DBY90;en;texte_brut;;;;he
-1Chr;1 Chroniques;12;1;DBY90;en;texte_brut;;;;kept
-1Chr;1 Chroniques;12;1;DBY90;en;texte_brut;;;;still
-1Chr;1 Chroniques;12;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";7/h6113;6113;close
+1Chr;1 Chroniques;12;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";7/h6113;6113;kept still close
 1Chr;1 Chroniques;12;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";8/h6440;6440;because
 1Chr;1 Chroniques;12;1;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h7586;7586;of Saul
 1Chr;1 Chroniques;12;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h1121;1121;the son
@@ -5045,7 +5060,7 @@
 1Chr;1 Chroniques;12;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";10/h0376;376;men
 1Chr;1 Chroniques;12;8;DBY90;en;texte_brut;;;;fit
 1Chr;1 Chroniques;12;8;DBY90;en;texte_brut;;;;for the
-1Chr;1 Chroniques;12;8;DBY90;en;texte_brut;;;;service
+1Chr;1 Chroniques;12;8;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";11/h6635;6635;service
 1Chr;1 Chroniques;12;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";12/h4421;4421;of war,
 1Chr;1 Chroniques;12;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";13/h6186;6186;armed with
 1Chr;1 Chroniques;12;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";14/h6793;6793;shield
@@ -5240,9 +5255,7 @@
 1Chr;1 Chroniques;12;21;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Plural";1/h1992;1992;And they
 1Chr;1 Chroniques;12;21;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h5826;5826;helped
 1Chr;1 Chroniques;12;21;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1732;1732;David
-1Chr;1 Chroniques;12;21;DBY90;en;reference;Preposition;4/h5921;5921;in
-1Chr;1 Chroniques;12;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h1416;1416;his
-1Chr;1 Chroniques;12;21;DBY90;en;texte_brut;;;;"expeditions;"
+1Chr;1 Chroniques;12;21;DBY90;en;texte_brut;;;;"in his expeditions;"
 1Chr;1 Chroniques;12;21;DBY90;en;reference;Conjunction;6/h3588;3588;for
 1Chr;1 Chroniques;12;21;DBY90;en;texte_brut;;;;they
 1Chr;1 Chroniques;12;21;DBY90;en;texte_brut;;;;were
@@ -5269,9 +5282,10 @@
 1Chr;1 Chroniques;12;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";13/h0430;430;of God.
 1Chr;1 Chroniques;12;23;DBY90;en;texte_brut;;;;And this is
 1Chr;1 Chroniques;12;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h4557;4557;the number
-1Chr;1 Chroniques;12;23;DBY90;en;texte_brut;;;;of the
-1Chr;1 Chroniques;12;23;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Passive Masculine Singular Absolute";4/h2502;2502;men
-1Chr;1 Chroniques;12;23;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";5/h6635;6635;equipped for military service, who
+1Chr;1 Chroniques;12;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";3/h7218;7218;of the men
+1Chr;1 Chroniques;12;23;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Passive Masculine Singular Absolute";4/h2502;2502;equipped for military
+1Chr;1 Chroniques;12;23;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";5/h6635;6635;service,
+1Chr;1 Chroniques;12;23;DBY90;en;texte_brut;;;;who
 1Chr;1 Chroniques;12;23;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";6/h0935;935;came
 1Chr;1 Chroniques;12;23;DBY90;en;reference;Preposition;7/h5921;5921;to
 1Chr;1 Chroniques;12;23;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h1732;1732;David
@@ -5292,7 +5306,8 @@
 1Chr;1 Chroniques;12;24;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";7/h0505;505;thousand
 1Chr;1 Chroniques;12;24;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Feminine Singular Absolute";8/h8083;8083;eight
 1Chr;1 Chroniques;12;24;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";9/h3967;3967;hundred,
-1Chr;1 Chroniques;12;24;DBY90;en;texte_brut;;;;equipped for military service.
+1Chr;1 Chroniques;12;24;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Construct";10/h2502;2502;equipped for military
+1Chr;1 Chroniques;12;24;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";11/h6635;6635;service.
 1Chr;1 Chroniques;12;25;DBY90;en;reference;Preposition;1/h4480;4480;Of
 1Chr;1 Chroniques;12;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1121;1121;the children
 1Chr;1 Chroniques;12;25;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h8095;8095;of Simeon,
@@ -5319,7 +5334,9 @@
 1Chr;1 Chroniques;12;27;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Feminine Singular Absolute";7/h7651;7651;seven
 1Chr;1 Chroniques;12;27;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";8/h3967;3967;"hundred;"
 1Chr;1 Chroniques;12;28;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h6659;6659;and Zadok,
-1Chr;1 Chroniques;12;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h5288;5288;a valiant young man,
+1Chr;1 Chroniques;12;28;DBY90;en;texte_brut;;;;a
+1Chr;1 Chroniques;12;28;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";3/h1368;1368;valiant
+1Chr;1 Chroniques;12;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h5288;5288;young man,
 1Chr;1 Chroniques;12;28;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;12;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h0001;1;his father's
 1Chr;1 Chroniques;12;28;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h1004;1004;house
@@ -5327,7 +5344,7 @@
 1Chr;1 Chroniques;12;28;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;12;28;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";8/h6242;6242;twenty
 1Chr;1 Chroniques;12;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";7/h8269;8269;chief
-1Chr;1 Chroniques;12;28;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";3/h1368;1368;men.
+1Chr;1 Chroniques;12;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h2428;2428;men.
 1Chr;1 Chroniques;12;29;DBY90;en;reference;"Preposition ; Conjunction";1/h4480;4480;And of
 1Chr;1 Chroniques;12;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1121;1121;the children
 1Chr;1 Chroniques;12;29;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1144;1144;of Benjamin,
@@ -5352,8 +5369,10 @@
 1Chr;1 Chroniques;12;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";10/h0376;376;men
 1Chr;1 Chroniques;12;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h2428;2428;of valour,
 1Chr;1 Chroniques;12;30;DBY90;en;texte_brut;;;;men
-1Chr;1 Chroniques;12;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";13/h0001;1;of name in their fathers'
-1Chr;1 Chroniques;12;30;DBY90;en;texte_brut;;;;houses.
+1Chr;1 Chroniques;12;30;DBY90;en;texte_brut;;;;of
+1Chr;1 Chroniques;12;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";11/h8034;8034;name
+1Chr;1 Chroniques;12;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";13/h0001;1;in their fathers'
+1Chr;1 Chroniques;12;30;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";12/h1004;1004;houses.
 1Chr;1 Chroniques;12;31;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";1/h2677;2677;And of the half
 1Chr;1 Chroniques;12;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h4294;4294;tribe
 1Chr;1 Chroniques;12;31;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h4519;4519;of Manasseh
@@ -5385,7 +5404,9 @@
 1Chr;1 Chroniques;12;32;DBY90;en;texte_brut;;;;their bidding.
 1Chr;1 Chroniques;12;33;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";1/h2074;2074;Of Zebulun,
 1Chr;1 Chroniques;12;33;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";2/h3318;3318;such as went forth
-1Chr;1 Chroniques;12;33;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";5/h4421;4421;in the host, armed for war
+1Chr;1 Chroniques;12;33;DBY90;en;texte_brut;;;;in the
+1Chr;1 Chroniques;12;33;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";3/h6635;6635;host,
+1Chr;1 Chroniques;12;33;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";5/h4421;4421;armed for war
 1Chr;1 Chroniques;12;33;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h3605;3605;with all
 1Chr;1 Chroniques;12;33;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";7/h3627;3627;weapons
 1Chr;1 Chroniques;12;33;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h4421;4421;of war,
@@ -5413,7 +5434,9 @@
 1Chr;1 Chroniques;12;36;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";1/h0836;836;And of Asher
 1Chr;1 Chroniques;12;36;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";2/h3318;3318;such as went forth
 1Chr;1 Chroniques;12;36;DBY90;en;texte_brut;;;;in the host,
-1Chr;1 Chroniques;12;36;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";3/h6635;6635;to set themselves in battle
+1Chr;1 Chroniques;12;36;DBY90;en;texte_brut;;;;to
+1Chr;1 Chroniques;12;36;DBY90;en;texte_brut;;;;set
+1Chr;1 Chroniques;12;36;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";3/h6635;6635;themselves in battle
 1Chr;1 Chroniques;12;36;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h6186;6186;array,
 1Chr;1 Chroniques;12;36;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";6/h0705;705;forty
 1Chr;1 Chroniques;12;36;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";7/h0505;505;thousand.
@@ -5478,8 +5501,7 @@
 1Chr;1 Chroniques;12;39;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";11/h0251;251;their brethren
 1Chr;1 Chroniques;12;39;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";10/h3559;3559;had prepared
 1Chr;1 Chroniques;12;39;DBY90;en;texte_brut;;;;"for them;"
-1Chr;1 Chroniques;12;40;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";1/h1571;1571;and
-1Chr;1 Chroniques;12;40;DBY90;en;texte_brut;;;;those too
+1Chr;1 Chroniques;12;40;DBY90;en;texte_brut;;;;and those too
 1Chr;1 Chroniques;12;40;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";2/h7138;7138;that were near
 1Chr;1 Chroniques;12;40;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";3/h0413;413;them,
 1Chr;1 Chroniques;12;40;DBY90;en;reference;Preposition;4/h5704;5704;as far as
@@ -5492,8 +5514,7 @@
 1Chr;1 Chroniques;12;40;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";11/h1581;1581;and on camels,
 1Chr;1 Chroniques;12;40;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";12/h6505;6505;and on mules,
 1Chr;1 Chroniques;12;40;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";13/h1241;1241;"and on oxen;"
-1Chr;1 Chroniques;12;40;DBY90;en;texte_brut;;;;provisions
-1Chr;1 Chroniques;12;40;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h3978;3978;of
+1Chr;1 Chroniques;12;40;DBY90;en;texte_brut;;;;provisions of
 1Chr;1 Chroniques;12;40;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";15/h7058;7058;meal,
 1Chr;1 Chroniques;12;40;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";16/h1690;1690;fig-cakes
 1Chr;1 Chroniques;12;40;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";17/h6778;6778;and raisin-cakes,
@@ -5601,7 +5622,8 @@
 1Chr;1 Chroniques;13;6;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";12/h0727;727;the ark
 1Chr;1 Chroniques;13;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";13/h0430;430;of God, of
 1Chr;1 Chroniques;13;6;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3068;3068;Jehovah,
-1Chr;1 Chroniques;13;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";15/h3427;3427;who sitteth
+1Chr;1 Chroniques;13;6;DBY90;en;texte_brut;;;;who
+1Chr;1 Chroniques;13;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";15/h3427;3427;sitteth
 1Chr;1 Chroniques;13;6;DBY90;en;texte_brut;;;;between
 1Chr;1 Chroniques;13;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";16/h3742;3742;the cherubim,
 1Chr;1 Chroniques;13;6;DBY90;en;reference;"Particle ; Particle: Relative";17/h0834;834;whose
@@ -5772,7 +5794,7 @@
 1Chr;1 Chroniques;14;3;DBY90;en;reference;Adverb;8/h5750;5750;more
 1Chr;1 Chroniques;14;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h1121;1121;sons
 1Chr;1 Chroniques;14;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Absolute";10/h1323;1323;and daughters.
-1Chr;1 Chroniques;14;4;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Common Plural";1/h0428;428;And these
+1Chr;1 Chroniques;14;4;DBY90;en;texte_brut;;;;And these
 1Chr;1 Chroniques;14;4;DBY90;en;texte_brut;;;;are
 1Chr;1 Chroniques;14;4;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;14;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h8034;8034;names
@@ -5921,7 +5943,7 @@
 1Chr;1 Chroniques;14;15;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Plural Absolute";16/h6430;6430;of the Philistines.
 1Chr;1 Chroniques;14;16;DBY90;en;texte_brut;;;;And
 1Chr;1 Chroniques;14;16;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1732;1732;David
-1Chr;1 Chroniques;14;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6213;6213;did
+1Chr;1 Chroniques;14;16;DBY90;en;texte_brut;;;;did
 1Chr;1 Chroniques;14;16;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";3/h0834;834;as
 1Chr;1 Chroniques;14;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";5/h0430;430;God
 1Chr;1 Chroniques;14;16;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";4/h6680;6680;"commanded him;"
@@ -6115,7 +6137,7 @@
 1Chr;1 Chroniques;15;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";5/h0430;430;of God
 1Chr;1 Chroniques;15;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";11/h3802;3802;upon their shoulders
 1Chr;1 Chroniques;15;15;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Plural Absolute";12/h4133;4133;with the staves
-1Chr;1 Chroniques;15;15;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";13/h5921;5921;upon them,
+1Chr;1 Chroniques;15;15;DBY90;en;texte_brut;;;;upon them,
 1Chr;1 Chroniques;15;15;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";6/h0834;834;as
 1Chr;1 Chroniques;15;15;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h4872;4872;Moses
 1Chr;1 Chroniques;15;15;DBY90;en;texte_brut;;;;had
@@ -6137,8 +6159,7 @@
 1Chr;1 Chroniques;15;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Dual Absolute";12/h4700;4700;and cymbals,
 1Chr;1 Chroniques;15;16;DBY90;en;texte_brut;;;;that they should
 1Chr;1 Chroniques;15;16;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Absolute";13/h8085;8085;sound
-1Chr;1 Chroniques;15;16;DBY90;en;texte_brut;;;;aloud,
-1Chr;1 Chroniques;15;16;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";14/h7311;7311;lifting up
+1Chr;1 Chroniques;15;16;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";14/h7311;7311;aloud, lifting up
 1Chr;1 Chroniques;15;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";15/h6963;6963;the voice
 1Chr;1 Chroniques;15;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";16/h8057;8057;with joy.
 1Chr;1 Chroniques;15;17;DBY90;en;texte_brut;;;;And
@@ -6280,17 +6301,19 @@
 1Chr;1 Chroniques;15;27;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";8/h0727;727;the ark,
 1Chr;1 Chroniques;15;27;DBY90;en;reference;"Verb ; Conjunction ; Particle: Definite Article ; Verb: Polel Participle Active Masculine Plural Absolute";9/h7891;7891;and the singers,
 1Chr;1 Chroniques;15;27;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";10/h3663;3663;and Chenaniah
-1Chr;1 Chroniques;15;27;DBY90;en;texte_brut;;;;chief of
-1Chr;1 Chroniques;15;27;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h8269;8269;the music
-1Chr;1 Chroniques;15;27;DBY90;en;texte_brut;;;;of the
+1Chr;1 Chroniques;15;27;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h8269;8269;chief
+1Chr;1 Chroniques;15;27;DBY90;en;texte_brut;;;;of
+1Chr;1 Chroniques;15;27;DBY90;en;texte_brut;;;;the
+1Chr;1 Chroniques;15;27;DBY90;en;texte_brut;;;;music of the
 1Chr;1 Chroniques;15;27;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Polel Participle Active Masculine Plural Absolute";13/h7891;7891;"singers;"
 1Chr;1 Chroniques;15;27;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;15;27;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h1732;1732;David
 1Chr;1 Chroniques;15;27;DBY90;en;texte_brut;;;;had
 1Chr;1 Chroniques;15;27;DBY90;en;reference;"Preposition ; Conjunction";14/h5921;5921;upon him
-1Chr;1 Chroniques;15;27;DBY90;en;texte_brut;;;;a linen
+1Chr;1 Chroniques;15;27;DBY90;en;texte_brut;;;;a
+1Chr;1 Chroniques;15;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";17/h0906;906;linen
 1Chr;1 Chroniques;15;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h0646;646;ephod.
-1Chr;1 Chroniques;15;28;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";1/h3605;3605;And all
+1Chr;1 Chroniques;15;28;DBY90;en;texte_brut;;;;And all
 1Chr;1 Chroniques;15;28;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3478;3478;Israel
 1Chr;1 Chroniques;15;28;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Absolute";3/h5927;5927;brought up
 1Chr;1 Chroniques;15;28;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";4/h0727;727;the ark
@@ -6374,7 +6397,9 @@
 1Chr;1 Chroniques;16;4;DBY90;en;texte_brut;;;;certain
 1Chr;1 Chroniques;16;4;DBY90;en;reference;Preposition;5/h4480;4480;of
 1Chr;1 Chroniques;16;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";6/h3881;3881;the Levites
-1Chr;1 Chroniques;16;4;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Absolute";7/h8334;8334;to do the service
+1Chr;1 Chroniques;16;4;DBY90;en;texte_brut;;;;to
+1Chr;1 Chroniques;16;4;DBY90;en;texte_brut;;;;do the
+1Chr;1 Chroniques;16;4;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Absolute";7/h8334;8334;service
 1Chr;1 Chroniques;16;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";2/h6440;6440;before
 1Chr;1 Chroniques;16;4;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";3/h0727;727;the ark
 1Chr;1 Chroniques;16;4;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;of Jehovah,
@@ -6397,8 +6422,7 @@
 1Chr;1 Chroniques;16;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";10/h1141;1141;and Benaiah
 1Chr;1 Chroniques;16;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";11/h5654;5654, 5654;and Obed-Edom,
 1Chr;1 Chroniques;16;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";12/h3273;3273;and Jeiel,
-1Chr;1 Chroniques;16;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";13/h3627;3627;with
-1Chr;1 Chroniques;16;5;DBY90;en;texte_brut;;;;instruments
+1Chr;1 Chroniques;16;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";13/h3627;3627;with instruments
 1Chr;1 Chroniques;16;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";14/h5035;5035;of lutes
 1Chr;1 Chroniques;16;5;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Plural Absolute";15/h3658;3658;"and with harps;"
 1Chr;1 Chroniques;16;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";16/h0623;623;and Asaph
@@ -6440,8 +6464,8 @@
 1Chr;1 Chroniques;16;9;DBY90;en;texte_brut;;;;unto him,
 1Chr;1 Chroniques;16;9;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Plural";2/h2167;2167;sing psalms
 1Chr;1 Chroniques;16;9;DBY90;en;texte_brut;;;;"unto him;"
-1Chr;1 Chroniques;16;9;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";3/h7878;7878;Meditate upon
-1Chr;1 Chroniques;16;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h3605;3605;all
+1Chr;1 Chroniques;16;9;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";3/h7878;7878;Meditate
+1Chr;1 Chroniques;16;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h3605;3605;upon all
 1Chr;1 Chroniques;16;9;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h6381;6381;his wondrous works.
 1Chr;1 Chroniques;16;10;DBY90;en;reference;"Verb ; Verb: Hithpael Imperative 2nd Person Masculine Plural";1/h1984;1984;Glory
 1Chr;1 Chroniques;16;10;DBY90;en;texte_brut;;;;in
@@ -6480,7 +6504,9 @@
 1Chr;1 Chroniques;16;14;DBY90;en;texte_brut;;;;are
 1Chr;1 Chroniques;16;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h3605;3605;in all
 1Chr;1 Chroniques;16;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";5/h0776;776;the earth.
-1Chr;1 Chroniques;16;15;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";1/h2142;2142;Be ye ever mindful
+1Chr;1 Chroniques;16;15;DBY90;en;texte_brut;;;;Be ye
+1Chr;1 Chroniques;16;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";2/h5769;5769;ever
+1Chr;1 Chroniques;16;15;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";1/h2142;2142;mindful
 1Chr;1 Chroniques;16;15;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h1285;1285;of his covenant,
 1Chr;1 Chroniques;16;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h1697;1697;The word
 1Chr;1 Chroniques;16;15;DBY90;en;texte_brut;;;;which
@@ -6511,8 +6537,8 @@
 1Chr;1 Chroniques;16;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Plural";6/h5159;5159;"of your inheritance;"
 1Chr;1 Chroniques;16;19;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 2nd Person Masculine Plural";1/h1961;1961;When ye were
 1Chr;1 Chroniques;16;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";3/h4592;4592;a few
-1Chr;1 Chroniques;16;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h4962;4962, 4557;men
-1Chr;1 Chroniques;16;19;DBY90;en;texte_brut;;;;in number, Of small account,
+1Chr;1 Chroniques;16;19;DBY90;en;texte_brut;;;;men in number, Of small
+1Chr;1 Chroniques;16;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h4962;4962, 4557;account,
 1Chr;1 Chroniques;16;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Absolute";4/h1481;1481;and strangers
 1Chr;1 Chroniques;16;19;DBY90;en;texte_brut;;;;in it.
 1Chr;1 Chroniques;16;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h1980;1980;And they went
@@ -6581,7 +6607,7 @@
 1Chr;1 Chroniques;16;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h1935;1935;Majesty
 1Chr;1 Chroniques;16;27;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";2/h1926;1926;and splendour
 1Chr;1 Chroniques;16;27;DBY90;en;texte_brut;;;;are
-1Chr;1 Chroniques;16;27;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h6440;6440;"before him;"
+1Chr;1 Chroniques;16;27;DBY90;en;texte_brut;;;;"before him;"
 1Chr;1 Chroniques;16;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h5797;5797;Strength
 1Chr;1 Chroniques;16;27;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";5/h2304;2304;and gladness
 1Chr;1 Chroniques;16;27;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h4725;4725;in his place.
@@ -6604,9 +6630,10 @@
 1Chr;1 Chroniques;16;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h6440;6440;before him:
 1Chr;1 Chroniques;16;29;DBY90;en;reference;"Verb ; Verb: Hishtaphel Imperative 2nd Person Masculine Plural";9/h7812;7812;Worship
 1Chr;1 Chroniques;16;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";10/h3068;3068;Jehovah
-1Chr;1 Chroniques;16;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";11/h1927;1927;in holy
+1Chr;1 Chroniques;16;29;DBY90;en;texte_brut;;;;in
+1Chr;1 Chroniques;16;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h6944;6944;holy
 1Chr;1 Chroniques;16;29;DBY90;en;texte_brut;;;;splendour.
-1Chr;1 Chroniques;16;30;DBY90;en;texte_brut;;;;Tremble
+1Chr;1 Chroniques;16;30;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";1/h2342;2342;Tremble
 1Chr;1 Chroniques;16;30;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";2/h6440;6440;before him,
 1Chr;1 Chroniques;16;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h3605;3605;all
 1Chr;1 Chroniques;16;30;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";4/h0776;776;the earth:
@@ -6699,7 +6726,9 @@
 1Chr;1 Chroniques;16;37;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;of Jehovah,
 1Chr;1 Chroniques;16;37;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";7/h0623;623;Asaph
 1Chr;1 Chroniques;16;37;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Plural Construct";8/h0251;251;and his brethren,
-1Chr;1 Chroniques;16;37;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";9/h8334;8334;to do the service
+1Chr;1 Chroniques;16;37;DBY90;en;texte_brut;;;;to
+1Chr;1 Chroniques;16;37;DBY90;en;texte_brut;;;;do the
+1Chr;1 Chroniques;16;37;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";9/h8334;8334;service
 1Chr;1 Chroniques;16;37;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";10/h6440;6440;before
 1Chr;1 Chroniques;16;37;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";11/h0727;727;the ark
 1Chr;1 Chroniques;16;37;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h8548;8548;continually,
@@ -6828,7 +6857,7 @@
 1Chr;1 Chroniques;17;2;DBY90;en;texte_brut;;;;is
 1Chr;1 Chroniques;17;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Feminine Singular";11/h5973;5973;with thee.
 1Chr;1 Chroniques;17;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;And it came to pass
-1Chr;1 Chroniques;17;3;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Masculine Singular";3/h1931;1931;that
+1Chr;1 Chroniques;17;3;DBY90;en;texte_brut;;;;that
 1Chr;1 Chroniques;17;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";2/h3915;3915;night
 1Chr;1 Chroniques;17;3;DBY90;en;texte_brut;;;;that
 1Chr;1 Chroniques;17;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h1697;1697;the word
@@ -6876,9 +6905,9 @@
 1Chr;1 Chroniques;17;5;DBY90;en;mot_ajoute;;;;[one]
 1Chr;1 Chroniques;17;5;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Absolute";17/h4908;4908;tabernacle
 1Chr;1 Chroniques;17;5;DBY90;en;mot_ajoute;;;;[to another].
-1Chr;1 Chroniques;17;6;DBY90;en;texte_brut;;;;In
-1Chr;1 Chroniques;17;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";1/h3605;3605, 834;all
-1Chr;1 Chroniques;17;6;DBY90;en;reference;"Verb ; Verb: Hithpael Perfect (qatal) First Person Common Singular";2/h1980;1980;my going about
+1Chr;1 Chroniques;17;6;DBY90;en;texte_brut;;;;In all my
+1Chr;1 Chroniques;17;6;DBY90;en;reference;"Verb ; Verb: Hithpael Perfect (qatal) First Person Common Singular";2/h1980;1980;going
+1Chr;1 Chroniques;17;6;DBY90;en;texte_brut;;;;about
 1Chr;1 Chroniques;17;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h3605;3605;with all
 1Chr;1 Chroniques;17;6;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3478;3478;Israel,
 1Chr;1 Chroniques;17;6;DBY90;en;texte_brut;;;;did
@@ -6917,7 +6946,7 @@
 1Chr;1 Chroniques;17;7;DBY90;en;reference;Preposition;14/h4480;4480;from
 1Chr;1 Chroniques;17;7;DBY90;en;reference;Preposition;15/h0310;310;following
 1Chr;1 Chroniques;17;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";16/h6629;6629;the sheep,
-1Chr;1 Chroniques;17;7;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";17/h1961;1961;to be
+1Chr;1 Chroniques;17;7;DBY90;en;texte_brut;;;;to be
 1Chr;1 Chroniques;17;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";18/h5057;5057;prince
 1Chr;1 Chroniques;17;7;DBY90;en;reference;Preposition;19/h5921;5921;over
 1Chr;1 Chroniques;17;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";20/h5971;5971;my people
@@ -6939,7 +6968,7 @@
 1Chr;1 Chroniques;17;8;DBY90;en;texte_brut;;;;are
 1Chr;1 Chroniques;17;8;DBY90;en;texte_brut;;;;on
 1Chr;1 Chroniques;17;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";14/h0776;776;the earth.
-1Chr;1 Chroniques;17;9;DBY90;en;texte_brut;;;;And I will appoint
+1Chr;1 Chroniques;17;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) First Person Common Singular";1/h7760;7760;And I will appoint
 1Chr;1 Chroniques;17;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h4725;4725;a place
 1Chr;1 Chroniques;17;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";3/h5971;5971;for my people
 1Chr;1 Chroniques;17;9;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3478;3478;Israel,
@@ -7058,8 +7087,7 @@
 1Chr;1 Chroniques;17;16;DBY90;en;texte_brut;;;;And
 1Chr;1 Chroniques;17;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4428;4428;king
 1Chr;1 Chroniques;17;16;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1732;1732;David
-1Chr;1 Chroniques;17;16;DBY90;en;texte_brut;;;;went
-1Chr;1 Chroniques;17;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0935;935;in
+1Chr;1 Chroniques;17;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0935;935;went in
 1Chr;1 Chroniques;17;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h3427;3427;and sat
 1Chr;1 Chroniques;17;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";5/h6440;6440;before
 1Chr;1 Chroniques;17;16;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;Jehovah,
@@ -7117,8 +7145,8 @@
 1Chr;1 Chroniques;17;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h3605;3605;all
 1Chr;1 Chroniques;17;19;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Feminine Singular";8/h2063;2063;this
 1Chr;1 Chroniques;17;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";7/h1420;1420;greatness,
-1Chr;1 Chroniques;17;19;DBY90;en;texte_brut;;;;to make
-1Chr;1 Chroniques;17;19;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";9/h3045;3045;known
+1Chr;1 Chroniques;17;19;DBY90;en;texte_brut;;;;to
+1Chr;1 Chroniques;17;19;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";9/h3045;3045;make known
 1Chr;1 Chroniques;17;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h3605;3605;all
 1Chr;1 Chroniques;17;19;DBY90;en;texte_brut;;;;these
 1Chr;1 Chroniques;17;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";11/h1420;1420;great things.
@@ -7163,14 +7191,16 @@
 1Chr;1 Chroniques;17;22;DBY90;en;texte_brut;;;;And
 1Chr;1 Chroniques;17;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h5971;5971;thy people
 1Chr;1 Chroniques;17;22;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;Israel
-1Chr;1 Chroniques;17;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 2nd Person Masculine Singular";1/h5414;5414;hast thou made
+1Chr;1 Chroniques;17;22;DBY90;en;texte_brut;;;;hast
+1Chr;1 Chroniques;17;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 2nd Person Masculine Singular";1/h5414;5414;thou made
 1Chr;1 Chroniques;17;22;DBY90;en;texte_brut;;;;thine own
 1Chr;1 Chroniques;17;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";4/h5971;5971;people
 1Chr;1 Chroniques;17;22;DBY90;en;reference;Preposition;5/h5704;5704;for
 1Chr;1 Chroniques;17;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h5769;5769;"ever;"
 1Chr;1 Chroniques;17;22;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Singular";7/h0859;859;and thou,
 1Chr;1 Chroniques;17;22;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3068;3068;Jehovah,
-1Chr;1 Chroniques;17;22;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";9/h1961;1961;art become
+1Chr;1 Chroniques;17;22;DBY90;en;texte_brut;;;;art
+1Chr;1 Chroniques;17;22;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";9/h1961;1961;become
 1Chr;1 Chroniques;17;22;DBY90;en;texte_brut;;;;their
 1Chr;1 Chroniques;17;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";10/h0430;430;God.
 1Chr;1 Chroniques;17;23;DBY90;en;reference;"Adverb ; Conjunction";1/h6258;6258;And now,
@@ -7213,8 +7243,8 @@
 1Chr;1 Chroniques;17;25;DBY90;en;reference;Conjunction;1/h3588;3588;For
 1Chr;1 Chroniques;17;25;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";2/h0859;859;thou,
 1Chr;1 Chroniques;17;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";3/h0430;430;my God,
-1Chr;1 Chroniques;17;25;DBY90;en;reference;"Particle ; Particle: Direct Object Marker";4/h0853;853, 1540, 241;hast
-1Chr;1 Chroniques;17;25;DBY90;en;texte_brut;;;;revealed to
+1Chr;1 Chroniques;17;25;DBY90;en;reference;"Particle ; Particle: Direct Object Marker";4/h0853;853, 1540, 241;hast revealed
+1Chr;1 Chroniques;17;25;DBY90;en;texte_brut;;;;to
 1Chr;1 Chroniques;17;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h5650;5650;thy servant
 1Chr;1 Chroniques;17;25;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";6/h1129;1129;that thou wilt build
 1Chr;1 Chroniques;17;25;DBY90;en;texte_brut;;;;him
@@ -7395,7 +7425,7 @@
 1Chr;1 Chroniques;18;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h4428;4428;king
 1Chr;1 Chroniques;18;9;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h2574;2574;of Hamath
 1Chr;1 Chroniques;18;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h8085;8085;heard
-1Chr;1 Chroniques;18;9;DBY90;en;reference;Conjunction;5/h3588;3588;that
+1Chr;1 Chroniques;18;9;DBY90;en;texte_brut;;;;that
 1Chr;1 Chroniques;18;9;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h1732;1732;David
 1Chr;1 Chroniques;18;9;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";6/h5221;5221;had smitten
 1Chr;1 Chroniques;18;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h3605;3605;all
@@ -7445,7 +7475,9 @@
 1Chr;1 Chroniques;18;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";12/h3605;3605;from all
 1Chr;1 Chroniques;18;11;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;18;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";13/h1471;1471;nations:
-1Chr;1 Chroniques;18;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";14/h0123;123;from the Edomites,
+1Chr;1 Chroniques;18;11;DBY90;en;texte_brut;;;;from
+1Chr;1 Chroniques;18;11;DBY90;en;texte_brut;;;;the
+1Chr;1 Chroniques;18;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";14/h0123;123;Edomites,
 1Chr;1 Chroniques;18;11;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";15/h4124;4124;and from the Moabites,
 1Chr;1 Chroniques;18;11;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Plural Construct";16/h1121;1121;and from the children
 1Chr;1 Chroniques;18;11;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h5983;5983;of Ammon,
@@ -7489,7 +7521,7 @@
 1Chr;1 Chroniques;18;14;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";7/h6213;6213;executed
 1Chr;1 Chroniques;18;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h4941;4941;judgment
 1Chr;1 Chroniques;18;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";9/h6666;6666;and justice
-1Chr;1 Chroniques;18;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";10/h3605;3605;to all
+1Chr;1 Chroniques;18;14;DBY90;en;texte_brut;;;;to all
 1Chr;1 Chroniques;18;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h5971;5971;his people.
 1Chr;1 Chroniques;18;15;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h3097;3097;And Joab
 1Chr;1 Chroniques;18;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h1121;1121;the son
@@ -7753,7 +7785,7 @@
 1Chr;1 Chroniques;19;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) First Person Common Singular ; Suffix: Pronominal 2nd Person Masculine Singular";13/h3467;3467;then I will help thee.
 1Chr;1 Chroniques;19;13;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";1/h2388;2388;Be strong,
 1Chr;1 Chroniques;19;13;DBY90;en;texte_brut;;;;and let us
-1Chr;1 Chroniques;19;13;DBY90;en;texte_brut;;;;shew
+1Chr;1 Chroniques;19;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";11/h6213;6213;shew
 1Chr;1 Chroniques;19;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Cohortative First Person Common Plural";2/h2388;2388;ourselves valiant
 1Chr;1 Chroniques;19;13;DBY90;en;reference;Preposition;3/h1157;1157;for
 1Chr;1 Chroniques;19;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Plural";4/h5971;5971;our people,
@@ -7763,7 +7795,7 @@
 1Chr;1 Chroniques;19;13;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;19;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";8/h3068;3068;Jehovah
 1Chr;1 Chroniques;19;13;DBY90;en;texte_brut;;;;will
-1Chr;1 Chroniques;19;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";11/h6213;6213;do
+1Chr;1 Chroniques;19;13;DBY90;en;texte_brut;;;;do
 1Chr;1 Chroniques;19;13;DBY90;en;texte_brut;;;;what
 1Chr;1 Chroniques;19;13;DBY90;en;texte_brut;;;;is
 1Chr;1 Chroniques;19;13;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";9/h2896;2896;good
@@ -7775,8 +7807,7 @@
 1Chr;1 Chroniques;19;14;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;19;14;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";5/h5973;5973;with him
 1Chr;1 Chroniques;19;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5066;5066;drew near
-1Chr;1 Chroniques;19;14;DBY90;en;texte_brut;;;;in front
-1Chr;1 Chroniques;19;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";6/h6440;6440;of
+1Chr;1 Chroniques;19;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";6/h6440;6440;in front of
 1Chr;1 Chroniques;19;14;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h0758;758;the Syrians
 1Chr;1 Chroniques;19;14;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";8/h4421;4421;"to the battle;"
 1Chr;1 Chroniques;19;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";9/h5127;5127;and they fled
@@ -7879,7 +7910,7 @@
 1Chr;1 Chroniques;19;19;DBY90;en;reference;Preposition;9/h5973;5973;with
 1Chr;1 Chroniques;19;19;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h1732;1732;David,
 1Chr;1 Chroniques;19;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal 3rd Person Masculine Singular";11/h5647;5647;and became his servants.
-1Chr;1 Chroniques;19;19;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";12/h3808;3808;And
+1Chr;1 Chroniques;19;19;DBY90;en;texte_brut;;;;And
 1Chr;1 Chroniques;19;19;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h0758;758;the Syrians
 1Chr;1 Chroniques;19;19;DBY90;en;texte_brut;;;;would no
 1Chr;1 Chroniques;19;19;DBY90;en;reference;Adverb;18/h5750;5750;more
@@ -7943,7 +7974,9 @@
 1Chr;1 Chroniques;20;2;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;20;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";17/h7998;7998;spoil
 1Chr;1 Chroniques;20;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";18/h5892;5892;of the city
-1Chr;1 Chroniques;20;2;DBY90;en;texte_brut;;;;in great abundance.
+1Chr;1 Chroniques;20;2;DBY90;en;texte_brut;;;;in
+1Chr;1 Chroniques;20;2;DBY90;en;reference;Adverb;21/h3966;3966;great
+1Chr;1 Chroniques;20;2;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Absolute";20/h7235;7235;abundance.
 1Chr;1 Chroniques;20;3;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";1/h0853;853;And
 1Chr;1 Chroniques;20;3;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";4/h3318;3318;he brought out
 1Chr;1 Chroniques;20;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h5971;5971;the people
@@ -7955,8 +7988,8 @@
 1Chr;1 Chroniques;20;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";6/h4050;4050;with the saw,
 1Chr;1 Chroniques;20;3;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Plural Construct";7/h2757;2757;and with harrows
 1Chr;1 Chroniques;20;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h1270;1270;of iron,
-1Chr;1 Chroniques;20;3;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Feminine Plural Absolute";9/h4050;4050;and with saws.
-1Chr;1 Chroniques;20;3;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";10/h3651;3651;And so
+1Chr;1 Chroniques;20;3;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Feminine Plural Absolute";9/h4050;4050;and with saws. And
+1Chr;1 Chroniques;20;3;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";10/h3651;3651;so
 1Chr;1 Chroniques;20;3;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h1732;1732;David
 1Chr;1 Chroniques;20;3;DBY90;en;texte_brut;;;;did
 1Chr;1 Chroniques;20;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";13/h3605;3605;to all
@@ -7977,7 +8010,7 @@
 1Chr;1 Chroniques;20;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h1507;1507;at Gezer
 1Chr;1 Chroniques;20;4;DBY90;en;reference;Preposition;7/h5973;5973;with
 1Chr;1 Chroniques;20;4;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Plural Absolute";8/h6430;6430;"the Philistines;"
-1Chr;1 Chroniques;20;4;DBY90;en;reference;Adverb;9/h0227;227;then
+1Chr;1 Chroniques;20;4;DBY90;en;texte_brut;;;;then
 1Chr;1 Chroniques;20;4;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h5444;5444;Sibbechai
 1Chr;1 Chroniques;20;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";12/h2843;2843;the Hushathite
 1Chr;1 Chroniques;20;4;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";10/h5221;5221;smote
@@ -7986,7 +8019,7 @@
 1Chr;1 Chroniques;20;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";14/h3211;3211;of the children
 1Chr;1 Chroniques;20;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";15/h7497;7497;"of Rapha;"
 1Chr;1 Chroniques;20;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";16/h3665;3665;and they were subdued.
-1Chr;1 Chroniques;20;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h1961;1961;And there was
+1Chr;1 Chroniques;20;5;DBY90;en;texte_brut;;;;And there was
 1Chr;1 Chroniques;20;5;DBY90;en;reference;Adverb;2/h5750;5750;again
 1Chr;1 Chroniques;20;5;DBY90;en;texte_brut;;;;a
 1Chr;1 Chroniques;20;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";3/h4421;4421;battle
@@ -8001,7 +8034,7 @@
 1Chr;1 Chroniques;20;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h0251;251;the brother
 1Chr;1 Chroniques;20;5;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h1555;1555;of Goliath
 1Chr;1 Chroniques;20;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";13/h1663;1663;"the Gittite;"
-1Chr;1 Chroniques;20;5;DBY90;en;texte_brut;;;;now
+1Chr;1 Chroniques;20;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h1961;1961;now
 1Chr;1 Chroniques;20;5;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;20;5;DBY90;en;texte_brut;;;;shaft
 1Chr;1 Chroniques;20;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";15/h2595;2595;of his spear
@@ -8015,9 +8048,7 @@
 1Chr;1 Chroniques;20;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h1961;1961;a
 1Chr;1 Chroniques;20;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";3/h4421;4421;battle,
 1Chr;1 Chroniques;20;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h1661;1661;"at Gath;"
-1Chr;1 Chroniques;20;6;DBY90;en;texte_brut;;;;and
-1Chr;1 Chroniques;20;6;DBY90;en;texte_brut;;;;there
-1Chr;1 Chroniques;20;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h1961;1961;was
+1Chr;1 Chroniques;20;6;DBY90;en;texte_brut;;;;and there was
 1Chr;1 Chroniques;20;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h0376;376;a man
 1Chr;1 Chroniques;20;6;DBY90;en;mot_ajoute;;;;[there]
 1Chr;1 Chroniques;20;6;DBY90;en;texte_brut;;;;of
@@ -8109,7 +8140,8 @@
 1Chr;1 Chroniques;21;3;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";16/h1245;1245;require
 1Chr;1 Chroniques;21;3;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Singular";17/h2063;2063;this thing?
 1Chr;1 Chroniques;21;3;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";19/h4100;4100;why
-1Chr;1 Chroniques;21;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";20/h1961;1961;should he become a
+1Chr;1 Chroniques;21;3;DBY90;en;texte_brut;;;;should
+1Chr;1 Chroniques;21;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";20/h1961;1961;he become a
 1Chr;1 Chroniques;21;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";21/h0819;819;trespass
 1Chr;1 Chroniques;21;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";22/h3478;3478;to Israel?
 1Chr;1 Chroniques;21;4;DBY90;en;texte_brut;;;;But
@@ -8510,16 +8542,18 @@
 1Chr;1 Chroniques;21;24;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1732;1732;David
 1Chr;1 Chroniques;21;24;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 1Chr;1 Chroniques;21;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h0771;771;to Ornan,
-1Chr;1 Chroniques;21;24;DBY90;en;reference;"Particle ; Particle: Negative";5/h3808;3808;"No;"
+1Chr;1 Chroniques;21;24;DBY90;en;texte_brut;;;;"No;"
 1Chr;1 Chroniques;21;24;DBY90;en;reference;Conjunction;6/h3588;3588;but
 1Chr;1 Chroniques;21;24;DBY90;en;texte_brut;;;;I will
-1Chr;1 Chroniques;21;24;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";7/h7069;7069;in any case
+1Chr;1 Chroniques;21;24;DBY90;en;texte_brut;;;;in
+1Chr;1 Chroniques;21;24;DBY90;en;reference;Conjunction;11/h3588;3588;any
+1Chr;1 Chroniques;21;24;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";7/h7069;7069;case
 1Chr;1 Chroniques;21;24;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";8/h7069;7069;buy
 1Chr;1 Chroniques;21;24;DBY90;en;mot_ajoute;;;;[them]
 1Chr;1 Chroniques;21;24;DBY90;en;texte_brut;;;;for the
 1Chr;1 Chroniques;21;24;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";10/h4392;4392;full
 1Chr;1 Chroniques;21;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";9/h3701;3701;"money;"
-1Chr;1 Chroniques;21;24;DBY90;en;reference;Conjunction;11/h3588;3588;for
+1Chr;1 Chroniques;21;24;DBY90;en;texte_brut;;;;for
 1Chr;1 Chroniques;21;24;DBY90;en;texte_brut;;;;I will
 1Chr;1 Chroniques;21;24;DBY90;en;reference;"Particle ; Particle: Negative";12/h3808;3808;not
 1Chr;1 Chroniques;21;24;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";13/h5375;5375;take
@@ -8570,7 +8604,8 @@
 1Chr;1 Chroniques;21;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";18/h5930;5930;of burnt-offering.
 1Chr;1 Chroniques;21;27;DBY90;en;texte_brut;;;;And
 1Chr;1 Chroniques;21;27;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;Jehovah
-1Chr;1 Chroniques;21;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;spoke to
+1Chr;1 Chroniques;21;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;spoke
+1Chr;1 Chroniques;21;27;DBY90;en;texte_brut;;;;to
 1Chr;1 Chroniques;21;27;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";3/h4397;4397;"the angel;"
 1Chr;1 Chroniques;21;27;DBY90;en;texte_brut;;;;and he put up
 1Chr;1 Chroniques;21;27;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h2719;2719;his sword
@@ -8667,7 +8702,7 @@
 1Chr;1 Chroniques;22;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h4948;4948;"weight;"
 1Chr;1 Chroniques;22;4;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";1/h6086;6086;and
 1Chr;1 Chroniques;22;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h0730;730;cedar-trees
-1Chr;1 Chroniques;22;4;DBY90;en;texte_brut;;;;"innumerable;"
+1Chr;1 Chroniques;22;4;DBY90;en;reference;"Particle ; Preposition ; Particle: Negative";3/h0369;369, 4557;"innumerable;"
 1Chr;1 Chroniques;22;4;DBY90;en;reference;Conjunction;4/h3588;3588;for
 1Chr;1 Chroniques;22;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";6/h6722;6722;the Zidonians
 1Chr;1 Chroniques;22;4;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";7/h6876;6876;and they of Tyre
@@ -8695,8 +8730,7 @@
 1Chr;1 Chroniques;22;5;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;22;5;DBY90;en;texte_brut;;;;in
 1Chr;1 Chroniques;22;5;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Absolute";13/h8597;8597;beauty
-1Chr;1 Chroniques;22;5;DBY90;en;texte_brut;;;;in
-1Chr;1 Chroniques;22;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";14/h3605;3605;all
+1Chr;1 Chroniques;22;5;DBY90;en;texte_brut;;;;in all
 1Chr;1 Chroniques;22;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Plural Absolute";15/h0776;776;lands:
 1Chr;1 Chroniques;22;5;DBY90;en;texte_brut;;;;I will
 1Chr;1 Chroniques;22;5;DBY90;en;texte_brut;;;;therefore
@@ -8827,7 +8861,7 @@
 1Chr;1 Chroniques;22;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h7922;7922;wisdom
 1Chr;1 Chroniques;22;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";5/h0998;998;and understanding,
 1Chr;1 Chroniques;22;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 2nd Person Masculine Singular";6/h6680;6680;and place thee
-1Chr;1 Chroniques;22;12;DBY90;en;reference;Preposition;7/h5921;5921;over
+1Chr;1 Chroniques;22;12;DBY90;en;texte_brut;;;;over
 1Chr;1 Chroniques;22;12;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3478;3478;Israel,
 1Chr;1 Chroniques;22;12;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Infinitive Construct";9/h8104;8104;and to keep
 1Chr;1 Chroniques;22;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";10/h8451;8451;the law
@@ -8845,7 +8879,7 @@
 1Chr;1 Chroniques;22;13;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3068;3068;Jehovah
 1Chr;1 Chroniques;22;13;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";10/h6680;6680;commanded
 1Chr;1 Chroniques;22;13;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h4872;4872;Moses
-1Chr;1 Chroniques;22;13;DBY90;en;reference;Preposition;13/h5921;5921;for
+1Chr;1 Chroniques;22;13;DBY90;en;texte_brut;;;;for
 1Chr;1 Chroniques;22;13;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3478;3478;Israel:
 1Chr;1 Chroniques;22;13;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";15/h2388;2388;be strong
 1Chr;1 Chroniques;22;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";16/h0553;553;"and courageous;"
@@ -8879,12 +8913,11 @@
 1Chr;1 Chroniques;22;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";21/h6086;6086;timber
 1Chr;1 Chroniques;22;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Absolute";22/h0068;68;and stone
 1Chr;1 Chroniques;22;14;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular";23/h3559;3559;"have I prepared;"
-1Chr;1 Chroniques;22;14;DBY90;en;texte_brut;;;;and
+1Chr;1 Chroniques;22;14;DBY90;en;reference;"Preposition ; Conjunction ; Suffix: Pronominal 3rd Person Masculine Plural";24/h5921;5921;and
 1Chr;1 Chroniques;22;14;DBY90;en;texte_brut;;;;thou
 1Chr;1 Chroniques;22;14;DBY90;en;texte_brut;;;;shalt
 1Chr;1 Chroniques;22;14;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Singular";25/h3254;3254;add
-1Chr;1 Chroniques;22;14;DBY90;en;reference;"Preposition ; Conjunction ; Suffix: Pronominal 3rd Person Masculine Plural";24/h5921;5921;to
-1Chr;1 Chroniques;22;14;DBY90;en;texte_brut;;;;it.
+1Chr;1 Chroniques;22;14;DBY90;en;texte_brut;;;;to it.
 1Chr;1 Chroniques;22;15;DBY90;en;texte_brut;;;;And
 1Chr;1 Chroniques;22;15;DBY90;en;texte_brut;;;;there are
 1Chr;1 Chroniques;22;15;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";3/h6213;6213, 4399;workmen
@@ -8969,7 +9002,9 @@
 1Chr;1 Chroniques;22;19;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;22;19;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;22;19;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";17/h3627;3627;vessels
-1Chr;1 Chroniques;22;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";19/h0430;430;of the sanctuary of God
+1Chr;1 Chroniques;22;19;DBY90;en;texte_brut;;;;of the
+1Chr;1 Chroniques;22;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";18/h6944;6944;sanctuary
+1Chr;1 Chroniques;22;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";19/h0430;430;of God
 1Chr;1 Chroniques;22;19;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";20/h1004;1004;into the house
 1Chr;1 Chroniques;22;19;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Niphal Participle Passive Masculine Singular Absolute";21/h1129;1129;that is to be built
 1Chr;1 Chroniques;22;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";22/h8034;8034;unto the name
@@ -8998,7 +9033,7 @@
 1Chr;1 Chroniques;23;3;DBY90;en;texte_brut;;;;from
 1Chr;1 Chroniques;23;3;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";4/h7970;7970;thirty
 1Chr;1 Chroniques;23;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";5/h8141;8141;years
-1Chr;1 Chroniques;23;3;DBY90;en;texte_brut;;;;old
+1Chr;1 Chroniques;23;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h1121;1121;old
 1Chr;1 Chroniques;23;3;DBY90;en;reference;"Adverb ; Conjunction ; Suffix: Directional He";6/h4605;4605;"and upward;"
 1Chr;1 Chroniques;23;3;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;23;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";8/h4557;4557;their number,
@@ -9120,7 +9155,9 @@
 1Chr;1 Chroniques;23;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";13/h6999;6999;to offer
 1Chr;1 Chroniques;23;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";14/h6440;6440;before
 1Chr;1 Chroniques;23;13;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3068;3068;Jehovah,
-1Chr;1 Chroniques;23;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";16/h8334;8334;to do service to him,
+1Chr;1 Chroniques;23;13;DBY90;en;texte_brut;;;;to
+1Chr;1 Chroniques;23;13;DBY90;en;texte_brut;;;;do
+1Chr;1 Chroniques;23;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";16/h8334;8334;service to him,
 1Chr;1 Chroniques;23;13;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Piel Infinitive Construct";17/h1288;1288;and to bless
 1Chr;1 Chroniques;23;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";18/h8034;8034;in his name
 1Chr;1 Chroniques;23;13;DBY90;en;reference;Preposition;19/h5704;5704;for
@@ -9147,10 +9184,10 @@
 1Chr;1 Chroniques;23;17;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h0461;461;of Eliezer:
 1Chr;1 Chroniques;23;17;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h7345;7345;Rehabiah
 1Chr;1 Chroniques;23;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h7218;7218;"the head;"
-1Chr;1 Chroniques;23;17;DBY90;en;texte_brut;;;;and
+1Chr;1 Chroniques;23;17;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";6/h3808;3808;and
 1Chr;1 Chroniques;23;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";8/h0461;461;Eliezer
 1Chr;1 Chroniques;23;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";7/h1961;1961;had
-1Chr;1 Chroniques;23;17;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";6/h3808;3808;no
+1Chr;1 Chroniques;23;17;DBY90;en;texte_brut;;;;no
 1Chr;1 Chroniques;23;17;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";10/h0312;312;other
 1Chr;1 Chroniques;23;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h1121;1121;sons,
 1Chr;1 Chroniques;23;17;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";11/h1121;1121;but the sons
@@ -9210,10 +9247,9 @@
 1Chr;1 Chroniques;23;24;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;23;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1121;1121;the sons
 1Chr;1 Chroniques;23;24;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3878;3878;of Levi
-1Chr;1 Chroniques;23;24;DBY90;en;texte_brut;;;;according
-1Chr;1 Chroniques;23;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h1004;1004;to
+1Chr;1 Chroniques;23;24;DBY90;en;texte_brut;;;;according to
 1Chr;1 Chroniques;23;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";5/h0001;1;their fathers'
-1Chr;1 Chroniques;23;24;DBY90;en;texte_brut;;;;houses,
+1Chr;1 Chroniques;23;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h1004;1004;houses,
 1Chr;1 Chroniques;23;24;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;23;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";6/h7218;7218;chief
 1Chr;1 Chroniques;23;24;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";7/h0001;1;fathers,
@@ -9229,7 +9265,7 @@
 1Chr;1 Chroniques;23;24;DBY90;en;texte_brut;;;;from
 1Chr;1 Chroniques;23;24;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";18/h6242;6242;twenty
 1Chr;1 Chroniques;23;24;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";19/h8141;8141;years
-1Chr;1 Chroniques;23;24;DBY90;en;texte_brut;;;;old
+1Chr;1 Chroniques;23;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";17/h1121;1121;old
 1Chr;1 Chroniques;23;24;DBY90;en;reference;"Adverb ; Conjunction ; Suffix: Directional He";20/h4605;4605;and upward.
 1Chr;1 Chroniques;23;25;DBY90;en;reference;Conjunction;1/h3588;3588;For
 1Chr;1 Chroniques;23;25;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1732;1732;David
@@ -9240,9 +9276,7 @@
 1Chr;1 Chroniques;23;25;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3478;3478;of Israel
 1Chr;1 Chroniques;23;25;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";4/h5117;5117;has given rest
 1Chr;1 Chroniques;23;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h5971;5971;to his people,
-1Chr;1 Chroniques;23;25;DBY90;en;texte_brut;;;;and
-1Chr;1 Chroniques;23;25;DBY90;en;texte_brut;;;;he
-1Chr;1 Chroniques;23;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h7931;7931;will dwell
+1Chr;1 Chroniques;23;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h7931;7931;and he will dwell
 1Chr;1 Chroniques;23;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";10/h3389;3389;in Jerusalem
 1Chr;1 Chroniques;23;25;DBY90;en;reference;Preposition;11/h5704;5704;for
 1Chr;1 Chroniques;23;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";12/h5769;5769;"ever;"
@@ -9329,16 +9363,16 @@
 1Chr;1 Chroniques;23;30;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";7/h6153;6153;"at even;"
 1Chr;1 Chroniques;23;31;DBY90;en;texte_brut;;;;and for
 1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";1/h3605;3605;all
-1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";3/h5930;5930;burnt-offerings
-1Chr;1 Chroniques;23;31;DBY90;en;texte_brut;;;;offered up
+1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";3/h5930;5930;burnt-offerings offered
+1Chr;1 Chroniques;23;31;DBY90;en;texte_brut;;;;up
 1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h3068;3068;to Jehovah
 1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Plural Absolute";5/h7676;7676;on the sabbaths,
 1Chr;1 Chroniques;23;31;DBY90;en;texte_brut;;;;on
 1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";6/h2320;2320;the new moons,
 1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";7/h4150;4150;and on the set feasts,
 1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";8/h4557;4557;by number,
-1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";9/h4941;4941;according to the
-1Chr;1 Chroniques;23;31;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";10/h5921;5921;ordinance concerning them,
+1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";9/h4941;4941;according to the ordinance
+1Chr;1 Chroniques;23;31;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";10/h5921;5921;concerning them,
 1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h8548;8548;continually,
 1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";12/h6440;6440;before
 1Chr;1 Chroniques;23;31;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3068;3068;"Jehovah;"
@@ -9420,7 +9454,7 @@
 1Chr;1 Chroniques;24;4;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h0385;385;of Ithamar
 1Chr;1 Chroniques;24;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";19/h1004;1004;according to
 1Chr;1 Chroniques;24;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";20/h0001;1;their fathers'
-1Chr;1 Chroniques;24;4;DBY90;en;texte_brut;;;;houses.
+1Chr;1 Chroniques;24;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";14/h1004;1004;houses.
 1Chr;1 Chroniques;24;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal 3rd Person Masculine Plural";1/h2505;2505;And they were divided
 1Chr;1 Chroniques;24;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";2/h1486;1486;by lot,
 1Chr;1 Chroniques;24;5;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";3/h0428;428;one
@@ -9544,8 +9578,8 @@
 1Chr;1 Chroniques;24;19;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h0935;935;to come
 1Chr;1 Chroniques;24;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";5/h1004;1004;into the house
 1Chr;1 Chroniques;24;19;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;of Jehovah,
-1Chr;1 Chroniques;24;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h4941;4941;according to their
-1Chr;1 Chroniques;24;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";8/h3027;3027;ordinance, through
+1Chr;1 Chroniques;24;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h4941;4941;according to their ordinance,
+1Chr;1 Chroniques;24;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";8/h3027;3027;through
 1Chr;1 Chroniques;24;19;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h0175;175;Aaron
 1Chr;1 Chroniques;24;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";10/h0001;1;their father,
 1Chr;1 Chroniques;24;19;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";11/h0834;834;as
@@ -9633,10 +9667,9 @@
 1Chr;1 Chroniques;24;30;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;24;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";7/h1121;1121;the sons
 1Chr;1 Chroniques;24;30;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";8/h3881;3881;of the Levites
-1Chr;1 Chroniques;24;30;DBY90;en;texte_brut;;;;according
-1Chr;1 Chroniques;24;30;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";9/h1004;1004;to
+1Chr;1 Chroniques;24;30;DBY90;en;texte_brut;;;;according to
 1Chr;1 Chroniques;24;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";10/h0001;1;their fathers'
-1Chr;1 Chroniques;24;30;DBY90;en;texte_brut;;;;houses.
+1Chr;1 Chroniques;24;30;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";9/h1004;1004;houses.
 1Chr;1 Chroniques;24;31;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";3/h1992;1992;These
 1Chr;1 Chroniques;24;31;DBY90;en;reference;Adverb;2/h1571;1571;likewise
 1Chr;1 Chroniques;24;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5307;5307;cast
@@ -9645,7 +9678,7 @@
 1Chr;1 Chroniques;24;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";6/h0251;251;their brethren
 1Chr;1 Chroniques;24;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";7/h1121;1121;the sons
 1Chr;1 Chroniques;24;31;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h0175;175;of Aaron
-1Chr;1 Chroniques;24;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";9/h6440;6440;before
+1Chr;1 Chroniques;24;31;DBY90;en;texte_brut;;;;before
 1Chr;1 Chroniques;24;31;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h1732;1732;David
 1Chr;1 Chroniques;24;31;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h4428;4428;the king,
 1Chr;1 Chroniques;24;31;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";12/h6659;6659;and Zadok,
@@ -9749,8 +9782,7 @@
 1Chr;1 Chroniques;25;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";7/h1697;1697;words
 1Chr;1 Chroniques;25;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";8/h0430;430;of God,
 1Chr;1 Chroniques;25;5;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";9/h7311;7311;to exalt
-1Chr;1 Chroniques;25;5;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";10/h7161;7161;his
-1Chr;1 Chroniques;25;5;DBY90;en;texte_brut;;;;"power;"
+1Chr;1 Chroniques;25;5;DBY90;en;texte_brut;;;;"his power;"
 1Chr;1 Chroniques;25;5;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;25;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";12/h0430;430;God
 1Chr;1 Chroniques;25;5;DBY90;en;texte_brut;;;;had
@@ -9791,7 +9823,8 @@
 1Chr;1 Chroniques;25;7;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";6/h7892;7892;in the songs
 1Chr;1 Chroniques;25;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";7/h3068;3068;of Jehovah,
 1Chr;1 Chroniques;25;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h3605;3605;all
-1Chr;1 Chroniques;25;7;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Singular Absolute";9/h0995;995;of them skilful,
+1Chr;1 Chroniques;25;7;DBY90;en;texte_brut;;;;of them
+1Chr;1 Chroniques;25;7;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Singular Absolute";9/h0995;995;skilful,
 1Chr;1 Chroniques;25;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;was
 1Chr;1 Chroniques;25;7;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Dual Absolute";10/h3967;3967;two hundred
 1Chr;1 Chroniques;25;7;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Masculine Singular Absolute";12/h8083;8083;and eighty-eight.
@@ -9939,8 +9972,9 @@
 1Chr;1 Chroniques;26;1;DBY90;en;reference;Preposition;7/h4480;4480;of
 1Chr;1 Chroniques;26;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";8/h1121;1121;the sons
 1Chr;1 Chroniques;26;1;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h0623;623;of Asaph.
-1Chr;1 Chroniques;26;2;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";1/h4920;4920;And
-1Chr;1 Chroniques;26;2;DBY90;en;texte_brut;;;;Meshelemiah had
+1Chr;1 Chroniques;26;2;DBY90;en;texte_brut;;;;And
+1Chr;1 Chroniques;26;2;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";1/h4920;4920;Meshelemiah
+1Chr;1 Chroniques;26;2;DBY90;en;texte_brut;;;;had
 1Chr;1 Chroniques;26;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h1121;1121;sons:
 1Chr;1 Chroniques;26;2;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h2148;2148;Zechariah
 1Chr;1 Chroniques;26;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h1060;1060;the firstborn,
@@ -9984,10 +10018,9 @@
 1Chr;1 Chroniques;26;6;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;26;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";4/h1121;1121;sons
 1Chr;1 Chroniques;26;6;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";3/h3205;3205;born,
-1Chr;1 Chroniques;26;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Plural Absolute";5/h4474;4474;who were rulers
-1Chr;1 Chroniques;26;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h1004;1004;in
+1Chr;1 Chroniques;26;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Plural Absolute";5/h4474;4474;who were rulers in
 1Chr;1 Chroniques;26;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h0001;1;their father's
-1Chr;1 Chroniques;26;6;DBY90;en;texte_brut;;;;"house;"
+1Chr;1 Chroniques;26;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h1004;1004;"house;"
 1Chr;1 Chroniques;26;6;DBY90;en;reference;Conjunction;8/h3588;3588;for
 1Chr;1 Chroniques;26;6;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";11/h1992;1992;they
 1Chr;1 Chroniques;26;6;DBY90;en;texte_brut;;;;were
@@ -10025,7 +10058,8 @@
 1Chr;1 Chroniques;26;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h1121;1121;sons
 1Chr;1 Chroniques;26;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";3/h0251;251;and brethren,
 1Chr;1 Chroniques;26;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";4/h1121;1121;men
-1Chr;1 Chroniques;26;9;DBY90;en;texte_brut;;;;of valour,
+1Chr;1 Chroniques;26;9;DBY90;en;texte_brut;;;;of
+1Chr;1 Chroniques;26;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h2428;2428;valour,
 1Chr;1 Chroniques;26;9;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";6/h8083;8083, 6240;eighteen.
 1Chr;1 Chroniques;26;10;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";1/h2621;2621;–And Hosah,
 1Chr;1 Chroniques;26;10;DBY90;en;reference;Preposition;2/h4480;4480;of
@@ -10062,13 +10096,14 @@
 1Chr;1 Chroniques;26;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";3/h7778;7778;of the doorkeepers,
 1Chr;1 Chroniques;26;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";4/h7218;7218;among
 1Chr;1 Chroniques;26;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";5/h1397;1397;the
-1Chr;1 Chroniques;26;12;DBY90;en;texte_brut;;;;head-men,
-1Chr;1 Chroniques;26;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";7/h5980;5980;as
-1Chr;1 Chroniques;26;12;DBY90;en;texte_brut;;;;to the
-1Chr;1 Chroniques;26;12;DBY90;en;texte_brut;;;;charges together with their
+1Chr;1 Chroniques;26;12;DBY90;en;texte_brut;;;;head-men, as
+1Chr;1 Chroniques;26;12;DBY90;en;texte_brut;;;;to
+1Chr;1 Chroniques;26;12;DBY90;en;texte_brut;;;;the
+1Chr;1 Chroniques;26;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";6/h4931;4931;charges
+1Chr;1 Chroniques;26;12;DBY90;en;texte_brut;;;;together with their
 1Chr;1 Chroniques;26;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";8/h0251;251;brethren,
-1Chr;1 Chroniques;26;12;DBY90;en;texte_brut;;;;for performing
-1Chr;1 Chroniques;26;12;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";9/h8334;8334;the service
+1Chr;1 Chroniques;26;12;DBY90;en;texte_brut;;;;for performing the
+1Chr;1 Chroniques;26;12;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";9/h8334;8334;service
 1Chr;1 Chroniques;26;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";10/h1004;1004;in the house
 1Chr;1 Chroniques;26;12;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3068;3068;of Jehovah.
 1Chr;1 Chroniques;26;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5307;5307;And they cast
@@ -10086,7 +10121,8 @@
 1Chr;1 Chroniques;26;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5307;5307;fell
 1Chr;1 Chroniques;26;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h8018;8018;"to Shelemiah;"
 1Chr;1 Chroniques;26;14;DBY90;en;texte_brut;;;;and
-1Chr;1 Chroniques;26;14;DBY90;en;texte_brut;;;;they cast
+1Chr;1 Chroniques;26;14;DBY90;en;texte_brut;;;;they
+1Chr;1 Chroniques;26;14;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";9/h5307;5307;cast
 1Chr;1 Chroniques;26;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h1486;1486;lots
 1Chr;1 Chroniques;26;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";5/h2148;2148;for Zechariah
 1Chr;1 Chroniques;26;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h1121;1121;his son,
@@ -10218,7 +10254,9 @@
 1Chr;1 Chroniques;26;26;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";17/h8269;8269;and the captains
 1Chr;1 Chroniques;26;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";18/h6635;6635;of the host,
 1Chr;1 Chroniques;26;26;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";9/h6942;6942;had dedicated
-1Chr;1 Chroniques;26;27;DBY90;en;texte_brut;;;;(from the wars and
+1Chr;1 Chroniques;26;27;DBY90;en;texte_brut;;;;(from the
+1Chr;1 Chroniques;26;27;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";2/h4421;4421;wars
+1Chr;1 Chroniques;26;27;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;26;27;DBY90;en;reference;Preposition;1/h4480;4480;out of
 1Chr;1 Chroniques;26;27;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h7998;7998;the spoils
 1Chr;1 Chroniques;26;27;DBY90;en;texte_brut;;;;had
@@ -10241,8 +10279,7 @@
 1Chr;1 Chroniques;26;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h1121;1121;the son
 1Chr;1 Chroniques;26;28;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h6870;6870;of Zeruiah
 1Chr;1 Chroniques;26;28;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";2/h6942;6942;had dedicated:
-1Chr;1 Chroniques;26;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3605;3605;all
-1Chr;1 Chroniques;26;28;DBY90;en;texte_brut;;;;that was
+1Chr;1 Chroniques;26;28;DBY90;en;texte_brut;;;;all that was
 1Chr;1 Chroniques;26;28;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Singular Absolute";15/h6942;6942;dedicated
 1Chr;1 Chroniques;26;28;DBY90;en;texte_brut;;;;was
 1Chr;1 Chroniques;26;28;DBY90;en;reference;Preposition;16/h5921;5921;under
@@ -10267,8 +10304,7 @@
 1Chr;1 Chroniques;26;30;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";6/h0505;505;a thousand
 1Chr;1 Chroniques;26;30;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Feminine Singular Absolute";7/h7651;7651;and seven
 1Chr;1 Chroniques;26;30;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";8/h3967;3967;hundred,
-1Chr;1 Chroniques;26;30;DBY90;en;texte_brut;;;;for
-1Chr;1 Chroniques;26;30;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";10/h6486;6486;the
+1Chr;1 Chroniques;26;30;DBY90;en;texte_brut;;;;for the
 1Chr;1 Chroniques;26;30;DBY90;en;reference;Preposition;9/h5921;5921;administration
 1Chr;1 Chroniques;26;30;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3478;3478;of Israel
 1Chr;1 Chroniques;26;30;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";12/h5676;5676;on this side
@@ -10297,8 +10333,8 @@
 1Chr;1 Chroniques;26;31;DBY90;en;texte_brut;;;;among them
 1Chr;1 Chroniques;26;31;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Construct";13/h1368;1368;mighty men
 1Chr;1 Chroniques;26;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h2428;2428;of valour
-1Chr;1 Chroniques;26;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";15/h3270;3270;at Jaazer in
-1Chr;1 Chroniques;26;31;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h1568;1568;"Gilead;)"
+1Chr;1 Chroniques;26;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";15/h3270;3270;at Jaazer
+1Chr;1 Chroniques;26;31;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h1568;1568;"in Gilead;)"
 1Chr;1 Chroniques;26;32;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";1/h0251;251;and his brethren,
 1Chr;1 Chroniques;26;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1121;1121;men
 1Chr;1 Chroniques;26;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h2428;2428;of valour,
@@ -10390,9 +10426,10 @@
 1Chr;1 Chroniques;27;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h2320;2320;month
 1Chr;1 Chroniques;27;4;DBY90;en;texte_brut;;;;was
 1Chr;1 Chroniques;27;4;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h1737;1737;Dodai
-1Chr;1 Chroniques;27;4;DBY90;en;texte_brut;;;;the
-1Chr;1 Chroniques;27;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";6/h0266;266;"Ahohite;"
-1Chr;1 Chroniques;27;4;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h4256;4256;and in his division
+1Chr;1 Chroniques;27;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";6/h0266;266;"the Ahohite;"
+1Chr;1 Chroniques;27;4;DBY90;en;texte_brut;;;;and
+1Chr;1 Chroniques;27;4;DBY90;en;texte_brut;;;;in
+1Chr;1 Chroniques;27;4;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h4256;4256;his division
 1Chr;1 Chroniques;27;4;DBY90;en;texte_brut;;;;was
 1Chr;1 Chroniques;27;4;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";8/h4732;4732;Mikloth
 1Chr;1 Chroniques;27;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h5057;5057;"ruler;"
@@ -10413,7 +10450,8 @@
 1Chr;1 Chroniques;27;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h1121;1121;(the son
 1Chr;1 Chroniques;27;5;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3077;3077;of Jehoiada,
 1Chr;1 Chroniques;27;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h3548;3548;a
-1Chr;1 Chroniques;27;5;DBY90;en;texte_brut;;;;principal officer):
+1Chr;1 Chroniques;27;5;DBY90;en;texte_brut;;;;principal
+1Chr;1 Chroniques;27;5;DBY90;en;texte_brut;;;;officer):
 1Chr;1 Chroniques;27;5;DBY90;en;mot_ajoute;;;;[he was]
 1Chr;1 Chroniques;27;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h7218;7218;"head;"
 1Chr;1 Chroniques;27;5;DBY90;en;reference;"Preposition ; Conjunction";11/h5921;5921;and in
@@ -10456,7 +10494,8 @@
 1Chr;1 Chroniques;27;8;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Ordinal Number Masculine Singular Absolute";3/h2549;2549;the fifth
 1Chr;1 Chroniques;27;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";2/h2320;2320;month
 1Chr;1 Chroniques;27;8;DBY90;en;texte_brut;;;;was
-1Chr;1 Chroniques;27;8;DBY90;en;texte_brut;;;;the captain
+1Chr;1 Chroniques;27;8;DBY90;en;texte_brut;;;;the
+1Chr;1 Chroniques;27;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h8269;8269;captain
 1Chr;1 Chroniques;27;8;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h8049;8049;Shamhuth
 1Chr;1 Chroniques;27;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";6/h3155;3155;"the Jizrahite;"
 1Chr;1 Chroniques;27;8;DBY90;en;reference;"Preposition ; Conjunction";7/h5921;5921;and in
@@ -10563,7 +10602,7 @@
 1Chr;1 Chroniques;27;15;DBY90;en;texte_brut;;;;were
 1Chr;1 Chroniques;27;15;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";9/h6242;6242;twenty-four
 1Chr;1 Chroniques;27;15;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";11/h0505;505;thousand.
-1Chr;1 Chroniques;27;16;DBY90;en;reference;"Preposition ; Conjunction";1/h5921;5921;And over
+1Chr;1 Chroniques;27;16;DBY90;en;texte_brut;;;;And over
 1Chr;1 Chroniques;27;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h7626;7626;the tribes
 1Chr;1 Chroniques;27;16;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;of Israel
 1Chr;1 Chroniques;27;16;DBY90;en;texte_brut;;;;were: for
@@ -10673,9 +10712,9 @@
 1Chr;1 Chroniques;27;24;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h1961;1961;and there fell
 1Chr;1 Chroniques;27;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h7110;7110;wrath
 1Chr;1 Chroniques;27;24;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Demonstrative Feminine Singular";9/h2063;2063;for it
-1Chr;1 Chroniques;27;24;DBY90;en;reference;Preposition;11/h5921;5921;upon
+1Chr;1 Chroniques;27;24;DBY90;en;texte_brut;;;;upon
 1Chr;1 Chroniques;27;24;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h3478;3478;"Israel;"
-1Chr;1 Chroniques;27;24;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";13/h3808;3808;and
+1Chr;1 Chroniques;27;24;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;27;24;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h4557;4557;the number
 1Chr;1 Chroniques;27;24;DBY90;en;texte_brut;;;;was not
 1Chr;1 Chroniques;27;24;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";14/h5927;5927;put
@@ -11038,7 +11077,7 @@
 1Chr;1 Chroniques;28;9;DBY90;en;texte_brut;;;;cut
 1Chr;1 Chroniques;28;9;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 2nd Person Masculine Singular";26/h2186;2186;thee off
 1Chr;1 Chroniques;28;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";27/h5703;5703;for ever.
-1Chr;1 Chroniques;28;10;DBY90;en;texte_brut;;;;Consider
+1Chr;1 Chroniques;28;10;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";1/h7200;7200;Consider
 1Chr;1 Chroniques;28;10;DBY90;en;reference;Adverb;2/h6258;6258;now,
 1Chr;1 Chroniques;28;10;DBY90;en;reference;Conjunction;3/h3588;3588;that
 1Chr;1 Chroniques;28;10;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;Jehovah
@@ -11129,9 +11168,14 @@
 1Chr;1 Chroniques;28;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";13/h5656;5656, 5656;"kind of service;"
 1Chr;1 Chroniques;28;15;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;28;15;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";1/h4948;4948;the weight
-1Chr;1 Chroniques;28;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct";2/h4501;4501;of the golden candlesticks,
-1Chr;1 Chroniques;28;15;DBY90;en;texte_brut;;;;and of
-1Chr;1 Chroniques;28;15;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h5216;5216;their golden lamps,
+1Chr;1 Chroniques;28;15;DBY90;en;texte_brut;;;;of the
+1Chr;1 Chroniques;28;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h2091;2091;golden
+1Chr;1 Chroniques;28;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct";2/h4501;4501;candlesticks,
+1Chr;1 Chroniques;28;15;DBY90;en;texte_brut;;;;and
+1Chr;1 Chroniques;28;15;DBY90;en;texte_brut;;;;of
+1Chr;1 Chroniques;28;15;DBY90;en;texte_brut;;;;their
+1Chr;1 Chroniques;28;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h2091;2091;golden
+1Chr;1 Chroniques;28;15;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h5216;5216;lamps,
 1Chr;1 Chroniques;28;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h4948;4948;by weight
 1Chr;1 Chroniques;28;15;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h4501;4501, 4501;for every candlestick,
 1Chr;1 Chroniques;28;15;DBY90;en;texte_brut;;;;and for
@@ -11206,7 +11250,8 @@
 1Chr;1 Chroniques;28;19;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;Jehovah's
 1Chr;1 Chroniques;28;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";3/h3027;3027;hand
 1Chr;1 Chroniques;28;19;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";5/h5921;5921;upon me,
-1Chr;1 Chroniques;28;19;DBY90;en;texte_brut;;;;instructing as to
+1Chr;1 Chroniques;28;19;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";6/h7919;7919;instructing
+1Chr;1 Chroniques;28;19;DBY90;en;texte_brut;;;;as to
 1Chr;1 Chroniques;28;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h3605;3605;all
 1Chr;1 Chroniques;28;19;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";8/h4399;4399;the works
 1Chr;1 Chroniques;28;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";9/h8403;8403;of the pattern.
@@ -11240,7 +11285,8 @@
 1Chr;1 Chroniques;28;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";25/h5656;5656;for the service
 1Chr;1 Chroniques;28;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";26/h1004;1004;of the house
 1Chr;1 Chroniques;28;20;DBY90;en;reference;"Noun ; Noun: Proper Name";27/h3068;3068;of Jehovah
-1Chr;1 Chroniques;28;20;DBY90;en;texte_brut;;;;is finished.
+1Chr;1 Chroniques;28;20;DBY90;en;texte_brut;;;;is
+1Chr;1 Chroniques;28;20;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";22/h3615;3615;finished.
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";1/h2009;2009;And behold,
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";2/h4256;4256;the courses
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";3/h3548;3548;of the priests
@@ -11259,13 +11305,13 @@
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";11/h4399;4399;of workmanship
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";12/h3605;3605;every
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";13/h5081;5081;willing
-1Chr;1 Chroniques;28;21;DBY90;en;texte_brut;;;;man,
+1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";18/h3605;3605;man,
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";14/h2451;2451;skilful
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";15/h3605;3605;for every
 1Chr;1 Chroniques;28;21;DBY90;en;texte_brut;;;;sort
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";16/h5656;5656;"of service;"
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";17/h8269;8269;and the princes
-1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";18/h3605;3605;and all
+1Chr;1 Chroniques;28;21;DBY90;en;texte_brut;;;;and all
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";19/h5971;5971;the people
 1Chr;1 Chroniques;28;21;DBY90;en;texte_brut;;;;are
 1Chr;1 Chroniques;28;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";20/h3605;3605;wholly
@@ -11301,8 +11347,7 @@
 1Chr;1 Chroniques;29;1;DBY90;en;texte_brut;;;;Elohim.
 1Chr;1 Chroniques;29;2;DBY90;en;texte_brut;;;;And
 1Chr;1 Chroniques;29;2;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular";3/h3559;3559;I have prepared
-1Chr;1 Chroniques;29;2;DBY90;en;texte_brut;;;;according
-1Chr;1 Chroniques;29;2;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";1/h3605;3605;to all
+1Chr;1 Chroniques;29;2;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";1/h3605;3605;according to all
 1Chr;1 Chroniques;29;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";2/h3581;3581;my power
 1Chr;1 Chroniques;29;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h1004;1004;for the house
 1Chr;1 Chroniques;29;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";5/h0430;430;of my God
@@ -11350,7 +11395,7 @@
 1Chr;1 Chroniques;29;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h1004;1004;the house
 1Chr;1 Chroniques;29;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";4/h0430;430;of my God
 1Chr;1 Chroniques;29;3;DBY90;en;reference;"Particle ; Particle: Demonstrative";5/h3426;3426;I have
-1Chr;1 Chroniques;29;3;DBY90;en;texte_brut;;;;given
+1Chr;1 Chroniques;29;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";10/h5414;5414;given
 1Chr;1 Chroniques;29;3;DBY90;en;texte_brut;;;;of
 1Chr;1 Chroniques;29;3;DBY90;en;texte_brut;;;;my
 1Chr;1 Chroniques;29;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";6/h0589;589;own
@@ -11366,7 +11411,8 @@
 1Chr;1 Chroniques;29;3;DBY90;en;texte_brut;;;;for
 1Chr;1 Chroniques;29;3;DBY90;en;texte_brut;;;;the
 1Chr;1 Chroniques;29;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";16/h1004;1004;house
-1Chr;1 Chroniques;29;3;DBY90;en;texte_brut;;;;of the sanctuary:
+1Chr;1 Chroniques;29;3;DBY90;en;texte_brut;;;;of the
+1Chr;1 Chroniques;29;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";17/h6944;6944;sanctuary:
 1Chr;1 Chroniques;29;4;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Construct";1/h7969;7969;three
 1Chr;1 Chroniques;29;4;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";2/h0505;505;thousand
 1Chr;1 Chroniques;29;4;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";3/h3603;3603;talents
@@ -11426,7 +11472,8 @@
 1Chr;1 Chroniques;29;7;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";6/h3603;3603;talents
 1Chr;1 Chroniques;29;7;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;29;7;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";10/h7239;7239;ten thousand
-1Chr;1 Chroniques;29;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";9/h0150;150;darics of gold,
+1Chr;1 Chroniques;29;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";9/h0150;150;darics of
+1Chr;1 Chroniques;29;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h2091;2091;gold,
 1Chr;1 Chroniques;29;7;DBY90;en;texte_brut;;;;and
 1Chr;1 Chroniques;29;7;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Construct";13/h6235;6235;ten
 1Chr;1 Chroniques;29;7;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";14/h0505;505;thousand
@@ -11584,9 +11631,9 @@
 1Chr;1 Chroniques;29;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";11/h0776;776;the earth
 1Chr;1 Chroniques;29;15;DBY90;en;texte_brut;;;;are
 1Chr;1 Chroniques;29;15;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";8/h6738;6738;as a shadow,
-1Chr;1 Chroniques;29;15;DBY90;en;texte_brut;;;;and
+1Chr;1 Chroniques;29;15;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";12/h0369;369;and
 1Chr;1 Chroniques;29;15;DBY90;en;texte_brut;;;;there is
-1Chr;1 Chroniques;29;15;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";12/h0369;369;no
+1Chr;1 Chroniques;29;15;DBY90;en;texte_brut;;;;no
 1Chr;1 Chroniques;29;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h4723;4723;hope
 1Chr;1 Chroniques;29;15;DBY90;en;mot_ajoute;;;;[of life].
 1Chr;1 Chroniques;29;16;DBY90;en;reference;"Noun ; Noun: Proper Name";1/h3068;3068;Jehovah
@@ -11690,8 +11737,8 @@
 1Chr;1 Chroniques;29;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";13/h0430;430;God
 1Chr;1 Chroniques;29;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";14/h0001;1;of their fathers,
 1Chr;1 Chroniques;29;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";15/h6915;6915;and bowed down their heads,
-1Chr;1 Chroniques;29;20;DBY90;en;texte_brut;;;;and did homage to
-1Chr;1 Chroniques;29;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";17/h3068;3068;Jehovah
+1Chr;1 Chroniques;29;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";16/h7812;7812;and did homage
+1Chr;1 Chroniques;29;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";17/h3068;3068;to Jehovah
 1Chr;1 Chroniques;29;20;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";18/h4428;4428;and the king.
 1Chr;1 Chroniques;29;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h2076;2076;And they sacrificed
 1Chr;1 Chroniques;29;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h2077;2077;sacrifices
@@ -11781,8 +11828,7 @@
 1Chr;1 Chroniques;29;25;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";9/h5921;5921;upon him
 1Chr;1 Chroniques;29;25;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";11/h4438;4438;royal
 1Chr;1 Chroniques;29;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h1935;1935;majesty
-1Chr;1 Chroniques;29;25;DBY90;en;texte_brut;;;;such
-1Chr;1 Chroniques;29;25;DBY90;en;reference;"Particle ; Particle: Relative";12/h0834;834;as
+1Chr;1 Chroniques;29;25;DBY90;en;reference;"Particle ; Particle: Relative";12/h0834;834;such as
 1Chr;1 Chroniques;29;25;DBY90;en;texte_brut;;;;had
 1Chr;1 Chroniques;29;25;DBY90;en;reference;"Particle ; Particle: Negative";13/h3808;3808;not
 1Chr;1 Chroniques;29;25;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";14/h1961;1961;been

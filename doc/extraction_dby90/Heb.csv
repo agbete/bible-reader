@@ -8,9 +8,10 @@ Heb;Hébreux;1;1;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";8/g3962
 Heb;Hébreux;1;1;DBY90;en;reference;Preposition;9/g1722;1722;in
 Heb;Hébreux;1;1;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Plural";10/g3588;3588;the
 Heb;Hébreux;1;1;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";11/g4396;4396;prophets,
-Heb;Hébreux;1;2;DBY90;en;texte_brut;;;;at
-Heb;Hébreux;1;2;DBY90;en;texte_brut;;;;the end
-Heb;Hébreux;1;2;DBY90;en;reference;Preposition;1/g1909;1909;of
+Heb;Hébreux;1;2;DBY90;en;reference;Preposition;1/g1909;1909;at
+Heb;Hébreux;1;2;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;1;2;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Plural";2/g2078;2078;end
+Heb;Hébreux;1;2;DBY90;en;texte_brut;;;;of
 Heb;Hébreux;1;2;DBY90;en;reference;"Demonstrative Pronoun ; Genitive ; Feminine ; Plural";4/g3778;3778;these
 Heb;Hébreux;1;2;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";3/g2250;2250;days
 Heb;Hébreux;1;2;DBY90;en;texte_brut;;;;has
@@ -30,7 +31,7 @@ Heb;Hébreux;1;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd P
 Heb;Hébreux;1;2;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";16/g3588;3588;the
 Heb;Hébreux;1;2;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";17/g0165;165;"worlds;"
 Heb;Hébreux;1;3;DBY90;en;reference;"Relative Pronoun ; Nominative ; Masculine ; Singular";1/g3739;3739;who
-Heb;Hébreux;1;3;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Participle ; Nominative ; Masculine ; Singular";2/g5607;5607;being
+Heb;Hébreux;1;3;DBY90;en;texte_brut;;;;being
 Heb;Hébreux;1;3;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;1;3;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";3/g0541;541;effulgence
 Heb;Hébreux;1;3;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";4/g1391;1391;of his glory
@@ -44,16 +45,16 @@ Heb;Hébreux;1;3;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nomi
 Heb;Hébreux;1;3;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";11/g3956;3956;all things
 Heb;Hébreux;1;3;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Singular";12/g3588;3588;by the
 Heb;Hébreux;1;3;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";13/g4487;4487;word
-Heb;Hébreux;1;3;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";15/g0846;846;of his
+Heb;Hébreux;1;3;DBY90;en;texte_brut;;;;of his
 Heb;Hébreux;1;3;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";14/g1411;1411;power,
-Heb;Hébreux;1;3;DBY90;en;texte_brut;;;;having
+Heb;Hébreux;1;3;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Participle ; Nominative ; Masculine ; Singular";2/g5607;5607;having
 Heb;Hébreux;1;3;DBY90;en;reference;"Verb ; Aorist ; Middle ; Participle ; Nominative ; Masculine ; Singular";19/g4160;4160;made
 Heb;Hébreux;1;3;DBY90;en;mot_ajoute;;;;[by himself]
 Heb;Hébreux;1;3;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";18/g2512;2512;the purification
 Heb;Hébreux;1;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";21/g2257;2257;of
 Heb;Hébreux;1;3;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";20/g0266;266;sins,
 Heb;Hébreux;1;3;DBY90;en;texte_brut;;;;set
-Heb;Hébreux;1;3;DBY90;en;texte_brut;;;;himself
+Heb;Hébreux;1;3;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";15/g0846;846;himself
 Heb;Hébreux;1;3;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";22/g2523;2523;down
 Heb;Hébreux;1;3;DBY90;en;reference;Preposition;23/g1722;1722;on
 Heb;Hébreux;1;3;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";24/g1188;1188;the right hand
@@ -61,16 +62,20 @@ Heb;Hébreux;1;3;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Si
 Heb;Hébreux;1;3;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";26/g3172;3172;greatness
 Heb;Hébreux;1;3;DBY90;en;reference;Preposition;27/g1722;1722;on
 Heb;Hébreux;1;3;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Plural";28/g5308;5308;high,
-Heb;Hébreux;1;4;DBY90;en;texte_brut;;;;taking a place by
+Heb;Hébreux;1;4;DBY90;en;texte_brut;;;;taking a
+Heb;Hébreux;1;4;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Plural";9/g0846;846;place
+Heb;Hébreux;1;4;DBY90;en;texte_brut;;;;by
 Heb;Hébreux;1;4;DBY90;en;reference;"Demonstrative Pronoun ; Dative ; Masculine ; Singular";1/g5118;5118;so much
 Heb;Hébreux;1;4;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";2/g2909;2909;better than
 Heb;Hébreux;1;4;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";4/g3588;3588;the
 Heb;Hébreux;1;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";5/g0032;32;angels,
 Heb;Hébreux;1;4;DBY90;en;reference;"Correlative Pronoun ; Dative ; Neuter ; Singular";6/g3745;3745;as
 Heb;Hébreux;1;4;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";10/g2816;2816;he inherits
-Heb;Hébreux;1;4;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular ; Comparative";7/g1313;1313;a name more excellent
+Heb;Hébreux;1;4;DBY90;en;texte_brut;;;;a
+Heb;Hébreux;1;4;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";11/g3686;3686;name
+Heb;Hébreux;1;4;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular ; Comparative";7/g1313;1313;more excellent
 Heb;Hébreux;1;4;DBY90;en;reference;Preposition;8/g3844;3844;than
-Heb;Hébreux;1;4;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Plural";9/g0846;846;they.
+Heb;Hébreux;1;4;DBY90;en;texte_brut;;;;they.
 Heb;Hébreux;1;5;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;1;5;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Dative ; Masculine ; Singular";1/g5101;5101;to which
 Heb;Hébreux;1;5;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";5/g3588;3588;of the
@@ -145,7 +150,10 @@ Heb;Hébreux;1;8;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";5
 Heb;Hébreux;1;8;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";7/g2316;2316;O God,
 Heb;Hébreux;1;8;DBY90;en;mot_ajoute;;;;[is]
 Heb;Hébreux;1;8;DBY90;en;reference;Preposition;8/g1519;1519;to
-Heb;Hébreux;1;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";9/g0165;165;the age of the age,
+Heb;Hébreux;1;8;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;1;8;DBY90;en;texte_brut;;;;age
+Heb;Hébreux;1;8;DBY90;en;texte_brut;;;;of the
+Heb;Hébreux;1;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";9/g0165;165;age,
 Heb;Hébreux;1;8;DBY90;en;texte_brut;;;;and
 Heb;Hébreux;1;8;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";11/g4464;4464;a sceptre
 Heb;Hébreux;1;8;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";12/g2118;2118;of uprightness
@@ -182,12 +190,14 @@ Heb;Hébreux;1;10;DBY90;en;reference;Conjunction;9/g2532;2532;and
 Heb;Hébreux;1;10;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Plural";10/g2041;2041;works
 Heb;Hébreux;1;10;DBY90;en;texte_brut;;;;of thy
 Heb;Hébreux;1;10;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";11/g5495;5495;hands
-Heb;Hébreux;1;10;DBY90;en;texte_brut;;;;are the heavens.
+Heb;Hébreux;1;10;DBY90;en;texte_brut;;;;are the
+Heb;Hébreux;1;10;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";15/g3772;3772;heavens.
 Heb;Hébreux;1;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Plural";1/g0846;846;They
 Heb;Hébreux;1;11;DBY90;en;reference;"Verb ; Future ; Middle ; Indicative ; 3rd Person ; Plural";2/g0622;622;shall perish,
 Heb;Hébreux;1;11;DBY90;en;reference;Conjunction;4/g1161;1161;but
 Heb;Hébreux;1;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Nominative ; Singular";3/g4771;4771;thou
-Heb;Hébreux;1;11;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Singular";5/g1265;1265;"continuest still;"
+Heb;Hébreux;1;11;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Singular";5/g1265;1265;continuest
+Heb;Hébreux;1;11;DBY90;en;texte_brut;;;;"still;"
 Heb;Hébreux;1;11;DBY90;en;reference;Conjunction;6/g2532;2532;and
 Heb;Hébreux;1;11;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";7/g3956;3956;they all
 Heb;Hébreux;1;11;DBY90;en;texte_brut;;;;shall
@@ -249,8 +259,7 @@ Heb;Hébreux;1;14;DBY90;en;texte_brut;;;;those
 Heb;Hébreux;1;14;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Masculine ; Plural";11/g3195;3195;who shall
 Heb;Hébreux;1;14;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";12/g2816;2816;inherit
 Heb;Hébreux;1;14;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";13/g4991;4991;salvation?
-Heb;Hébreux;2;1;DBY90;en;reference;Preposition;1/g1223;1223, 5124;For this
-Heb;Hébreux;2;1;DBY90;en;texte_brut;;;;reason
+Heb;Hébreux;2;1;DBY90;en;reference;Preposition;1/g1223;1223, 5124;For this reason
 Heb;Hébreux;2;1;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Plural";4/g2248;2248;we
 Heb;Hébreux;2;1;DBY90;en;texte_brut;;;;should
 Heb;Hébreux;2;1;DBY90;en;texte_brut;;;;give
@@ -285,12 +294,14 @@ Heb;Hébreux;2;2;DBY90;en;texte_brut;;;;retribution,
 Heb;Hébreux;2;3;DBY90;en;reference;Adverb;1/g4459;4459;how
 Heb;Hébreux;2;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Plural";2/g2249;2249;shall we
 Heb;Hébreux;2;3;DBY90;en;reference;"Verb ; Future ; Middle Deponent ; Indicative ; 1st Person ; Plural";3/g1628;1628;escape
-Heb;Hébreux;2;3;DBY90;en;texte_brut;;;;if we have been negligent of
+Heb;Hébreux;2;3;DBY90;en;texte_brut;;;;if we
+Heb;Hébreux;2;3;DBY90;en;texte_brut;;;;have been
+Heb;Hébreux;2;3;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Plural";5/g0272;272;negligent of
 Heb;Hébreux;2;3;DBY90;en;reference;"Demonstrative Pronoun ; Genitive ; Feminine ; Singular";4/g5082;5082;so great
 Heb;Hébreux;2;3;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g4991;4991;salvation,
 Heb;Hébreux;2;3;DBY90;en;reference;"Relative Pronoun ; Nominative ; Feminine ; Singular";7/g3748;3748;which,
-Heb;Hébreux;2;3;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Feminine ; Singular";9/g2983;2983;having
-Heb;Hébreux;2;3;DBY90;en;texte_brut;;;;had its commencement in being
+Heb;Hébreux;2;3;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g0746;746;having
+Heb;Hébreux;2;3;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Feminine ; Singular";9/g2983;2983;had its commencement in being
 Heb;Hébreux;2;3;DBY90;en;reference;"Verb ; Present ; Passive ; Infinitive";10/g2980;2980;spoken
 Heb;Hébreux;2;3;DBY90;en;mot_ajoute;;;;[of]
 Heb;Hébreux;2;3;DBY90;en;reference;Preposition;11/g1223;1223;by
@@ -317,9 +328,7 @@ Heb;Hébreux;2;4;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";3/g4592;45
 Heb;Hébreux;2;4;DBY90;en;reference;Conjunction;5/g2532;2532;and
 Heb;Hébreux;2;4;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";6/g5059;5059;wonders,
 Heb;Hébreux;2;4;DBY90;en;reference;Conjunction;7/g2532;2532;and
-Heb;Hébreux;2;4;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Plural";8/g4164;4164;various
-Heb;Hébreux;2;4;DBY90;en;texte_brut;;;;acts
-Heb;Hébreux;2;4;DBY90;en;texte_brut;;;;of
+Heb;Hébreux;2;4;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Plural";8/g4164;4164;various acts of
 Heb;Hébreux;2;4;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";9/g1411;1411;power,
 Heb;Hébreux;2;4;DBY90;en;reference;Conjunction;10/g2532;2532;and
 Heb;Hébreux;2;4;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";13/g3311;3311;distributions
@@ -331,26 +340,27 @@ Heb;Hébreux;2;4;DBY90;en;reference;Preposition;14/g2596;2596;according to
 Heb;Hébreux;2;4;DBY90;en;texte_brut;;;;his
 Heb;Hébreux;2;4;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";16/g2308;2308;will?
 Heb;Hébreux;2;5;DBY90;en;reference;Conjunction;2/g1063;1063;For
-Heb;Hébreux;2;5;DBY90;en;texte_brut;;;;he has not subjected
+Heb;Hébreux;2;5;DBY90;en;texte_brut;;;;he has not
+Heb;Hébreux;2;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";4/g5293;5293;subjected
 Heb;Hébreux;2;5;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";3/g0032;32;to angels
 Heb;Hébreux;2;5;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";5/g3588;3588;the
 Heb;Hébreux;2;5;DBY90;en;texte_brut;;;;habitable
 Heb;Hébreux;2;5;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";6/g3625;3625;world
 Heb;Hébreux;2;5;DBY90;en;texte_brut;;;;which is
 Heb;Hébreux;2;5;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Feminine ; Singular";7/g3195;3195;to come,
-Heb;Hébreux;2;5;DBY90;en;reference;Preposition;8/g4012;4012, 3739;of which
+Heb;Hébreux;2;5;DBY90;en;texte_brut;;;;of which
 Heb;Hébreux;2;5;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";9/g2980;2980;"we speak;"
 Heb;Hébreux;2;6;DBY90;en;reference;Conjunction;2/g1161;1161;but
 Heb;Hébreux;2;6;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";4/g5100;5100;one
 Heb;Hébreux;2;6;DBY90;en;texte_brut;;;;has
 Heb;Hébreux;2;6;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Singular";1/g1263;1263;testified
-Heb;Hébreux;2;6;DBY90;en;texte_brut;;;;somewhere,
+Heb;Hébreux;2;6;DBY90;en;reference;Particle, Disjunctive Particle;3/g4225;4225;somewhere,
 Heb;Hébreux;2;6;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";5/g3004;3004;saying,
 Heb;Hébreux;2;6;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Nominative ; Neuter ; Singular";6/g5101;5101;What
 Heb;Hébreux;2;6;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";7/g2076;2076;is
 Heb;Hébreux;2;6;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";8/g0444;444;man,
 Heb;Hébreux;2;6;DBY90;en;reference;Conjunction;9/g3754;3754;that
-Heb;Hébreux;2;6;DBY90;en;texte_brut;;;;thou rememberest
+Heb;Hébreux;2;6;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 2nd Person ; Singular";10/g3403;3403;thou rememberest
 Heb;Hébreux;2;6;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";11/g0846;846;him,
 Heb;Hébreux;2;6;DBY90;en;reference;Particle, Disjunctive Particle;12/g2228;2228;or
 Heb;Hébreux;2;6;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";13/g5207;5207;son
@@ -358,12 +368,13 @@ Heb;Hébreux;2;6;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";14/
 Heb;Hébreux;2;6;DBY90;en;reference;Conjunction;15/g3754;3754;that
 Heb;Hébreux;2;6;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 2nd Person ; Singular";16/g1980;1980;thou visitest
 Heb;Hébreux;2;6;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";17/g0846;846;him?
-Heb;Hébreux;2;7;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd Person ; Singular";1/g1642;1642;Thou hast made
+Heb;Hébreux;2;7;DBY90;en;texte_brut;;;;Thou
+Heb;Hébreux;2;7;DBY90;en;texte_brut;;;;hast
+Heb;Hébreux;2;7;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd Person ; Singular";1/g1642;1642;made
 Heb;Hébreux;2;7;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";2/g0846;846;him
-Heb;Hébreux;2;7;DBY90;en;texte_brut;;;;some
+Heb;Hébreux;2;7;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";15/g3588;3588;some
 Heb;Hébreux;2;7;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";3/g1024;1024;little
-Heb;Hébreux;2;7;DBY90;en;texte_brut;;;;inferior
-Heb;Hébreux;2;7;DBY90;en;texte_brut;;;;to
+Heb;Hébreux;2;7;DBY90;en;texte_brut;;;;inferior to
 Heb;Hébreux;2;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";5/g0032;32;"the angels;"
 Heb;Hébreux;2;7;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd Person ; Singular";9/g4737;4737;thou hast crowned
 Heb;Hébreux;2;7;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";10/g0846;846;him
@@ -380,7 +391,7 @@ Heb;Hébreux;2;8;DBY90;en;reference;Conjunction;7/g1063;1063;For
 Heb;Hébreux;2;8;DBY90;en;reference;Preposition;6/g1722;1722;in
 Heb;Hébreux;2;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";8/g5293;5293;subjecting
 Heb;Hébreux;2;8;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";10/g3956;3956;all
-Heb;Hébreux;2;8;DBY90;en;texte_brut;;;;things
+Heb;Hébreux;2;8;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";19/g0846;846;things
 Heb;Hébreux;2;8;DBY90;en;texte_brut;;;;to
 Heb;Hébreux;2;8;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";9/g0846;846;him,
 Heb;Hébreux;2;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";12/g0863;863;he has left
@@ -393,20 +404,19 @@ Heb;Hébreux;2;8;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st 
 Heb;Hébreux;2;8;DBY90;en;reference;Adverb;17/g3768;3768;not yet
 Heb;Hébreux;2;8;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";20/g3956;3956;all things
 Heb;Hébreux;2;8;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Accusative ; Neuter ; Plural";21/g5293;5293;subjected to
-Heb;Hébreux;2;8;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";19/g0846;846;him,
+Heb;Hébreux;2;8;DBY90;en;texte_brut;;;;him,
 Heb;Hébreux;2;9;DBY90;en;reference;Conjunction;2/g1161;1161;but
 Heb;Hébreux;2;9;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";7/g0991;991;we see
 Heb;Hébreux;2;9;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";8/g2424;2424;Jesus,
 Heb;Hébreux;2;9;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";1/g3588;3588;who
 Heb;Hébreux;2;9;DBY90;en;mot_ajoute;;;;[was]
 Heb;Hébreux;2;9;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Accusative ; Masculine ; Singular";6/g1642;1642;made
-Heb;Hébreux;2;9;DBY90;en;texte_brut;;;;some
+Heb;Hébreux;2;9;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";10/g3588;3588;some
 Heb;Hébreux;2;9;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";3/g1024;1024;little
-Heb;Hébreux;2;9;DBY90;en;texte_brut;;;;inferior
-Heb;Hébreux;2;9;DBY90;en;texte_brut;;;;to
+Heb;Hébreux;2;9;DBY90;en;texte_brut;;;;inferior to
 Heb;Hébreux;2;9;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";5/g0032;32;angels
 Heb;Hébreux;2;9;DBY90;en;reference;Preposition;9/g1223;1223;on account of
-Heb;Hébreux;2;9;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";10/g3588;3588;the
+Heb;Hébreux;2;9;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;2;9;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";11/g3804;3804;suffering
 Heb;Hébreux;2;9;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";12/g2288;2288;of death,
 Heb;Hébreux;2;9;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Accusative ; Masculine ; Singular";16/g4737;4737;crowned
@@ -421,8 +431,7 @@ Heb;Hébreux;2;9;DBY90;en;texte_brut;;;;he
 Heb;Hébreux;2;9;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Subjunctive ; 3rd Person ; Singular";22/g1089;1089;should taste
 Heb;Hébreux;2;9;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";23/g2288;2288;death
 Heb;Hébreux;2;9;DBY90;en;reference;Preposition;20/g5228;5228;for
-Heb;Hébreux;2;9;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";21/g3956;3956;every
-Heb;Hébreux;2;9;DBY90;en;texte_brut;;;;thing.
+Heb;Hébreux;2;9;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";21/g3956;3956;every thing.
 Heb;Hébreux;2;10;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;2;10;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Singular";1/g4241;4241;it became
 Heb;Hébreux;2;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";3/g0846;846;him,
@@ -504,11 +513,13 @@ Heb;Hébreux;2;14;DBY90;en;reference;Conjunction;2/g3767;3767;therefore
 Heb;Hébreux;2;14;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Plural";3/g3588;3588;the
 Heb;Hébreux;2;14;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Plural";4/g3813;3813;children
 Heb;Hébreux;2;14;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";5/g2841;2841;partake
-Heb;Hébreux;2;14;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g4561;4561;of blood and flesh,
+Heb;Hébreux;2;14;DBY90;en;texte_brut;;;;of
+Heb;Hébreux;2;14;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";8/g0129;129;blood
+Heb;Hébreux;2;14;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g4561;4561;and flesh,
 Heb;Hébreux;2;14;DBY90;en;texte_brut;;;;he
-Heb;Hébreux;2;14;DBY90;en;reference;Conjunction;9/g2532;2532;also,
-Heb;Hébreux;2;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Singular";10/g0846;846;in like
-Heb;Hébreux;2;14;DBY90;en;reference;Adverb;11/g3898;3898;manner,
+Heb;Hébreux;2;14;DBY90;en;texte_brut;;;;also,
+Heb;Hébreux;2;14;DBY90;en;texte_brut;;;;in like
+Heb;Hébreux;2;14;DBY90;en;reference;Conjunction;9/g2532;2532;manner,
 Heb;Hébreux;2;14;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";12/g3348;3348;took part
 Heb;Hébreux;2;14;DBY90;en;reference;"Definite article ; Genitive ; Neuter ; Plural";13/g3588;3588;in the
 Heb;Hébreux;2;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Neuter ; Plural";14/g0846;846;same,
@@ -526,19 +537,23 @@ Heb;Hébreux;2;14;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indic
 Heb;Hébreux;2;14;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";26/g3588;3588;the
 Heb;Hébreux;2;14;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";27/g1228;1228;"devil;"
 Heb;Hébreux;2;15;DBY90;en;reference;Conjunction;1/g2532;2532;and
-Heb;Hébreux;2;15;DBY90;en;texte_brut;;;;might set free all those
+Heb;Hébreux;2;15;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";2/g0525;525;might set free all
+Heb;Hébreux;2;15;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Masculine ; Plural";3/g5128;5128;those
 Heb;Hébreux;2;15;DBY90;en;reference;"Correlative Pronoun ; Nominative ; Masculine ; Plural";4/g3745;3745;who
 Heb;Hébreux;2;15;DBY90;en;reference;Preposition;7/g1223;1223;through
 Heb;Hébreux;2;15;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";5/g5401;5401;fear
 Heb;Hébreux;2;15;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";6/g2288;2288;of death
-Heb;Hébreux;2;15;DBY90;en;texte_brut;;;;through the whole of their life
+Heb;Hébreux;2;15;DBY90;en;texte_brut;;;;through the
+Heb;Hébreux;2;15;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";8/g3956;3956;whole
+Heb;Hébreux;2;15;DBY90;en;texte_brut;;;;of their
+Heb;Hébreux;2;15;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";9/g2198;2198;life
 Heb;Hébreux;2;15;DBY90;en;reference;"Verb ; Imperfect ; (No voice stated) ; Indicative ; 3rd Person ; Plural";11/g2258;2258;were
 Heb;Hébreux;2;15;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";10/g1777;1777;subject
 Heb;Hébreux;2;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";12/g1397;1397;to bondage.
-Heb;Hébreux;2;16;DBY90;en;reference;Conjunction;2/g1063;1063;For
+Heb;Hébreux;2;16;DBY90;en;texte_brut;;;;For
 Heb;Hébreux;2;16;DBY90;en;texte_brut;;;;he does
 Heb;Hébreux;2;16;DBY90;en;reference;Particle, Disjunctive Particle;1/g3756;3756;not
-Heb;Hébreux;2;16;DBY90;en;texte_brut;;;;indeed
+Heb;Hébreux;2;16;DBY90;en;reference;Conjunction;2/g1063;1063;indeed
 Heb;Hébreux;2;16;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";5/g1949;1949;take hold
 Heb;Hébreux;2;16;DBY90;en;texte_brut;;;;of
 Heb;Hébreux;2;16;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";4/g0032;32;angels
@@ -546,7 +561,8 @@ Heb;Hébreux;2;16;DBY90;en;mot_ajoute;;;;[by the hand],
 Heb;Hébreux;2;16;DBY90;en;reference;Conjunction;6/g0235;235;but
 Heb;Hébreux;2;16;DBY90;en;texte_brut;;;;he
 Heb;Hébreux;2;16;DBY90;en;texte_brut;;;;takes
-Heb;Hébreux;2;16;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";9/g1949;1949;hold of
+Heb;Hébreux;2;16;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";9/g1949;1949;hold
+Heb;Hébreux;2;16;DBY90;en;texte_brut;;;;of
 Heb;Hébreux;2;16;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";7/g4690;4690;the seed
 Heb;Hébreux;2;16;DBY90;en;reference;Indeclinable Proper Noun;8/g0011;11;of Abraham.
 Heb;Hébreux;2;17;DBY90;en;reference;Adverb;1/g3606;3606;Wherefore
@@ -599,12 +615,12 @@ Heb;Hébreux;3;1;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";9
 Heb;Hébreux;3;1;DBY90;en;reference;Conjunction;10/g2532;2532;and
 Heb;Hébreux;3;1;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";11/g0749;749;High Priest
 Heb;Hébreux;3;1;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";13/g2257;2257;of our
-Heb;Hébreux;3;1;DBY90;en;texte_brut;;;;confession,
+Heb;Hébreux;3;1;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";12/g3671;3671;confession,
 Heb;Hébreux;3;1;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";15/g2424;2424;Jesus,
 Heb;Hébreux;3;2;DBY90;en;texte_brut;;;;who is
 Heb;Hébreux;3;2;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";1/g4103;4103;faithful
 Heb;Hébreux;3;2;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";3/g3588;3588;to him
-Heb;Hébreux;3;2;DBY90;en;texte_brut;;;;that has constituted
+Heb;Hébreux;3;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Dative ; Masculine ; Singular";4/g4160;4160;that has constituted
 Heb;Hébreux;3;2;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";5/g0846;846;him,
 Heb;Hébreux;3;2;DBY90;en;reference;Adverb;6/g5613;5613;as
 Heb;Hébreux;3;2;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";8/g3475;3475;Moses
@@ -614,15 +630,15 @@ Heb;Hébreux;3;2;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Singular";
 Heb;Hébreux;3;2;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";12/g0846;846;his
 Heb;Hébreux;3;2;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";11/g3624;3624;house.
 Heb;Hébreux;3;3;DBY90;en;reference;Conjunction;2/g1063;1063;For
-Heb;Hébreux;3;3;DBY90;en;texte_brut;;;;he
+Heb;Hébreux;3;3;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculine ; Singular";4/g3778;3778;he
 Heb;Hébreux;3;3;DBY90;en;texte_brut;;;;has been
 Heb;Hébreux;3;3;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 3rd Person ; Singular";7/g0515;515;counted worthy
 Heb;Hébreux;3;3;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular ; Comparative";1/g4119;4119;of greater
 Heb;Hébreux;3;3;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";3/g1391;1391;glory
 Heb;Hébreux;3;3;DBY90;en;reference;Preposition;5/g3844;3844;than
 Heb;Hébreux;3;3;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";6/g3475;3475;Moses,
-Heb;Hébreux;3;3;DBY90;en;reference;"Correlative Pronoun ; Accusative ; Neuter ; Singular";8/g3745;3745, 2596;by how
-Heb;Hébreux;3;3;DBY90;en;texte_brut;;;;much he that
+Heb;Hébreux;3;3;DBY90;en;reference;"Correlative Pronoun ; Accusative ; Neuter ; Singular";8/g3745;3745, 2596;by how much
+Heb;Hébreux;3;3;DBY90;en;texte_brut;;;;he that
 Heb;Hébreux;3;3;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";15/g2680;2680;has built
 Heb;Hébreux;3;3;DBY90;en;texte_brut;;;;it
 Heb;Hébreux;3;3;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular ; Comparative";9/g4119;4119;has more
@@ -635,9 +651,10 @@ Heb;Hébreux;3;4;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3
 Heb;Hébreux;3;4;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";4/g2680;2680;is built
 Heb;Hébreux;3;4;DBY90;en;reference;Preposition;5/g5259;5259;by
 Heb;Hébreux;3;4;DBY90;en;reference;"Indefinite Pronoun ; Genitive ; Masculine ; Singular";6/g5100;5100;some
-Heb;Hébreux;3;4;DBY90;en;texte_brut;;;;"one;"
+Heb;Hébreux;3;4;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";7/g3588;3588;"one;"
 Heb;Hébreux;3;4;DBY90;en;reference;Conjunction;8/g1161;1161;but
-Heb;Hébreux;3;4;DBY90;en;texte_brut;;;;he who has
+Heb;Hébreux;3;4;DBY90;en;texte_brut;;;;he
+Heb;Hébreux;3;4;DBY90;en;texte_brut;;;;who has
 Heb;Hébreux;3;4;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";10/g2680;2680;built
 Heb;Hébreux;3;4;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";9/g3956;3956;all things
 Heb;Hébreux;3;4;DBY90;en;mot_ajoute;;;;[is]
@@ -670,11 +687,11 @@ Heb;Hébreux;3;6;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";9
 Heb;Hébreux;3;6;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 1st Person ; Plural";10/g2070;2070;are
 Heb;Hébreux;3;6;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Plural";11/g2249;2249;we,
 Heb;Hébreux;3;6;DBY90;en;reference;Conditional Particle or Conjunction;12/g1437;1437;if
-Heb;Hébreux;3;6;DBY90;en;texte_brut;;;;indeed
+Heb;Hébreux;3;6;DBY90;en;reference;Conjunction;15/g2532;2532;indeed
 Heb;Hébreux;3;6;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 1st Person ; Plural";23/g2722;2722;we hold fast
 Heb;Hébreux;3;6;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";13/g3588;3588;the
 Heb;Hébreux;3;6;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";14/g3954;3954;boldness
-Heb;Hébreux;3;6;DBY90;en;reference;Conjunction;15/g2532;2532;and
+Heb;Hébreux;3;6;DBY90;en;texte_brut;;;;and
 Heb;Hébreux;3;6;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";16/g3588;3588;the
 Heb;Hébreux;3;6;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";17/g2745;2745;boast
 Heb;Hébreux;3;6;DBY90;en;texte_brut;;;;of
@@ -759,7 +776,8 @@ Heb;Hébreux;3;12;DBY90;en;reference;Preposition;5/g1722;1722;in
 Heb;Hébreux;3;12;DBY90;en;reference;"Indefinite Pronoun ; Dative ; Masculine ; Singular";6/g5100;5100;any
 Heb;Hébreux;3;12;DBY90;en;texte_brut;;;;one
 Heb;Hébreux;3;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";7/g5216;5216;of you
-Heb;Hébreux;3;12;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";9/g4190;4190;a wicked
+Heb;Hébreux;3;12;DBY90;en;texte_brut;;;;a
+Heb;Hébreux;3;12;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";9/g4190;4190;wicked
 Heb;Hébreux;3;12;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";8/g2588;2588;heart
 Heb;Hébreux;3;12;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g0570;570;of unbelief,
 Heb;Hébreux;3;12;DBY90;en;reference;Preposition;11/g1722;1722;in
@@ -772,26 +790,25 @@ Heb;Hébreux;3;12;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";14
 Heb;Hébreux;3;13;DBY90;en;reference;Conjunction;1/g0235;235;But
 Heb;Hébreux;3;13;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Plural";2/g3870;3870;encourage
 Heb;Hébreux;3;13;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Plural";3/g1438;1438;yourselves
-Heb;Hébreux;3;13;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g2250;2250, 2596, 1538;each day,
+Heb;Hébreux;3;13;DBY90;en;texte_brut;;;;each day,
 Heb;Hébreux;3;13;DBY90;en;texte_brut;;;;as
-Heb;Hébreux;3;13;DBY90;en;texte_brut;;;;long
-Heb;Hébreux;3;13;DBY90;en;reference;Preposition;5/g0891;891;as
+Heb;Hébreux;3;13;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g2250;2250, 2596, 1538;long
+Heb;Hébreux;3;13;DBY90;en;texte_brut;;;;as
 Heb;Hébreux;3;13;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";7/g2564;2564;it is called
 Heb;Hébreux;3;13;DBY90;en;reference;Adverb;6/g4594;4594;To-day,
-Heb;Hébreux;3;13;DBY90;en;reference;Particle, Disjunctive Particle;8/g3361;3361, 2443;that
-Heb;Hébreux;3;13;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";10/g5100;5100;none
+Heb;Hébreux;3;13;DBY90;en;reference;Particle, Disjunctive Particle;8/g3361;3361, 2443;that none
 Heb;Hébreux;3;13;DBY90;en;reference;Preposition;11/g1537;1537;of
 Heb;Hébreux;3;13;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";12/g5216;5216;you
 Heb;Hébreux;3;13;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";9/g4645;4645;be hardened
 Heb;Hébreux;3;13;DBY90;en;texte_brut;;;;by
 Heb;Hébreux;3;13;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";13/g0539;539;the deceitfulness
 Heb;Hébreux;3;13;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";14/g0266;266;of sin.
-Heb;Hébreux;3;14;DBY90;en;reference;Conjunction;2/g1063;1063;For
+Heb;Hébreux;3;14;DBY90;en;texte_brut;;;;For
 Heb;Hébreux;3;14;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 1st Person ; Plural";3/g1096;1096;we are become
 Heb;Hébreux;3;14;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";1/g3353;3353;companions
 Heb;Hébreux;3;14;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";4/g5547;5547;of the Christ
 Heb;Hébreux;3;14;DBY90;en;reference;Conditional Particle or Conjunction;5/g1437;1437;if
-Heb;Hébreux;3;14;DBY90;en;texte_brut;;;;indeed
+Heb;Hébreux;3;14;DBY90;en;reference;Conjunction;2/g1063;1063;indeed
 Heb;Hébreux;3;14;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 1st Person ; Plural";12/g2722;2722;we hold
 Heb;Hébreux;3;14;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";6/g3588;3588;the
 Heb;Hébreux;3;14;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g0746;746;beginning
@@ -799,8 +816,7 @@ Heb;Hébreux;3;14;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";8/g
 Heb;Hébreux;3;14;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";11/g0949;949;firm
 Heb;Hébreux;3;14;DBY90;en;reference;Adverb;9/g3360;3360;to
 Heb;Hébreux;3;14;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";10/g5056;5056;"the end;"
-Heb;Hébreux;3;15;DBY90;en;reference;Preposition;1/g1722;1722;in
-Heb;Hébreux;3;15;DBY90;en;texte_brut;;;;that
+Heb;Hébreux;3;15;DBY90;en;texte_brut;;;;in that
 Heb;Hébreux;3;15;DBY90;en;reference;"Verb ; Present ; Passive ; Infinitive";2/g3004;3004;it is said,
 Heb;Hébreux;3;15;DBY90;en;reference;Adverb;3/g4594;4594;To-day
 Heb;Hébreux;3;15;DBY90;en;reference;Conditional Particle or Conjunction;4/g1437;1437;if
@@ -819,7 +835,7 @@ Heb;Hébreux;3;16;DBY90;en;reference;Conjunction;2/g1063;1063;(for
 Heb;Hébreux;3;16;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Plural";1/g5100;5100;who was it, who, having
 Heb;Hébreux;3;16;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Plural";3/g0191;191;heard,
 Heb;Hébreux;3;16;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Plural";4/g3893;3893;provoked?
-Heb;Hébreux;3;16;DBY90;en;reference;Conjunction;5/g0235;235;But
+Heb;Hébreux;3;16;DBY90;en;texte_brut;;;;But
 Heb;Hébreux;3;16;DBY90;en;mot_ajoute;;;;[was it]
 Heb;Hébreux;3;16;DBY90;en;reference;Particle, Disjunctive Particle;6/g3756;3756;not
 Heb;Hébreux;3;16;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";7/g3956;3956;all
@@ -855,9 +871,7 @@ Heb;Hébreux;3;18;DBY90;en;reference;Preposition;6/g1519;1519;into
 Heb;Hébreux;3;18;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";8/g0846;846;his
 Heb;Hébreux;3;18;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g2663;2663;rest,
 Heb;Hébreux;3;18;DBY90;en;reference;Particle, Disjunctive Particle;9/g3361;3361, 1487;but
-Heb;Hébreux;3;18;DBY90;en;texte_brut;;;;to those who had
-Heb;Hébreux;3;18;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Dative ; Masculine ; Plural";11/g0544;544;not
-Heb;Hébreux;3;18;DBY90;en;texte_brut;;;;hearkened to the word?
+Heb;Hébreux;3;18;DBY90;en;texte_brut;;;;to those who had not hearkened to the word?
 Heb;Hébreux;3;19;DBY90;en;reference;Conjunction;1/g2532;2532;And
 Heb;Hébreux;3;19;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";2/g0991;991;we see
 Heb;Hébreux;3;19;DBY90;en;reference;Conjunction;3/g3754;3754;that
@@ -877,22 +891,24 @@ Heb;Hébreux;4;1;DBY90;en;reference;Preposition;7/g1519;1519;into
 Heb;Hébreux;4;1;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";9/g0846;846;his
 Heb;Hébreux;4;1;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g2663;2663;rest,
 Heb;Hébreux;4;1;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";11/g5100;5100;any
-Heb;Hébreux;4;1;DBY90;en;texte_brut;;;;one
-Heb;Hébreux;4;1;DBY90;en;reference;Preposition;12/g1537;1537;of
+Heb;Hébreux;4;1;DBY90;en;reference;Preposition;12/g1537;1537;one of
 Heb;Hébreux;4;1;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";13/g5216;5216;you
 Heb;Hébreux;4;1;DBY90;en;texte_brut;;;;might
 Heb;Hébreux;4;1;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 3rd Person ; Singular";10/g1380;1380;seem
-Heb;Hébreux;4;1;DBY90;en;reference;"Verb ; Perfect ; Active ; Infinitive";14/g5302;5302;to have failed
+Heb;Hébreux;4;1;DBY90;en;texte_brut;;;;to
+Heb;Hébreux;4;1;DBY90;en;texte_brut;;;;have
+Heb;Hébreux;4;1;DBY90;en;reference;"Verb ; Perfect ; Active ; Infinitive";14/g5302;5302;failed
 Heb;Hébreux;4;1;DBY90;en;mot_ajoute;;;;[of it].
-Heb;Hébreux;4;2;DBY90;en;reference;Conjunction;1/g1063;1063;For
-Heb;Hébreux;4;2;DBY90;en;texte_brut;;;;indeed we have had glad
+Heb;Hébreux;4;2;DBY90;en;reference;Conjunction;1/g1063;1063;For indeed
+Heb;Hébreux;4;2;DBY90;en;texte_brut;;;;we have had glad
 Heb;Hébreux;4;2;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Nominative ; Masculine ; Plural";3/g2097;2097;tidings
 Heb;Hébreux;4;2;DBY90;en;texte_brut;;;;presented to us, even as
 Heb;Hébreux;4;2;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculine ; Plural";5/g2548;2548;"they also;"
 Heb;Hébreux;4;2;DBY90;en;reference;Conjunction;6/g0235;235;but
 Heb;Hébreux;4;2;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";9/g3588;3588;the
 Heb;Hébreux;4;2;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";10/g3056;3056;word
-Heb;Hébreux;4;2;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";11/g0189;189;of the report
+Heb;Hébreux;4;2;DBY90;en;texte_brut;;;;of
+Heb;Hébreux;4;2;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";11/g0189;189;the report
 Heb;Hébreux;4;2;DBY90;en;texte_brut;;;;did
 Heb;Hébreux;4;2;DBY90;en;reference;Particle, Disjunctive Particle;7/g3756;3756;not
 Heb;Hébreux;4;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";8/g5623;5623;profit
@@ -909,7 +925,8 @@ Heb;Hébreux;4;3;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent
 Heb;Hébreux;4;3;DBY90;en;reference;Preposition;3/g1519;1519;into
 Heb;Hébreux;4;3;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;4;3;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g2663;2663;rest
-Heb;Hébreux;4;3;DBY90;en;texte_brut;;;;"who have believed;"
+Heb;Hébreux;4;3;DBY90;en;texte_brut;;;;who have
+Heb;Hébreux;4;3;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Plural";6/g4100;4100;"believed;"
 Heb;Hébreux;4;3;DBY90;en;reference;Adverb;7/g2531;2531;as
 Heb;Hébreux;4;3;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";8/g2046;2046;he said,
 Heb;Hébreux;4;3;DBY90;en;reference;Adverb;9/g5613;5613;As
@@ -967,8 +984,7 @@ Heb;Hébreux;4;6;DBY90;en;reference;Conjunction;2/g3767;3767;therefore
 Heb;Hébreux;4;6;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";3/g0620;620;it remains
 Heb;Hébreux;4;6;DBY90;en;reference;"Indefinite Pronoun ; Accusative ; Masculine ; Plural";4/g5100;5100;that some
 Heb;Hébreux;4;6;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";5/g1525;1525;enter
-Heb;Hébreux;4;6;DBY90;en;reference;Preposition;6/g1519;1519, 846;into
-Heb;Hébreux;4;6;DBY90;en;texte_brut;;;;it,
+Heb;Hébreux;4;6;DBY90;en;texte_brut;;;;into it,
 Heb;Hébreux;4;6;DBY90;en;reference;Conjunction;7/g2532;2532;and
 Heb;Hébreux;4;6;DBY90;en;texte_brut;;;;those who
 Heb;Hébreux;4;6;DBY90;en;reference;Adverb;8/g4386;4386;first
@@ -990,8 +1006,7 @@ Heb;Hébreux;4;7;DBY90;en;reference;Adverb;5/g4594;4594;'To-day,'
 Heb;Hébreux;4;7;DBY90;en;reference;Preposition;9/g3326;3326;after
 Heb;Hébreux;4;7;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Masculine ; Singular";10/g5118;5118;so long
 Heb;Hébreux;4;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";11/g5550;5550;"a time;"
-Heb;Hébreux;4;7;DBY90;en;texte_brut;;;;(according
-Heb;Hébreux;4;7;DBY90;en;reference;Adverb;12/g2531;2531;as
+Heb;Hébreux;4;7;DBY90;en;reference;Adverb;12/g2531;2531;(according as
 Heb;Hébreux;4;7;DBY90;en;texte_brut;;;;it
 Heb;Hébreux;4;7;DBY90;en;texte_brut;;;;has been
 Heb;Hébreux;4;7;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 3rd Person ; Singular";13/g2046;2046;said
@@ -1015,12 +1030,12 @@ Heb;Hébreux;4;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd P
 Heb;Hébreux;4;8;DBY90;en;texte_brut;;;;he would
 Heb;Hébreux;4;8;DBY90;en;reference;Particle, Disjunctive Particle;6/g3756;3756;not
 Heb;Hébreux;4;8;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Singular";9/g2980;2980;have spoken
-Heb;Hébreux;4;8;DBY90;en;texte_brut;;;;afterwards
+Heb;Hébreux;4;8;DBY90;en;reference;Preposition;10/g3326;3326, 5023;afterwards
 Heb;Hébreux;4;8;DBY90;en;reference;Preposition;7/g4012;4012;about
 Heb;Hébreux;4;8;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";8/g0243;243;another
 Heb;Hébreux;4;8;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";11/g2250;2250;day.
 Heb;Hébreux;4;9;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";2/g0620;620;There remains
-Heb;Hébreux;4;9;DBY90;en;reference;Particle, Disjunctive Particle;1/g0686;686;then
+Heb;Hébreux;4;9;DBY90;en;texte_brut;;;;then
 Heb;Hébreux;4;9;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3/g4520;4520;a sabbatism
 Heb;Hébreux;4;9;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";4/g3588;3588;to the
 Heb;Hébreux;4;9;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";5/g2992;2992;people
@@ -1051,7 +1066,7 @@ Heb;Hébreux;4;11;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive
 Heb;Hébreux;4;11;DBY90;en;reference;Preposition;4/g1519;1519;into
 Heb;Hébreux;4;11;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Feminine ; Singular";5/g1565;1565;that
 Heb;Hébreux;4;11;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";6/g2663;2663;rest,
-Heb;Hébreux;4;11;DBY90;en;reference;Particle, Disjunctive Particle;7/g3361;3361, 2443;that no
+Heb;Hébreux;4;11;DBY90;en;texte_brut;;;;that no
 Heb;Hébreux;4;11;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";11/g5100;5100;one
 Heb;Hébreux;4;11;DBY90;en;texte_brut;;;;may
 Heb;Hébreux;4;11;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";13/g4098;4098;fall
@@ -1095,9 +1110,7 @@ Heb;Hébreux;4;12;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;4;12;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";29/g2588;2588;heart.
 Heb;Hébreux;4;13;DBY90;en;texte_brut;;;;And there is not a
 Heb;Hébreux;4;13;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g2937;2937;creature
-Heb;Hébreux;4;13;DBY90;en;texte_brut;;;;unapparent
-Heb;Hébreux;4;13;DBY90;en;reference;Adverb;5/g1799;1799;before
-Heb;Hébreux;4;13;DBY90;en;texte_brut;;;;"him;"
+Heb;Hébreux;4;13;DBY90;en;texte_brut;;;;"unapparent before him;"
 Heb;Hébreux;4;13;DBY90;en;reference;Conjunction;8/g1161;1161;but
 Heb;Hébreux;4;13;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Plural";7/g3956;3956;all things
 Heb;Hébreux;4;13;DBY90;en;mot_ajoute;;;;[are]
@@ -1123,8 +1136,8 @@ Heb;Hébreux;4;14;DBY90;en;reference;"Definite article ; Accusative ; Masculine 
 Heb;Hébreux;4;14;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";10/g5207;5207;Son
 Heb;Hébreux;4;14;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";11/g2316;2316;of God,
 Heb;Hébreux;4;14;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 1st Person ; Plural";12/g2902;2902;let us hold fast
-Heb;Hébreux;4;14;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";13/g3671;3671;the
-Heb;Hébreux;4;14;DBY90;en;texte_brut;;;;confession.
+Heb;Hébreux;4;14;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;4;14;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";13/g3671;3671;confession.
 Heb;Hébreux;4;15;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;4;15;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";3/g2192;2192;we have
 Heb;Hébreux;4;15;DBY90;en;reference;Particle, Disjunctive Particle;1/g3756;3756;not
@@ -1138,9 +1151,9 @@ Heb;Hébreux;4;15;DBY90;en;reference;Conjunction;10/g1161;1161;but
 Heb;Hébreux;4;15;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Accusative ; Masculine ; Singular";9/g3987;3987;tempted
 Heb;Hébreux;4;15;DBY90;en;texte_brut;;;;in all things in
 Heb;Hébreux;4;15;DBY90;en;reference;Preposition;13/g2596;2596;like
-Heb;Hébreux;4;15;DBY90;en;texte_brut;;;;manner,
+Heb;Hébreux;4;15;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";12/g3956;3956;manner,
 Heb;Hébreux;4;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";16/g0266;266;sin
-Heb;Hébreux;4;15;DBY90;en;texte_brut;;;;apart.
+Heb;Hébreux;4;15;DBY90;en;reference;Preposition;11/g2596;2596;apart.
 Heb;Hébreux;4;16;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Subjunctive ; 1st Person ; Plural";1/g4334;4334;Let us
 Heb;Hébreux;4;16;DBY90;en;texte_brut;;;;approach
 Heb;Hébreux;4;16;DBY90;en;reference;Conjunction;2/g3767;3767;therefore
@@ -1179,7 +1192,8 @@ Heb;Hébreux;5;1;DBY90;en;reference;Preposition;18/g5228;5228;for
 Heb;Hébreux;5;1;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";19/g0266;266;"sins;"
 Heb;Hébreux;5;2;DBY90;en;texte_brut;;;;being
 Heb;Hébreux;5;2;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Singular";2/g1410;1410;able
-Heb;Hébreux;5;2;DBY90;en;texte_brut;;;;to exercise forbearance towards
+Heb;Hébreux;5;2;DBY90;en;texte_brut;;;;to
+Heb;Hébreux;5;2;DBY90;en;texte_brut;;;;exercise forbearance towards
 Heb;Hébreux;5;2;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Plural";3/g3588;3588;the
 Heb;Hébreux;5;2;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Plural";4/g0050;50;ignorant
 Heb;Hébreux;5;2;DBY90;en;reference;Conjunction;5/g2532;2532;and
@@ -1192,7 +1206,7 @@ Heb;Hébreux;5;2;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent
 Heb;Hébreux;5;2;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";11/g0769;769;"with infirmity;"
 Heb;Hébreux;5;3;DBY90;en;reference;Conjunction;1/g2532;2532;and,
 Heb;Hébreux;5;3;DBY90;en;reference;Preposition;2/g1223;1223;on account of
-Heb;Hébreux;5;3;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Feminine ; Singular";3/g3778;3778;this
+Heb;Hébreux;5;3;DBY90;en;texte_brut;;;;this
 Heb;Hébreux;5;3;DBY90;en;mot_ajoute;;;;[infirmity],
 Heb;Hébreux;5;3;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";4/g3784;3784;he ought,
 Heb;Hébreux;5;3;DBY90;en;texte_brut;;;;even
@@ -1210,8 +1224,8 @@ Heb;Hébreux;5;3;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";15/g02
 Heb;Hébreux;5;4;DBY90;en;reference;Conjunction;1/g2532;2532;And
 Heb;Hébreux;5;4;DBY90;en;reference;Particle, Disjunctive Particle;2/g3756;3756;no
 Heb;Hébreux;5;4;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";4/g5100;5100;one
-Heb;Hébreux;5;4;DBY90;en;texte_brut;;;;takes
-Heb;Hébreux;5;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";5/g2983;2983;the
+Heb;Hébreux;5;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";5/g2983;2983;takes
+Heb;Hébreux;5;4;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;5;4;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";6/g5092;5092;honour
 Heb;Hébreux;5;4;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Dative ; Masculine ; Singular";3/g1438;1438;to himself
 Heb;Hébreux;5;4;DBY90;en;reference;Conjunction;7/g0235;235;but
@@ -1271,10 +1285,10 @@ Heb;Hébreux;5;7;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; 
 Heb;Hébreux;5;7;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g4561;4561;flesh,
 Heb;Hébreux;5;7;DBY90;en;texte_brut;;;;having
 Heb;Hébreux;5;7;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";22/g4374;4374;offered up
-Heb;Hébreux;5;7;DBY90;en;texte_brut;;;;both
+Heb;Hébreux;5;7;DBY90;en;reference;Conjunction;8/g2532;2532;both
 Heb;Hébreux;5;7;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";9/g2428;2428;supplications
 Heb;Hébreux;5;7;DBY90;en;reference;Conjunction;20/g2532;2532;and
-Heb;Hébreux;5;7;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";21/g1144;1144;entreaties
+Heb;Hébreux;5;7;DBY90;en;texte_brut;;;;entreaties
 Heb;Hébreux;5;7;DBY90;en;reference;Preposition;10/g4314;4314;to
 Heb;Hébreux;5;7;DBY90;en;texte_brut;;;;him who
 Heb;Hébreux;5;7;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Accusative ; Masculine ; Singular";12/g1410;1410;was able
@@ -1284,11 +1298,10 @@ Heb;Hébreux;5;7;DBY90;en;reference;Preposition;15/g1537;1537;out of
 Heb;Hébreux;5;7;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";16/g2288;2288;death,
 Heb;Hébreux;5;7;DBY90;en;texte_brut;;;;with
 Heb;Hébreux;5;7;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";19/g2478;2478;strong
-Heb;Hébreux;5;7;DBY90;en;texte_brut;;;;crying
+Heb;Hébreux;5;7;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";18/g2906;2906;crying
 Heb;Hébreux;5;7;DBY90;en;reference;Conjunction;23/g2532;2532;and
-Heb;Hébreux;5;7;DBY90;en;texte_brut;;;;"tears;"
-Heb;Hébreux;5;7;DBY90;en;texte_brut;;;;(and
-Heb;Hébreux;5;7;DBY90;en;texte_brut;;;;having been
+Heb;Hébreux;5;7;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";21/g1144;1144;"tears;"
+Heb;Hébreux;5;7;DBY90;en;texte_brut;;;;(and having been
 Heb;Hébreux;5;7;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Nominative ; Masculine ; Singular";24/g1522;1522;heard
 Heb;Hébreux;5;7;DBY90;en;texte_brut;;;;because
 Heb;Hébreux;5;7;DBY90;en;reference;Preposition;25/g0575;575;of
@@ -1329,11 +1342,12 @@ Heb;Hébreux;5;11;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singu
 Heb;Hébreux;5;11;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";5/g3056;3056;to say,
 Heb;Hébreux;5;11;DBY90;en;reference;Conjunction;6/g2532;2532;and
 Heb;Hébreux;5;11;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";7/g1421;1421;hard
-Heb;Hébreux;5;11;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";8/g3004;3004;to be interpreted in speaking
+Heb;Hébreux;5;11;DBY90;en;texte_brut;;;;to be
+Heb;Hébreux;5;11;DBY90;en;texte_brut;;;;interpreted in
+Heb;Hébreux;5;11;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";8/g3004;3004;speaking
 Heb;Hébreux;5;11;DBY90;en;mot_ajoute;;;;[of it],
 Heb;Hébreux;5;11;DBY90;en;reference;Conjunction;9/g1893;1893;since
-Heb;Hébreux;5;11;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 2nd Person ; Plural";11/g1096;1096;ye are
-Heb;Hébreux;5;11;DBY90;en;texte_brut;;;;become
+Heb;Hébreux;5;11;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 2nd Person ; Plural";11/g1096;1096;ye are become
 Heb;Hébreux;5;11;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";10/g3576;3576;dull
 Heb;Hébreux;5;11;DBY90;en;texte_brut;;;;in
 Heb;Hébreux;5;11;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";12/g0189;189;hearing.
@@ -1385,8 +1399,9 @@ Heb;Hébreux;5;14;DBY90;en;reference;Conjunction;2/g1161;1161;but
 Heb;Hébreux;5;14;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";4/g4731;4731;solid
 Heb;Hébreux;5;14;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";5/g5160;5160;food
 Heb;Hébreux;5;14;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";3/g2076;2076;belongs to
-Heb;Hébreux;5;14;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";1/g5046;5046;full-grown
-Heb;Hébreux;5;14;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";6/g3588;3588;men, who,
+Heb;Hébreux;5;14;DBY90;en;texte_brut;;;;full-grown
+Heb;Hébreux;5;14;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";1/g5046;5046;men,
+Heb;Hébreux;5;14;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";6/g3588;3588;who,
 Heb;Hébreux;5;14;DBY90;en;reference;Preposition;7/g1223;1223;on account
 Heb;Hébreux;5;14;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g1838;1838;of habit,
 Heb;Hébreux;5;14;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Plural";11/g2192;2192;have
@@ -1418,7 +1433,7 @@ Heb;Hébreux;6;1;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural";17/
 Heb;Hébreux;6;1;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";18/g2041;2041;works
 Heb;Hébreux;6;1;DBY90;en;reference;Conjunction;19/g2532;2532;and
 Heb;Hébreux;6;1;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";20/g4102;4102;faith
-Heb;Hébreux;6;1;DBY90;en;reference;Preposition;21/g1909;1909;in
+Heb;Hébreux;6;1;DBY90;en;texte_brut;;;;in
 Heb;Hébreux;6;1;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";22/g2316;2316;God,
 Heb;Hébreux;6;2;DBY90;en;texte_brut;;;;of
 Heb;Hébreux;6;2;DBY90;en;mot_ajoute;;;;[the]
@@ -1444,7 +1459,7 @@ Heb;Hébreux;6;3;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 3rd
 Heb;Hébreux;6;4;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;6;4;DBY90;en;texte_brut;;;;it is
 Heb;Hébreux;6;4;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";1/g0102;102;impossible
-Heb;Hébreux;6;4;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";3/g3588;3588;to renew again to repentance those
+Heb;Hébreux;6;4;DBY90;en;texte_brut;;;;to renew again to repentance those
 Heb;Hébreux;6;4;DBY90;en;reference;Adverb;4/g0530;530;once
 Heb;Hébreux;6;4;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Accusative ; Masculine ; Plural";5/g5461;5461;enlightened,
 Heb;Hébreux;6;4;DBY90;en;reference;Particle, Disjunctive Particle;7/g5037;5037;and
@@ -1499,17 +1514,19 @@ Heb;Hébreux;6;7;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; 
 Heb;Hébreux;6;7;DBY90;en;reference;Conjunction;10/g2532;2532;and
 Heb;Hébreux;6;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Feminine ; Singular";11/g5088;5088;produces useful
 Heb;Hébreux;6;7;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g1008;1008;herbs
-Heb;Hébreux;6;7;DBY90;en;texte_brut;;;;for those for
-Heb;Hébreux;6;7;DBY90;en;reference;"Relative Pronoun ; Accusative ; Masculine ; Plural";16/g3739;3739;whose
-Heb;Hébreux;6;7;DBY90;en;texte_brut;;;;sakes also
+Heb;Hébreux;6;7;DBY90;en;texte_brut;;;;for those
+Heb;Hébreux;6;7;DBY90;en;texte_brut;;;;for
+Heb;Hébreux;6;7;DBY90;en;texte_brut;;;;whose
+Heb;Hébreux;6;7;DBY90;en;reference;"Demonstrative Pronoun ; Dative ; Masculine ; Plural";14/g1565;1565;sakes
+Heb;Hébreux;6;7;DBY90;en;texte_brut;;;;also
 Heb;Hébreux;6;7;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";17/g1090;1090;it is tilled,
-Heb;Hébreux;6;7;DBY90;en;texte_brut;;;;partakes
-Heb;Hébreux;6;7;DBY90;en;texte_brut;;;;of
+Heb;Hébreux;6;7;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";18/g3335;3335;partakes of
 Heb;Hébreux;6;7;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";19/g2129;2129;blessing
 Heb;Hébreux;6;7;DBY90;en;reference;Preposition;20/g0575;575;from
 Heb;Hébreux;6;7;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";21/g2316;2316;"God;"
 Heb;Hébreux;6;8;DBY90;en;reference;Conjunction;2/g1161;1161;but
-Heb;Hébreux;6;8;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Feminine ; Singular";1/g1627;1627;bringing forth
+Heb;Hébreux;6;8;DBY90;en;reference;Preposition;12/g1519;1519;bringing
+Heb;Hébreux;6;8;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Feminine ; Singular";1/g1627;1627;forth
 Heb;Hébreux;6;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";3/g0173;173;thorns
 Heb;Hébreux;6;8;DBY90;en;reference;Conjunction;4/g2532;2532;and
 Heb;Hébreux;6;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";5/g5146;5146;briars, it
@@ -1521,16 +1538,16 @@ Heb;Hébreux;6;8;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";8/g2
 Heb;Hébreux;6;8;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Singular";10/g3739;3739;whose
 Heb;Hébreux;6;8;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";11/g5056;5056;end
 Heb;Hébreux;6;8;DBY90;en;mot_ajoute;;;;[is]
-Heb;Hébreux;6;8;DBY90;en;reference;Preposition;12/g1519;1519;to
+Heb;Hébreux;6;8;DBY90;en;texte_brut;;;;to
 Heb;Hébreux;6;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";13/g2740;2740;be burned.
 Heb;Hébreux;6;9;DBY90;en;reference;Conjunction;2/g1161;1161;But
 Heb;Hébreux;6;9;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 1st Person ; Plural";1/g3982;3982;we are persuaded
-Heb;Hébreux;6;9;DBY90;en;reference;Preposition;3/g4012;4012;concerning
+Heb;Hébreux;6;9;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";6/g3588;3588;concerning
 Heb;Hébreux;6;9;DBY90;en;texte_brut;;;;you,
 Heb;Hébreux;6;9;DBY90;en;reference;"Adjective ; Vocative ; Masculine ; Plural";5/g0027;27;beloved,
 Heb;Hébreux;6;9;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";7/g2909;2909;better things,
 Heb;Hébreux;6;9;DBY90;en;reference;Conjunction;8/g2532;2532;and
-Heb;Hébreux;6;9;DBY90;en;texte_brut;;;;connected with
+Heb;Hébreux;6;9;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Accusative ; Neuter ; Plural";9/g2192;2192;connected with
 Heb;Hébreux;6;9;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g4991;4991;salvation,
 Heb;Hébreux;6;9;DBY90;en;texte_brut;;;;even if
 Heb;Hébreux;6;9;DBY90;en;texte_brut;;;;we
@@ -1545,11 +1562,11 @@ Heb;Hébreux;6;10;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; I
 Heb;Hébreux;6;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";7/g5216;5216;your
 Heb;Hébreux;6;10;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";6/g2041;2041;work,
 Heb;Hébreux;6;10;DBY90;en;reference;Conjunction;8/g2532;2532;and
-Heb;Hébreux;6;10;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";9/g2873;2873;the
+Heb;Hébreux;6;10;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;6;10;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g0026;26;love
 Heb;Hébreux;6;10;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Singular";11/g3739;3739;which
 Heb;Hébreux;6;10;DBY90;en;reference;"Verb ; Aorist ; Middle ; Indicative ; 2nd Person ; Plural";12/g1731;1731;ye have shewn
-Heb;Hébreux;6;10;DBY90;en;reference;Preposition;13/g1519;1519;to
+Heb;Hébreux;6;10;DBY90;en;texte_brut;;;;to
 Heb;Hébreux;6;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";15/g0846;846;his
 Heb;Hébreux;6;10;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";14/g3686;3686;name,
 Heb;Hébreux;6;10;DBY90;en;texte_brut;;;;having
@@ -1592,10 +1609,13 @@ Heb;Hébreux;6;12;DBY90;en;reference;"Definite article ; Accusative ; Feminine ;
 Heb;Hébreux;6;12;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";14/g1860;1860;promises.
 Heb;Hébreux;6;13;DBY90;en;reference;Conjunction;1/g1063;1063;For
 Heb;Hébreux;6;13;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g2316;2316;God,
-Heb;Hébreux;6;13;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Participle ; Nominative ; Masculine ; Singular";3/g1861;1861;having promised
+Heb;Hébreux;6;13;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Singular";8/g2192;2192;having
+Heb;Hébreux;6;13;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Participle ; Nominative ; Masculine ; Singular";3/g1861;1861;promised
 Heb;Hébreux;6;13;DBY90;en;reference;Indeclinable Proper Noun;2/g0011;11;to Abraham,
 Heb;Hébreux;6;13;DBY90;en;reference;Conjunction;5/g1893;1893;since
-Heb;Hébreux;6;13;DBY90;en;texte_brut;;;;he had no greater to
+Heb;Hébreux;6;13;DBY90;en;texte_brut;;;;he had no
+Heb;Hébreux;6;13;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular ; Comparative";9/g3173;3173;greater
+Heb;Hébreux;6;13;DBY90;en;texte_brut;;;;to
 Heb;Hébreux;6;13;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";10/g3660;3660;swear
 Heb;Hébreux;6;13;DBY90;en;reference;Preposition;6/g2596;2596;by,
 Heb;Hébreux;6;13;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";11/g3660;3660;swore
@@ -1612,7 +1632,8 @@ Heb;Hébreux;6;14;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 1st 
 Heb;Hébreux;6;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Singular";9/g4571;4571;"thee;"
 Heb;Hébreux;6;15;DBY90;en;reference;Conjunction;1/g2532;2532;and
 Heb;Hébreux;6;15;DBY90;en;reference;Adverb;2/g3779;3779;thus,
-Heb;Hébreux;6;15;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";3/g3114;3114;having had long patience,
+Heb;Hébreux;6;15;DBY90;en;texte_brut;;;;having
+Heb;Hébreux;6;15;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";3/g3114;3114;had long patience,
 Heb;Hébreux;6;15;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";4/g2013;2013;he got
 Heb;Hébreux;6;15;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";5/g3588;3588;the
 Heb;Hébreux;6;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g1860;1860;promise.
@@ -1782,8 +1803,7 @@ Heb;Hébreux;7;4;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";12/g0205
 Heb;Hébreux;7;5;DBY90;en;reference;Conjunction;1/g2532;2532;And
 Heb;Hébreux;7;5;DBY90;en;texte_brut;;;;they
 Heb;Hébreux;7;5;DBY90;en;reference;Particle, Disjunctive Particle;3/g3303;3303;indeed
-Heb;Hébreux;7;5;DBY90;en;reference;Preposition;4/g1537;1537;from
-Heb;Hébreux;7;5;DBY90;en;texte_brut;;;;among
+Heb;Hébreux;7;5;DBY90;en;reference;Preposition;4/g1537;1537;from among
 Heb;Hébreux;7;5;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";5/g3588;3588;the
 Heb;Hébreux;7;5;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";6/g5207;5207;sons
 Heb;Hébreux;7;5;DBY90;en;reference;Indeclinable Proper Noun;7/g3017;3017;of Levi,
@@ -1836,7 +1856,7 @@ Heb;Hébreux;7;7;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; S
 Heb;Hébreux;7;7;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";9/g2909;2909;better.
 Heb;Hébreux;7;8;DBY90;en;reference;Conjunction;1/g2532;2532;And
 Heb;Hébreux;7;8;DBY90;en;reference;Adverb;2/g5602;5602;here
-Heb;Hébreux;7;8;DBY90;en;texte_brut;;;;dying
+Heb;Hébreux;7;8;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";4/g0599;599;dying
 Heb;Hébreux;7;8;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";5/g0444;444;men
 Heb;Hébreux;7;8;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";6/g2983;2983;receive
 Heb;Hébreux;7;8;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Plural";3/g1181;1181;"tithes;"
@@ -1850,7 +1870,11 @@ Heb;Hébreux;7;8;DBY90;en;texte_brut;;;;is
 Heb;Hébreux;7;8;DBY90;en;reference;Conjunction;10/g3754;3754;that
 Heb;Hébreux;7;8;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";11/g2198;2198;"he lives;"
 Heb;Hébreux;7;9;DBY90;en;reference;Conjunction;1/g2532;2532;and,
-Heb;Hébreux;7;9;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";3/g2031;2031, 2036;so to speak, through Abraham,
+Heb;Hébreux;7;9;DBY90;en;texte_brut;;;;so
+Heb;Hébreux;7;9;DBY90;en;texte_brut;;;;to
+Heb;Hébreux;7;9;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";3/g2031;2031, 2036;speak,
+Heb;Hébreux;7;9;DBY90;en;texte_brut;;;;through
+Heb;Hébreux;7;9;DBY90;en;reference;Indeclinable Proper Noun;5/g0011;11;Abraham,
 Heb;Hébreux;7;9;DBY90;en;reference;Indeclinable Proper Noun;7/g3017;3017;Levi
 Heb;Hébreux;7;9;DBY90;en;reference;Conjunction;6/g2532;2532;also,
 Heb;Hébreux;7;9;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";8/g3588;3588;who
@@ -1870,8 +1894,8 @@ Heb;Hébreux;7;10;DBY90;en;reference;Indeclinable Proper Noun;11/g3198;3198;Melc
 Heb;Hébreux;7;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";9/g4876;4876;met
 Heb;Hébreux;7;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";10/g0846;846;him.
 Heb;Hébreux;7;11;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;If
-Heb;Hébreux;7;11;DBY90;en;texte_brut;;;;indeed
-Heb;Hébreux;7;11;DBY90;en;reference;Conjunction;2/g3767;3767;then
+Heb;Hébreux;7;11;DBY90;en;reference;Conjunction;25/g2532;2532;indeed
+Heb;Hébreux;7;11;DBY90;en;texte_brut;;;;then
 Heb;Hébreux;7;11;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g5050;5050;perfection
 Heb;Hébreux;7;11;DBY90;en;reference;"Verb ; Imperfect ; (No voice stated) ; Indicative ; 3rd Person ; Singular";8/g2258;2258;were
 Heb;Hébreux;7;11;DBY90;en;reference;Preposition;4/g1223;1223;by
@@ -1887,7 +1911,7 @@ Heb;Hébreux;7;11;DBY90;en;texte_brut;;;;given to them in connexion with it,
 Heb;Hébreux;7;11;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Nominative ; Feminine ; Singular";15/g5101;5101;what
 Heb;Hébreux;7;11;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";17/g5532;5532;need
 Heb;Hébreux;7;11;DBY90;en;mot_ajoute;;;;[was there]
-Heb;Hébreux;7;11;DBY90;en;texte_brut;;;;still
+Heb;Hébreux;7;11;DBY90;en;reference;Adverb;16/g2089;2089;still
 Heb;Hébreux;7;11;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";22/g2087;2087;that a different
 Heb;Hébreux;7;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";24/g2409;2409;priest
 Heb;Hébreux;7;11;DBY90;en;reference;"Verb ; Present ; Middle ; Infinitive";23/g0450;450;should arise
@@ -1895,7 +1919,7 @@ Heb;Hébreux;7;11;DBY90;en;reference;Preposition;18/g2596;2596;according to
 Heb;Hébreux;7;11;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";19/g3588;3588;the
 Heb;Hébreux;7;11;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";20/g5010;5010;order
 Heb;Hébreux;7;11;DBY90;en;reference;Indeclinable Proper Noun;21/g3198;3198;of Melchisedec,
-Heb;Hébreux;7;11;DBY90;en;reference;Conjunction;25/g2532;2532;and
+Heb;Hébreux;7;11;DBY90;en;texte_brut;;;;and
 Heb;Hébreux;7;11;DBY90;en;reference;Particle, Disjunctive Particle;26/g3756;3756;not
 Heb;Hébreux;7;11;DBY90;en;reference;"Verb ; Present ; Passive ; Infinitive";31/g3004;3004;be named
 Heb;Hébreux;7;11;DBY90;en;reference;Preposition;27/g2596;2596;after
@@ -1903,10 +1927,11 @@ Heb;Hébreux;7;11;DBY90;en;reference;"Definite article ; Accusative ; Feminine ;
 Heb;Hébreux;7;11;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";29/g5010;5010;order
 Heb;Hébreux;7;11;DBY90;en;reference;Indeclinable Proper Noun;30/g0002;2;of Aaron?
 Heb;Hébreux;7;12;DBY90;en;reference;Conjunction;2/g1063;1063;For,
-Heb;Hébreux;7;12;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";3/g3588;3588;the
+Heb;Hébreux;7;12;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;7;12;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";4/g2420;2420;priesthood
 Heb;Hébreux;7;12;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Genitive ; Feminine ; Singular";1/g3346;3346;being changed,
-Heb;Hébreux;7;12;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";10/g1096;1096;there takes place
+Heb;Hébreux;7;12;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";10/g1096;1096;there takes
+Heb;Hébreux;7;12;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";3/g3588;3588;place
 Heb;Hébreux;7;12;DBY90;en;reference;Preposition;5/g1537;1537;of
 Heb;Hébreux;7;12;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g0318;318;necessity
 Heb;Hébreux;7;12;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";9/g3331;3331;a change
@@ -1922,14 +1947,14 @@ Heb;Hébreux;7;13;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular
 Heb;Hébreux;7;13;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g5443;5443;tribe,
 Heb;Hébreux;7;13;DBY90;en;reference;Preposition;9/g0575;575;of
 Heb;Hébreux;7;13;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Singular";10/g3739;3739;which
-Heb;Hébreux;7;13;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";11/g3762;3762;no one
+Heb;Hébreux;7;13;DBY90;en;texte_brut;;;;no
+Heb;Hébreux;7;13;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Singular";13/g3588;3588;one
 Heb;Hébreux;7;13;DBY90;en;texte_brut;;;;has
 Heb;Hébreux;7;13;DBY90;en;mot_ajoute;;;;[ever]
-Heb;Hébreux;7;13;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";12/g4337;4337;been attached
-Heb;Hébreux;7;13;DBY90;en;texte_brut;;;;to
-Heb;Hébreux;7;13;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;7;13;DBY90;en;texte_brut;;;;been attached
+Heb;Hébreux;7;13;DBY90;en;texte_brut;;;;to the
 Heb;Hébreux;7;13;DBY90;en;texte_brut;;;;service
-Heb;Hébreux;7;13;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Singular";13/g3588;3588;of the
+Heb;Hébreux;7;13;DBY90;en;texte_brut;;;;of the
 Heb;Hébreux;7;13;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";14/g2379;2379;altar.
 Heb;Hébreux;7;14;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;7;14;DBY90;en;texte_brut;;;;it is
@@ -1937,7 +1962,8 @@ Heb;Hébreux;7;14;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular
 Heb;Hébreux;7;14;DBY90;en;reference;Conjunction;3/g3754;3754;that
 Heb;Hébreux;7;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";8/g2257;2257;our
 Heb;Hébreux;7;14;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";7/g2962;2962;Lord
-Heb;Hébreux;7;14;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";6/g0393;393;has sprung
+Heb;Hébreux;7;14;DBY90;en;texte_brut;;;;has
+Heb;Hébreux;7;14;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";6/g0393;393;sprung
 Heb;Hébreux;7;14;DBY90;en;reference;Preposition;4/g1537;1537;out of
 Heb;Hébreux;7;14;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";5/g2448;2448;Juda,
 Heb;Hébreux;7;14;DBY90;en;texte_brut;;;;as
@@ -1975,8 +2001,8 @@ Heb;Hébreux;7;16;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";1
 Heb;Hébreux;7;16;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";12/g0179;179;of indissoluble
 Heb;Hébreux;7;16;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";11/g2222;2222;life.
 Heb;Hébreux;7;17;DBY90;en;reference;Conjunction;2/g1063;1063;For
-Heb;Hébreux;7;17;DBY90;en;texte_brut;;;;it is
-Heb;Hébreux;7;17;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";1/g3140;3140;borne witness,
+Heb;Hébreux;7;17;DBY90;en;texte_brut;;;;it is borne
+Heb;Hébreux;7;17;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";1/g3140;3140;witness,
 Heb;Hébreux;7;17;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Nominative ; Singular";3/g4771;4771;Thou
 Heb;Hébreux;7;17;DBY90;en;texte_brut;;;;art
 Heb;Hébreux;7;17;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g2409;2409;a priest
@@ -2011,15 +2037,15 @@ Heb;Hébreux;7;19;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st
 Heb;Hébreux;7;19;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";13/g2316;2316;to God.
 Heb;Hébreux;7;20;DBY90;en;reference;Conjunction;1/g2532;2532;And
 Heb;Hébreux;7;20;DBY90;en;texte_brut;;;;by
-Heb;Hébreux;7;20;DBY90;en;reference;"Correlative Pronoun ; Accusative ; Neuter ; Singular";2/g3745;3745;how
-Heb;Hébreux;7;20;DBY90;en;texte_brut;;;;much
+Heb;Hébreux;7;20;DBY90;en;reference;"Correlative Pronoun ; Accusative ; Neuter ; Singular";2/g3745;3745;how much
 Heb;Hébreux;7;20;DBY90;en;mot_ajoute;;;;[it was]
 Heb;Hébreux;7;20;DBY90;en;reference;Particle, Disjunctive Particle;3/g3756;3756;not
 Heb;Hébreux;7;20;DBY90;en;reference;Adverb;4/g5565;5565;without
 Heb;Hébreux;7;20;DBY90;en;texte_brut;;;;the swearing of
 Heb;Hébreux;7;20;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g3728;3728;"an oath;"
 Heb;Hébreux;7;21;DBY90;en;reference;Conjunction;1/g1063;1063;(for
-Heb;Hébreux;7;21;DBY90;en;texte_brut;;;;they are become
+Heb;Hébreux;7;21;DBY90;en;texte_brut;;;;they are
+Heb;Hébreux;7;21;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Participle ; Nominative ; Masculine ; Plural";6/g1096;1096;become
 Heb;Hébreux;7;21;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";5/g2409;2409;priests
 Heb;Hébreux;7;21;DBY90;en;reference;Adverb;2/g5565;5565;without
 Heb;Hébreux;7;21;DBY90;en;texte_brut;;;;the swearing of
@@ -2067,14 +2093,14 @@ Heb;Hébreux;7;23;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";10/g
 Heb;Hébreux;7;23;DBY90;en;texte_brut;;;;by
 Heb;Hébreux;7;23;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";8/g2288;2288;"death;"
 Heb;Hébreux;7;24;DBY90;en;reference;Conjunction;1/g1161;1161;but
-Heb;Hébreux;7;24;DBY90;en;texte_brut;;;;he,
-Heb;Hébreux;7;24;DBY90;en;reference;Preposition;2/g1223;1223;because
-Heb;Hébreux;7;24;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";4/g0846;846;of his
+Heb;Hébreux;7;24;DBY90;en;texte_brut;;;;he, because of
+Heb;Hébreux;7;24;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";4/g0846;846;his
 Heb;Hébreux;7;24;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";3/g3306;3306;continuing
 Heb;Hébreux;7;24;DBY90;en;texte_brut;;;;for
 Heb;Hébreux;7;24;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";5/g0165;165, 1519;ever,
 Heb;Hébreux;7;24;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";7/g2192;2192;has
-Heb;Hébreux;7;24;DBY90;en;texte_brut;;;;the priesthood
+Heb;Hébreux;7;24;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;7;24;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g2420;2420;priesthood
 Heb;Hébreux;7;24;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";6/g0531;531;unchangeable.
 Heb;Hébreux;7;25;DBY90;en;reference;Adverb;1/g3606;3606;Whence
 Heb;Hébreux;7;25;DBY90;en;texte_brut;;;;also
@@ -2123,12 +2149,12 @@ Heb;Hébreux;7;27;DBY90;en;mot_ajoute;;;;[for]
 Heb;Hébreux;7;27;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";15/g3588;3588;those of the
 Heb;Hébreux;7;27;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";16/g2992;2992;"people;"
 Heb;Hébreux;7;27;DBY90;en;reference;Conjunction;18/g1063;1063;for
-Heb;Hébreux;7;27;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";17/g5124;5124;this
+Heb;Hébreux;7;27;DBY90;en;texte_brut;;;;this
 Heb;Hébreux;7;27;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";19/g4160;4160;he did
 Heb;Hébreux;7;27;DBY90;en;reference;Adverb;20/g2178;2178;once
 Heb;Hébreux;7;27;DBY90;en;texte_brut;;;;for all
 Heb;Hébreux;7;27;DBY90;en;mot_ajoute;;;;[in]
-Heb;Hébreux;7;27;DBY90;en;texte_brut;;;;having
+Heb;Hébreux;7;27;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";17/g5124;5124;having
 Heb;Hébreux;7;27;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";22/g0399;399;offered up
 Heb;Hébreux;7;27;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Singular";21/g1438;1438;himself.
 Heb;Hébreux;7;28;DBY90;en;reference;Conjunction;3/g1063;1063;For
@@ -2147,7 +2173,7 @@ Heb;Hébreux;7;28;DBY90;en;texte_brut;;;;swearing of the
 Heb;Hébreux;7;28;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";13/g3728;3728;oath
 Heb;Hébreux;7;28;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";14/g3588;3588;which
 Heb;Hébreux;7;28;DBY90;en;mot_ajoute;;;;[is]
-Heb;Hébreux;7;28;DBY90;en;reference;Preposition;15/g3326;3326;after
+Heb;Hébreux;7;28;DBY90;en;texte_brut;;;;after
 Heb;Hébreux;7;28;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";16/g3588;3588;the
 Heb;Hébreux;7;28;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";17/g3551;3551;law,
 Heb;Hébreux;7;28;DBY90;en;texte_brut;;;;a
@@ -2160,11 +2186,14 @@ Heb;Hébreux;8;1;DBY90;en;texte_brut;;;;a summary
 Heb;Hébreux;8;1;DBY90;en;reference;Preposition;3/g1909;1909;of
 Heb;Hébreux;8;1;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Plural";4/g3588;3588;the things
 Heb;Hébreux;8;1;DBY90;en;texte_brut;;;;of
-Heb;Hébreux;8;1;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Dative ; Neuter ; Plural";5/g3004;3004;which we are speaking
+Heb;Hébreux;8;1;DBY90;en;texte_brut;;;;which we
+Heb;Hébreux;8;1;DBY90;en;texte_brut;;;;are
+Heb;Hébreux;8;1;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Dative ; Neuter ; Plural";5/g3004;3004;speaking
 Heb;Hébreux;8;1;DBY90;en;mot_ajoute;;;;[is],
 Heb;Hébreux;8;1;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";7/g2192;2192;We have
 Heb;Hébreux;8;1;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Masculine ; Singular";6/g5108;5108;such
-Heb;Hébreux;8;1;DBY90;en;texte_brut;;;;a one
+Heb;Hébreux;8;1;DBY90;en;texte_brut;;;;a
+Heb;Hébreux;8;1;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Plural";18/g3588;3588;one
 Heb;Hébreux;8;1;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";8/g0749;749;high priest
 Heb;Hébreux;8;1;DBY90;en;reference;"Relative Pronoun ; Nominative ; Masculine ; Singular";9/g3739;3739;who
 Heb;Hébreux;8;1;DBY90;en;texte_brut;;;;has
@@ -2177,7 +2206,7 @@ Heb;Hébreux;8;1;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";14/
 Heb;Hébreux;8;1;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";15/g3588;3588;of the
 Heb;Hébreux;8;1;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";16/g3172;3172;greatness
 Heb;Hébreux;8;1;DBY90;en;reference;Preposition;17/g1722;1722;in
-Heb;Hébreux;8;1;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Plural";18/g3588;3588;the
+Heb;Hébreux;8;1;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;8;1;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";19/g3772;3772;"heavens;"
 Heb;Hébreux;8;2;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3/g3011;3011;minister
 Heb;Hébreux;8;2;DBY90;en;reference;"Definite article ; Genitive ; Neuter ; Plural";1/g3588;3588;of the
@@ -2201,21 +2230,25 @@ Heb;Hébreux;8;3;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd
 Heb;Hébreux;8;3;DBY90;en;reference;Preposition;4/g1519;1519;for
 Heb;Hébreux;8;3;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;8;3;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";5/g4374;4374;offering
-Heb;Hébreux;8;3;DBY90;en;texte_brut;;;;both of
+Heb;Hébreux;8;3;DBY90;en;reference;Conjunction;14/g2532;2532;both
+Heb;Hébreux;8;3;DBY90;en;texte_brut;;;;of
 Heb;Hébreux;8;3;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";6/g1435;1435;gifts
 Heb;Hébreux;8;3;DBY90;en;reference;Conjunction;7/g2532;2532;and
 Heb;Hébreux;8;3;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";8/g2378;2378;"sacrifices;"
 Heb;Hébreux;8;3;DBY90;en;reference;Adverb;10/g3606;3606;whence
 Heb;Hébreux;8;3;DBY90;en;texte_brut;;;;it is
 Heb;Hébreux;8;3;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";11/g0316;316;needful
-Heb;Hébreux;8;3;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Masculine ; Singular";15/g5126;5126;that this one also should
-Heb;Hébreux;8;3;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";12/g2192;2192;have
-Heb;Hébreux;8;3;DBY90;en;texte_brut;;;;something
+Heb;Hébreux;8;3;DBY90;en;texte_brut;;;;that this
+Heb;Hébreux;8;3;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";12/g2192;2192;one
+Heb;Hébreux;8;3;DBY90;en;texte_brut;;;;also should
+Heb;Hébreux;8;3;DBY90;en;texte_brut;;;;have
+Heb;Hébreux;8;3;DBY90;en;reference;"Indefinite Pronoun ; Accusative ; Neuter ; Singular";13/g5100;5100;something
 Heb;Hébreux;8;3;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Singular";16/g3739;3739;which
 Heb;Hébreux;8;3;DBY90;en;texte_brut;;;;he may
 Heb;Hébreux;8;3;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";17/g4374;4374;offer.
 Heb;Hébreux;8;4;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;If
-Heb;Hébreux;8;4;DBY90;en;texte_brut;;;;then indeed
+Heb;Hébreux;8;4;DBY90;en;texte_brut;;;;then
+Heb;Hébreux;8;4;DBY90;en;reference;Conjunction;2/g1063;1063;indeed
 Heb;Hébreux;8;4;DBY90;en;reference;"Verb ; Imperfect ; (No voice stated) ; Indicative ; 3rd Person ; Singular";3/g2258;2258;he were
 Heb;Hébreux;8;4;DBY90;en;reference;Preposition;4/g1909;1909;upon
 Heb;Hébreux;8;4;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g1093;1093;earth,
@@ -2237,8 +2270,7 @@ Heb;Hébreux;8;5;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";2/g5262;
 Heb;Hébreux;8;5;DBY90;en;reference;Conjunction;3/g2532;2532;and
 Heb;Hébreux;8;5;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";4/g4639;4639;shadow
 Heb;Hébreux;8;5;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural";6/g2032;2032;of heavenly things,
-Heb;Hébreux;8;5;DBY90;en;texte_brut;;;;according
-Heb;Hébreux;8;5;DBY90;en;reference;Adverb;7/g2531;2531;as
+Heb;Hébreux;8;5;DBY90;en;reference;Adverb;7/g2531;2531;according as
 Heb;Hébreux;8;5;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";9/g3475;3475;Moses
 Heb;Hébreux;8;5;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 3rd Person ; Singular";8/g5537;5537;was oracularly told
 Heb;Hébreux;8;5;DBY90;en;mot_ajoute;;;;[when]
@@ -2255,7 +2287,8 @@ Heb;Hébreux;8;5;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";1
 Heb;Hébreux;8;5;DBY90;en;reference;Preposition;19/g2596;2596;according to
 Heb;Hébreux;8;5;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";20/g3588;3588;the
 Heb;Hébreux;8;5;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";21/g5179;5179;pattern
-Heb;Hébreux;8;5;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Accusative ; Masculine ; Singular";22/g1166;1166;which has been shewn
+Heb;Hébreux;8;5;DBY90;en;texte_brut;;;;which has been
+Heb;Hébreux;8;5;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Accusative ; Masculine ; Singular";22/g1166;1166;shewn
 Heb;Hébreux;8;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Singular";23/g4671;4671;to thee
 Heb;Hébreux;8;5;DBY90;en;reference;Preposition;24/g1722;1722;in
 Heb;Hébreux;8;5;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Singular";25/g3588;3588;the
@@ -2290,7 +2323,9 @@ Heb;Hébreux;8;7;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singula
 Heb;Hébreux;8;7;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";10/g5117;5117;place
 Heb;Hébreux;8;7;DBY90;en;texte_brut;;;;had not
 Heb;Hébreux;8;7;DBY90;en;reference;"Verb ; Imperfect ; Passive ; Indicative ; 3rd Person ; Singular";9/g2212;2212;been sought
-Heb;Hébreux;8;7;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";8/g1208;1208;for a second.
+Heb;Hébreux;8;7;DBY90;en;texte_brut;;;;for
+Heb;Hébreux;8;7;DBY90;en;texte_brut;;;;a
+Heb;Hébreux;8;7;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";8/g1208;1208;second.
 Heb;Hébreux;8;8;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;8;8;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Singular";1/g3201;3201;finding fault,
 Heb;Hébreux;8;8;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";4/g3004;3004;he says
@@ -2324,8 +2359,7 @@ Heb;Hébreux;8;9;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";7/g3962
 Heb;Hébreux;8;9;DBY90;en;reference;Preposition;9/g1722;1722;in
 Heb;Hébreux;8;9;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;8;9;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";10/g2250;2250;day
-Heb;Hébreux;8;9;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Participle ; Genitive ; Masculine ; Singular";11/g1949;1949;of
-Heb;Hébreux;8;9;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";12/g3450;3450;my
+Heb;Hébreux;8;9;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";12/g3450;3450;of my
 Heb;Hébreux;8;9;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";13/g3588;3588;taking their
 Heb;Hébreux;8;9;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";14/g5495;5495;hand
 Heb;Hébreux;8;9;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";16/g1806;1806;to lead
@@ -2353,8 +2387,8 @@ Heb;Hébreux;8;10;DBY90;en;mot_ajoute;;;;[is]
 Heb;Hébreux;8;10;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";3/g3588;3588;the
 Heb;Hébreux;8;10;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";4/g1242;1242;covenant
 Heb;Hébreux;8;10;DBY90;en;reference;"Relative Pronoun ; Accusative ; Feminine ; Singular";5/g3739;3739;that
-Heb;Hébreux;8;10;DBY90;en;texte_brut;;;;I will covenant to
-Heb;Hébreux;8;10;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";7/g3588;3588;the
+Heb;Hébreux;8;10;DBY90;en;reference;"Verb ; Future ; Middle Deponent ; Indicative ; 1st Person ; Singular";6/g1303;1303;I will covenant
+Heb;Hébreux;8;10;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";7/g3588;3588;to the
 Heb;Hébreux;8;10;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";8/g3624;3624;house
 Heb;Hébreux;8;10;DBY90;en;reference;Indeclinable Proper Noun;9/g2474;2474;of Israel
 Heb;Hébreux;8;10;DBY90;en;reference;Preposition;10/g3326;3326;after
@@ -2397,25 +2431,28 @@ Heb;Hébreux;8;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ;
 Heb;Hébreux;8;11;DBY90;en;reference;Adverb;5/g4139;4139;fellow-citizen,
 Heb;Hébreux;8;11;DBY90;en;reference;Conjunction;7/g2532;2532;and
 Heb;Hébreux;8;11;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";8/g1538;1538;each
-Heb;Hébreux;8;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";10/g0846;846;his
+Heb;Hébreux;8;11;DBY90;en;texte_brut;;;;his
 Heb;Hébreux;8;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";9/g0080;80;brother,
 Heb;Hébreux;8;11;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";11/g3004;3004;saying,
 Heb;Hébreux;8;11;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Imperative ; 2nd Person ; Singular";12/g1097;1097;Know
 Heb;Hébreux;8;11;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";13/g3588;3588;the
 Heb;Hébreux;8;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";14/g2962;2962;"Lord;"
 Heb;Hébreux;8;11;DBY90;en;reference;Conjunction;15/g3754;3754;because
-Heb;Hébreux;8;11;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";16/g3956;3956;all
+Heb;Hébreux;8;11;DBY90;en;texte_brut;;;;all
 Heb;Hébreux;8;11;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd Person ; Plural";17/g1492;1492;shall know
 Heb;Hébreux;8;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Singular";18/g3165;3165;me
-Heb;Hébreux;8;11;DBY90;en;texte_brut;;;;in themselves,
-Heb;Hébreux;8;11;DBY90;en;reference;Preposition;19/g0575;575;from
+Heb;Hébreux;8;11;DBY90;en;texte_brut;;;;in
+Heb;Hébreux;8;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";10/g0846;846;themselves,
+Heb;Hébreux;8;11;DBY90;en;texte_brut;;;;from
 Heb;Hébreux;8;11;DBY90;en;mot_ajoute;;;;[the]
-Heb;Hébreux;8;11;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";20/g3398;3398;little one
+Heb;Hébreux;8;11;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";20/g3398;3398;little
+Heb;Hébreux;8;11;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";16/g3956;3956;one
 Heb;Hébreux;8;11;DBY90;en;mot_ajoute;;;;[among them]
 Heb;Hébreux;8;11;DBY90;en;reference;Conjunction;21/g2193;2193;unto
 Heb;Hébreux;8;11;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;8;11;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";22/g3173;3173;great
-Heb;Hébreux;8;11;DBY90;en;texte_brut;;;;among them.
+Heb;Hébreux;8;11;DBY90;en;reference;Preposition;19/g0575;575;among
+Heb;Hébreux;8;11;DBY90;en;texte_brut;;;;them.
 Heb;Hébreux;8;12;DBY90;en;reference;Conjunction;1/g3754;3754;Because
 Heb;Hébreux;8;12;DBY90;en;reference;"Verb ; Future ; (No voice stated) ; Indicative ; 1st Person ; Singular";3/g2071;2071;I will be
 Heb;Hébreux;8;12;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";2/g2436;2436;merciful
@@ -2428,9 +2465,9 @@ Heb;Hébreux;8;12;DBY90;en;reference;Conjunction;9/g2532;2532;and
 Heb;Hébreux;8;12;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";11/g0846;846;their
 Heb;Hébreux;8;12;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";10/g0458;458;lawlessnesses I
 Heb;Hébreux;8;12;DBY90;en;texte_brut;;;;will
-Heb;Hébreux;8;12;DBY90;en;texte_brut;;;;never
+Heb;Hébreux;8;12;DBY90;en;reference;Particle, Disjunctive Particle;12/g3756;3756;never
 Heb;Hébreux;8;12;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 1st Person ; Singular";13/g3415;3415;remember
-Heb;Hébreux;8;12;DBY90;en;reference;Particle, Disjunctive Particle;12/g3756;3756;any
+Heb;Hébreux;8;12;DBY90;en;texte_brut;;;;any
 Heb;Hébreux;8;12;DBY90;en;reference;Adverb;14/g2089;2089;more.
 Heb;Hébreux;8;13;DBY90;en;reference;Preposition;1/g1722;1722;In
 Heb;Hébreux;8;13;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";2/g3004;3004;that he says
@@ -2439,8 +2476,7 @@ Heb;Hébreux;8;13;DBY90;en;texte_brut;;;;he has made
 Heb;Hébreux;8;13;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";5/g3588;3588;the
 Heb;Hébreux;8;13;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";6/g4413;4413;first
 Heb;Hébreux;8;13;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";4/g3822;3822;"old;"
-Heb;Hébreux;8;13;DBY90;en;reference;Conjunction;7/g1161;1161;but
-Heb;Hébreux;8;13;DBY90;en;texte_brut;;;;that which grows
+Heb;Hébreux;8;13;DBY90;en;texte_brut;;;;but that which grows
 Heb;Hébreux;8;13;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Neuter ; Singular";10/g1095;1095;old
 Heb;Hébreux;8;13;DBY90;en;texte_brut;;;;and aged
 Heb;Hébreux;8;13;DBY90;en;mot_ajoute;;;;[is]
@@ -2451,28 +2487,30 @@ Heb;Hébreux;9;1;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singula
 Heb;Hébreux;9;1;DBY90;en;reference;Conjunction;3/g3767;3767;therefore
 Heb;Hébreux;9;1;DBY90;en;texte_brut;;;;also
 Heb;Hébreux;9;1;DBY90;en;reference;Particle, Disjunctive Particle;2/g3303;3303;indeed
-Heb;Hébreux;9;1;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Singular";1/g2192;2192;had
+Heb;Hébreux;9;1;DBY90;en;texte_brut;;;;had
 Heb;Hébreux;9;1;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";7/g1345;1345;ordinances
 Heb;Hébreux;9;1;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";8/g2999;2999;of service,
 Heb;Hébreux;9;1;DBY90;en;reference;Particle, Disjunctive Particle;9/g5037;5037;and
-Heb;Hébreux;9;1;DBY90;en;texte_brut;;;;the sanctuary,
+Heb;Hébreux;9;1;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;9;1;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";10/g0039;39;sanctuary,
 Heb;Hébreux;9;1;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";11/g2886;2886;a worldly
-Heb;Hébreux;9;1;DBY90;en;texte_brut;;;;one.
+Heb;Hébreux;9;1;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Singular";1/g2192;2192;one.
 Heb;Hébreux;9;2;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;9;2;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";1/g4633;4633;a tabernacle
 Heb;Hébreux;9;2;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";3/g2680;2680;"was set up;"
 Heb;Hébreux;9;2;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";4/g3588;3588;the
 Heb;Hébreux;9;2;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";5/g4413;4413;first,
-Heb;Hébreux;9;2;DBY90;en;reference;Preposition;6/g1722;1722, 3739;in which
+Heb;Hébreux;9;2;DBY90;en;texte_brut;;;;in which
 Heb;Hébreux;9;2;DBY90;en;mot_ajoute;;;;[were]
-Heb;Hébreux;9;2;DBY90;en;texte_brut;;;;both
+Heb;Hébreux;9;2;DBY90;en;reference;Conjunction;11/g2532;2532;both
 Heb;Hébreux;9;2;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";7/g3087;3087;the candlestick
 Heb;Hébreux;9;2;DBY90;en;reference;Conjunction;8/g2532;2532;and
 Heb;Hébreux;9;2;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";9/g3588;3588;the
 Heb;Hébreux;9;2;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";10/g5132;5132;table
-Heb;Hébreux;9;2;DBY90;en;reference;Conjunction;11/g2532;2532;and
+Heb;Hébreux;9;2;DBY90;en;texte_brut;;;;and
 Heb;Hébreux;9;2;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";12/g3588;3588;the
-Heb;Hébreux;9;2;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";13/g0740;740, 4286;exposition of the loaves,
+Heb;Hébreux;9;2;DBY90;en;texte_brut;;;;exposition
+Heb;Hébreux;9;2;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";13/g0740;740, 4286;of the loaves,
 Heb;Hébreux;9;2;DBY90;en;reference;"Relative Pronoun ; Nominative ; Feminine ; Singular";14/g3748;3748;which
 Heb;Hébreux;9;2;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";15/g3004;3004;is called
 Heb;Hébreux;9;2;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";16/g0039;39;"Holy;"
@@ -2501,7 +2539,7 @@ Heb;Hébreux;9;4;DBY90;en;texte_brut;;;;in
 Heb;Hébreux;9;4;DBY90;en;reference;Adverb;10/g3840;3840;every
 Heb;Hébreux;9;4;DBY90;en;texte_brut;;;;part
 Heb;Hébreux;9;4;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";11/g5553;5553;with gold,
-Heb;Hébreux;9;4;DBY90;en;reference;Preposition;12/g1722;1722, 3739;in which
+Heb;Hébreux;9;4;DBY90;en;texte_brut;;;;in which
 Heb;Hébreux;9;4;DBY90;en;mot_ajoute;;;;[were]
 Heb;Hébreux;9;4;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";14/g5552;5552;the golden
 Heb;Hébreux;9;4;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";13/g4713;4713;pot
@@ -2529,13 +2567,12 @@ Heb;Hébreux;9;5;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Si
 Heb;Hébreux;9;5;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";8/g2435;2435;"mercy-seat;"
 Heb;Hébreux;9;5;DBY90;en;reference;Preposition;9/g4012;4012;concerning
 Heb;Hébreux;9;5;DBY90;en;reference;"Relative Pronoun ; Genitive ; Neuter ; Plural";10/g3739;3739;which
-Heb;Hébreux;9;5;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";11/g2076;2076, 3756;it is not
+Heb;Hébreux;9;5;DBY90;en;texte_brut;;;;it is not
 Heb;Hébreux;9;5;DBY90;en;reference;Adverb;12/g3568;3568;now
 Heb;Hébreux;9;5;DBY90;en;mot_ajoute;;;;[the time]
 Heb;Hébreux;9;5;DBY90;en;texte_brut;;;;to
 Heb;Hébreux;9;5;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";13/g3004;3004;speak
-Heb;Hébreux;9;5;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";14/g3313;3313, 2596;in
-Heb;Hébreux;9;5;DBY90;en;texte_brut;;;;detail.
+Heb;Hébreux;9;5;DBY90;en;texte_brut;;;;in detail.
 Heb;Hébreux;9;6;DBY90;en;reference;Conjunction;2/g1161;1161;Now
 Heb;Hébreux;9;6;DBY90;en;reference;"Demonstrative Pronoun ; Genitive ; Masculine ; Plural";1/g5130;5130;these things
 Heb;Hébreux;9;6;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Genitive ; Masculine ; Plural";4/g2680;2680;being
@@ -2547,7 +2584,8 @@ Heb;Hébreux;9;6;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singula
 Heb;Hébreux;9;6;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g4633;4633;tabernacle
 Heb;Hébreux;9;6;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;9;6;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";12/g2409;2409;priests
-Heb;Hébreux;9;6;DBY90;en;texte_brut;;;;enter at all times,
+Heb;Hébreux;9;6;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Plural";10/g1524;1524;enter
+Heb;Hébreux;9;6;DBY90;en;texte_brut;;;;at all times,
 Heb;Hébreux;9;6;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";15/g2005;2005;accomplishing
 Heb;Hébreux;9;6;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Plural";13/g3588;3588;the
 Heb;Hébreux;9;6;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";14/g2999;2999;"services;"
@@ -2577,7 +2615,7 @@ Heb;Hébreux;9;8;DBY90;en;texte_brut;;;;8
 Heb;Hébreux;9;8;DBY90;en;reference;"Definite article ; Genitive ; Neuter ; Singular";3/g3588;3588;the
 Heb;Hébreux;9;8;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Singular";5/g0040;40;Holy
 Heb;Hébreux;9;8;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";4/g4151;4151;Spirit
-Heb;Hébreux;9;8;DBY90;en;texte_brut;;;;shewing
+Heb;Hébreux;9;8;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Neuter ; Singular";2/g1213;1213;shewing
 Heb;Hébreux;9;8;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";1/g5124;5124;this,
 Heb;Hébreux;9;8;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";8/g3588;3588;that the
 Heb;Hébreux;9;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";11/g3598;3598;way
@@ -2588,7 +2626,9 @@ Heb;Hébreux;9;8;DBY90;en;texte_brut;;;;has
 Heb;Hébreux;9;8;DBY90;en;reference;Adverb;6/g3380;3380;not yet
 Heb;Hébreux;9;8;DBY90;en;texte_brut;;;;been
 Heb;Hébreux;9;8;DBY90;en;reference;"Verb ; Perfect ; Passive ; Infinitive";7/g5319;5319;made manifest
-Heb;Hébreux;9;8;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";13/g4413;4413;while as yet the first
+Heb;Hébreux;9;8;DBY90;en;texte_brut;;;;while as
+Heb;Hébreux;9;8;DBY90;en;reference;Adverb;12/g2089;2089;yet
+Heb;Hébreux;9;8;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";13/g4413;4413;the first
 Heb;Hébreux;9;8;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";14/g4633;4633;tabernacle
 Heb;Hébreux;9;8;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Feminine ; Singular";15/g2192;2192;has
 Heb;Hébreux;9;8;DBY90;en;mot_ajoute;;;;[its]
@@ -2608,9 +2648,9 @@ Heb;Hébreux;9;9;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Plural";9/g143
 Heb;Hébreux;9;9;DBY90;en;reference;Conjunction;11/g2532;2532;and
 Heb;Hébreux;9;9;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Plural";12/g2378;2378;sacrifices,
 Heb;Hébreux;9;9;DBY90;en;texte_brut;;;;unable
-Heb;Hébreux;9;9;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Masculine ; Singular";20/g3000;3000;to
+Heb;Hébreux;9;9;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";19/g3588;3588;to
 Heb;Hébreux;9;9;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";18/g5048;5048;perfect
-Heb;Hébreux;9;9;DBY90;en;reference;Preposition;16/g2596;2596;as to
+Heb;Hébreux;9;9;DBY90;en;texte_brut;;;;as to
 Heb;Hébreux;9;9;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";17/g4893;4893;conscience
 Heb;Hébreux;9;9;DBY90;en;texte_brut;;;;him that worshipped, are
 Heb;Hébreux;9;9;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Plural";13/g4374;4374;offered,
@@ -2649,7 +2689,7 @@ Heb;Hébreux;9;11;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Neute
 Heb;Hébreux;9;11;DBY90;en;reference;Particle, Disjunctive Particle;17/g3756;3756;not
 Heb;Hébreux;9;11;DBY90;en;reference;"Demonstrative Pronoun ; Genitive ; Feminine ; Singular";18/g3778;3778;of this
 Heb;Hébreux;9;11;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";19/g2937;2937;creation,)
-Heb;Hébreux;9;12;DBY90;en;reference;Adverb;1/g3761;3761;nor
+Heb;Hébreux;9;12;DBY90;en;texte_brut;;;;nor
 Heb;Hébreux;9;12;DBY90;en;reference;Preposition;2/g1223;1223;by
 Heb;Hébreux;9;12;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";3/g0129;129;blood
 Heb;Hébreux;9;12;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";4/g5131;5131;of goats
@@ -2675,9 +2715,12 @@ Heb;Hébreux;9;13;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;9;13;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;if
 Heb;Hébreux;9;13;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Singular";3/g3588;3588;the
 Heb;Hébreux;9;13;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";4/g0129;129;blood
-Heb;Hébreux;9;13;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";5/g5022;5022;of goats and bulls,
+Heb;Hébreux;9;13;DBY90;en;texte_brut;;;;of
+Heb;Hébreux;9;13;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";7/g5131;5131;goats
+Heb;Hébreux;9;13;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";5/g5022;5022;and bulls,
 Heb;Hébreux;9;13;DBY90;en;reference;Conjunction;6/g2532;2532;and
-Heb;Hébreux;9;13;DBY90;en;texte_brut;;;;a heifer's
+Heb;Hébreux;9;13;DBY90;en;reference;Conjunction;8/g2532;2532;a
+Heb;Hébreux;9;13;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g1151;1151;heifer's
 Heb;Hébreux;9;13;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";9/g4700;4700;ashes
 Heb;Hébreux;9;13;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Feminine ; Singular";11/g4472;4472;sprinkling
 Heb;Hébreux;9;13;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";12/g3588;3588;the
@@ -2714,7 +2757,7 @@ Heb;Hébreux;9;14;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;9;14;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Singular";23/g2198;2198;living
 Heb;Hébreux;9;14;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";22/g2316;2316;God?
 Heb;Hébreux;9;15;DBY90;en;reference;Conjunction;1/g2532;2532;And
-Heb;Hébreux;9;15;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";3/g5124;5124;for this
+Heb;Hébreux;9;15;DBY90;en;texte_brut;;;;for this
 Heb;Hébreux;9;15;DBY90;en;reference;Preposition;2/g1223;1223;reason
 Heb;Hébreux;9;15;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";7/g2076;2076;he is
 Heb;Hébreux;9;15;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";6/g3316;3316;mediator
@@ -2723,7 +2766,9 @@ Heb;Hébreux;9;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";4/g
 Heb;Hébreux;9;15;DBY90;en;texte_brut;;;;so
 Heb;Hébreux;9;15;DBY90;en;reference;Adverb;8/g3704;3704;that,
 Heb;Hébreux;9;15;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";9/g2288;2288;death
-Heb;Hébreux;9;15;DBY90;en;texte_brut;;;;having taken place
+Heb;Hébreux;9;15;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";3/g5124;5124;having
+Heb;Hébreux;9;15;DBY90;en;texte_brut;;;;taken
+Heb;Hébreux;9;15;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";18/g3588;3588;place
 Heb;Hébreux;9;15;DBY90;en;reference;Preposition;11/g1519;1519;for
 Heb;Hébreux;9;15;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g0629;629;redemption
 Heb;Hébreux;9;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";17/g3847;3847;of the transgressions
@@ -2734,7 +2779,7 @@ Heb;Hébreux;9;15;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";16/g1
 Heb;Hébreux;9;15;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Plural";21/g3588;3588;the
 Heb;Hébreux;9;15;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Nominative ; Masculine ; Plural";22/g2564;2564;called
 Heb;Hébreux;9;15;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 3rd Person ; Plural";20/g2983;2983;might receive
-Heb;Hébreux;9;15;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";18/g3588;3588;the
+Heb;Hébreux;9;15;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;9;15;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";19/g1860;1860;promise
 Heb;Hébreux;9;15;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";23/g0166;166;of the eternal
 Heb;Hébreux;9;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";24/g2817;2817;inheritance.
@@ -2745,7 +2790,9 @@ Heb;Hébreux;9;16;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3
 Heb;Hébreux;9;16;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";4/g2288;2288;the death
 Heb;Hébreux;9;16;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";7/g3588;3588;of the
 Heb;Hébreux;9;16;DBY90;en;reference;"Verb ; Second Aorist ; Middle ; Participle ; Genitive ; Masculine ; Singular";8/g1303;1303;testator
-Heb;Hébreux;9;16;DBY90;en;texte_brut;;;;must needs come in.
+Heb;Hébreux;9;16;DBY90;en;texte_brut;;;;must
+Heb;Hébreux;9;16;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";5/g0318;318;needs
+Heb;Hébreux;9;16;DBY90;en;texte_brut;;;;come in.
 Heb;Hébreux;9;17;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;9;17;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";1/g1242;1242;a testament
 Heb;Hébreux;9;17;DBY90;en;mot_ajoute;;;;[is]
@@ -2778,10 +2825,11 @@ Heb;Hébreux;9;19;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;9;19;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";6/g3551;3551;law
 Heb;Hébreux;9;19;DBY90;en;texte_brut;;;;by
 Heb;Hébreux;9;19;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";8/g3475;3475;Moses
-Heb;Hébreux;9;19;DBY90;en;texte_brut;;;;to all
-Heb;Hébreux;9;19;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;9;19;DBY90;en;texte_brut;;;;to
+Heb;Hébreux;9;19;DBY90;en;texte_brut;;;;all the
 Heb;Hébreux;9;19;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";11/g2992;2992;"people;"
-Heb;Hébreux;9;19;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";12/g2983;2983;having taken
+Heb;Hébreux;9;19;DBY90;en;texte_brut;;;;having
+Heb;Hébreux;9;19;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";12/g2983;2983;taken
 Heb;Hébreux;9;19;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";13/g3588;3588;the
 Heb;Hébreux;9;19;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";14/g0129;129;blood
 Heb;Hébreux;9;19;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";15/g3448;3448;of calves
@@ -2816,20 +2864,21 @@ Heb;Hébreux;9;20;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";
 Heb;Hébreux;9;20;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Singular";8/g1781;1781;has enjoined
 Heb;Hébreux;9;20;DBY90;en;reference;Preposition;9/g4314;4314;to
 Heb;Hébreux;9;20;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";10/g5209;5209;you.
-Heb;Hébreux;9;21;DBY90;en;reference;Conjunction;1/g2532;2532;And
+Heb;Hébreux;9;21;DBY90;en;texte_brut;;;;And
 Heb;Hébreux;9;21;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";2/g3588;3588;the
 Heb;Hébreux;9;21;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";3/g4633;4633;tabernacle
 Heb;Hébreux;9;21;DBY90;en;texte_brut;;;;too
 Heb;Hébreux;9;21;DBY90;en;reference;Conjunction;5/g2532;2532;and
-Heb;Hébreux;9;21;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";6/g3956;3956;all
+Heb;Hébreux;9;21;DBY90;en;texte_brut;;;;all
 Heb;Hébreux;9;21;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";7/g3588;3588;the
 Heb;Hébreux;9;21;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";8/g4632;4632;vessels
 Heb;Hébreux;9;21;DBY90;en;texte_brut;;;;of
 Heb;Hébreux;9;21;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g3009;3009;service
 Heb;Hébreux;9;21;DBY90;en;texte_brut;;;;he
 Heb;Hébreux;9;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";13/g4472;4472;sprinkled
-Heb;Hébreux;9;21;DBY90;en;texte_brut;;;;in
-Heb;Hébreux;9;21;DBY90;en;texte_brut;;;;like manner with
+Heb;Hébreux;9;21;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";9/g3588;3588;in like
+Heb;Hébreux;9;21;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";6/g3956;3956;manner
+Heb;Hébreux;9;21;DBY90;en;texte_brut;;;;with
 Heb;Hébreux;9;21;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";12/g0129;129;"blood;"
 Heb;Hébreux;9;22;DBY90;en;reference;Conjunction;1/g2532;2532;and
 Heb;Hébreux;9;22;DBY90;en;reference;Adverb;2/g4975;4975;almost
@@ -2862,7 +2911,9 @@ Heb;Hébreux;9;23;DBY90;en;reference;Conjunction;12/g1161;1161;but
 Heb;Hébreux;9;23;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";13/g3588;3588;the
 Heb;Hébreux;9;23;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";14/g2032;2032;heavenly things
 Heb;Hébreux;9;23;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Neuter ; Plural";11/g0846;846;themselves
-Heb;Hébreux;9;23;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Plural";15/g2909;2909;with sacrifices better
+Heb;Hébreux;9;23;DBY90;en;texte_brut;;;;with
+Heb;Hébreux;9;23;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";16/g2378;2378;sacrifices
+Heb;Hébreux;9;23;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Plural";15/g2909;2909;better
 Heb;Hébreux;9;23;DBY90;en;reference;Preposition;17/g3844;3844;than
 Heb;Hébreux;9;23;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Feminine ; Plural";18/g3778;3778;these.
 Heb;Hébreux;9;24;DBY90;en;reference;Conjunction;2/g1063;1063;For
@@ -2912,7 +2963,7 @@ Heb;Hébreux;9;26;DBY90;en;texte_brut;;;;been obliged
 Heb;Hébreux;9;26;DBY90;en;reference;Adverb;4/g4178;4178;often
 Heb;Hébreux;9;26;DBY90;en;texte_brut;;;;to
 Heb;Hébreux;9;26;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";5/g3958;3958;suffer
-Heb;Hébreux;9;26;DBY90;en;reference;Preposition;6/g0575;575;from
+Heb;Hébreux;9;26;DBY90;en;texte_brut;;;;from
 Heb;Hébreux;9;26;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";7/g2602;2602;the foundation
 Heb;Hébreux;9;26;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";8/g2889;2889;of the world.
 Heb;Hébreux;9;26;DBY90;en;reference;Conjunction;10/g1161;1161;But
@@ -2938,8 +2989,8 @@ Heb;Hébreux;9;26;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";21/
 Heb;Hébreux;9;27;DBY90;en;reference;Conjunction;1/g2532;2532;And
 Heb;Hébreux;9;27;DBY90;en;texte_brut;;;;forasmuch
 Heb;Hébreux;9;27;DBY90;en;reference;Preposition;2/g2596;2596;as
-Heb;Hébreux;9;27;DBY90;en;texte_brut;;;;it is the portion of
-Heb;Hébreux;9;27;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";4/g0444;444;men
+Heb;Hébreux;9;27;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";3/g0606;606;it is the portion
+Heb;Hébreux;9;27;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";4/g0444;444;of men
 Heb;Hébreux;9;27;DBY90;en;reference;Adverb;5/g0530;530;once
 Heb;Hébreux;9;27;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";6/g0599;599;to die,
 Heb;Hébreux;9;27;DBY90;en;reference;Conjunction;8/g1161;1161;and
@@ -2956,7 +3007,8 @@ Heb;Hébreux;9;28;DBY90;en;reference;Preposition;5/g1519;1519;to
 Heb;Hébreux;9;28;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";7/g0399;399;bear
 Heb;Hébreux;9;28;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";8/g0266;266;the sins
 Heb;Hébreux;9;28;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";6/g4183;4183;of many,
-Heb;Hébreux;9;28;DBY90;en;texte_brut;;;;shall appear
+Heb;Hébreux;9;28;DBY90;en;texte_brut;;;;shall
+Heb;Hébreux;9;28;DBY90;en;reference;"Verb ; Future ; Passive ; Indicative ; 3rd Person ; Singular";12/g3700;3700;appear
 Heb;Hébreux;9;28;DBY90;en;texte_brut;;;;to
 Heb;Hébreux;9;28;DBY90;en;texte_brut;;;;those
 Heb;Hébreux;9;28;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Dative ; Masculine ; Plural";14/g0553;553;that look
@@ -2971,16 +3023,19 @@ Heb;Hébreux;10;1;DBY90;en;reference;"Definite article ; Nominative ; Masculine 
 Heb;Hébreux;10;1;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";5/g3551;3551;law,
 Heb;Hébreux;10;1;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";3/g2192;2192;having
 Heb;Hébreux;10;1;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";1/g4639;4639;a shadow
-Heb;Hébreux;10;1;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural";7/g0018;18;of the coming good things,
+Heb;Hébreux;10;1;DBY90;en;texte_brut;;;;of the
+Heb;Hébreux;10;1;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Accusative ; Masculine ; Plural";22/g4334;4334;coming
+Heb;Hébreux;10;1;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural";7/g0018;18;good things,
 Heb;Hébreux;10;1;DBY90;en;reference;Particle, Disjunctive Particle;8/g3756;3756;not
 Heb;Hébreux;10;1;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;10;1;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";10/g1504;1504;image
-Heb;Hébreux;10;1;DBY90;en;texte_brut;;;;itself
+Heb;Hébreux;10;1;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Feminine ; Singular";9/g0846;846;itself
 Heb;Hébreux;10;1;DBY90;en;reference;"Definite article ; Genitive ; Neuter ; Plural";11/g3588;3588;of the
 Heb;Hébreux;10;1;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";12/g4229;4229;things,
 Heb;Hébreux;10;1;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";20/g1410;1410;can
 Heb;Hébreux;10;1;DBY90;en;reference;Adverb;19/g3763;3763;never,
-Heb;Hébreux;10;1;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Feminine ; Plural";14/g0846;846;by the same
+Heb;Hébreux;10;1;DBY90;en;texte_brut;;;;by the
+Heb;Hébreux;10;1;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Feminine ; Plural";14/g0846;846;same
 Heb;Hébreux;10;1;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";15/g2378;2378;sacrifices
 Heb;Hébreux;10;1;DBY90;en;reference;"Relative Pronoun ; Accusative ; Feminine ; Plural";16/g3739;3739;which
 Heb;Hébreux;10;1;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";17/g4374;4374;they offer
@@ -3018,9 +3073,7 @@ Heb;Hébreux;10;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";4/g5
 Heb;Hébreux;10;4;DBY90;en;reference;Conjunction;5/g2532;2532;and
 Heb;Hébreux;10;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";6/g5131;5131;goats
 Heb;Hébreux;10;4;DBY90;en;mot_ajoute;;;;[is]
-Heb;Hébreux;10;4;DBY90;en;texte_brut;;;;incapable
-Heb;Hébreux;10;4;DBY90;en;texte_brut;;;;of
-Heb;Hébreux;10;4;DBY90;en;texte_brut;;;;taking
+Heb;Hébreux;10;4;DBY90;en;texte_brut;;;;incapable of taking
 Heb;Hébreux;10;4;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";7/g0851;851;away
 Heb;Hébreux;10;4;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";8/g0266;266;sins.
 Heb;Hébreux;10;5;DBY90;en;reference;Conjunction;1/g1352;1352;Wherefore
@@ -3146,7 +3199,7 @@ Heb;Hébreux;10;12;DBY90;en;texte_brut;;;;perpetuity at
 Heb;Hébreux;10;12;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;10;12;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";12/g1188;1188;right hand
 Heb;Hébreux;10;12;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";13/g2316;2316;of God,
-Heb;Hébreux;10;13;DBY90;en;texte_brut;;;;waiting
+Heb;Hébreux;10;13;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Singular";2/g1551;1551;waiting
 Heb;Hébreux;10;13;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";1/g3063;3063;from henceforth
 Heb;Hébreux;10;13;DBY90;en;reference;Conjunction;3/g2193;2193;until
 Heb;Hébreux;10;13;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";6/g0846;846;his
@@ -3199,18 +3252,19 @@ Heb;Hébreux;10;16;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";17
 Heb;Hébreux;10;16;DBY90;en;texte_brut;;;;I
 Heb;Hébreux;10;16;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 1st Person ; Singular";23/g1924;1924;will write
 Heb;Hébreux;10;16;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Plural";24/g0846;846;them
-Heb;Hébreux;10;16;DBY90;en;texte_brut;;;;"also in their understandings;"
+Heb;Hébreux;10;16;DBY90;en;texte_brut;;;;also in their
+Heb;Hébreux;10;16;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";21/g1271;1271;"understandings;"
 Heb;Hébreux;10;17;DBY90;en;reference;Conjunction;1/g2532;2532;and
 Heb;Hébreux;10;17;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";3/g0846;846;their
 Heb;Hébreux;10;17;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";2/g0266;266;sins
 Heb;Hébreux;10;17;DBY90;en;reference;Conjunction;4/g2532;2532;and
 Heb;Hébreux;10;17;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";5/g0458;458;their lawlessnesses I
 Heb;Hébreux;10;17;DBY90;en;texte_brut;;;;will
-Heb;Hébreux;10;17;DBY90;en;texte_brut;;;;never
+Heb;Hébreux;10;17;DBY90;en;reference;Particle, Disjunctive Particle;6/g3756;3756;never
 Heb;Hébreux;10;17;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 1st Person ; Singular";7/g3415;3415;remember
-Heb;Hébreux;10;17;DBY90;en;reference;Particle, Disjunctive Particle;6/g3756;3756;any
+Heb;Hébreux;10;17;DBY90;en;texte_brut;;;;any
 Heb;Hébreux;10;17;DBY90;en;reference;Adverb;8/g2089;2089;more.
-Heb;Hébreux;10;18;DBY90;en;reference;Conjunction;2/g1161;1161;But
+Heb;Hébreux;10;18;DBY90;en;texte_brut;;;;But
 Heb;Hébreux;10;18;DBY90;en;reference;Adverb;1/g3699;3699;where
 Heb;Hébreux;10;18;DBY90;en;texte_brut;;;;there
 Heb;Hébreux;10;18;DBY90;en;mot_ajoute;;;;[is]
@@ -3234,7 +3288,8 @@ Heb;Hébreux;10;19;DBY90;en;reference;Preposition;9/g1722;1722;by
 Heb;Hébreux;10;19;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Singular";10/g3588;3588;the
 Heb;Hébreux;10;19;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";11/g0129;129;blood
 Heb;Hébreux;10;19;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";12/g2424;2424;of Jesus,
-Heb;Hébreux;10;20;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";5/g4372;4372;the new
+Heb;Hébreux;10;20;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;10;20;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";5/g4372;4372;new
 Heb;Hébreux;10;20;DBY90;en;reference;Conjunction;6/g2532;2532;and
 Heb;Hébreux;10;20;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Feminine ; Singular";7/g2198;2198;living
 Heb;Hébreux;10;20;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g3598;3598;way
@@ -3263,10 +3318,12 @@ Heb;Hébreux;10;22;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";4/
 Heb;Hébreux;10;22;DBY90;en;reference;Preposition;5/g1722;1722;in
 Heb;Hébreux;10;22;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";6/g4136;4136;full assurance
 Heb;Hébreux;10;22;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";7/g4102;4102;of faith,
-Heb;Hébreux;10;22;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Nominative ; Masculine ; Plural";8/g4472;4472;sprinkled as to
+Heb;Hébreux;10;22;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Nominative ; Masculine ; Plural";8/g4472;4472;sprinkled
+Heb;Hébreux;10;22;DBY90;en;texte_brut;;;;as to
 Heb;Hébreux;10;22;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";9/g2588;2588;our hearts
 Heb;Hébreux;10;22;DBY90;en;reference;Preposition;10/g0575;575;from
-Heb;Hébreux;10;22;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";12/g4190;4190;a wicked
+Heb;Hébreux;10;22;DBY90;en;texte_brut;;;;a
+Heb;Hébreux;10;22;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";12/g4190;4190;wicked
 Heb;Hébreux;10;22;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";11/g4893;4893;conscience,
 Heb;Hébreux;10;22;DBY90;en;reference;Conjunction;13/g2532;2532;and
 Heb;Hébreux;10;22;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Nominative ; Masculine ; Plural";14/g3068;3068;washed
@@ -3317,7 +3374,8 @@ Heb;Hébreux;10;25;DBY90;en;reference;"Correlative Pronoun ; Dative ; Neuter ; S
 Heb;Hébreux;10;25;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";15/g0991;991;ye see
 Heb;Hébreux;10;25;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";17/g3588;3588;the
 Heb;Hébreux;10;25;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";18/g2250;2250;day
-Heb;Hébreux;10;25;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Feminine ; Singular";16/g1448;1448;drawing near.
+Heb;Hébreux;10;25;DBY90;en;texte_brut;;;;drawing
+Heb;Hébreux;10;25;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Feminine ; Singular";16/g1448;1448;near.
 Heb;Hébreux;10;26;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;10;26;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";4/g2257;2257;where we
 Heb;Hébreux;10;26;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Plural";3/g0264;264;sin
@@ -3328,7 +3386,9 @@ Heb;Hébreux;10;26;DBY90;en;reference;"Definite article ; Accusative ; Feminine 
 Heb;Hébreux;10;26;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g1922;1922;knowledge
 Heb;Hébreux;10;26;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";9/g3588;3588;of the
 Heb;Hébreux;10;26;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g0225;225;truth,
-Heb;Hébreux;10;26;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";14/g0620;620;there no longer remains
+Heb;Hébreux;10;26;DBY90;en;texte_brut;;;;there no
+Heb;Hébreux;10;26;DBY90;en;texte_brut;;;;longer
+Heb;Hébreux;10;26;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";14/g0620;620;remains
 Heb;Hébreux;10;26;DBY90;en;reference;Adverb;11/g3765;3765;any
 Heb;Hébreux;10;26;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";15/g2378;2378;sacrifice
 Heb;Hébreux;10;26;DBY90;en;reference;Preposition;12/g4012;4012;for
@@ -3435,15 +3495,19 @@ Heb;Hébreux;10;33;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";2/g36
 Heb;Hébreux;10;33;DBY90;en;reference;Conjunction;4/g2532;2532;and
 Heb;Hébreux;10;33;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";5/g2347;2347;"afflictions;"
 Heb;Hébreux;10;33;DBY90;en;reference;Conjunction;8/g1161;1161;and
-Heb;Hébreux;10;33;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Neuter ; Singular";7/g5124;5124;on the other, when
+Heb;Hébreux;10;33;DBY90;en;texte_brut;;;;on the
+Heb;Hébreux;10;33;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";10/g3588;3588;other,
+Heb;Hébreux;10;33;DBY90;en;texte_brut;;;;when
 Heb;Hébreux;10;33;DBY90;en;reference;"Verb ; Aorist ; Passive Deponent ; Participle ; Nominative ; Masculine ; Plural";13/g1096;1096;ye became
 Heb;Hébreux;10;33;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";9/g2844;2844;partakers
-Heb;Hébreux;10;33;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";10/g3588;3588;with those who were passing through them.
+Heb;Hébreux;10;33;DBY90;en;texte_brut;;;;with those who were
+Heb;Hébreux;10;33;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Genitive ; Masculine ; Plural";12/g0390;390;passing
+Heb;Hébreux;10;33;DBY90;en;texte_brut;;;;through
+Heb;Hébreux;10;33;DBY90;en;texte_brut;;;;them.
 Heb;Hébreux;10;34;DBY90;en;reference;Conjunction;1/g1063;1063;For
-Heb;Hébreux;10;34;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd Person ; Plural";4/g4834;4834;ye both
-Heb;Hébreux;10;34;DBY90;en;texte_brut;;;;sympathised
-Heb;Hébreux;10;34;DBY90;en;texte_brut;;;;with
-Heb;Hébreux;10;34;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";2/g1199;1199;prisoners
+Heb;Hébreux;10;34;DBY90;en;texte_brut;;;;ye
+Heb;Hébreux;10;34;DBY90;en;reference;Conjunction;20/g2532;2532;both
+Heb;Hébreux;10;34;DBY90;en;texte_brut;;;;sympathised with prisoners
 Heb;Hébreux;10;34;DBY90;en;reference;Conjunction;5/g2532;2532;and
 Heb;Hébreux;10;34;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Indicative ; 2nd Person ; Plural";11/g4327;4327;accepted
 Heb;Hébreux;10;34;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g5479;5479, 3326;with joy
@@ -3456,7 +3520,9 @@ Heb;Hébreux;10;34;DBY90;en;reference;Preposition;14/g1722;1722;that ye have for
 Heb;Hébreux;10;34;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Dative ; Masculine ; Plural";15/g1438;1438;yourselves
 Heb;Hébreux;10;34;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";16/g2909;2909;a better
 Heb;Hébreux;10;34;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";17/g5223;5223;substance,
-Heb;Hébreux;10;34;DBY90;en;texte_brut;;;;and an abiding one.
+Heb;Hébreux;10;34;DBY90;en;texte_brut;;;;and an
+Heb;Hébreux;10;34;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Feminine ; Singular";21/g3306;3306;abiding
+Heb;Hébreux;10;34;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";13/g2192;2192;one.
 Heb;Hébreux;10;35;DBY90;en;texte_brut;;;;Cast
 Heb;Hébreux;10;35;DBY90;en;reference;Particle, Disjunctive Particle;1/g3361;3361;not
 Heb;Hébreux;10;35;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 2nd Person ; Plural";2/g0577;577;away
@@ -3478,22 +3544,22 @@ Heb;Hébreux;10;36;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nom
 Heb;Hébreux;10;36;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";6/g3588;3588;the
 Heb;Hébreux;10;36;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";7/g2307;2307;will
 Heb;Hébreux;10;36;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";8/g2316;2316;of God,
-Heb;Hébreux;10;36;DBY90;en;texte_brut;;;;ye
-Heb;Hébreux;10;36;DBY90;en;texte_brut;;;;may
-Heb;Hébreux;10;36;DBY90;en;reference;"Verb ; Aorist ; Middle ; Subjunctive ; 2nd Person ; Plural";10/g2865;2865;receive
+Heb;Hébreux;10;36;DBY90;en;reference;"Verb ; Aorist ; Middle ; Subjunctive ; 2nd Person ; Plural";10/g2865;2865;ye may receive
 Heb;Hébreux;10;36;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";11/g3588;3588;the
 Heb;Hébreux;10;36;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g1860;1860;promise.
 Heb;Hébreux;10;37;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;10;37;DBY90;en;reference;Adverb;1/g2089;2089;yet
-Heb;Hébreux;10;37;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";3/g3397;3397;a very little
+Heb;Hébreux;10;37;DBY90;en;texte_brut;;;;a
+Heb;Hébreux;10;37;DBY90;en;reference;Conjunction;7/g2532;2532;very
+Heb;Hébreux;10;37;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";3/g3397;3397;little
 Heb;Hébreux;10;37;DBY90;en;reference;"Correlative Pronoun ; Accusative ; Neuter ; Singular";4/g3745;3745;while
 Heb;Hébreux;10;37;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Singular";5/g2064;2064;he that comes
 Heb;Hébreux;10;37;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd Person ; Singular";6/g2240;2240;will come,
-Heb;Hébreux;10;37;DBY90;en;reference;Conjunction;7/g2532;2532;and
-Heb;Hébreux;10;37;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd Person ; Singular";9/g5549;5549;will
+Heb;Hébreux;10;37;DBY90;en;texte_brut;;;;and
+Heb;Hébreux;10;37;DBY90;en;texte_brut;;;;will
 Heb;Hébreux;10;37;DBY90;en;reference;Particle, Disjunctive Particle;8/g3756;3756;not
-Heb;Hébreux;10;37;DBY90;en;texte_brut;;;;delay.
-Heb;Hébreux;10;38;DBY90;en;reference;Conjunction;2/g1161;1161;But
+Heb;Hébreux;10;37;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd Person ; Singular";9/g5549;5549;delay.
+Heb;Hébreux;10;38;DBY90;en;texte_brut;;;;But
 Heb;Hébreux;10;38;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";1/g3588;3588;the
 Heb;Hébreux;10;38;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";3/g1342;1342;just
 Heb;Hébreux;10;38;DBY90;en;reference;"Verb ; Future ; Middle Deponent ; Indicative ; 3rd Person ; Singular";6/g2198;2198;shall live
@@ -3543,8 +3609,7 @@ Heb;Hébreux;11;2;DBY90;en;reference;"Demonstrative Pronoun ; Dative ; Feminine 
 Heb;Hébreux;11;2;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Plural";5/g3588;3588;the
 Heb;Hébreux;11;2;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";6/g4245;4245;elders
 Heb;Hébreux;11;2;DBY90;en;texte_brut;;;;have
-Heb;Hébreux;11;2;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Plural";4/g3140;3140;obtained
-Heb;Hébreux;11;2;DBY90;en;texte_brut;;;;testimony.
+Heb;Hébreux;11;2;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Plural";4/g3140;3140;obtained testimony.
 Heb;Hébreux;11;3;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";1/g4102;4102;By faith
 Heb;Hébreux;11;3;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";2/g3539;3539;we apprehend
 Heb;Hébreux;11;3;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";4/g3588;3588;that the
@@ -3555,12 +3620,11 @@ Heb;Hébreux;11;3;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;11;3;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";6/g4487;4487;word
 Heb;Hébreux;11;3;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g2316;2316;of God,
 Heb;Hébreux;11;3;DBY90;en;reference;Preposition;8/g1519;1519;so
-Heb;Hébreux;11;3;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Plural";12/g3588;3588;that that which
-Heb;Hébreux;11;3;DBY90;en;texte_brut;;;;is
+Heb;Hébreux;11;3;DBY90;en;texte_brut;;;;that that which is
 Heb;Hébreux;11;3;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Neuter ; Plural";13/g0991;991;seen
 Heb;Hébreux;11;3;DBY90;en;texte_brut;;;;should
-Heb;Hébreux;11;3;DBY90;en;reference;Particle, Disjunctive Particle;9/g3361;3361;not
-Heb;Hébreux;11;3;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Infinitive";14/g1096;1096;take its origin
+Heb;Hébreux;11;3;DBY90;en;reference;Particle, Disjunctive Particle;9/g3361;3361;not take
+Heb;Hébreux;11;3;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Infinitive";14/g1096;1096;its origin
 Heb;Hébreux;11;3;DBY90;en;reference;Preposition;10/g1537;1537;from
 Heb;Hébreux;11;3;DBY90;en;reference;"Verb ; Present ; Either Middle or Passive ; Participle ; Genitive ; Neuter ; Plural";11/g5316;5316;things which appear.
 Heb;Hébreux;11;4;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";1/g4102;4102;By faith
@@ -3573,8 +3637,8 @@ Heb;Hébreux;11;4;DBY90;en;reference;Preposition;5/g3844;3844;than
 Heb;Hébreux;11;4;DBY90;en;reference;Indeclinable Proper Noun;6/g2535;2535;Cain,
 Heb;Hébreux;11;4;DBY90;en;reference;Preposition;9/g1223;1223;by
 Heb;Hébreux;11;4;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Singular";10/g3739;3739;which
-Heb;Hébreux;11;4;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";11/g3140;3140;he obtained
-Heb;Hébreux;11;4;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";12/g1511;1511;testimony of being
+Heb;Hébreux;11;4;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";11/g3140;3140;he obtained testimony
+Heb;Hébreux;11;4;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";12/g1511;1511;of being
 Heb;Hébreux;11;4;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";13/g1342;1342;righteous,
 Heb;Hébreux;11;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";18/g2316;2316;God
 Heb;Hébreux;11;4;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Singular";14/g3140;3140;bearing testimony
@@ -3607,8 +3671,8 @@ Heb;Hébreux;11;5;DBY90;en;reference;Conjunction;15/g1063;1063;for
 Heb;Hébreux;11;5;DBY90;en;reference;Preposition;14/g4253;4253;before
 Heb;Hébreux;11;5;DBY90;en;mot_ajoute;;;;[his]
 Heb;Hébreux;11;5;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";16/g3331;3331;translation
-Heb;Hébreux;11;5;DBY90;en;texte_brut;;;;he has
-Heb;Hébreux;11;5;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;11;5;DBY90;en;texte_brut;;;;he
+Heb;Hébreux;11;5;DBY90;en;texte_brut;;;;has the
 Heb;Hébreux;11;5;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 3rd Person ; Singular";18/g3140;3140;testimony
 Heb;Hébreux;11;5;DBY90;en;reference;"Verb ; Perfect ; Active ; Infinitive";19/g2100;2100;that he had pleased
 Heb;Hébreux;11;5;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";20/g2316;2316;God.
@@ -3621,7 +3685,8 @@ Heb;Hébreux;11;6;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";5/g21
 Heb;Hébreux;11;6;DBY90;en;mot_ajoute;;;;[him].
 Heb;Hébreux;11;6;DBY90;en;reference;Conjunction;7/g1063;1063;For
 Heb;Hébreux;11;6;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";9/g3588;3588;he that
-Heb;Hébreux;11;6;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Accusative ; Masculine ; Singular";10/g4334;4334;draws near
+Heb;Hébreux;11;6;DBY90;en;texte_brut;;;;draws
+Heb;Hébreux;11;6;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Accusative ; Masculine ; Singular";10/g4334;4334;near
 Heb;Hébreux;11;6;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";11/g2316;2316;to God
 Heb;Hébreux;11;6;DBY90;en;reference;"Verb ; Present ; Impersonal Active ; Indicative ; 3rd Person ; Singular";8/g1163;1163;must
 Heb;Hébreux;11;6;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";6/g4100;4100;believe
@@ -3642,7 +3707,7 @@ Heb;Hébreux;11;7;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Nom
 Heb;Hébreux;11;7;DBY90;en;reference;Preposition;4/g4012;4012;concerning
 Heb;Hébreux;11;7;DBY90;en;reference;"Definite article ; Genitive ; Neuter ; Plural";5/g3588;3588;things
 Heb;Hébreux;11;7;DBY90;en;reference;Adverb;6/g3369;3369;not
-Heb;Hébreux;11;7;DBY90;en;texte_brut;;;;yet
+Heb;Hébreux;11;7;DBY90;en;reference;Conjunction;20/g2532;2532;yet
 Heb;Hébreux;11;7;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Genitive ; Neuter ; Plural";7/g0991;991;seen,
 Heb;Hébreux;11;7;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Nominative ; Masculine ; Singular";8/g2125;2125;moved with fear,
 Heb;Hébreux;11;7;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";9/g2680;2680;prepared
@@ -3656,7 +3721,7 @@ Heb;Hébreux;11;7;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; S
 Heb;Hébreux;11;7;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";17/g2632;2632;he condemned
 Heb;Hébreux;11;7;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";18/g3588;3588;the
 Heb;Hébreux;11;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";19/g2889;2889;world,
-Heb;Hébreux;11;7;DBY90;en;reference;Conjunction;20/g2532;2532;and
+Heb;Hébreux;11;7;DBY90;en;texte_brut;;;;and
 Heb;Hébreux;11;7;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Singular";25/g1096;1096;became
 Heb;Hébreux;11;7;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";26/g2818;2818;heir
 Heb;Hébreux;11;7;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";24/g1343;1343;of the righteousness
@@ -3720,7 +3785,8 @@ Heb;Hébreux;11;10;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; 
 Heb;Hébreux;11;10;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";11/g2316;2316;God
 Heb;Hébreux;11;10;DBY90;en;texte_brut;;;;is
 Heb;Hébreux;11;10;DBY90;en;mot_ajoute;;;;[the]
-Heb;Hébreux;11;10;DBY90;en;texte_brut;;;;artificer and constructor.
+Heb;Hébreux;11;10;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";8/g5079;5079;artificer
+Heb;Hébreux;11;10;DBY90;en;texte_brut;;;;and constructor.
 Heb;Hébreux;11;11;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";1/g4102;4102;By faith
 Heb;Hébreux;11;11;DBY90;en;reference;Conjunction;2/g2532;2532;also
 Heb;Hébreux;11;11;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";4/g4564;4564;Sarah
@@ -3749,7 +3815,9 @@ Heb;Hébreux;11;12;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3r
 Heb;Hébreux;11;12;DBY90;en;reference;Preposition;3/g0575;575;of
 Heb;Hébreux;11;12;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";4/g1520;1520;one,
 Heb;Hébreux;11;12;DBY90;en;reference;Conjunction;6/g2532;2532;and
-Heb;Hébreux;11;12;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Neuter ; Plural";7/g5023;5023;that of one become
+Heb;Hébreux;11;12;DBY90;en;texte_brut;;;;that of
+Heb;Hébreux;11;12;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";21/g3588;3588;one
+Heb;Hébreux;11;12;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Neuter ; Plural";7/g5023;5023;become
 Heb;Hébreux;11;12;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Genitive ; Masculine ; Singular";8/g3499;3499;dead,
 Heb;Hébreux;11;12;DBY90;en;texte_brut;;;;even
 Heb;Hébreux;11;12;DBY90;en;reference;Adverb;9/g2531;2531;as
@@ -3764,7 +3832,7 @@ Heb;Hébreux;11;12;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";
 Heb;Hébreux;11;12;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";18/g3588;3588;which
 Heb;Hébreux;11;12;DBY90;en;mot_ajoute;;;;[is]
 Heb;Hébreux;11;12;DBY90;en;reference;Preposition;19/g3844;3844;by
-Heb;Hébreux;11;12;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";21/g3588;3588;the
+Heb;Hébreux;11;12;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;11;12;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";22/g2281;2281;sea
 Heb;Hébreux;11;12;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";20/g5491;5491;shore.
 Heb;Hébreux;11;13;DBY90;en;texte_brut;;;;All
@@ -3799,7 +3867,8 @@ Heb;Hébreux;11;14;DBY90;en;texte_brut;;;;they
 Heb;Hébreux;11;14;DBY90;en;texte_brut;;;;who
 Heb;Hébreux;11;14;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";3/g3004;3004;say
 Heb;Hébreux;11;14;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Plural";2/g5108;5108;such things
-Heb;Hébreux;11;14;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";4/g1718;1718;shew clearly
+Heb;Hébreux;11;14;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";4/g1718;1718;shew
+Heb;Hébreux;11;14;DBY90;en;texte_brut;;;;clearly
 Heb;Hébreux;11;14;DBY90;en;reference;Conjunction;5/g3754;3754;that
 Heb;Hébreux;11;14;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";7/g1934;1934;they seek
 Heb;Hébreux;11;14;DBY90;en;mot_ajoute;;;;[their]
@@ -3813,7 +3882,7 @@ Heb;Hébreux;11;15;DBY90;en;reference;"Demonstrative Pronoun ; Genitive ; Femini
 Heb;Hébreux;11;15;DBY90;en;reference;Preposition;6/g0575;575;from
 Heb;Hébreux;11;15;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Singular";7/g3739;3739;whence
 Heb;Hébreux;11;15;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Plural";8/g1831;1831;they went out,
-Heb;Hébreux;11;15;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Plural";9/g2192;2192;they had had
+Heb;Hébreux;11;15;DBY90;en;texte_brut;;;;they had had
 Heb;Hébreux;11;15;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";10/g2540;2540;opportunity
 Heb;Hébreux;11;15;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";11/g0344;344;"to have returned;"
 Heb;Hébreux;11;16;DBY90;en;reference;Conjunction;2/g1161;1161;but
@@ -3864,7 +3933,7 @@ Heb;Hébreux;11;18;DBY90;en;texte_brut;;;;shall
 Heb;Hébreux;11;18;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Singular";8/g4671;4671;thy
 Heb;Hébreux;11;18;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";9/g4690;4690;seed
 Heb;Hébreux;11;18;DBY90;en;reference;"Verb ; Future ; Passive ; Indicative ; 3rd Person ; Singular";7/g2564;2564;be called:
-Heb;Hébreux;11;19;DBY90;en;texte_brut;;;;counting
+Heb;Hébreux;11;19;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Participle ; Nominative ; Masculine ; Singular";1/g3049;3049;counting
 Heb;Hébreux;11;19;DBY90;en;reference;Conjunction;2/g3754;3754;that
 Heb;Hébreux;11;19;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";8/g2316;2316;God
 Heb;Hébreux;11;19;DBY90;en;mot_ajoute;;;;[was]
@@ -3873,14 +3942,14 @@ Heb;Hébreux;11;19;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";6/g
 Heb;Hébreux;11;19;DBY90;en;mot_ajoute;;;;[him]
 Heb;Hébreux;11;19;DBY90;en;reference;Conjunction;3/g2532;2532;even
 Heb;Hébreux;11;19;DBY90;en;reference;Preposition;4/g1537;1537;from
-Heb;Hébreux;11;19;DBY90;en;texte_brut;;;;among
+Heb;Hébreux;11;19;DBY90;en;reference;Preposition;12/g1722;1722;among
 Heb;Hébreux;11;19;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;11;19;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";5/g3498;3498;dead,
 Heb;Hébreux;11;19;DBY90;en;reference;Adverb;9/g3606;3606;whence
 Heb;Hébreux;11;19;DBY90;en;reference;Conjunction;11/g2532;2532;also
 Heb;Hébreux;11;19;DBY90;en;reference;"Verb ; Aorist ; Middle ; Indicative ; 3rd Person ; Singular";14/g2865;2865;he received
 Heb;Hébreux;11;19;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";10/g0846;846;him
-Heb;Hébreux;11;19;DBY90;en;reference;Preposition;12/g1722;1722;in
+Heb;Hébreux;11;19;DBY90;en;texte_brut;;;;in
 Heb;Hébreux;11;19;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";13/g3850;3850;a figure.
 Heb;Hébreux;11;20;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";1/g4102;4102;By faith
 Heb;Hébreux;11;20;DBY90;en;reference;Indeclinable Proper Noun;5/g2464;2464;Isaac
@@ -3895,7 +3964,8 @@ Heb;Hébreux;11;21;DBY90;en;reference;Indeclinable Proper Noun;2/g2384;2384;Jaco
 Heb;Hébreux;11;21;DBY90;en;mot_ajoute;;;;[when]
 Heb;Hébreux;11;21;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";3/g0599;599;dying
 Heb;Hébreux;11;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";8/g2127;2127;blessed
-Heb;Hébreux;11;21;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";4/g1538;1538;each of
+Heb;Hébreux;11;21;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";4/g1538;1538;each
+Heb;Hébreux;11;21;DBY90;en;texte_brut;;;;of
 Heb;Hébreux;11;21;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";5/g3588;3588;the
 Heb;Hébreux;11;21;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";6/g5207;5207;sons
 Heb;Hébreux;11;21;DBY90;en;reference;Indeclinable Proper Noun;7/g2501;2501;of Joseph,
@@ -3910,8 +3980,9 @@ Heb;Hébreux;11;22;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";1/g4
 Heb;Hébreux;11;22;DBY90;en;reference;Indeclinable Proper Noun;2/g2501;2501;Joseph
 Heb;Hébreux;11;22;DBY90;en;mot_ajoute;;;;[when]
 Heb;Hébreux;11;22;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";3/g5053;5053;dying
-Heb;Hébreux;11;22;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";10/g3421;3421;called
-Heb;Hébreux;11;22;DBY90;en;reference;Preposition;4/g4012;4012;to mind
+Heb;Hébreux;11;22;DBY90;en;texte_brut;;;;called
+Heb;Hébreux;11;22;DBY90;en;texte_brut;;;;to
+Heb;Hébreux;11;22;DBY90;en;texte_brut;;;;mind
 Heb;Hébreux;11;22;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";5/g3588;3588;the
 Heb;Hébreux;11;22;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g1841;1841;going forth
 Heb;Hébreux;11;22;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";7/g3588;3588;of the
@@ -3939,8 +4010,8 @@ Heb;Hébreux;11;23;DBY90;en;texte_brut;;;;"beautiful;"
 Heb;Hébreux;11;23;DBY90;en;reference;Conjunction;13/g2532;2532;and
 Heb;Hébreux;11;23;DBY90;en;texte_brut;;;;they did
 Heb;Hébreux;11;23;DBY90;en;reference;Particle, Disjunctive Particle;14/g3756;3756;not
-Heb;Hébreux;11;23;DBY90;en;reference;"Verb ; Aorist ; Passive Deponent ; Indicative ; 3rd Person ; Plural";15/g5399;5399;fear the
-Heb;Hébreux;11;23;DBY90;en;texte_brut;;;;injunction
+Heb;Hébreux;11;23;DBY90;en;reference;"Verb ; Aorist ; Passive Deponent ; Indicative ; 3rd Person ; Plural";15/g5399;5399;fear
+Heb;Hébreux;11;23;DBY90;en;texte_brut;;;;the injunction
 Heb;Hébreux;11;23;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";17/g3588;3588;of the
 Heb;Hébreux;11;23;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";18/g0935;935;king.
 Heb;Hébreux;11;24;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";1/g4102;4102;By faith
@@ -4047,8 +4118,11 @@ Heb;Hébreux;11;31;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";
 Heb;Hébreux;11;31;DBY90;en;texte_brut;;;;did not
 Heb;Hébreux;11;31;DBY90;en;reference;"Verb ; Second Aorist ; Middle ; Indicative ; 3rd Person ; Singular";6/g4881;4881;perish
 Heb;Hébreux;11;31;DBY90;en;reference;Particle, Disjunctive Particle;5/g3756;3756;along
-Heb;Hébreux;11;31;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Dative ; Masculine ; Plural";7/g0544;544;with the unbelieving,
-Heb;Hébreux;11;31;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Participle ; Nominative ; Feminine ; Singular";8/g1209;1209;having received
+Heb;Hébreux;11;31;DBY90;en;texte_brut;;;;with
+Heb;Hébreux;11;31;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;11;31;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Dative ; Masculine ; Plural";7/g0544;544;unbelieving,
+Heb;Hébreux;11;31;DBY90;en;texte_brut;;;;having
+Heb;Hébreux;11;31;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Participle ; Nominative ; Feminine ; Singular";8/g1209;1209;received
 Heb;Hébreux;11;31;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";9/g3588;3588;the
 Heb;Hébreux;11;31;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";10/g2685;2685;spies
 Heb;Hébreux;11;31;DBY90;en;reference;Preposition;11/g3326;3326;in
@@ -4100,18 +4174,19 @@ Heb;Hébreux;11;34;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicativ
 Heb;Hébreux;11;34;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;11;34;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";5/g4750;4750;edge
 Heb;Hébreux;11;34;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g3162;3162;of the sword,
-Heb;Hébreux;11;34;DBY90;en;texte_brut;;;;became
-Heb;Hébreux;11;34;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";11/g2478;2478;strong
+Heb;Hébreux;11;34;DBY90;en;texte_brut;;;;became strong
 Heb;Hébreux;11;34;DBY90;en;reference;Preposition;8/g0575;575;out of
 Heb;Hébreux;11;34;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";9/g0769;769;weakness,
-Heb;Hébreux;11;34;DBY90;en;texte_brut;;;;became mighty
+Heb;Hébreux;11;34;DBY90;en;reference;"Verb ; Aorist ; Passive Deponent ; Indicative ; 3rd Person ; Plural";10/g1096;1096;became
+Heb;Hébreux;11;34;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";11/g2478;2478;mighty
 Heb;Hébreux;11;34;DBY90;en;texte_brut;;;;in
 Heb;Hébreux;11;34;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";13/g4171;4171;war,
 Heb;Hébreux;11;34;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Plural";7/g1743;1743;made
 Heb;Hébreux;11;34;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;11;34;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";14/g3925;3925;armies
 Heb;Hébreux;11;34;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";16/g0245;245;of strangers
-Heb;Hébreux;11;34;DBY90;en;texte_brut;;;;give way.
+Heb;Hébreux;11;34;DBY90;en;texte_brut;;;;give
+Heb;Hébreux;11;34;DBY90;en;reference;Preposition;12/g1722;1722;way.
 Heb;Hébreux;11;35;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Plural";2/g1135;1135;Women
 Heb;Hébreux;11;35;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Plural";1/g2983;2983;received
 Heb;Hébreux;11;35;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Feminine ; Plural";5/g0846;846;their
@@ -4145,9 +4220,10 @@ Heb;Hébreux;11;36;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";12
 Heb;Hébreux;11;37;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Plural";1/g3034;3034;They were stoned,
 Heb;Hébreux;11;37;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Plural";2/g4249;4249;were sawn asunder,
 Heb;Hébreux;11;37;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Plural";3/g3985;3985;were tempted,
-Heb;Hébreux;11;37;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Plural";6/g0599;599;died
-Heb;Hébreux;11;37;DBY90;en;reference;Preposition;4/g1722;1722;by
-Heb;Hébreux;11;37;DBY90;en;texte_brut;;;;the death of
+Heb;Hébreux;11;37;DBY90;en;texte_brut;;;;died
+Heb;Hébreux;11;37;DBY90;en;texte_brut;;;;by the
+Heb;Hébreux;11;37;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Plural";6/g0599;599;death
+Heb;Hébreux;11;37;DBY90;en;reference;Preposition;4/g1722;1722;of
 Heb;Hébreux;11;37;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g3162;3162;"the sword;"
 Heb;Hébreux;11;37;DBY90;en;texte_brut;;;;they
 Heb;Hébreux;11;37;DBY90;en;texte_brut;;;;went
@@ -4202,9 +4278,8 @@ Heb;Hébreux;11;40;DBY90;en;reference;Particle, Disjunctive Particle;8/g3361;336
 Heb;Hébreux;11;40;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Plural";11/g5048;5048;be made perfect
 Heb;Hébreux;11;40;DBY90;en;reference;Adverb;9/g5565;5565;without
 Heb;Hébreux;11;40;DBY90;en;texte_brut;;;;us.
-Heb;Hébreux;12;1;DBY90;en;texte_brut;;;;Let us
-Heb;Hébreux;12;1;DBY90;en;reference;Conjunction;2/g2532;2532;also
-Heb;Hébreux;12;1;DBY90;en;reference;Particle, Disjunctive Particle;1/g5105;5105;therefore,
+Heb;Hébreux;12;1;DBY90;en;texte_brut;;;;Let us also
+Heb;Hébreux;12;1;DBY90;en;reference;Preposition;16/g1223;1223;therefore,
 Heb;Hébreux;12;1;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";5/g2192;2192;having
 Heb;Hébreux;12;1;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";4/g5118;5118;so great
 Heb;Hébreux;12;1;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";7/g3509;3509;a cloud
@@ -4221,7 +4296,7 @@ Heb;Hébreux;12;1;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singul
 Heb;Hébreux;12;1;DBY90;en;texte_brut;;;;entangles
 Heb;Hébreux;12;1;DBY90;en;texte_brut;;;;us,
 Heb;Hébreux;12;1;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 1st Person ; Plural";18/g5143;5143;run
-Heb;Hébreux;12;1;DBY90;en;reference;Preposition;16/g1223;1223;with
+Heb;Hébreux;12;1;DBY90;en;texte_brut;;;;with
 Heb;Hébreux;12;1;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";17/g5281;5281;endurance
 Heb;Hébreux;12;1;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";21/g0073;73;the race
 Heb;Hébreux;12;1;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Accusative ; Masculine ; Singular";19/g4295;4295;that lies before
@@ -4264,7 +4339,7 @@ Heb;Hébreux;12;3;DBY90;en;reference;Preposition;6/g5259;5259;from
 Heb;Hébreux;12;3;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";7/g0268;268;sinners
 Heb;Hébreux;12;3;DBY90;en;reference;Preposition;8/g1519;1519;against
 Heb;Hébreux;12;3;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";9/g0846;846;himself,
-Heb;Hébreux;12;3;DBY90;en;reference;Particle, Disjunctive Particle;11/g3361;3361, 2443;that
+Heb;Hébreux;12;3;DBY90;en;texte_brut;;;;that
 Heb;Hébreux;12;3;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 2nd Person ; Plural";12/g2577;2577;ye be not weary,
 Heb;Hébreux;12;3;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";15/g1590;1590;fainting
 Heb;Hébreux;12;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";14/g5216;5216;in your
@@ -4335,10 +4410,10 @@ Heb;Hébreux;12;8;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487
 Heb;Hébreux;12;8;DBY90;en;texte_brut;;;;ye are
 Heb;Hébreux;12;8;DBY90;en;reference;Adverb;3/g5565;5565;without
 Heb;Hébreux;12;8;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g3809;3809;chastening,
-Heb;Hébreux;12;8;DBY90;en;texte_brut;;;;of
-Heb;Hébreux;12;8;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Singular";6/g3739;3739;which
+Heb;Hébreux;12;8;DBY90;en;texte_brut;;;;of which
 Heb;Hébreux;12;8;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";9/g3956;3956;all
-Heb;Hébreux;12;8;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Plural";8/g1096;1096;have been made
+Heb;Hébreux;12;8;DBY90;en;texte_brut;;;;have been
+Heb;Hébreux;12;8;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Plural";8/g1096;1096;made
 Heb;Hébreux;12;8;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";7/g3353;3353;partakers,
 Heb;Hébreux;12;8;DBY90;en;reference;Particle, Disjunctive Particle;10/g0686;686;then
 Heb;Hébreux;12;8;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 2nd Person ; Plural";12/g2075;2075;are ye
@@ -4346,7 +4421,7 @@ Heb;Hébreux;12;8;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plura
 Heb;Hébreux;12;8;DBY90;en;reference;Conjunction;13/g2532;2532;and
 Heb;Hébreux;12;8;DBY90;en;reference;Particle, Disjunctive Particle;14/g3756;3756;not
 Heb;Hébreux;12;8;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";15/g5207;5207;sons.
-Heb;Hébreux;12;9;DBY90;en;texte_brut;;;;Moreover
+Heb;Hébreux;12;9;DBY90;en;reference;Conjunction;16/g2532;2532;Moreover
 Heb;Hébreux;12;9;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 1st Person ; Plural";5/g2192;2192;we have had
 Heb;Hébreux;12;9;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;12;9;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";4/g3962;3962;fathers
@@ -4364,28 +4439,27 @@ Heb;Hébreux;12;9;DBY90;en;reference;"Verb ; Second Future ; Passive ; Indicativ
 Heb;Hébreux;12;9;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";13/g3588;3588;to the
 Heb;Hébreux;12;9;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";14/g3962;3962;Father
 Heb;Hébreux;12;9;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";15/g4151;4151;of spirits,
-Heb;Hébreux;12;9;DBY90;en;reference;Conjunction;16/g2532;2532;and
+Heb;Hébreux;12;9;DBY90;en;texte_brut;;;;and
 Heb;Hébreux;12;9;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 1st Person ; Plural";17/g2198;2198;live?
 Heb;Hébreux;12;10;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Heb;Hébreux;12;10;DBY90;en;reference;Particle, Disjunctive Particle;1/g3303;3303;they indeed
-Heb;Hébreux;12;10;DBY90;en;texte_brut;;;;chastened
+Heb;Hébreux;12;10;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Plural";9/g3811;3811;chastened
 Heb;Hébreux;12;10;DBY90;en;reference;Preposition;3/g4314;4314;for
 Heb;Hébreux;12;10;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Plural";4/g3641;3641;a few
 Heb;Hébreux;12;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";5/g2250;2250;days,
-Heb;Hébreux;12;10;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Plural";9/g3811;3811;as seemed good
-Heb;Hébreux;12;10;DBY90;en;reference;Preposition;6/g2596;2596;to
-Heb;Hébreux;12;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Plural";8/g0846;846;"them;"
+Heb;Hébreux;12;10;DBY90;en;texte_brut;;;;as
+Heb;Hébreux;12;10;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Neuter ; Singular";7/g1380;1380;seemed good
+Heb;Hébreux;12;10;DBY90;en;texte_brut;;;;"to them;"
 Heb;Hébreux;12;10;DBY90;en;reference;Conjunction;10/g1161;1161;but
 Heb;Hébreux;12;10;DBY90;en;reference;Preposition;11/g1909;1909;he for
 Heb;Hébreux;12;10;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Neuter ; Singular";12/g4851;4851;profit,
 Heb;Hébreux;12;10;DBY90;en;texte_brut;;;;in
 Heb;Hébreux;12;10;DBY90;en;texte_brut;;;;order
 Heb;Hébreux;12;10;DBY90;en;reference;Preposition;13/g1519;1519;to
-Heb;Hébreux;12;10;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";14/g3335;3335;the
-Heb;Hébreux;12;10;DBY90;en;texte_brut;;;;partaking
+Heb;Hébreux;12;10;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";14/g3335;3335;the partaking
 Heb;Hébreux;12;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";16/g0846;846;of his
 Heb;Hébreux;12;10;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";15/g0041;41;holiness.
-Heb;Hébreux;12;11;DBY90;en;reference;Conjunction;1/g1161;1161;But
+Heb;Hébreux;12;11;DBY90;en;texte_brut;;;;But
 Heb;Hébreux;12;11;DBY90;en;reference;Particle, Disjunctive Particle;6/g3756;3756;no
 Heb;Hébreux;12;11;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";2/g3809;3809;chastening
 Heb;Hébreux;12;11;DBY90;en;reference;Preposition;3/g4314;4314;at
@@ -4394,10 +4468,10 @@ Heb;Hébreux;12;11;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Part
 Heb;Hébreux;12;11;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";7/g1380;1380;seems
 Heb;Hébreux;12;11;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";9/g1511;1511;to be
 Heb;Hébreux;12;11;DBY90;en;mot_ajoute;;;;[matter]
-Heb;Hébreux;12;11;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";8/g5479;5479;of joy,
-Heb;Hébreux;12;11;DBY90;en;texte_brut;;;;but
 Heb;Hébreux;12;11;DBY90;en;texte_brut;;;;of
-Heb;Hébreux;12;11;DBY90;en;texte_brut;;;;"grief;"
+Heb;Hébreux;12;11;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";8/g5479;5479;joy,
+Heb;Hébreux;12;11;DBY90;en;texte_brut;;;;but of
+Heb;Hébreux;12;11;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";11/g3077;3077;"grief;"
 Heb;Hébreux;12;11;DBY90;en;reference;Conjunction;10/g0235;235;but
 Heb;Hébreux;12;11;DBY90;en;reference;Adverb;12/g5305;5305;afterwards
 Heb;Hébreux;12;11;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";19/g0591;591;yields
@@ -4407,8 +4481,7 @@ Heb;Hébreux;12;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular"
 Heb;Hébreux;12;11;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";20/g1343;1343;of righteousness
 Heb;Hébreux;12;11;DBY90;en;texte_brut;;;;to those
 Heb;Hébreux;12;11;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Dative ; Masculine ; Plural";18/g1128;1128;exercised
-Heb;Hébreux;12;11;DBY90;en;reference;Preposition;17/g1223;1223, 846;by
-Heb;Hébreux;12;11;DBY90;en;texte_brut;;;;it.
+Heb;Hébreux;12;11;DBY90;en;texte_brut;;;;by it.
 Heb;Hébreux;12;12;DBY90;en;reference;Conjunction;1/g1352;1352;Wherefore
 Heb;Hébreux;12;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Plural";9/g0461;461;lift up
 Heb;Hébreux;12;12;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";4/g5495;5495;the hands
@@ -4424,7 +4497,7 @@ Heb;Hébreux;12;13;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Plura
 Heb;Hébreux;12;13;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";2/g5163;5163;paths
 Heb;Hébreux;12;13;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";6/g5216;5216;for your
 Heb;Hébreux;12;13;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";5/g4228;4228;feet,
-Heb;Hébreux;12;13;DBY90;en;reference;Particle, Disjunctive Particle;7/g3361;3361, 2443;that that
+Heb;Hébreux;12;13;DBY90;en;texte_brut;;;;that that
 Heb;Hébreux;12;13;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Singular";8/g3588;3588;which
 Heb;Hébreux;12;13;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";9/g5560;5560;is lame
 Heb;Hébreux;12;13;DBY90;en;reference;"Verb ; Second Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";10/g1624;1624;"be not turned aside;"
@@ -4449,7 +4522,8 @@ Heb;Hébreux;12;15;DBY90;en;texte_brut;;;;watching
 Heb;Hébreux;12;15;DBY90;en;reference;Particle, Disjunctive Particle;2/g3361;3361;lest
 Heb;Hébreux;12;15;DBY90;en;mot_ajoute;;;;[there be]
 Heb;Hébreux;12;15;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";3/g5100;5100;any one
-Heb;Hébreux;12;15;DBY90;en;texte_brut;;;;who lacks
+Heb;Hébreux;12;15;DBY90;en;texte_brut;;;;who
+Heb;Hébreux;12;15;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";4/g5302;5302;lacks
 Heb;Hébreux;12;15;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";6/g3588;3588;the
 Heb;Hébreux;12;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";7/g5485;5485;grace
 Heb;Hébreux;12;15;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";8/g2316;2316;"of God;"
@@ -4482,11 +4556,10 @@ Heb;Hébreux;12;16;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive 
 Heb;Hébreux;12;16;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";13/g4415;4415;"birthright;"
 Heb;Hébreux;12;17;DBY90;en;reference;Conjunction;2/g1063;1063;for
 Heb;Hébreux;12;17;DBY90;en;reference;"Verb ; Perfect ; Active ; Imperative ; 2nd Person ; Plural";1/g2467;2467;ye know
-Heb;Hébreux;12;17;DBY90;en;reference;Conjunction;3/g3754;3754;that
-Heb;Hébreux;12;17;DBY90;en;texte_brut;;;;also
+Heb;Hébreux;12;17;DBY90;en;texte_brut;;;;that also
 Heb;Hébreux;12;17;DBY90;en;reference;Adverb;4/g3347;3347;afterwards,
-Heb;Hébreux;12;17;DBY90;en;texte_brut;;;;desiring
-Heb;Hébreux;12;17;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";5/g2309;2309;to
+Heb;Hébreux;12;17;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";5/g2309;2309;desiring
+Heb;Hébreux;12;17;DBY90;en;texte_brut;;;;to
 Heb;Hébreux;12;17;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";6/g2816;2816;inherit
 Heb;Hébreux;12;17;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";7/g3588;3588;the
 Heb;Hébreux;12;17;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g2129;2129;blessing,
@@ -4528,11 +4601,13 @@ Heb;Hébreux;12;19;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";6/g448
 Heb;Hébreux;12;19;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Singular";7/g3739;3739;which
 Heb;Hébreux;12;19;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Plural";8/g3588;3588;they that
 Heb;Hébreux;12;19;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Plural";9/g0191;191;heard,
-Heb;Hébreux;12;19;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Plural";10/g3868;3868;excusing themselves, declined
+Heb;Hébreux;12;19;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Plural";10/g3868;3868;excusing
+Heb;Hébreux;12;19;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Plural";13/g0846;846;themselves,
+Heb;Hébreux;12;19;DBY90;en;texte_brut;;;;declined
 Heb;Hébreux;12;19;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;12;19;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";14/g3056;3056;word
 Heb;Hébreux;12;19;DBY90;en;texte_brut;;;;being addressed
-Heb;Hébreux;12;19;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Plural";13/g0846;846;to them
+Heb;Hébreux;12;19;DBY90;en;texte_brut;;;;to them
 Heb;Hébreux;12;19;DBY90;en;reference;Particle, Disjunctive Particle;11/g3361;3361;any more:
 Heb;Hébreux;12;20;DBY90;en;reference;Conjunction;3/g1063;1063;(for
 Heb;Hébreux;12;20;DBY90;en;texte_brut;;;;they were
@@ -4556,8 +4631,7 @@ Heb;Hébreux;12;21;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; 
 Heb;Hébreux;12;21;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Neuter ; Singular";6/g5324;5324;sight,
 Heb;Hébreux;12;21;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";7/g3475;3475;Moses
 Heb;Hébreux;12;21;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";8/g2036;2036;said,
-Heb;Hébreux;12;21;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";9/g1630;1630, 1510;I am exceedingly
-Heb;Hébreux;12;21;DBY90;en;texte_brut;;;;afraid
+Heb;Hébreux;12;21;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";9/g1630;1630, 1510;I am exceedingly afraid
 Heb;Hébreux;12;21;DBY90;en;reference;Conjunction;10/g2532;2532;and
 Heb;Hébreux;12;21;DBY90;en;texte_brut;;;;full of
 Heb;Hébreux;12;21;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";11/g1790;1790;"trembling;)"
@@ -4603,9 +4677,7 @@ Heb;Hébreux;12;23;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; G
 Heb;Hébreux;12;24;DBY90;en;reference;Conjunction;1/g2532;2532;and
 Heb;Hébreux;12;24;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";5/g2424;2424;to Jesus,
 Heb;Hébreux;12;24;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";4/g3316;3316;mediator
-Heb;Hébreux;12;24;DBY90;en;texte_brut;;;;of
-Heb;Hébreux;12;24;DBY90;en;texte_brut;;;;a
-Heb;Hébreux;12;24;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";3/g3501;3501;new
+Heb;Hébreux;12;24;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";3/g3501;3501;of a new
 Heb;Hébreux;12;24;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";2/g1242;1242;"covenant;"
 Heb;Hébreux;12;24;DBY90;en;reference;Conjunction;6/g2532;2532;and
 Heb;Hébreux;12;24;DBY90;en;texte_brut;;;;to
@@ -4636,7 +4708,7 @@ Heb;Hébreux;12;25;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Perso
 Heb;Hébreux;12;25;DBY90;en;texte_brut;;;;who
 Heb;Hébreux;12;25;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Nominative ; Masculine ; Plural";20/g0654;654;turn away from him
 Heb;Hébreux;12;25;DBY90;en;mot_ajoute;;;;[who does so]
-Heb;Hébreux;12;25;DBY90;en;reference;Preposition;18/g0575;575;from
+Heb;Hébreux;12;25;DBY90;en;texte_brut;;;;from
 Heb;Hébreux;12;25;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";19/g3772;3772;heaven:
 Heb;Hébreux;12;26;DBY90;en;reference;"Relative Pronoun ; Genitive ; Masculine ; Singular";1/g3739;3739;whose
 Heb;Hébreux;12;26;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";2/g5456;5456;voice
@@ -4674,8 +4746,7 @@ Heb;Hébreux;12;27;DBY90;en;reference;Adverb;8/g5613;5613;as
 Heb;Hébreux;12;27;DBY90;en;texte_brut;;;;being
 Heb;Hébreux;12;27;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Genitive ; Masculine ; Plural";9/g4160;4160;made,
 Heb;Hébreux;12;27;DBY90;en;reference;Conjunction;10/g2443;2443;that
-Heb;Hébreux;12;27;DBY90;en;texte_brut;;;;what is
-Heb;Hébreux;12;27;DBY90;en;reference;Particle, Disjunctive Particle;13/g3361;3361;not
+Heb;Hébreux;12;27;DBY90;en;texte_brut;;;;what is not
 Heb;Hébreux;12;27;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Neuter ; Plural";14/g4531;4531;shaken
 Heb;Hébreux;12;27;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";11/g3306;3306;may remain.
 Heb;Hébreux;12;28;DBY90;en;reference;Conjunction;1/g1352;1352;Wherefore
@@ -4685,8 +4756,7 @@ Heb;Hébreux;12;28;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";
 Heb;Hébreux;12;28;DBY90;en;texte_brut;;;;not to be shaken,
 Heb;Hébreux;12;28;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 1st Person ; Plural";5/g2192;2192;have
 Heb;Hébreux;12;28;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";6/g5485;5485;grace,
-Heb;Hébreux;12;28;DBY90;en;reference;Preposition;7/g1223;1223, 3739;by which
-Heb;Hébreux;12;28;DBY90;en;texte_brut;;;;let us
+Heb;Hébreux;12;28;DBY90;en;texte_brut;;;;by which let us
 Heb;Hébreux;12;28;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 1st Person ; Plural";8/g3000;3000;serve
 Heb;Hébreux;12;28;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";10/g2316;2316;God
 Heb;Hébreux;12;28;DBY90;en;reference;Adverb;9/g2102;2102;acceptably
@@ -4707,12 +4777,14 @@ Heb;Hébreux;13;1;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 3rd
 Heb;Hébreux;13;2;DBY90;en;texte_brut;;;;Be
 Heb;Hébreux;13;2;DBY90;en;reference;Particle, Disjunctive Particle;2/g3361;3361;not
 Heb;Hébreux;13;2;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Imperative ; 2nd Person ; Plural";3/g1950;1950;forgetful
-Heb;Hébreux;13;2;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";1/g5381;5381;"of hospitality;"
+Heb;Hébreux;13;2;DBY90;en;texte_brut;;;;of
+Heb;Hébreux;13;2;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";1/g5381;5381;"hospitality;"
 Heb;Hébreux;13;2;DBY90;en;reference;Conjunction;5/g1063;1063;for
-Heb;Hébreux;13;2;DBY90;en;reference;Preposition;4/g1223;1223, 3778;by
-Heb;Hébreux;13;2;DBY90;en;texte_brut;;;;it
+Heb;Hébreux;13;2;DBY90;en;texte_brut;;;;by it
 Heb;Hébreux;13;2;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Plural";7/g5100;5100;some
-Heb;Hébreux;13;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Plural";8/g3579;3579;have unawares entertained
+Heb;Hébreux;13;2;DBY90;en;texte_brut;;;;have
+Heb;Hébreux;13;2;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Plural";6/g2990;2990;unawares
+Heb;Hébreux;13;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Plural";8/g3579;3579;entertained
 Heb;Hébreux;13;2;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";9/g0032;32;angels.
 Heb;Hébreux;13;3;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Imperative ; 2nd Person ; Plural";1/g3403;3403;Remember
 Heb;Hébreux;13;3;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";3/g1198;1198;prisoners,
@@ -4733,7 +4805,8 @@ Heb;Hébreux;13;4;DBY90;en;mot_ajoute;;;;[Let]
 Heb;Hébreux;13;4;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";2/g1062;1062;marriage
 Heb;Hébreux;13;4;DBY90;en;mot_ajoute;;;;[be held]
 Heb;Hébreux;13;4;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Plural";4/g3956;3956;every
-Heb;Hébreux;13;4;DBY90;en;texte_brut;;;;way in
+Heb;Hébreux;13;4;DBY90;en;reference;Preposition;3/g1722;1722;way
+Heb;Hébreux;13;4;DBY90;en;texte_brut;;;;in
 Heb;Hébreux;13;4;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g5093;5093;honour,
 Heb;Hébreux;13;4;DBY90;en;reference;Conjunction;5/g2532;2532;and
 Heb;Hébreux;13;4;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";6/g3588;3588;the
@@ -4760,7 +4833,7 @@ Heb;Hébreux;13;5;DBY90;en;reference;Conjunction;6/g1063;1063;for
 Heb;Hébreux;13;5;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Singular";5/g0846;846;he
 Heb;Hébreux;13;5;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";7/g2046;2046;has said,
 Heb;Hébreux;13;5;DBY90;en;texte_brut;;;;I will
-Heb;Hébreux;13;5;DBY90;en;reference;Particle, Disjunctive Particle;8/g3756;3756;not
+Heb;Hébreux;13;5;DBY90;en;texte_brut;;;;not
 Heb;Hébreux;13;5;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 1st Person ; Singular";10/g0447;447;leave
 Heb;Hébreux;13;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Singular";9/g4571;4571;thee,
 Heb;Hébreux;13;5;DBY90;en;reference;Adverb;11/g3761;3761;neither
@@ -4794,13 +4867,14 @@ Heb;Hébreux;13;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person
 Heb;Hébreux;13;7;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";8/g3588;3588;the
 Heb;Hébreux;13;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";9/g3056;3056;word
 Heb;Hébreux;13;7;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";10/g2316;2316;"of God;"
-Heb;Hébreux;13;7;DBY90;en;texte_brut;;;;and
+Heb;Hébreux;13;7;DBY90;en;reference;"Relative Pronoun ; Genitive ; Masculine ; Plural";11/g3739;3739;and
 Heb;Hébreux;13;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";12/g0333;333;considering
 Heb;Hébreux;13;7;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";13/g3588;3588;the
 Heb;Hébreux;13;7;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";14/g1545;1545;issue
 Heb;Hébreux;13;7;DBY90;en;texte_brut;;;;of their
 Heb;Hébreux;13;7;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";15/g0391;391;conversation,
-Heb;Hébreux;13;7;DBY90;en;texte_brut;;;;imitate their
+Heb;Hébreux;13;7;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Imperative ; 2nd Person ; Plural";16/g3401;3401;imitate
+Heb;Hébreux;13;7;DBY90;en;texte_brut;;;;their
 Heb;Hébreux;13;7;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";17/g4102;4102;faith.
 Heb;Hébreux;13;8;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";1/g2424;2424;Jesus
 Heb;Hébreux;13;8;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";2/g5547;5547;Christ
@@ -4812,7 +4886,8 @@ Heb;Hébreux;13;8;DBY90;en;reference;Conjunction;4/g2532;2532;and
 Heb;Hébreux;13;8;DBY90;en;reference;Adverb;5/g4594;4594;to-day,
 Heb;Hébreux;13;8;DBY90;en;texte_brut;;;;and
 Heb;Hébreux;13;8;DBY90;en;texte_brut;;;;to
-Heb;Hébreux;13;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";10/g0165;165;the ages
+Heb;Hébreux;13;8;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;13;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";10/g0165;165;ages
 Heb;Hébreux;13;8;DBY90;en;mot_ajoute;;;;[to come].
 Heb;Hébreux;13;9;DBY90;en;texte_brut;;;;Be
 Heb;Hébreux;13;9;DBY90;en;reference;Particle, Disjunctive Particle;5/g3361;3361;not
@@ -4831,7 +4906,9 @@ Heb;Hébreux;13;9;DBY90;en;reference;"Verb ; Present ; Passive ; Infinitive";10/
 Heb;Hébreux;13;9;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";9/g5485;5485;with grace,
 Heb;Hébreux;13;9;DBY90;en;reference;Particle, Disjunctive Particle;13/g3756;3756;not
 Heb;Hébreux;13;9;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";14/g1033;1033;"meats;"
-Heb;Hébreux;13;9;DBY90;en;texte_brut;;;;those who have walked in
+Heb;Hébreux;13;9;DBY90;en;texte_brut;;;;those who have
+Heb;Hébreux;13;9;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Plural";19/g4043;4043;walked
+Heb;Hébreux;13;9;DBY90;en;texte_brut;;;;in
 Heb;Hébreux;13;9;DBY90;en;texte_brut;;;;which have
 Heb;Hébreux;13;9;DBY90;en;reference;Particle, Disjunctive Particle;16/g3756;3756;not
 Heb;Hébreux;13;9;DBY90;en;texte_brut;;;;been
@@ -4840,7 +4917,7 @@ Heb;Hébreux;13;9;DBY90;en;texte_brut;;;;by
 Heb;Hébreux;13;9;DBY90;en;mot_ajoute;;;;[them].
 Heb;Hébreux;13;10;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";1/g2192;2192;We have
 Heb;Hébreux;13;10;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";2/g2379;2379;an altar
-Heb;Hébreux;13;10;DBY90;en;reference;Preposition;3/g1537;1537, 3739;of which
+Heb;Hébreux;13;10;DBY90;en;texte_brut;;;;of which
 Heb;Hébreux;13;10;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";6/g2192;2192;they have
 Heb;Hébreux;13;10;DBY90;en;reference;Particle, Disjunctive Particle;5/g3756;3756;no
 Heb;Hébreux;13;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g1849;1849;right
@@ -4864,7 +4941,8 @@ Heb;Hébreux;13;11;DBY90;en;reference;Preposition;11/g1223;1223;by
 Heb;Hébreux;13;11;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";12/g3588;3588;the
 Heb;Hébreux;13;11;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";13/g0749;749;high priest,
 Heb;Hébreux;13;11;DBY90;en;reference;Preposition;6/g4012;4012;of
-Heb;Hébreux;13;11;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";7/g0266;266;these the bodies
+Heb;Hébreux;13;11;DBY90;en;texte_brut;;;;these the
+Heb;Hébreux;13;11;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Plural";16/g4983;4983;bodies
 Heb;Hébreux;13;11;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";17/g2618;2618;are burned
 Heb;Hébreux;13;11;DBY90;en;reference;Adverb;18/g1854;1854;outside
 Heb;Hébreux;13;11;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";19/g3588;3588;the
@@ -4896,7 +4974,8 @@ Heb;Hébreux;13;13;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular"
 Heb;Hébreux;13;14;DBY90;en;reference;Conjunction;2/g1063;1063;for
 Heb;Hébreux;13;14;DBY90;en;texte_brut;;;;we have not
 Heb;Hébreux;13;14;DBY90;en;reference;Adverb;4/g5602;5602;here
-Heb;Hébreux;13;14;DBY90;en;texte_brut;;;;an abiding
+Heb;Hébreux;13;14;DBY90;en;texte_brut;;;;an
+Heb;Hébreux;13;14;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Feminine ; Singular";5/g3306;3306;abiding
 Heb;Hébreux;13;14;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";6/g4172;4172;city,
 Heb;Hébreux;13;14;DBY90;en;reference;Conjunction;7/g0235;235;but
 Heb;Hébreux;13;14;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";9/g1934;1934;we seek the coming one.
@@ -4916,12 +4995,11 @@ Heb;Hébreux;13;15;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular"
 Heb;Hébreux;13;15;DBY90;en;texte_brut;;;;of
 Heb;Hébreux;13;15;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;13;15;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";12/g5491;5491;lips
-Heb;Hébreux;13;15;DBY90;en;texte_brut;;;;confessing
+Heb;Hébreux;13;15;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Plural";13/g3670;3670;confessing
 Heb;Hébreux;13;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";15/g0846;846;his
 Heb;Hébreux;13;15;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";14/g3686;3686;name.
 Heb;Hébreux;13;16;DBY90;en;reference;Conjunction;1/g1161;1161;But
-Heb;Hébreux;13;16;DBY90;en;texte_brut;;;;of
-Heb;Hébreux;13;16;DBY90;en;texte_brut;;;;doing
+Heb;Hébreux;13;16;DBY90;en;texte_brut;;;;of doing
 Heb;Hébreux;13;16;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";2/g2140;2140;good
 Heb;Hébreux;13;16;DBY90;en;reference;Conjunction;3/g2532;2532;and
 Heb;Hébreux;13;16;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";4/g2842;2842;communicating
@@ -4947,9 +5025,7 @@ Heb;Hébreux;13;17;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Perso
 Heb;Hébreux;13;17;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";11/g5590;5590;souls
 Heb;Hébreux;13;17;DBY90;en;reference;Adverb;13/g5613;5613;as
 Heb;Hébreux;13;17;DBY90;en;texte_brut;;;;those
-Heb;Hébreux;13;17;DBY90;en;texte_brut;;;;that
-Heb;Hébreux;13;17;DBY90;en;texte_brut;;;;shall
-Heb;Hébreux;13;17;DBY90;en;reference;"Verb ; Future ; Active ; Participle ; Nominative ; Masculine ; Plural";15/g0591;591;give
+Heb;Hébreux;13;17;DBY90;en;reference;"Verb ; Future ; Active ; Participle ; Nominative ; Masculine ; Plural";15/g0591;591;that shall give
 Heb;Hébreux;13;17;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";14/g3056;3056;"account;"
 Heb;Hébreux;13;17;DBY90;en;reference;Conjunction;16/g2443;2443;that
 Heb;Hébreux;13;17;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 3rd Person ; Plural";20/g4160;4160;they may do
@@ -4969,8 +5045,7 @@ Heb;Hébreux;13;18;DBY90;en;reference;Preposition;2/g4012;4012;for
 Heb;Hébreux;13;18;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";3/g2257;2257;us:
 Heb;Hébreux;13;18;DBY90;en;reference;Conjunction;5/g1063;1063;for
 Heb;Hébreux;13;18;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 1st Person ; Plural";4/g3982;3982;we persuade
-Heb;Hébreux;13;18;DBY90;en;texte_brut;;;;ourselves
-Heb;Hébreux;13;18;DBY90;en;texte_brut;;;;that
+Heb;Hébreux;13;18;DBY90;en;texte_brut;;;;ourselves that
 Heb;Hébreux;13;18;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";8/g2192;2192;we have
 Heb;Hébreux;13;18;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";6/g2570;2570;a good
 Heb;Hébreux;13;18;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g4893;4893;conscience,
@@ -4980,21 +5055,26 @@ Heb;Hébreux;13;18;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; No
 Heb;Hébreux;13;18;DBY90;en;reference;"Verb ; Present ; Passive ; Infinitive";13/g0390;390;to walk
 Heb;Hébreux;13;18;DBY90;en;texte_brut;;;;rightly.
 Heb;Hébreux;13;19;DBY90;en;reference;Conjunction;2/g1161;1161;But
-Heb;Hébreux;13;19;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";3/g3870;3870;I much more beseech
+Heb;Hébreux;13;19;DBY90;en;texte_brut;;;;I much
+Heb;Hébreux;13;19;DBY90;en;texte_brut;;;;more
+Heb;Hébreux;13;19;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";3/g3870;3870;beseech
 Heb;Hébreux;13;19;DBY90;en;mot_ajoute;;;;[you]
 Heb;Hébreux;13;19;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";5/g4160;4160;to do
 Heb;Hébreux;13;19;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";4/g5124;5124;this,
 Heb;Hébreux;13;19;DBY90;en;reference;Conjunction;6/g2443;2443;that
-Heb;Hébreux;13;19;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 1st Person ; Singular";8/g0600;600;I may the more quickly be restored
+Heb;Hébreux;13;19;DBY90;en;texte_brut;;;;I may the
+Heb;Hébreux;13;19;DBY90;en;reference;Adverb;1/g4056;4056;more
+Heb;Hébreux;13;19;DBY90;en;reference;"Adverb ; Comparative";7/g5032;5032;quickly
+Heb;Hébreux;13;19;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 1st Person ; Singular";8/g0600;600;be restored
 Heb;Hébreux;13;19;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";9/g5213;5213;to you.
-Heb;Hébreux;13;20;DBY90;en;reference;Conjunction;2/g1161;1161;But
+Heb;Hébreux;13;20;DBY90;en;texte_brut;;;;But
 Heb;Hébreux;13;20;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";1/g3588;3588;the
 Heb;Hébreux;13;20;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3/g2316;2316;God
 Heb;Hébreux;13;20;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";4/g1515;1515;of peace,
 Heb;Hébreux;13;20;DBY90;en;texte_brut;;;;who
 Heb;Hébreux;13;20;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";5/g0321;321;brought again
 Heb;Hébreux;13;20;DBY90;en;reference;Preposition;6/g1537;1537;from
-Heb;Hébreux;13;20;DBY90;en;texte_brut;;;;among
+Heb;Hébreux;13;20;DBY90;en;reference;"Definite article ; Genitive ; Neuter ; Plural";9/g3588;3588;among
 Heb;Hébreux;13;20;DBY90;en;mot_ajoute;;;;[the]
 Heb;Hébreux;13;20;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";7/g3498;3498;dead
 Heb;Hébreux;13;20;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";17/g2257;2257;our
@@ -5003,7 +5083,7 @@ Heb;Hébreux;13;20;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular"
 Heb;Hébreux;13;20;DBY90;en;texte_brut;;;;the
 Heb;Hébreux;13;20;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";11/g3173;3173;great
 Heb;Hébreux;13;20;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";8/g4166;4166;shepherd
-Heb;Hébreux;13;20;DBY90;en;reference;"Definite article ; Genitive ; Neuter ; Plural";9/g3588;3588;of the
+Heb;Hébreux;13;20;DBY90;en;texte_brut;;;;of the
 Heb;Hébreux;13;20;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";10/g4263;4263;sheep,
 Heb;Hébreux;13;20;DBY90;en;reference;Preposition;12/g1722;1722;in
 Heb;Hébreux;13;20;DBY90;en;mot_ajoute;;;;[the power of the]
@@ -5019,16 +5099,17 @@ Heb;Hébreux;13;21;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";4
 Heb;Hébreux;13;21;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";6/g0018;18;good
 Heb;Hébreux;13;21;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";5/g2041;2041;work
 Heb;Hébreux;13;21;DBY90;en;reference;Preposition;7/g1519;1519;to
-Heb;Hébreux;13;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";8/g4160;4160;the doing of
+Heb;Hébreux;13;21;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;13;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";8/g4160;4160;doing
+Heb;Hébreux;13;21;DBY90;en;texte_brut;;;;of
 Heb;Hébreux;13;21;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";10/g0846;846;his
 Heb;Hébreux;13;21;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";9/g2307;2307;will,
 Heb;Hébreux;13;21;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";11/g4160;4160;doing
 Heb;Hébreux;13;21;DBY90;en;reference;Preposition;12/g1722;1722;in
 Heb;Hébreux;13;21;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";13/g5213;5213;you
 Heb;Hébreux;13;21;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";14/g3588;3588;what
-Heb;Hébreux;13;21;DBY90;en;texte_brut;;;;is pleasing
-Heb;Hébreux;13;21;DBY90;en;reference;Adverb;16/g1799;1799;before
-Heb;Hébreux;13;21;DBY90;en;texte_brut;;;;him
+Heb;Hébreux;13;21;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";15/g2101;2101;is pleasing
+Heb;Hébreux;13;21;DBY90;en;texte_brut;;;;before him
 Heb;Hébreux;13;21;DBY90;en;reference;Preposition;18/g1223;1223;through
 Heb;Hébreux;13;21;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";19/g2424;2424;Jesus
 Heb;Hébreux;13;21;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";20/g5547;5547;"Christ;"
@@ -5036,8 +5117,10 @@ Heb;Hébreux;13;21;DBY90;en;reference;"Relative Pronoun ; Dative ; Masculine ; S
 Heb;Hébreux;13;21;DBY90;en;mot_ajoute;;;;[be]
 Heb;Hébreux;13;21;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";22/g1391;1391;glory
 Heb;Hébreux;13;21;DBY90;en;reference;Preposition;23/g1519;1519;for
-Heb;Hébreux;13;21;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";24/g0165;165;the
-Heb;Hébreux;13;21;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";25/g0165;165;ages of ages.
+Heb;Hébreux;13;21;DBY90;en;texte_brut;;;;the
+Heb;Hébreux;13;21;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";24/g0165;165;ages
+Heb;Hébreux;13;21;DBY90;en;texte_brut;;;;of
+Heb;Hébreux;13;21;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";25/g0165;165;ages.
 Heb;Hébreux;13;21;DBY90;en;reference;Hebrew transliterated word (indeclinable);26/g0281;281;Amen.
 Heb;Hébreux;13;22;DBY90;en;reference;Conjunction;2/g1161;1161;But
 Heb;Hébreux;13;22;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";1/g3870;3870;I beseech
@@ -5048,7 +5131,9 @@ Heb;Hébreux;13;22;DBY90;en;reference;"Definite article ; Genitive ; Masculine ;
 Heb;Hébreux;13;22;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g3056;3056;word
 Heb;Hébreux;13;22;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";8/g3874;3874;of exhortation,
 Heb;Hébreux;13;22;DBY90;en;reference;Conjunction;9/g1063;1063;for
-Heb;Hébreux;13;22;DBY90;en;texte_brut;;;;it is but in few words that
+Heb;Hébreux;13;22;DBY90;en;texte_brut;;;;it is but in few
+Heb;Hébreux;13;22;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural";11/g1024;1024;words
+Heb;Hébreux;13;22;DBY90;en;texte_brut;;;;that
 Heb;Hébreux;13;22;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";12/g1989;1989;I have written
 Heb;Hébreux;13;22;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";13/g5213;5213;to you.
 Heb;Hébreux;13;23;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";1/g1097;1097;Know

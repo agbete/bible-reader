@@ -133,7 +133,8 @@ export const BookScopePicker: React.FC<Props> = ({ books, testaments, classifica
                       const cState = stateOf(groupBooks.map(b => b.id));
                       return (
                         <div key={classification.id}>
-                          <label className="flex items-center gap-1.5 px-2 py-1 text-sm font-bold uppercase text-blue-700 dark:text-blue-300 cursor-pointer">
+                          {/* Classement : même police et même couleur que dans le sélecteur de livre */}
+                          <label className="flex items-center gap-1.5 px-2 py-1 font-copperplate font-bold text-[13px] tracking-wide text-[#860000] dark:text-red-300 cursor-pointer">
                             <TriCheckbox {...cState} onChange={checked => setMany(groupBooks.map(b => b.id), checked)} className="w-3.5 h-3.5" />
                             <Layers className="w-3.5 h-3.5" />
                             <span className="truncate">{classification.name}</span>

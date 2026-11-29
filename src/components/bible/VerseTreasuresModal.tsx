@@ -72,6 +72,8 @@ interface VerseTreasuresModalProps {
   /** État à rétablir après un retour arrière ; onRestored est appelé une fois appliqué */
   restoreState?: TreasuresModalState | null;
   onRestored?: () => void;
+  /** Plan d'affichage (au-dessus de la fenêtre Lecture multiple : « z-[70] ») */
+  zIndexClassName?: string;
 }
 
 export const VerseTreasuresModal: React.FC<VerseTreasuresModalProps> = ({
@@ -90,7 +92,8 @@ export const VerseTreasuresModal: React.FC<VerseTreasuresModalProps> = ({
   onNavigateToPassage,
   onStateChange,
   restoreState,
-  onRestored
+  onRestored,
+  zIndexClassName = 'z-50'
 }) => {
   const [activeBook, setActiveBook] = useState<DbBookItem | null>(null);
   const [activeChapter, setActiveChapter] = useState<number>(1);
@@ -509,7 +512,7 @@ export const VerseTreasuresModal: React.FC<VerseTreasuresModalProps> = ({
 
   return (
     <div
-      className={`fixed inset-0 z-50 flex items-stretch ${side === 'left' ? 'justify-start' : 'justify-end'} bg-black/20 animate-in fade-in-0 duration-200`}
+      className={`fixed inset-0 ${zIndexClassName} flex items-stretch ${side === 'left' ? 'justify-start' : 'justify-end'} bg-black/20 animate-in fade-in-0 duration-200`}
       onClick={onClose}
     >
       {/* Panneau : 50 % de l'écran sur grand écran, plein écran sur mobile ; l'autre moitié laisse voir les versets */}

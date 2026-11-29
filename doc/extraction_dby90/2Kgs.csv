@@ -69,9 +69,9 @@
 2Kgs;2 Rois;1;4;DBY90;en;reference;Adverb;8/h8033;8033;on
 2Kgs;2 Rois;1;4;DBY90;en;reference;"Particle ; Particle: Relative";6/h0834;834;which
 2Kgs;2 Rois;1;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";7/h5927;5927;thou art gone up,
-2Kgs;2 Rois;1;4;DBY90;en;reference;Conjunction;12/h3588;3588;but
+2Kgs;2 Rois;1;4;DBY90;en;texte_brut;;;;but
 2Kgs;2 Rois;1;4;DBY90;en;texte_brut;;;;shalt
-2Kgs;2 Rois;1;4;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";13/h4191;4191;certainly
+2Kgs;2 Rois;1;4;DBY90;en;reference;Conjunction;12/h3588;3588;certainly
 2Kgs;2 Rois;1;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";14/h4191;4191;die.
 2Kgs;2 Rois;1;4;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;1;4;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h0452;452;Elijah
@@ -89,8 +89,7 @@
 2Kgs;2 Rois;1;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0559;559;And they said
 2Kgs;2 Rois;1;6;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";2/h0413;413;unto him,
 2Kgs;2 Rois;1;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h0376;376;A man
-2Kgs;2 Rois;1;6;DBY90;en;texte_brut;;;;came
-2Kgs;2 Rois;1;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h5927;5927;up
+2Kgs;2 Rois;1;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h5927;5927;came up
 2Kgs;2 Rois;1;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal First Person Common Plural";5/h7125;7125;to meet us,
 2Kgs;2 Rois;1;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h0559;559;and said
 2Kgs;2 Rois;1;6;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";7/h0413;413;to us,
@@ -128,9 +127,9 @@
 2Kgs;2 Rois;1;6;DBY90;en;reference;Adverb;34/h8033;8033;on
 2Kgs;2 Rois;1;6;DBY90;en;reference;"Particle ; Particle: Relative";32/h0834;834;which
 2Kgs;2 Rois;1;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";33/h5927;5927;thou art gone up,
-2Kgs;2 Rois;1;6;DBY90;en;reference;Conjunction;38/h3588;3588;but
+2Kgs;2 Rois;1;6;DBY90;en;texte_brut;;;;but
 2Kgs;2 Rois;1;6;DBY90;en;texte_brut;;;;shalt
-2Kgs;2 Rois;1;6;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";39/h4191;4191;certainly
+2Kgs;2 Rois;1;6;DBY90;en;reference;Conjunction;38/h3588;3588;certainly
 2Kgs;2 Rois;1;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";40/h4191;4191;die.
 2Kgs;2 Rois;1;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1696;1696;And he said
 2Kgs;2 Rois;1;7;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";2/h0413;413;to them,
@@ -263,8 +262,8 @@
 2Kgs;2 Rois;1;12;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Singular";23/h0853;853;him
 2Kgs;2 Rois;1;12;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";24/h0853;853;and
 2Kgs;2 Rois;1;12;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";25/h2572;2572;his fifty.
-2Kgs;2 Rois;1;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7725;7725;And
-2Kgs;2 Rois;1;13;DBY90;en;texte_brut;;;;again
+2Kgs;2 Rois;1;13;DBY90;en;texte_brut;;;;And
+2Kgs;2 Rois;1;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7725;7725;again
 2Kgs;2 Rois;1;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";2/h7971;7971;he sent
 2Kgs;2 Rois;1;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h8269;8269;the captain
 2Kgs;2 Rois;1;13;DBY90;en;texte_brut;;;;of a
@@ -363,14 +362,14 @@
 2Kgs;2 Rois;1;16;DBY90;en;texte_brut;;;;thou shalt
 2Kgs;2 Rois;1;16;DBY90;en;reference;"Particle ; Particle: Negative";25/h3808;3808;not
 2Kgs;2 Rois;1;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";26/h3381;3381;come down
-2Kgs;2 Rois;1;16;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";27/h4480;4480;from
+2Kgs;2 Rois;1;16;DBY90;en;texte_brut;;;;from
 2Kgs;2 Rois;1;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";21/h4296;4296;the bed
 2Kgs;2 Rois;1;16;DBY90;en;reference;Adverb;24/h8033;8033;on
 2Kgs;2 Rois;1;16;DBY90;en;reference;"Particle ; Particle: Relative";22/h0834;834;which
 2Kgs;2 Rois;1;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";23/h5927;5927;thou art gone up,
-2Kgs;2 Rois;1;16;DBY90;en;reference;Conjunction;28/h3588;3588;but
+2Kgs;2 Rois;1;16;DBY90;en;texte_brut;;;;but
 2Kgs;2 Rois;1;16;DBY90;en;texte_brut;;;;shalt
-2Kgs;2 Rois;1;16;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";29/h4191;4191;certainly
+2Kgs;2 Rois;1;16;DBY90;en;reference;Conjunction;28/h3588;3588;certainly
 2Kgs;2 Rois;1;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";30/h4191;4191;die.
 2Kgs;2 Rois;1;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h4191;4191;And he died
 2Kgs;2 Rois;1;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h1697;1697;according to the word
@@ -476,7 +475,8 @@
 2Kgs;2 Rois;2;3;DBY90;en;texte_brut;;;;also
 2Kgs;2 Rois;2;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";21/h3045;3045;know
 2Kgs;2 Rois;2;3;DBY90;en;texte_brut;;;;it:
-2Kgs;2 Rois;2;3;DBY90;en;texte_brut;;;;be silent!
+2Kgs;2 Rois;2;3;DBY90;en;texte_brut;;;;be
+2Kgs;2 Rois;2;3;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Plural";22/h2814;2814;silent!
 2Kgs;2 Rois;2;4;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;2;4;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0452;452;Elijah
 2Kgs;2 Rois;2;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
@@ -507,7 +507,8 @@
 2Kgs;2 Rois;2;5;DBY90;en;reference;"Particle ; Particle: Relative";4/h0834;834;that
 2Kgs;2 Rois;2;5;DBY90;en;texte_brut;;;;were
 2Kgs;2 Rois;2;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h3405;3405;at Jericho
-2Kgs;2 Rois;2;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5066;5066;drew near
+2Kgs;2 Rois;2;5;DBY90;en;texte_brut;;;;drew
+2Kgs;2 Rois;2;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5066;5066;near
 2Kgs;2 Rois;2;5;DBY90;en;reference;Preposition;6/h0413;413;to
 2Kgs;2 Rois;2;5;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h0477;477;Elisha
 2Kgs;2 Rois;2;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";8/h0559;559;and said
@@ -527,7 +528,8 @@
 2Kgs;2 Rois;2;5;DBY90;en;texte_brut;;;;also
 2Kgs;2 Rois;2;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";21/h3045;3045;know
 2Kgs;2 Rois;2;5;DBY90;en;texte_brut;;;;it:
-2Kgs;2 Rois;2;5;DBY90;en;texte_brut;;;;be silent!
+2Kgs;2 Rois;2;5;DBY90;en;texte_brut;;;;be
+2Kgs;2 Rois;2;5;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Plural";22/h2814;2814;silent!
 2Kgs;2 Rois;2;6;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;2;6;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0452;452;Elijah
 2Kgs;2 Rois;2;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
@@ -709,7 +711,8 @@
 2Kgs;2 Rois;2;15;DBY90;en;reference;"Particle ; Particle: Relative";4/h0834;834;who
 2Kgs;2 Rois;2;15;DBY90;en;texte_brut;;;;were
 2Kgs;2 Rois;2;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h3405;3405;at Jericho
-2Kgs;2 Rois;2;15;DBY90;en;texte_brut;;;;on the opposite side
+2Kgs;2 Rois;2;15;DBY90;en;texte_brut;;;;on the opposite
+2Kgs;2 Rois;2;15;DBY90;en;reference;Preposition;6/h5048;5048;side
 2Kgs;2 Rois;2;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal 3rd Person Masculine Singular";1/h7200;7200;saw him,
 2Kgs;2 Rois;2;15;DBY90;en;texte_brut;;;;and
 2Kgs;2 Rois;2;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";7/h0559;559;they said,
@@ -916,9 +919,7 @@
 2Kgs;2 Rois;3;2;DBY90;en;reference;"Particle ; Particle: Negative";6/h3808;3808;not
 2Kgs;2 Rois;3;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0001;1;like his father,
 2Kgs;2 Rois;3;2;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Construct";8/h0517;517;"and like his mother;"
-2Kgs;2 Rois;3;2;DBY90;en;texte_brut;;;;and he
-2Kgs;2 Rois;3;2;DBY90;en;texte_brut;;;;took
-2Kgs;2 Rois;3;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h5493;5493;away
+2Kgs;2 Rois;3;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h5493;5493;and he took away
 2Kgs;2 Rois;3;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";10/h4676;4676;the column
 2Kgs;2 Rois;3;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";11/h1168;1168;of Baal
 2Kgs;2 Rois;3;2;DBY90;en;reference;"Particle ; Particle: Relative";12/h0834;834;that
@@ -965,7 +966,8 @@
 2Kgs;2 Rois;3;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";7/h4428;4428;against the king
 2Kgs;2 Rois;3;5;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3478;3478;of Israel.
 2Kgs;2 Rois;3;6;DBY90;en;texte_brut;;;;And
-2Kgs;2 Rois;3;6;DBY90;en;texte_brut;;;;at that time
+2Kgs;2 Rois;3;6;DBY90;en;texte_brut;;;;at that
+2Kgs;2 Rois;3;6;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";4/h3117;3117;time
 2Kgs;2 Rois;3;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4428;4428;king
 2Kgs;2 Rois;3;6;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3088;3088;Jehoram
 2Kgs;2 Rois;3;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3318;3318;went out
@@ -1014,12 +1016,14 @@
 2Kgs;2 Rois;3;9;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3063;3063;of Judah,
 2Kgs;2 Rois;3;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";6/h4428;4428;and the king
 2Kgs;2 Rois;3;9;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h0123;123;of Edom,
-2Kgs;2 Rois;3;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";8/h5437;5437;and they made a circuit
+2Kgs;2 Rois;3;9;DBY90;en;texte_brut;;;;and they
+2Kgs;2 Rois;3;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";13/h1961;1961;made
+2Kgs;2 Rois;3;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";8/h5437;5437;a circuit
 2Kgs;2 Rois;3;9;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Construct";10/h7651;7651;of seven
 2Kgs;2 Rois;3;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";11/h3117;3117;days'
 2Kgs;2 Rois;3;9;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";9/h1870;1870;journey.
 2Kgs;2 Rois;3;9;DBY90;en;texte_brut;;;;And
-2Kgs;2 Rois;3;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";13/h1961;1961;there was
+2Kgs;2 Rois;3;9;DBY90;en;texte_brut;;;;there was
 2Kgs;2 Rois;3;9;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";12/h3808;3808;no
 2Kgs;2 Rois;3;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";14/h4325;4325;water
 2Kgs;2 Rois;3;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";15/h4264;4264;for the army,
@@ -1108,8 +1112,7 @@
 2Kgs;2 Rois;3;13;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h3478;3478;of Israel
 2Kgs;2 Rois;3;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";14/h0559;559;said
 2Kgs;2 Rois;3;13;DBY90;en;texte_brut;;;;to him,
-2Kgs;2 Rois;3;13;DBY90;en;reference;"Particle ; Particle: Negative";17/h0408;408;Not
-2Kgs;2 Rois;3;13;DBY90;en;texte_brut;;;;so,
+2Kgs;2 Rois;3;13;DBY90;en;texte_brut;;;;Not so,
 2Kgs;2 Rois;3;13;DBY90;en;reference;Conjunction;18/h3588;3588;for
 2Kgs;2 Rois;3;13;DBY90;en;reference;"Noun ; Noun: Proper Name";20/h3068;3068;Jehovah
 2Kgs;2 Rois;3;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";19/h7121;7121;has called
@@ -1152,10 +1155,10 @@
 2Kgs;2 Rois;3;15;DBY90;en;texte_brut;;;;when
 2Kgs;2 Rois;3;15;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Piel Participle Active Masculine Singular Absolute";7/h5059;5059;the minstrel
 2Kgs;2 Rois;3;15;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";6/h5059;5059;played,
-2Kgs;2 Rois;3;15;DBY90;en;texte_brut;;;;that
+2Kgs;2 Rois;3;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";8/h1961;1961;that
 2Kgs;2 Rois;3;15;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";10/h3027;3027;the hand
 2Kgs;2 Rois;3;15;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3068;3068;of Jehovah
-2Kgs;2 Rois;3;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";8/h1961;1961;was
+2Kgs;2 Rois;3;15;DBY90;en;texte_brut;;;;was
 2Kgs;2 Rois;3;15;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";9/h5921;5921;upon him.
 2Kgs;2 Rois;3;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And he said,
 2Kgs;2 Rois;3;16;DBY90;en;reference;Adverb;2/h3541;3541;Thus
@@ -1373,13 +1376,13 @@
 2Kgs;2 Rois;3;27;DBY90;en;texte_brut;;;;to
 2Kgs;2 Rois;3;27;DBY90;en;mot_ajoute;;;;[their own]
 2Kgs;2 Rois;3;27;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";19/h0776;776;land.
-2Kgs;2 Rois;4;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";6/h6817;6817;And
+2Kgs;2 Rois;4;1;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;4;1;DBY90;en;texte_brut;;;;a
 2Kgs;2 Rois;4;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";1/h0802;802;woman
 2Kgs;2 Rois;4;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct";3/h0802;802;of the wives
 2Kgs;2 Rois;4;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";4/h1121;1121;of the sons
 2Kgs;2 Rois;4;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";5/h5030;5030;of the prophets
-2Kgs;2 Rois;4;1;DBY90;en;texte_brut;;;;cried
+2Kgs;2 Rois;4;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";6/h6817;6817;cried
 2Kgs;2 Rois;4;1;DBY90;en;reference;Preposition;7/h0413;413;to
 2Kgs;2 Rois;4;1;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h0477;477;Elisha
 2Kgs;2 Rois;4;1;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";9/h0559;559;saying,
@@ -1415,10 +1418,9 @@
 2Kgs;2 Rois;4;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";12/h0559;559;And she said,
 2Kgs;2 Rois;4;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";14/h8198;8198;Thy handmaid
 2Kgs;2 Rois;4;2;DBY90;en;reference;"Particle ; Particle: Negative";13/h0369;369;has not
-2Kgs;2 Rois;4;2;DBY90;en;texte_brut;;;;anything at
-2Kgs;2 Rois;4;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";15/h3605;3605;all
+2Kgs;2 Rois;4;2;DBY90;en;texte_brut;;;;anything at all
 2Kgs;2 Rois;4;2;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";16/h1004;1004;in the house
-2Kgs;2 Rois;4;2;DBY90;en;reference;Conjunction;17/h3588;3588, 518;but
+2Kgs;2 Rois;4;2;DBY90;en;texte_brut;;;;but
 2Kgs;2 Rois;4;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";18/h0610;610;a pot
 2Kgs;2 Rois;4;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";19/h8081;8081;of oil.
 2Kgs;2 Rois;4;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And he said,
@@ -1434,8 +1436,7 @@
 2Kgs;2 Rois;4;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h3627;3627;"vessels;"
 2Kgs;2 Rois;4;3;DBY90;en;texte_brut;;;;let it
 2Kgs;2 Rois;4;3;DBY90;en;reference;"Particle ; Particle: Negative";11/h0408;408;not
-2Kgs;2 Rois;4;3;DBY90;en;texte_brut;;;;be
-2Kgs;2 Rois;4;3;DBY90;en;reference;"Verb ; Verb: Hiphil Jussive 2nd Person Feminine Singular";12/h4591;4591;"few;"
+2Kgs;2 Rois;4;3;DBY90;en;reference;"Verb ; Verb: Hiphil Jussive 2nd Person Feminine Singular";12/h4591;4591;"be few;"
 2Kgs;2 Rois;4;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Feminine Singular";1/h0935;935;and go in,
 2Kgs;2 Rois;4;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 2nd Person Feminine Singular";2/h5462;5462;and shut
 2Kgs;2 Rois;4;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h1817;1817;the door
@@ -1646,7 +1647,7 @@
 2Kgs;2 Rois;4;16;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Feminine Singular Absolute";7/h2263;2263;shalt embrace
 2Kgs;2 Rois;4;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h1121;1121;a son.
 2Kgs;2 Rois;4;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";9/h0559;559;And she said,
-2Kgs;2 Rois;4;16;DBY90;en;reference;"Particle ; Particle: Negative";10/h0408;408;No,
+2Kgs;2 Rois;4;16;DBY90;en;texte_brut;;;;No,
 2Kgs;2 Rois;4;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";11/h0113;113;my lord,
 2Kgs;2 Rois;4;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h0376;376;man
 2Kgs;2 Rois;4;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";13/h0430;430;of God,
@@ -1661,8 +1662,7 @@
 2Kgs;2 Rois;4;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h1121;1121;a son
 2Kgs;2 Rois;4;17;DBY90;en;texte_brut;;;;at
 2Kgs;2 Rois;4;17;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";6/h2088;2088;that
-2Kgs;2 Rois;4;17;DBY90;en;texte_brut;;;;appointed
-2Kgs;2 Rois;4;17;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";5/h4150;4150;time
+2Kgs;2 Rois;4;17;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";5/h4150;4150;appointed time
 2Kgs;2 Rois;4;17;DBY90;en;texte_brut;;;;in
 2Kgs;2 Rois;4;17;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;4;17;DBY90;en;texte_brut;;;;next year
@@ -1814,7 +1814,8 @@
 2Kgs;2 Rois;4;27;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h7272;7272;"by the feet;"
 2Kgs;2 Rois;4;27;DBY90;en;texte_brut;;;;and
 2Kgs;2 Rois;4;27;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h1522;1522;Gehazi
-2Kgs;2 Rois;4;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h5066;5066;drew near
+2Kgs;2 Rois;4;27;DBY90;en;texte_brut;;;;drew
+2Kgs;2 Rois;4;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h5066;5066;near
 2Kgs;2 Rois;4;27;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Feminine Singular";11/h1920;1920;"to thrust her away;"
 2Kgs;2 Rois;4;27;DBY90;en;texte_brut;;;;but
 2Kgs;2 Rois;4;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";13/h0376;376;the man
@@ -1904,9 +1905,8 @@
 2Kgs;2 Rois;4;31;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";9/h0369;369;neither
 2Kgs;2 Rois;4;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h6963;6963;voice,
 2Kgs;2 Rois;4;31;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";11/h0369;369;nor
-2Kgs;2 Rois;4;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h7182;7182;sign
-2Kgs;2 Rois;4;31;DBY90;en;texte_brut;;;;of attention.
-2Kgs;2 Rois;4;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";13/h7725;7725;And he returned
+2Kgs;2 Rois;4;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h7182;7182;sign of attention. And
+2Kgs;2 Rois;4;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";13/h7725;7725;he returned
 2Kgs;2 Rois;4;31;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h7125;7125;to meet him,
 2Kgs;2 Rois;4;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";15/h5046;5046;and told
 2Kgs;2 Rois;4;31;DBY90;en;texte_brut;;;;him
@@ -1950,7 +1950,7 @@
 2Kgs;2 Rois;4;34;DBY90;en;reference;Preposition;13/h5921;5921;upon
 2Kgs;2 Rois;4;34;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h3709;3709;his hands,
 2Kgs;2 Rois;4;34;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";15/h1457;1457;and bent
-2Kgs;2 Rois;4;34;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";16/h5921;5921;"over him;"
+2Kgs;2 Rois;4;34;DBY90;en;texte_brut;;;;"over him;"
 2Kgs;2 Rois;4;34;DBY90;en;texte_brut;;;;and
 2Kgs;2 Rois;4;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";18/h1320;1320;the flesh
 2Kgs;2 Rois;4;34;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";19/h3206;3206;of the child
@@ -2026,10 +2026,12 @@
 2Kgs;2 Rois;4;39;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h7704;7704;wild
 2Kgs;2 Rois;4;39;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";8/h1612;1612;vine,
 2Kgs;2 Rois;4;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";10/h3950;3950;and gathered
-2Kgs;2 Rois;4;39;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";11/h4480;4480;from it
+2Kgs;2 Rois;4;39;DBY90;en;texte_brut;;;;from it
 2Kgs;2 Rois;4;39;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";15/h0899;899;his lap
 2Kgs;2 Rois;4;39;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h4393;4393;full
-2Kgs;2 Rois;4;39;DBY90;en;texte_brut;;;;of wild colocynths,
+2Kgs;2 Rois;4;39;DBY90;en;texte_brut;;;;of
+2Kgs;2 Rois;4;39;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h7704;7704;wild
+2Kgs;2 Rois;4;39;DBY90;en;texte_brut;;;;colocynths,
 2Kgs;2 Rois;4;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";16/h0935;935;and came
 2Kgs;2 Rois;4;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";17/h6398;6398;and shred
 2Kgs;2 Rois;4;39;DBY90;en;texte_brut;;;;them
@@ -2154,7 +2156,8 @@
 2Kgs;2 Rois;5;1;DBY90;en;reference;"Verb ; Verb: Piel Participle Passive Masculine Singular Absolute";21/h6879;6879;a leper.
 2Kgs;2 Rois;5;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h0758;758;And the Syrians
 2Kgs;2 Rois;5;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h3318;3318;had gone out
-2Kgs;2 Rois;5;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h1416;1416;in bands,
+2Kgs;2 Rois;5;2;DBY90;en;texte_brut;;;;in
+2Kgs;2 Rois;5;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h1416;1416;bands,
 2Kgs;2 Rois;5;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";4/h7617;7617;and had brought away captive
 2Kgs;2 Rois;5;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";5/h0776;776;out of the land
 2Kgs;2 Rois;5;2;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3478;3478;of Israel
@@ -2363,7 +2366,8 @@
 2Kgs;2 Rois;5;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";15/h2534;2534;in a rage.
 2Kgs;2 Rois;5;13;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;5;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h5650;5650;his servants
-2Kgs;2 Rois;5;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5066;5066;drew near,
+2Kgs;2 Rois;5;13;DBY90;en;texte_brut;;;;drew
+2Kgs;2 Rois;5;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5066;5066;near,
 2Kgs;2 Rois;5;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";3/h1696;1696;and spoke
 2Kgs;2 Rois;5;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0413;413;to him
 2Kgs;2 Rois;5;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h0559;559;and said,
@@ -2482,7 +2486,7 @@
 2Kgs;2 Rois;5;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h5650;5650;thy servant:
 2Kgs;2 Rois;5;18;DBY90;en;texte_brut;;;;when
 2Kgs;2 Rois;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";7/h0113;113;my master
-2Kgs;2 Rois;5;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";6/h0935;935;goes
+2Kgs;2 Rois;5;18;DBY90;en;texte_brut;;;;goes
 2Kgs;2 Rois;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h1004;1004;into the house
 2Kgs;2 Rois;5;18;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h7417;7417;of Rimmon
 2Kgs;2 Rois;5;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Hithpael Infinitive Construct";10/h7812;7812;to bow down
@@ -2491,7 +2495,9 @@
 2Kgs;2 Rois;5;18;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";13/h8172;8172;leans
 2Kgs;2 Rois;5;18;DBY90;en;reference;Preposition;14/h5921;5921;on
 2Kgs;2 Rois;5;18;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";15/h3027;3027;my hand,
-2Kgs;2 Rois;5;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hishtaphel Sequential Perfect (weqatal) First Person Common Singular";16/h7812;7812;and I bow down myself
+2Kgs;2 Rois;5;18;DBY90;en;texte_brut;;;;and I bow
+2Kgs;2 Rois;5;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";6/h0935;935;down
+2Kgs;2 Rois;5;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hishtaphel Sequential Perfect (weqatal) First Person Common Singular";16/h7812;7812;myself
 2Kgs;2 Rois;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";17/h1004;1004;in the house
 2Kgs;2 Rois;5;18;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h7417;7417;of Rimmon–
 2Kgs;2 Rois;5;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Hishtaphel Infinitive Construct ; Suffix: Pronominal First Person Common Singular";19/h7812;7812;when I bow down myself
@@ -2583,7 +2589,7 @@
 2Kgs;2 Rois;5;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";20/h3701;3701;of silver,
 2Kgs;2 Rois;5;22;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Feminine Dual Construct";21/h8147;8147;and two
 2Kgs;2 Rois;5;22;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";22/h2487;2487;changes
-2Kgs;2 Rois;5;22;DBY90;en;texte_brut;;;;of raiment.
+2Kgs;2 Rois;5;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";23/h0899;899;of raiment.
 2Kgs;2 Rois;5;23;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;5;23;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h5283;5283;Naaman
 2Kgs;2 Rois;5;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said,
@@ -2644,7 +2650,7 @@
 2Kgs;2 Rois;5;26;DBY90;en;texte_brut;;;;Did
 2Kgs;2 Rois;5;26;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;not
 2Kgs;2 Rois;5;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";4/h3820;3820;my heart
-2Kgs;2 Rois;5;26;DBY90;en;texte_brut;;;;go,
+2Kgs;2 Rois;5;26;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";5/h1980;1980;go,
 2Kgs;2 Rois;5;26;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";6/h0834;834;when
 2Kgs;2 Rois;5;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h0376;376;the man
 2Kgs;2 Rois;5;26;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";7/h2015;2015;turned again
@@ -3047,7 +3053,7 @@
 2Kgs;2 Rois;6;23;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";2/h3740;3740;repast
 2Kgs;2 Rois;6;23;DBY90;en;texte_brut;;;;for them,
 2Kgs;2 Rois;6;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";4/h0398;398;and they ate and
-2Kgs;2 Rois;6;23;DBY90;en;texte_brut;;;;"drank; and"
+2Kgs;2 Rois;6;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h8354;8354;"drank; and"
 2Kgs;2 Rois;6;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";6/h7971;7971;he sent them away,
 2Kgs;2 Rois;6;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";7/h3212;3212;and they went
 2Kgs;2 Rois;6;23;DBY90;en;reference;Preposition;8/h0413;413;to
@@ -3094,7 +3100,9 @@
 2Kgs;2 Rois;6;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h2755;2755, 1686;of dove's dung
 2Kgs;2 Rois;6;25;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Cardinal Number Masculine Singular Absolute";17/h2568;2568;five
 2Kgs;2 Rois;6;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";18/h3701;3701;silver-pieces.
-2Kgs;2 Rois;6;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;And it came to pass as
+2Kgs;2 Rois;6;26;DBY90;en;texte_brut;;;;And it came to
+2Kgs;2 Rois;6;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;pass
+2Kgs;2 Rois;6;26;DBY90;en;texte_brut;;;;as
 2Kgs;2 Rois;6;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h4428;4428;the king
 2Kgs;2 Rois;6;26;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;of Israel
 2Kgs;2 Rois;6;26;DBY90;en;texte_brut;;;;was
@@ -3208,7 +3216,7 @@
 2Kgs;2 Rois;6;32;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";11/h0935;935;came
 2Kgs;2 Rois;6;32;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";13/h0413;413;to him,
 2Kgs;2 Rois;6;32;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";14/h1931;1931;he
-2Kgs;2 Rois;6;32;DBY90;en;texte_brut;;;;himself
+2Kgs;2 Rois;6;32;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Singular";32/h0853;853;himself
 2Kgs;2 Rois;6;32;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";15/h0559;559;said
 2Kgs;2 Rois;6;32;DBY90;en;reference;Preposition;16/h0413;413;to
 2Kgs;2 Rois;6;32;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";17/h2205;2205;the elders,
@@ -3229,7 +3237,7 @@
 2Kgs;2 Rois;6;32;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";29/h5462;5462;shut
 2Kgs;2 Rois;6;32;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";30/h1817;1817;the door,
 2Kgs;2 Rois;6;32;DBY90;en;texte_brut;;;;and keep
-2Kgs;2 Rois;6;32;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Singular";32/h0853;853;him
+2Kgs;2 Rois;6;32;DBY90;en;texte_brut;;;;him
 2Kgs;2 Rois;6;32;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";31/h3905;3905;off with
 2Kgs;2 Rois;6;32;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";33/h1817;1817;the door:
 2Kgs;2 Rois;6;32;DBY90;en;texte_brut;;;;is
@@ -3331,7 +3339,7 @@
 2Kgs;2 Rois;7;3;DBY90;en;reference;"Particle ; Particle: Interrogative";11/h4100;4100;Why
 2Kgs;2 Rois;7;3;DBY90;en;texte_brut;;;;do
 2Kgs;2 Rois;7;3;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Plural";12/h0587;587;we
-2Kgs;2 Rois;7;3;DBY90;en;texte_brut;;;;abide
+2Kgs;2 Rois;7;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";13/h3427;3427;abide
 2Kgs;2 Rois;7;3;DBY90;en;reference;Adverb;14/h6311;6311;here
 2Kgs;2 Rois;7;3;DBY90;en;reference;Preposition;15/h5704;5704;until
 2Kgs;2 Rois;7;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";16/h4191;4191;we die?
@@ -3462,9 +3470,10 @@
 2Kgs;2 Rois;7;9;DBY90;en;reference;Preposition;3/h0413;413;to
 2Kgs;2 Rois;7;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h7453;7453;another,
 2Kgs;2 Rois;7;9;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Plural";7/h0587;587;We
-2Kgs;2 Rois;7;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";8/h6213;6213;are
+2Kgs;2 Rois;7;9;DBY90;en;texte_brut;;;;are
 2Kgs;2 Rois;7;9;DBY90;en;reference;"Particle ; Particle: Negative";5/h3808;3808;not
-2Kgs;2 Rois;7;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";6/h3651;3651;"doing right;"
+2Kgs;2 Rois;7;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";8/h6213;6213;doing
+2Kgs;2 Rois;7;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";6/h3651;3651;"right;"
 2Kgs;2 Rois;7;9;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";10/h2088;2088;this
 2Kgs;2 Rois;7;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h3117;3117;day
 2Kgs;2 Rois;7;9;DBY90;en;texte_brut;;;;is
@@ -3518,7 +3527,7 @@
 2Kgs;2 Rois;7;10;DBY90;en;texte_brut;;;;were.
 2Kgs;2 Rois;7;11;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;7;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h7778;7778;the porters
-2Kgs;2 Rois;7;11;DBY90;en;texte_brut;;;;cried
+2Kgs;2 Rois;7;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7121;7121;cried
 2Kgs;2 Rois;7;11;DBY90;en;mot_ajoute;;;;[it]
 2Kgs;2 Rois;7;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";3/h5046;5046;and told
 2Kgs;2 Rois;7;11;DBY90;en;mot_ajoute;;;;[it]
@@ -3566,7 +3575,9 @@
 2Kgs;2 Rois;7;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h5650;5650;of his servants
 2Kgs;2 Rois;7;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6030;6030;answered
 2Kgs;2 Rois;7;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h0559;559;and said,
-2Kgs;2 Rois;7;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Jussive 3rd Person Masculine Plural";5/h3947;3947;Let some one take,
+2Kgs;2 Rois;7;13;DBY90;en;texte_brut;;;;Let some
+2Kgs;2 Rois;7;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";20/h3605;3605;one
+2Kgs;2 Rois;7;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Jussive 3rd Person Masculine Plural";5/h3947;3947;take,
 2Kgs;2 Rois;7;13;DBY90;en;reference;"Particle ; Particle: Exhortation";6/h4994;4994;I pray thee,
 2Kgs;2 Rois;7;13;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";7/h2568;2568;five
 2Kgs;2 Rois;7;13;DBY90;en;reference;Preposition;8/h4480;4480;of
@@ -3586,12 +3597,11 @@
 2Kgs;2 Rois;7;13;DBY90;en;reference;"Particle ; Particle: Demonstrative ; Suffix: Pronominal 3rd Person Masculine Plural";19/h2005;2005;behold,
 2Kgs;2 Rois;7;13;DBY90;en;texte_brut;;;;they
 2Kgs;2 Rois;7;13;DBY90;en;texte_brut;;;;are
-2Kgs;2 Rois;7;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";20/h3605;3605;even as all
+2Kgs;2 Rois;7;13;DBY90;en;texte_brut;;;;even as all
 2Kgs;2 Rois;7;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";21/h1995;1995;the multitude
 2Kgs;2 Rois;7;13;DBY90;en;reference;"Noun ; Noun: Proper Name";22/h3478;3478;of the Israelites
 2Kgs;2 Rois;7;13;DBY90;en;reference;"Particle ; Particle: Relative";23/h0834;834;that
-2Kgs;2 Rois;7;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";24/h8552;8552;have
-2Kgs;2 Rois;7;13;DBY90;en;texte_brut;;;;perished),
+2Kgs;2 Rois;7;13;DBY90;en;texte_brut;;;;have perished),
 2Kgs;2 Rois;7;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Cohortative First Person Common Plural";25/h7971;7971;and let us send
 2Kgs;2 Rois;7;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Cohortative First Person Common Plural";26/h7200;7200;and see.
 2Kgs;2 Rois;7;14;DBY90;en;texte_brut;;;;And
@@ -3664,7 +3674,8 @@
 2Kgs;2 Rois;7;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal 3rd Person Masculine Singular";10/h7429;7429;trampled upon him
 2Kgs;2 Rois;7;17;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";12/h8179;8179;in the gate,
 2Kgs;2 Rois;7;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";13/h4191;4191;and he died,
-2Kgs;2 Rois;7;17;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";14/h0834;834;according to what
+2Kgs;2 Rois;7;17;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";14/h0834;834;according
+2Kgs;2 Rois;7;17;DBY90;en;texte_brut;;;;to what
 2Kgs;2 Rois;7;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h0376;376;the man
 2Kgs;2 Rois;7;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";17/h0430;430;of God
 2Kgs;2 Rois;7;17;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";15/h1696;1696;had said,–
@@ -3730,9 +3741,10 @@
 2Kgs;2 Rois;7;20;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0853;853;upon him
 2Kgs;2 Rois;7;20;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";6/h8179;8179;in the gate,
 2Kgs;2 Rois;7;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h4191;4191;and he died.
-2Kgs;2 Rois;8;1;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";2/h1696;1696;And
+2Kgs;2 Rois;8;1;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;8;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h0477;477;Elisha
-2Kgs;2 Rois;8;1;DBY90;en;texte_brut;;;;had spoken
+2Kgs;2 Rois;8;1;DBY90;en;texte_brut;;;;had
+2Kgs;2 Rois;8;1;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";2/h1696;1696;spoken
 2Kgs;2 Rois;8;1;DBY90;en;reference;Preposition;3/h0413;413;to
 2Kgs;2 Rois;8;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";4/h0802;802;the woman
 2Kgs;2 Rois;8;1;DBY90;en;reference;"Particle ; Particle: Relative";5/h0834;834;whose
@@ -3869,12 +3881,10 @@
 2Kgs;2 Rois;8;6;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";13/h0853;853;and
 2Kgs;2 Rois;8;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3605;3605;all
 2Kgs;2 Rois;8;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";15/h8393;8393;the revenue
-2Kgs;2 Rois;8;6;DBY90;en;texte_brut;;;;of the
-2Kgs;2 Rois;8;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";19/h0776;776;land
+2Kgs;2 Rois;8;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";16/h7704;7704;of the land
 2Kgs;2 Rois;8;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";17/h3117;3117;since the day
 2Kgs;2 Rois;8;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";18/h5800;5800;that she left
-2Kgs;2 Rois;8;6;DBY90;en;texte_brut;;;;the
-2Kgs;2 Rois;8;6;DBY90;en;texte_brut;;;;country
+2Kgs;2 Rois;8;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";19/h0776;776;the country
 2Kgs;2 Rois;8;6;DBY90;en;reference;"Preposition ; Conjunction";20/h5704;5704;even until
 2Kgs;2 Rois;8;6;DBY90;en;reference;Adverb;21/h6258;6258;now.
 2Kgs;2 Rois;8;7;DBY90;en;texte_brut;;;;And
@@ -3955,9 +3965,9 @@
 2Kgs;2 Rois;8;10;DBY90;en;texte_brut;;;;But
 2Kgs;2 Rois;8;10;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3068;3068;Jehovah
 2Kgs;2 Rois;8;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";9/h7200;7200;has shewn me
-2Kgs;2 Rois;8;10;DBY90;en;reference;Conjunction;11/h3588;3588;that
+2Kgs;2 Rois;8;10;DBY90;en;texte_brut;;;;that
 2Kgs;2 Rois;8;10;DBY90;en;texte_brut;;;;he shall
-2Kgs;2 Rois;8;10;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";12/h4191;4191;certainly
+2Kgs;2 Rois;8;10;DBY90;en;reference;Conjunction;11/h3588;3588;certainly
 2Kgs;2 Rois;8;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";13/h4191;4191;die.
 2Kgs;2 Rois;8;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5975;5975;And he settled
 2Kgs;2 Rois;8;11;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h6440;6440;his countenance
@@ -4032,7 +4042,7 @@
 2Kgs;2 Rois;8;14;DBY90;en;reference;"Particle ; Particle: Interrogative";8/h4100;4100;What
 2Kgs;2 Rois;8;14;DBY90;en;texte_brut;;;;did
 2Kgs;2 Rois;8;14;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h0477;477;Elisha
-2Kgs;2 Rois;8;14;DBY90;en;texte_brut;;;;say
+2Kgs;2 Rois;8;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";9/h0559;559;say
 2Kgs;2 Rois;8;14;DBY90;en;texte_brut;;;;to thee?
 2Kgs;2 Rois;8;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h0559;559;And he said,
 2Kgs;2 Rois;8;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";12/h0559;559;He told
@@ -4119,7 +4129,8 @@
 2Kgs;2 Rois;8;19;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";11/h5414;5414;to give
 2Kgs;2 Rois;8;19;DBY90;en;texte_brut;;;;him
 2Kgs;2 Rois;8;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3605;3605, 3117;always
-2Kgs;2 Rois;8;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h5216;5216;a lamp for
+2Kgs;2 Rois;8;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h5216;5216;a lamp
+2Kgs;2 Rois;8;19;DBY90;en;texte_brut;;;;for
 2Kgs;2 Rois;8;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";13/h1121;1121;his sons.
 2Kgs;2 Rois;8;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";1/h3117;3117;In his days
 2Kgs;2 Rois;8;20;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h0123;123;Edom
@@ -4127,7 +4138,9 @@
 2Kgs;2 Rois;8;20;DBY90;en;reference;Preposition;4/h8478;8478;from under
 2Kgs;2 Rois;8;20;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";5/h3027;3027;the hand
 2Kgs;2 Rois;8;20;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3063;3063;of Judah,
-2Kgs;2 Rois;8;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";7/h4427;4427;and they set
+2Kgs;2 Rois;8;20;DBY90;en;texte_brut;;;;and
+2Kgs;2 Rois;8;20;DBY90;en;texte_brut;;;;they
+2Kgs;2 Rois;8;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";7/h4427;4427;set
 2Kgs;2 Rois;8;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h4428;4428;a king
 2Kgs;2 Rois;8;20;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";8/h5921;5921;over themselves.
 2Kgs;2 Rois;8;21;DBY90;en;texte_brut;;;;And
@@ -4154,8 +4167,7 @@
 2Kgs;2 Rois;8;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";19/h5971;5971;the people
 2Kgs;2 Rois;8;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";18/h5127;5127;fled
 2Kgs;2 Rois;8;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";20/h0168;168;into their tents.
-2Kgs;2 Rois;8;22;DBY90;en;texte_brut;;;;But
-2Kgs;2 Rois;8;22;DBY90;en;texte_brut;;;;the
+2Kgs;2 Rois;8;22;DBY90;en;texte_brut;;;;But the
 2Kgs;2 Rois;8;22;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0123;123;Edomites
 2Kgs;2 Rois;8;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6586;6586;revolted
 2Kgs;2 Rois;8;22;DBY90;en;reference;Preposition;3/h8478;8478;from under
@@ -4280,7 +4292,7 @@
 2Kgs;2 Rois;8;29;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal 3rd Person Masculine Singular";9/h5221;5221;had given him
 2Kgs;2 Rois;8;29;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Proper Name";11/h7414;7414;at Ramah,
 2Kgs;2 Rois;8;29;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h3898;3898;when he fought
-2Kgs;2 Rois;8;29;DBY90;en;reference;Preposition;13/h0854;854;with
+2Kgs;2 Rois;8;29;DBY90;en;texte_brut;;;;with
 2Kgs;2 Rois;8;29;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h2371;2371;Hazael
 2Kgs;2 Rois;8;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";15/h4428;4428;king
 2Kgs;2 Rois;8;29;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h0758;758;of Syria.
@@ -4560,7 +4572,7 @@
 2Kgs;2 Rois;9;15;DBY90;en;reference;"Particle ; Particle: Demonstrative";19/h3426;3426;it be
 2Kgs;2 Rois;9;15;DBY90;en;texte_brut;;;;your will,
 2Kgs;2 Rois;9;15;DBY90;en;texte_brut;;;;let
-2Kgs;2 Rois;9;15;DBY90;en;reference;"Particle ; Particle: Negative";21/h0408;408;not
+2Kgs;2 Rois;9;15;DBY90;en;texte_brut;;;;not
 2Kgs;2 Rois;9;15;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";22/h3318;3318;a fugitive
 2Kgs;2 Rois;9;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";23/h6412;6412;escape
 2Kgs;2 Rois;9;15;DBY90;en;reference;Preposition;24/h4480;4480;out
@@ -4823,10 +4835,9 @@
 2Kgs;2 Rois;9;27;DBY90;en;reference;"Particle ; Particle: Affirmation";13/h1571;1571;also
 2Kgs;2 Rois;9;27;DBY90;en;reference;Preposition;16/h0413;413;in
 2Kgs;2 Rois;9;27;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";17/h4818;4818;his chariot.
-2Kgs;2 Rois;9;27;DBY90;en;texte_brut;;;;It
-2Kgs;2 Rois;9;27;DBY90;en;texte_brut;;;;was
-2Kgs;2 Rois;9;27;DBY90;en;texte_brut;;;;on
-2Kgs;2 Rois;9;27;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";18/h4608;4608;the ascent of
+2Kgs;2 Rois;9;27;DBY90;en;texte_brut;;;;It was on
+2Kgs;2 Rois;9;27;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";18/h4608;4608;the ascent
+2Kgs;2 Rois;9;27;DBY90;en;texte_brut;;;;of
 2Kgs;2 Rois;9;27;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h1483;1483;Gur,
 2Kgs;2 Rois;9;27;DBY90;en;reference;"Particle ; Particle: Relative";20/h0834;834;which
 2Kgs;2 Rois;9;27;DBY90;en;texte_brut;;;;is
@@ -4882,10 +4893,11 @@
 2Kgs;2 Rois;9;31;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h0935;935;came in
 2Kgs;2 Rois;9;31;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";3/h8179;8179;at the gate,
 2Kgs;2 Rois;9;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";4/h0559;559;she said,
-2Kgs;2 Rois;9;31;DBY90;en;texte_brut;;;;Is it peace,
+2Kgs;2 Rois;9;31;DBY90;en;texte_brut;;;;Is it
+2Kgs;2 Rois;9;31;DBY90;en;reference;"Noun ; Particle: Interrogative ; Noun: Common Masculine Singular Absolute";5/h7965;7965;peace,
 2Kgs;2 Rois;9;31;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h2174;2174;Zimri,
-2Kgs;2 Rois;9;31;DBY90;en;texte_brut;;;;murderer
-2Kgs;2 Rois;9;31;DBY90;en;reference;"Noun ; Particle: Interrogative ; Noun: Common Masculine Singular Absolute";5/h7965;7965;of
+2Kgs;2 Rois;9;31;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Construct";7/h2026;2026;murderer
+2Kgs;2 Rois;9;31;DBY90;en;texte_brut;;;;of
 2Kgs;2 Rois;9;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h0113;113;his master?
 2Kgs;2 Rois;9;32;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5375;5375;And he lifted up
 2Kgs;2 Rois;9;32;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h6440;6440;his face
@@ -4945,8 +4957,7 @@
 2Kgs;2 Rois;9;35;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Dual Absolute";7/h7272;7272;and the feet,
 2Kgs;2 Rois;9;35;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct";8/h3709;3709;and the palms
 2Kgs;2 Rois;9;35;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Dual Absolute";9/h3027;3027;of the hands.
-2Kgs;2 Rois;9;36;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h7725;7725;And they came
-2Kgs;2 Rois;9;36;DBY90;en;texte_brut;;;;back
+2Kgs;2 Rois;9;36;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h7725;7725;And they came back
 2Kgs;2 Rois;9;36;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";2/h5046;5046;and told
 2Kgs;2 Rois;9;36;DBY90;en;texte_brut;;;;him.
 2Kgs;2 Rois;9;36;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";3/h0559;559;And he said,
@@ -4986,7 +4997,7 @@
 2Kgs;2 Rois;9;37;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Singular";13/h2063;2063;This
 2Kgs;2 Rois;9;37;DBY90;en;texte_brut;;;;is
 2Kgs;2 Rois;9;37;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h0348;348;Jezebel.
-2Kgs;2 Rois;10;1;DBY90;en;texte_brut;;;;Now
+2Kgs;2 Rois;10;1;DBY90;en;reference;"Preposition ; Conjunction";14/h0413;413;Now
 2Kgs;2 Rois;10;1;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";1/h0256;256;Ahab had
 2Kgs;2 Rois;10;1;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";2/h7657;7657;seventy
 2Kgs;2 Rois;10;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h1121;1121;sons
@@ -5001,7 +5012,7 @@
 2Kgs;2 Rois;10;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";11/h8269;8269;the princes
 2Kgs;2 Rois;10;1;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h3157;3157;of Jizreel,
 2Kgs;2 Rois;10;1;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";13/h2205;2205;to the elders,
-2Kgs;2 Rois;10;1;DBY90;en;reference;"Preposition ; Conjunction";14/h0413;413;and to
+2Kgs;2 Rois;10;1;DBY90;en;texte_brut;;;;and to
 2Kgs;2 Rois;10;1;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h0256;256;Ahab's
 2Kgs;2 Rois;10;1;DBY90;en;texte_brut;;;;guardians,
 2Kgs;2 Rois;10;1;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";17/h0559;559;saying,
@@ -5076,7 +5087,7 @@
 2Kgs;2 Rois;10;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";13/h5650;5650;thy servants,
 2Kgs;2 Rois;10;5;DBY90;en;texte_brut;;;;and
 2Kgs;2 Rois;10;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";19/h6213;6213;will do
-2Kgs;2 Rois;10;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";15/h3605;3605;all
+2Kgs;2 Rois;10;5;DBY90;en;texte_brut;;;;all
 2Kgs;2 Rois;10;5;DBY90;en;reference;"Particle ; Particle: Relative";16/h0834;834;that
 2Kgs;2 Rois;10;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";17/h0559;559;thou shalt bid
 2Kgs;2 Rois;10;5;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";18/h0413;413;"us;"
@@ -5084,7 +5095,7 @@
 2Kgs;2 Rois;10;5;DBY90;en;reference;"Particle ; Particle: Negative";20/h3808;3808;not
 2Kgs;2 Rois;10;5;DBY90;en;texte_brut;;;;make
 2Kgs;2 Rois;10;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";22/h0376;376;any
-2Kgs;2 Rois;10;5;DBY90;en;texte_brut;;;;one
+2Kgs;2 Rois;10;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";15/h3605;3605;one
 2Kgs;2 Rois;10;5;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Plural";21/h4427;4427;"king;"
 2Kgs;2 Rois;10;5;DBY90;en;texte_brut;;;;do what
 2Kgs;2 Rois;10;5;DBY90;en;texte_brut;;;;is
@@ -5191,7 +5202,7 @@
 2Kgs;2 Rois;10;10;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";1/h3045;3045;Know
 2Kgs;2 Rois;10;10;DBY90;en;reference;Adverb;2/h0645;645;now
 2Kgs;2 Rois;10;10;DBY90;en;reference;Conjunction;3/h3588;3588;that
-2Kgs;2 Rois;10;10;DBY90;en;texte_brut;;;;nothing
+2Kgs;2 Rois;10;10;DBY90;en;reference;"Particle ; Particle: Negative";4/h3808;3808;nothing
 2Kgs;2 Rois;10;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";5/h5307;5307;shall fall
 2Kgs;2 Rois;10;10;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute ; Suffix: Directional He";8/h0776;776;to the earth
 2Kgs;2 Rois;10;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h1697;1697;of the word
@@ -5236,7 +5247,8 @@
 2Kgs;2 Rois;10;12;DBY90;en;texte_brut;;;;was
 2Kgs;2 Rois;10;12;DBY90;en;texte_brut;;;;at
 2Kgs;2 Rois;10;12;DBY90;en;texte_brut;;;;the
-2Kgs;2 Rois;10;12;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h1044;1044, 7462;shepherds' meeting-place on
+2Kgs;2 Rois;10;12;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h1044;1044, 7462;shepherds'
+2Kgs;2 Rois;10;12;DBY90;en;texte_brut;;;;meeting-place on
 2Kgs;2 Rois;10;12;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";8/h1870;1870;the way,
 2Kgs;2 Rois;10;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h3058;3058;Jehu
 2Kgs;2 Rois;10;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h4672;4672;found
@@ -5270,11 +5282,10 @@
 2Kgs;2 Rois;10;14;DBY90;en;reference;Preposition;7/h0413;413;at
 2Kgs;2 Rois;10;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h0953;953;the well
 2Kgs;2 Rois;10;14;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h1044;1044;of the
-2Kgs;2 Rois;10;14;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h1044;1044;meeting-place,
+2Kgs;2 Rois;10;14;DBY90;en;texte_brut;;;;meeting-place,
 2Kgs;2 Rois;10;14;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";11/h0705;705;forty-two
 2Kgs;2 Rois;10;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h0376;376;"men;"
-2Kgs;2 Rois;10;14;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";14/h3808;3808;and
-2Kgs;2 Rois;10;14;DBY90;en;texte_brut;;;;he
+2Kgs;2 Rois;10;14;DBY90;en;texte_brut;;;;and he
 2Kgs;2 Rois;10;14;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";15/h7604;7604;left
 2Kgs;2 Rois;10;14;DBY90;en;texte_brut;;;;not
 2Kgs;2 Rois;10;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";16/h0376;376;one
@@ -5389,9 +5400,11 @@
 2Kgs;2 Rois;10;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";23/h6213;6213;did
 2Kgs;2 Rois;10;19;DBY90;en;texte_brut;;;;it
 2Kgs;2 Rois;10;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";24/h6122;6122;in subtilty,
-2Kgs;2 Rois;10;19;DBY90;en;reference;Preposition;25/h4616;4616;in order
-2Kgs;2 Rois;10;19;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Construct";26/h0006;6;that he might
-2Kgs;2 Rois;10;19;DBY90;en;texte_brut;;;;bring destruction upon
+2Kgs;2 Rois;10;19;DBY90;en;texte_brut;;;;in order
+2Kgs;2 Rois;10;19;DBY90;en;texte_brut;;;;that he might
+2Kgs;2 Rois;10;19;DBY90;en;reference;Preposition;25/h4616;4616;bring
+2Kgs;2 Rois;10;19;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Construct";26/h0006;6;destruction
+2Kgs;2 Rois;10;19;DBY90;en;texte_brut;;;;upon
 2Kgs;2 Rois;10;19;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";27/h5647;5647;the servants
 2Kgs;2 Rois;10;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";28/h1168;1168;of Baal.
 2Kgs;2 Rois;10;20;DBY90;en;texte_brut;;;;And
@@ -5444,12 +5457,12 @@
 2Kgs;2 Rois;10;22;DBY90;en;texte_brut;;;;them
 2Kgs;2 Rois;10;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";10/h3318;3318;forth
 2Kgs;2 Rois;10;22;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h4403;4403;vestments.
-2Kgs;2 Rois;10;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0935;935;And
+2Kgs;2 Rois;10;23;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;10;23;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3058;3058;Jehu
 2Kgs;2 Rois;10;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";3/h3082;3082;and Jehonadab
 2Kgs;2 Rois;10;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h1121;1121;the son
 2Kgs;2 Rois;10;23;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h7394;7394;of Rechab
-2Kgs;2 Rois;10;23;DBY90;en;texte_brut;;;;entered
+2Kgs;2 Rois;10;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0935;935;entered
 2Kgs;2 Rois;10;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h1004;1004;into the house
 2Kgs;2 Rois;10;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";7/h1168;1168;of Baal,
 2Kgs;2 Rois;10;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h0559;559;and said
@@ -5579,7 +5592,7 @@
 2Kgs;2 Rois;10;30;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3058;3058;Jehu,
 2Kgs;2 Rois;10;30;DBY90;en;reference;Conjunction;5/h3282;3282, 834;Because
 2Kgs;2 Rois;10;30;DBY90;en;texte_brut;;;;thou hast
-2Kgs;2 Rois;10;30;DBY90;en;texte_brut;;;;executed
+2Kgs;2 Rois;10;30;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";7/h6213;6213;executed
 2Kgs;2 Rois;10;30;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 2nd Person Masculine Singular";6/h2895;2895;well
 2Kgs;2 Rois;10;30;DBY90;en;texte_brut;;;;that which is
 2Kgs;2 Rois;10;30;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";8/h3477;3477;right
@@ -5639,7 +5652,7 @@
 2Kgs;2 Rois;10;32;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";9/h3605;3605;in all
 2Kgs;2 Rois;10;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h1366;1366;the borders
 2Kgs;2 Rois;10;32;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3478;3478;"of Israel;"
-2Kgs;2 Rois;10;33;DBY90;en;reference;Preposition;1/h4480;4480;from
+2Kgs;2 Rois;10;33;DBY90;en;texte_brut;;;;from
 2Kgs;2 Rois;10;33;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;10;33;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";2/h3383;3383;Jordan
 2Kgs;2 Rois;10;33;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h4217;4217, 8121;eastward,
@@ -5656,7 +5669,7 @@
 2Kgs;2 Rois;10;33;DBY90;en;reference;Preposition;12/h5921;5921;by
 2Kgs;2 Rois;10;33;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";13/h5158;5158;the river
 2Kgs;2 Rois;10;33;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h0769;769;Arnon,
-2Kgs;2 Rois;10;33;DBY90;en;texte_brut;;;;both
+2Kgs;2 Rois;10;33;DBY90;en;reference;Preposition;1/h4480;4480;both
 2Kgs;2 Rois;10;33;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Proper Name";15/h1568;1568;Gilead
 2Kgs;2 Rois;10;33;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Proper Name";16/h1316;1316;and Bashan.
 2Kgs;2 Rois;10;34;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";1/h3499;3499;And the rest
@@ -5710,8 +5723,8 @@
 2Kgs;2 Rois;11;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";8/h6965;6965;she rose up
 2Kgs;2 Rois;11;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";9/h0006;6;and destroyed
 2Kgs;2 Rois;11;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h3605;3605;all
-2Kgs;2 Rois;11;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";12/h4467;4467;the
-2Kgs;2 Rois;11;1;DBY90;en;texte_brut;;;;royal
+2Kgs;2 Rois;11;1;DBY90;en;texte_brut;;;;the
+2Kgs;2 Rois;11;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";12/h4467;4467;royal
 2Kgs;2 Rois;11;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h2233;2233;seed.
 2Kgs;2 Rois;11;2;DBY90;en;texte_brut;;;;But
 2Kgs;2 Rois;11;2;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3089;3089;Jehosheba,
@@ -5834,13 +5847,15 @@
 2Kgs;2 Rois;11;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h3027;3027;"in his hand;"
 2Kgs;2 Rois;11;8;DBY90;en;reference;"Verb ; Conjunction ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";7/h0935;935;and he that comes
 2Kgs;2 Rois;11;8;DBY90;en;reference;Preposition;8/h0413;413;within
-2Kgs;2 Rois;11;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";9/h7713;7713;the ranks
-2Kgs;2 Rois;11;8;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";10/h4191;4191;"shall be put to death;"
+2Kgs;2 Rois;11;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";9/h7713;7713;the ranks shall
+2Kgs;2 Rois;11;8;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";10/h4191;4191;"be put to death;"
 2Kgs;2 Rois;11;8;DBY90;en;texte_brut;;;;and ye shall be
 2Kgs;2 Rois;11;8;DBY90;en;reference;Preposition;12/h0854;854;with
 2Kgs;2 Rois;11;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";13/h4428;4428;the king
 2Kgs;2 Rois;11;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h3318;3318;when he goes out
-2Kgs;2 Rois;11;8;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Infinitive Construct";15/h0935;935;and when he comes in.
+2Kgs;2 Rois;11;8;DBY90;en;texte_brut;;;;and
+2Kgs;2 Rois;11;8;DBY90;en;texte_brut;;;;when
+2Kgs;2 Rois;11;8;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Infinitive Construct";15/h0935;935;he comes in.
 2Kgs;2 Rois;11;9;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;11;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h8269;8269;the captains
 2Kgs;2 Rois;11;9;DBY90;en;texte_brut;;;;of
@@ -5866,10 +5881,10 @@
 2Kgs;2 Rois;11;9;DBY90;en;reference;Preposition;18/h0413;413;to
 2Kgs;2 Rois;11;9;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h3077;3077;Jehoiada
 2Kgs;2 Rois;11;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";20/h3548;3548;the priest.
-2Kgs;2 Rois;11;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5414;5414;And
+2Kgs;2 Rois;11;10;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;11;10;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;11;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h3548;3548;priest
-2Kgs;2 Rois;11;10;DBY90;en;texte_brut;;;;gave
+2Kgs;2 Rois;11;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5414;5414;gave
 2Kgs;2 Rois;11;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";3/h8269;8269;to the captains
 2Kgs;2 Rois;11;10;DBY90;en;texte_brut;;;;of the
 2Kgs;2 Rois;11;10;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Cardinal Number Both Plural Absolute";4/h3967;3967;hundreds
@@ -5896,11 +5911,11 @@
 2Kgs;2 Rois;11;11;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Feminine Singular Absolute";8/h3233;3233;the right
 2Kgs;2 Rois;11;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";6/h3802;3802;side
 2Kgs;2 Rois;11;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h1004;1004;of the house
-2Kgs;2 Rois;11;11;DBY90;en;reference;Preposition;9/h5704;5704;to
+2Kgs;2 Rois;11;11;DBY90;en;texte_brut;;;;to
 2Kgs;2 Rois;11;11;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Feminine Singular Absolute";12/h8042;8042;the left
 2Kgs;2 Rois;11;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";10/h3802;3802;side
 2Kgs;2 Rois;11;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h1004;1004;of the house,
-2Kgs;2 Rois;11;11;DBY90;en;texte_brut;;;;toward
+2Kgs;2 Rois;11;11;DBY90;en;reference;Preposition;9/h5704;5704;toward
 2Kgs;2 Rois;11;11;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";13/h4196;4196;the altar
 2Kgs;2 Rois;11;11;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";14/h1004;1004;and the house.
 2Kgs;2 Rois;11;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3318;3318;And he brought forth
@@ -5940,9 +5955,10 @@
 2Kgs;2 Rois;11;14;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";2/h2009;2009;behold,
 2Kgs;2 Rois;11;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h4428;4428;the king
 2Kgs;2 Rois;11;14;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";4/h5975;5975;stood
-2Kgs;2 Rois;11;14;DBY90;en;reference;Preposition;5/h5921;5921;on
-2Kgs;2 Rois;11;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h5982;5982;the
-2Kgs;2 Rois;11;14;DBY90;en;texte_brut;;;;dais, according to the custom,
+2Kgs;2 Rois;11;14;DBY90;en;texte_brut;;;;on
+2Kgs;2 Rois;11;14;DBY90;en;texte_brut;;;;the dais,
+2Kgs;2 Rois;11;14;DBY90;en;reference;Preposition;5/h5921;5921;according to
+2Kgs;2 Rois;11;14;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";7/h4941;4941;the custom,
 2Kgs;2 Rois;11;14;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";8/h8269;8269;and the princes
 2Kgs;2 Rois;11;14;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";9/h2689;2689;and the trumpeters
 2Kgs;2 Rois;11;14;DBY90;en;texte_brut;;;;were
@@ -5967,7 +5983,10 @@
 2Kgs;2 Rois;11;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6680;6680;commanded
 2Kgs;2 Rois;11;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";4/h8269;8269;the captains
 2Kgs;2 Rois;11;15;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Cardinal Number Both Plural Absolute";5/h3967;3967;of the hundreds
-2Kgs;2 Rois;11;15;DBY90;en;texte_brut;;;;that were set over the
+2Kgs;2 Rois;11;15;DBY90;en;texte_brut;;;;that were
+2Kgs;2 Rois;11;15;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Construct";6/h6485;6485;set
+2Kgs;2 Rois;11;15;DBY90;en;texte_brut;;;;over
+2Kgs;2 Rois;11;15;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;11;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h2428;2428;host,
 2Kgs;2 Rois;11;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h0559;559;and said
 2Kgs;2 Rois;11;15;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";9/h0413;413;to them,
@@ -5995,9 +6014,9 @@
 2Kgs;2 Rois;11;16;DBY90;en;texte_brut;;;;her,
 2Kgs;2 Rois;11;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";3/h0935;935;and she went
 2Kgs;2 Rois;11;16;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";4/h1870;1870;by the way
-2Kgs;2 Rois;11;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h3996;3996;by which
+2Kgs;2 Rois;11;16;DBY90;en;texte_brut;;;;by which
 2Kgs;2 Rois;11;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";6/h5483;5483;the horses
-2Kgs;2 Rois;11;16;DBY90;en;texte_brut;;;;entered
+2Kgs;2 Rois;11;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h3996;3996;entered
 2Kgs;2 Rois;11;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h4428;4428;the king's
 2Kgs;2 Rois;11;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h1004;1004;house,
 2Kgs;2 Rois;11;16;DBY90;en;texte_brut;;;;and
@@ -6014,7 +6033,9 @@
 2Kgs;2 Rois;11;17;DBY90;en;reference;"Preposition ; Conjunction";8/h0996;996;and
 2Kgs;2 Rois;11;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h5971;5971;the people,
 2Kgs;2 Rois;11;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";10/h1961;1961;that they should be
-2Kgs;2 Rois;11;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";12/h3068;3068;"the people of Jehovah;"
+2Kgs;2 Rois;11;17;DBY90;en;texte_brut;;;;the
+2Kgs;2 Rois;11;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";11/h5971;5971;people
+2Kgs;2 Rois;11;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";12/h3068;3068;"of Jehovah;"
 2Kgs;2 Rois;11;17;DBY90;en;texte_brut;;;;and
 2Kgs;2 Rois;11;17;DBY90;en;reference;"Preposition ; Conjunction";13/h0996;996;between
 2Kgs;2 Rois;11;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h4428;4428;the king
@@ -6087,7 +6108,9 @@
 2Kgs;2 Rois;11;20;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";5/h5892;5892;and the city
 2Kgs;2 Rois;11;20;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";6/h8252;8252;"was quiet;"
 2Kgs;2 Rois;11;20;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";7/h0853;853;and
-2Kgs;2 Rois;11;20;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";9/h4191;4191;they had slain
+2Kgs;2 Rois;11;20;DBY90;en;texte_brut;;;;they
+2Kgs;2 Rois;11;20;DBY90;en;texte_brut;;;;had
+2Kgs;2 Rois;11;20;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";9/h4191;4191;slain
 2Kgs;2 Rois;11;20;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h6271;6271;Athaliah
 2Kgs;2 Rois;11;20;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";10/h2719;2719;with the sword
 2Kgs;2 Rois;11;20;DBY90;en;mot_ajoute;;;;[beside]
@@ -6105,7 +6128,9 @@
 2Kgs;2 Rois;12;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h3058;3058;of Jehu,
 2Kgs;2 Rois;12;1;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3060;3060;Jehoash
 2Kgs;2 Rois;12;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h4427;4427;"began to reign;"
-2Kgs;2 Rois;12;1;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Both Plural Absolute";6/h0705;705;and he reigned forty
+2Kgs;2 Rois;12;1;DBY90;en;texte_brut;;;;and he
+2Kgs;2 Rois;12;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";8/h4427;4427;reigned
+2Kgs;2 Rois;12;1;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Both Plural Absolute";6/h0705;705;forty
 2Kgs;2 Rois;12;1;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h8141;8141;years
 2Kgs;2 Rois;12;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";9/h3389;3389;"in Jerusalem;"
 2Kgs;2 Rois;12;1;DBY90;en;texte_brut;;;;and
@@ -6235,8 +6260,7 @@
 2Kgs;2 Rois;12;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h3701;3701;money
 2Kgs;2 Rois;12;8;DBY90;en;reference;Preposition;6/h0854;854;of
 2Kgs;2 Rois;12;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h5971;5971;the people,
-2Kgs;2 Rois;12;8;DBY90;en;reference;"Particle ; Conjunction ; Preposition ; Particle: Negative";8/h1115;1115;and that
-2Kgs;2 Rois;12;8;DBY90;en;texte_brut;;;;they should only
+2Kgs;2 Rois;12;8;DBY90;en;texte_brut;;;;and that they should only
 2Kgs;2 Rois;12;8;DBY90;en;reference;"Verb ; Verb: Piel Infinitive Construct";9/h2388;2388;repair
 2Kgs;2 Rois;12;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h0919;919;the breaches
 2Kgs;2 Rois;12;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h1004;1004;of the house.
@@ -6297,7 +6321,10 @@
 2Kgs;2 Rois;12;11;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct";5/h3027;3027;the hands
 2Kgs;2 Rois;12;11;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";6/h6213;6213;of them that did
 2Kgs;2 Rois;12;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";7/h4399;4399;the work,
-2Kgs;2 Rois;12;11;DBY90;en;texte_brut;;;;who were appointed over the
+2Kgs;2 Rois;12;11;DBY90;en;texte_brut;;;;who
+2Kgs;2 Rois;12;11;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Haphel Participle Passive Masculine Plural Absolute";8/h6485;6485;were appointed
+2Kgs;2 Rois;12;11;DBY90;en;texte_brut;;;;over
+2Kgs;2 Rois;12;11;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;12;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h1004;1004;house
 2Kgs;2 Rois;12;11;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3068;3068;"of Jehovah;"
 2Kgs;2 Rois;12;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal 3rd Person Masculine Singular";11/h3318;3318;and they laid it out
@@ -6357,7 +6384,7 @@
 2Kgs;2 Rois;12;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h1004;1004;the house
 2Kgs;2 Rois;12;14;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;of Jehovah
 2Kgs;2 Rois;12;14;DBY90;en;texte_brut;;;;with it.
-2Kgs;2 Rois;12;15;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";1/h3808;3808;And
+2Kgs;2 Rois;12;15;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;12;15;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural";2/h2803;2803;they did not reckon
 2Kgs;2 Rois;12;15;DBY90;en;reference;"Particle ; Particle: Direct Object Marker";3/h0853;853;with
 2Kgs;2 Rois;12;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";4/h0376;376;the men
@@ -6376,7 +6403,7 @@
 2Kgs;2 Rois;12;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h3701;3701;money
 2Kgs;2 Rois;12;16;DBY90;en;texte_brut;;;;of trespass-offerings,
 2Kgs;2 Rois;12;16;DBY90;en;texte_brut;;;;and
-2Kgs;2 Rois;12;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";4/h2399;2399;the
+2Kgs;2 Rois;12;16;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;12;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";3/h3701;3701;money
 2Kgs;2 Rois;12;16;DBY90;en;texte_brut;;;;of sin-offerings,
 2Kgs;2 Rois;12;16;DBY90;en;texte_brut;;;;was
@@ -6518,8 +6545,7 @@
 2Kgs;2 Rois;13;2;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";11/h2398;2398;"to sin;"
 2Kgs;2 Rois;13;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";14/h5493;5493;he departed
 2Kgs;2 Rois;13;2;DBY90;en;reference;"Particle ; Particle: Negative";13/h3808;3808;not
-2Kgs;2 Rois;13;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";15/h4480;4480;from
-2Kgs;2 Rois;13;2;DBY90;en;texte_brut;;;;them.
+2Kgs;2 Rois;13;2;DBY90;en;texte_brut;;;;from them.
 2Kgs;2 Rois;13;3;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;13;3;DBY90;en;reference;"Particle ; Particle: Affirmation";2/h0639;639;the anger
 2Kgs;2 Rois;13;3;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;of Jehovah
@@ -6660,7 +6686,7 @@
 2Kgs;2 Rois;13;11;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;"of Jehovah;"
 2Kgs;2 Rois;13;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";6/h5493;5493;he departed
 2Kgs;2 Rois;13;11;DBY90;en;reference;"Particle ; Particle: Negative";5/h3808;3808;not
-2Kgs;2 Rois;13;11;DBY90;en;texte_brut;;;;from any of
+2Kgs;2 Rois;13;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";7/h3605;3605;from any of
 2Kgs;2 Rois;13;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";8/h2403;2403;the sins
 2Kgs;2 Rois;13;11;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3379;3379;of Jeroboam
 2Kgs;2 Rois;13;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h1121;1121;the son
@@ -6679,8 +6705,7 @@
 2Kgs;2 Rois;13;12;DBY90;en;reference;"Particle ; Particle: Relative";5/h0834;834;that
 2Kgs;2 Rois;13;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";6/h6213;6213;he did,
 2Kgs;2 Rois;13;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h1369;1369;and his might
-2Kgs;2 Rois;13;12;DBY90;en;texte_brut;;;;with
-2Kgs;2 Rois;13;12;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;which
+2Kgs;2 Rois;13;12;DBY90;en;texte_brut;;;;with which
 2Kgs;2 Rois;13;12;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";9/h3898;3898;he fought
 2Kgs;2 Rois;13;12;DBY90;en;reference;Preposition;10/h5973;5973;against
 2Kgs;2 Rois;13;12;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h0558;558;Amaziah
@@ -6715,8 +6740,7 @@
 2Kgs;2 Rois;13;14;DBY90;en;texte_brut;;;;fell
 2Kgs;2 Rois;13;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h2470;2470;sick
 2Kgs;2 Rois;13;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h2483;2483;of his sickness
-2Kgs;2 Rois;13;14;DBY90;en;texte_brut;;;;in
-2Kgs;2 Rois;13;14;DBY90;en;reference;"Particle ; Particle: Relative";4/h0834;834;which
+2Kgs;2 Rois;13;14;DBY90;en;texte_brut;;;;in which
 2Kgs;2 Rois;13;14;DBY90;en;texte_brut;;;;he
 2Kgs;2 Rois;13;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";5/h4191;4191;died.
 2Kgs;2 Rois;13;14;DBY90;en;texte_brut;;;;And
@@ -6895,9 +6919,7 @@
 2Kgs;2 Rois;13;23;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";17/h7993;7993;cast them
 2Kgs;2 Rois;13;23;DBY90;en;reference;Preposition;18/h5921;5921;from
 2Kgs;2 Rois;13;23;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";19/h6440;6440;his presence
-2Kgs;2 Rois;13;23;DBY90;en;texte_brut;;;;up
-2Kgs;2 Rois;13;23;DBY90;en;reference;Preposition;20/h5704;5704;to
-2Kgs;2 Rois;13;23;DBY90;en;texte_brut;;;;that time.
+2Kgs;2 Rois;13;23;DBY90;en;texte_brut;;;;up to that time.
 2Kgs;2 Rois;13;24;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;13;24;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h2371;2371;Hazael
 2Kgs;2 Rois;13;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h4428;4428;king
@@ -6979,7 +7001,7 @@
 2Kgs;2 Rois;14;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h0001;1;his father:
 2Kgs;2 Rois;14;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";11/h6213;6213;he did
 2Kgs;2 Rois;14;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";9/h3605;3605;according to all
-2Kgs;2 Rois;14;3;DBY90;en;reference;"Particle ; Particle: Relative";10/h0834;834;that
+2Kgs;2 Rois;14;3;DBY90;en;texte_brut;;;;that
 2Kgs;2 Rois;14;3;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h3101;3101;Joash
 2Kgs;2 Rois;14;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";13/h0001;1;his father
 2Kgs;2 Rois;14;3;DBY90;en;texte_brut;;;;had
@@ -6990,7 +7012,7 @@
 2Kgs;2 Rois;14;4;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;not
 2Kgs;2 Rois;14;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h5493;5493;removed:
 2Kgs;2 Rois;14;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h5971;5971;the people
-2Kgs;2 Rois;14;4;DBY90;en;texte_brut;;;;still
+2Kgs;2 Rois;14;4;DBY90;en;reference;Adverb;5/h5750;5750;still
 2Kgs;2 Rois;14;4;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Absolute";7/h2076;2076;sacrificed
 2Kgs;2 Rois;14;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Participle Active Masculine Plural Absolute";8/h6999;6999;and burned incense
 2Kgs;2 Rois;14;4;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Plural Absolute";9/h1116;1116;on the high places.
@@ -7011,9 +7033,11 @@
 2Kgs;2 Rois;14;6;DBY90;en;texte_brut;;;;those that
 2Kgs;2 Rois;14;6;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Plural Absolute";3/h5221;5221;smote
 2Kgs;2 Rois;14;6;DBY90;en;mot_ajoute;;;;[him]
-2Kgs;2 Rois;14;6;DBY90;en;texte_brut;;;;he did
+2Kgs;2 Rois;14;6;DBY90;en;texte_brut;;;;he
+2Kgs;2 Rois;14;6;DBY90;en;texte_brut;;;;did
 2Kgs;2 Rois;14;6;DBY90;en;reference;"Particle ; Particle: Negative";4/h3808;3808;not
-2Kgs;2 Rois;14;6;DBY90;en;texte_brut;;;;"put to death;"
+2Kgs;2 Rois;14;6;DBY90;en;texte_brut;;;;put to
+2Kgs;2 Rois;14;6;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";5/h4191;4191;"death;"
 2Kgs;2 Rois;14;6;DBY90;en;reference;"Verb ; Preposition: Definite Article ; Verb: Qal Participle Passive Masculine Singular Absolute";6/h3789;3789;according to that which is written
 2Kgs;2 Rois;14;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";7/h5612;5612;in the book
 2Kgs;2 Rois;14;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";8/h8451;8451;of the law
@@ -7046,8 +7070,8 @@
 2Kgs;2 Rois;14;7;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Construct";6/h6235;6235;ten
 2Kgs;2 Rois;14;7;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";7/h0505;505;thousand,
 2Kgs;2 Rois;14;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";8/h8610;8610;and took
-2Kgs;2 Rois;14;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";9/h5554;5554;Sela in the
-2Kgs;2 Rois;14;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";10/h4421;4421;war,
+2Kgs;2 Rois;14;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";9/h5554;5554;Sela
+2Kgs;2 Rois;14;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";10/h4421;4421;in the war,
 2Kgs;2 Rois;14;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h7121;7121;and called
 2Kgs;2 Rois;14;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";12/h8034;8034;the name of it
 2Kgs;2 Rois;14;7;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3371;3371;Joktheel
@@ -7113,14 +7137,15 @@
 2Kgs;2 Rois;14;10;DBY90;en;texte_brut;;;;thy
 2Kgs;2 Rois;14;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h3820;3820;heart
 2Kgs;2 Rois;14;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular ; Suffix: Pronominal 2nd Person Masculine Singular";4/h5375;5375;has lifted thee up:
-2Kgs;2 Rois;14;10;DBY90;en;reference;"Verb ; Verb: Niphal Imperative 2nd Person Masculine Singular";6/h3513;3513;boast thyself,
+2Kgs;2 Rois;14;10;DBY90;en;reference;"Verb ; Verb: Niphal Imperative 2nd Person Masculine Singular";6/h3513;3513;boast
+2Kgs;2 Rois;14;10;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";13/h0859;859;thyself,
 2Kgs;2 Rois;14;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";7/h3427;3427;and abide
 2Kgs;2 Rois;14;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";8/h1004;1004;"at home;"
 2Kgs;2 Rois;14;10;DBY90;en;reference;"Particle ; Conjunction ; Preposition ; Particle: Interrogative";9/h4100;4100;for why
-2Kgs;2 Rois;14;10;DBY90;en;reference;"Verb ; Verb: Hithpael Imperfect (yiqtol) 2nd Person Masculine Singular";10/h1624;1624;shouldest thou
-2Kgs;2 Rois;14;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";11/h7451;7451;contend with misfortune,
+2Kgs;2 Rois;14;10;DBY90;en;reference;"Verb ; Verb: Hithpael Imperfect (yiqtol) 2nd Person Masculine Singular";10/h1624;1624;shouldest thou contend
+2Kgs;2 Rois;14;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";11/h7451;7451;with misfortune,
 2Kgs;2 Rois;14;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Singular";12/h5307;5307;that thou shouldest fall,
-2Kgs;2 Rois;14;10;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";13/h0859;859;thou,
+2Kgs;2 Rois;14;10;DBY90;en;texte_brut;;;;thou,
 2Kgs;2 Rois;14;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";14/h3063;3063;and Judah
 2Kgs;2 Rois;14;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Feminine Singular";15/h5973;5973;with thee?
 2Kgs;2 Rois;14;11;DBY90;en;texte_brut;;;;But
@@ -7337,7 +7362,7 @@
 2Kgs;2 Rois;14;24;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;of Jehovah:
 2Kgs;2 Rois;14;24;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";6/h5493;5493;he departed
 2Kgs;2 Rois;14;24;DBY90;en;reference;"Particle ; Particle: Negative";5/h3808;3808;not
-2Kgs;2 Rois;14;24;DBY90;en;texte_brut;;;;from any of
+2Kgs;2 Rois;14;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";7/h3605;3605;from any of
 2Kgs;2 Rois;14;24;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";8/h2403;2403;the sins
 2Kgs;2 Rois;14;24;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3379;3379;of Jeroboam
 2Kgs;2 Rois;14;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h1121;1121;the son
@@ -7365,7 +7390,9 @@
 2Kgs;2 Rois;14;25;DBY90;en;texte_brut;;;;through
 2Kgs;2 Rois;14;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";17/h5650;5650;his servant
 2Kgs;2 Rois;14;25;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h3124;3124;Jonah
-2Kgs;2 Rois;14;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";19/h1121;1121;the prophet, the son
+2Kgs;2 Rois;14;25;DBY90;en;texte_brut;;;;the
+2Kgs;2 Rois;14;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";21/h5030;5030;prophet,
+2Kgs;2 Rois;14;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";19/h1121;1121;the son
 2Kgs;2 Rois;14;25;DBY90;en;reference;"Noun ; Noun: Proper Name";20/h0573;573;of Amittai,
 2Kgs;2 Rois;14;25;DBY90;en;reference;"Particle ; Particle: Relative";22/h0834;834;who
 2Kgs;2 Rois;14;25;DBY90;en;texte_brut;;;;was
@@ -7415,14 +7442,15 @@
 2Kgs;2 Rois;14;28;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";9/h3898;3898;he warred,
 2Kgs;2 Rois;14;28;DBY90;en;reference;"Particle ; Conjunction ; Particle: Relative";10/h0834;834;and how
 2Kgs;2 Rois;14;28;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";11/h7725;7725;he recovered
-2Kgs;2 Rois;14;28;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h2574;2574;for
+2Kgs;2 Rois;14;28;DBY90;en;texte_brut;;;;for
 2Kgs;2 Rois;14;28;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";16/h3478;3478;Israel
 2Kgs;2 Rois;14;28;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";13/h0853;853;that
 2Kgs;2 Rois;14;28;DBY90;en;mot_ajoute;;;;[which had belonged]
 2Kgs;2 Rois;14;28;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";15/h3063;3063;to Judah
 2Kgs;2 Rois;14;28;DBY90;en;texte_brut;;;;in
 2Kgs;2 Rois;14;28;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h1834;1834;Damascus
-2Kgs;2 Rois;14;28;DBY90;en;texte_brut;;;;and in Hamath,
+2Kgs;2 Rois;14;28;DBY90;en;texte_brut;;;;and in
+2Kgs;2 Rois;14;28;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h2574;2574;Hamath,
 2Kgs;2 Rois;14;28;DBY90;en;texte_brut;;;;are
 2Kgs;2 Rois;14;28;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";18/h1992;1992;they
 2Kgs;2 Rois;14;28;DBY90;en;reference;"Particle ; Particle: Interrogative ; Particle: Negative";17/h3808;3808;not
@@ -7491,7 +7519,7 @@
 2Kgs;2 Rois;15;4;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;not
 2Kgs;2 Rois;15;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h5493;5493;removed:
 2Kgs;2 Rois;15;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h5971;5971;the people
-2Kgs;2 Rois;15;4;DBY90;en;texte_brut;;;;still
+2Kgs;2 Rois;15;4;DBY90;en;reference;Adverb;5/h5750;5750;still
 2Kgs;2 Rois;15;4;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Absolute";7/h2076;2076;sacrificed
 2Kgs;2 Rois;15;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Participle Active Masculine Plural Absolute";8/h6999;6999;and burned incense
 2Kgs;2 Rois;15;4;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Plural Absolute";9/h1116;1116;on the high places.
@@ -7567,7 +7595,7 @@
 2Kgs;2 Rois;15;9;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";2/h7451;7451;evil
 2Kgs;2 Rois;15;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct";3/h5869;5869;in the sight
 2Kgs;2 Rois;15;9;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;of Jehovah,
-2Kgs;2 Rois;15;9;DBY90;en;texte_brut;;;;according
+2Kgs;2 Rois;15;9;DBY90;en;reference;"Particle ; Particle: Relative";14/h0834;834;according
 2Kgs;2 Rois;15;9;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";5/h0834;834;as
 2Kgs;2 Rois;15;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0001;1;his fathers
 2Kgs;2 Rois;15;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";6/h6213;6213;had done:
@@ -7577,7 +7605,7 @@
 2Kgs;2 Rois;15;9;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3379;3379;of Jeroboam
 2Kgs;2 Rois;15;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h1121;1121;the son
 2Kgs;2 Rois;15;9;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h5028;5028;of Nebat,
-2Kgs;2 Rois;15;9;DBY90;en;reference;"Particle ; Particle: Relative";14/h0834;834;who
+2Kgs;2 Rois;15;9;DBY90;en;texte_brut;;;;who
 2Kgs;2 Rois;15;9;DBY90;en;texte_brut;;;;made
 2Kgs;2 Rois;15;9;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h3478;3478;Israel
 2Kgs;2 Rois;15;9;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";15/h2398;2398;to sin.
@@ -8003,7 +8031,7 @@
 2Kgs;2 Rois;15;35;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;not
 2Kgs;2 Rois;15;35;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h5493;5493;removed:
 2Kgs;2 Rois;15;35;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h5971;5971;the people
-2Kgs;2 Rois;15;35;DBY90;en;texte_brut;;;;still
+2Kgs;2 Rois;15;35;DBY90;en;reference;Adverb;5/h5750;5750;still
 2Kgs;2 Rois;15;35;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Absolute";7/h2076;2076;sacrificed
 2Kgs;2 Rois;15;35;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Participle Active Masculine Plural Absolute";8/h6999;6999;and burned incense
 2Kgs;2 Rois;15;35;DBY90;en;texte_brut;;;;on
@@ -8100,7 +8128,7 @@
 2Kgs;2 Rois;16;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";2/h1870;1870;in the way
 2Kgs;2 Rois;16;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";3/h4428;4428;of the kings
 2Kgs;2 Rois;16;3;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3478;3478;of Israel,
-2Kgs;2 Rois;16;3;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";5/h1571;1571;and
+2Kgs;2 Rois;16;3;DBY90;en;texte_brut;;;;and
 2Kgs;2 Rois;16;3;DBY90;en;texte_brut;;;;even caused
 2Kgs;2 Rois;16;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h1121;1121;his son
 2Kgs;2 Rois;16;3;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";7/h5674;5674;to pass
@@ -8141,9 +8169,7 @@
 2Kgs;2 Rois;16;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";13/h6696;6696;and they besieged
 2Kgs;2 Rois;16;5;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h0271;271;Ahaz,
 2Kgs;2 Rois;16;5;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";15/h3808;3808;but
-2Kgs;2 Rois;16;5;DBY90;en;texte_brut;;;;were unable
-2Kgs;2 Rois;16;5;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";17/h3898;3898;to
-2Kgs;2 Rois;16;5;DBY90;en;texte_brut;;;;conquer
+2Kgs;2 Rois;16;5;DBY90;en;texte_brut;;;;were unable to conquer
 2Kgs;2 Rois;16;5;DBY90;en;texte_brut;;;;him.
 2Kgs;2 Rois;16;6;DBY90;en;texte_brut;;;;At
 2Kgs;2 Rois;16;6;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Feminine Singular";2/h1931;1931;that
@@ -8186,7 +8212,8 @@
 2Kgs;2 Rois;16;7;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Construct";17/h3709;3709;and out of the hand
 2Kgs;2 Rois;16;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";18/h4428;4428;of the king
 2Kgs;2 Rois;16;7;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h3478;3478;of Israel,
-2Kgs;2 Rois;16;7;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";20/h6965;6965;who have risen up
+2Kgs;2 Rois;16;7;DBY90;en;texte_brut;;;;who have
+2Kgs;2 Rois;16;7;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";20/h6965;6965;risen up
 2Kgs;2 Rois;16;7;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";21/h5921;5921;against me.
 2Kgs;2 Rois;16;8;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;16;8;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0271;271;Ahaz
@@ -8288,8 +8315,7 @@
 2Kgs;2 Rois;16;12;DBY90;en;reference;Preposition;9/h5921;5921;to
 2Kgs;2 Rois;16;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";10/h4196;4196;the altar,
 2Kgs;2 Rois;16;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h5927;5927;and offered
-2Kgs;2 Rois;16;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";12/h5921;5921;upon
-2Kgs;2 Rois;16;12;DBY90;en;texte_brut;;;;it.
+2Kgs;2 Rois;16;12;DBY90;en;texte_brut;;;;upon it.
 2Kgs;2 Rois;16;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6999;6999;And he burned
 2Kgs;2 Rois;16;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h5930;5930;his burnt-offering
 2Kgs;2 Rois;16;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";3/h0853;853;and
@@ -8310,9 +8336,11 @@
 2Kgs;2 Rois;16;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Construct";2/h4196;4196;altar
 2Kgs;2 Rois;16;14;DBY90;en;reference;"Particle ; Particle: Relative";4/h0834;834;which
 2Kgs;2 Rois;16;14;DBY90;en;texte_brut;;;;was
-2Kgs;2 Rois;16;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";5/h6440;6440;before
+2Kgs;2 Rois;16;14;DBY90;en;texte_brut;;;;before
 2Kgs;2 Rois;16;14;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;Jehovah,
-2Kgs;2 Rois;16;14;DBY90;en;texte_brut;;;;he brought forward
+2Kgs;2 Rois;16;14;DBY90;en;texte_brut;;;;he
+2Kgs;2 Rois;16;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h7126;7126;brought
+2Kgs;2 Rois;16;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";5/h6440;6440;forward
 2Kgs;2 Rois;16;14;DBY90;en;reference;Preposition;8/h0854;854;from
 2Kgs;2 Rois;16;14;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";9/h6440;6440;the forefront
 2Kgs;2 Rois;16;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";10/h1004;1004;of the house,
@@ -8377,7 +8405,7 @@
 2Kgs;2 Rois;16;15;DBY90;en;texte_brut;;;;for me
 2Kgs;2 Rois;16;15;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";39/h1239;1239;to inquire
 2Kgs;2 Rois;16;15;DBY90;en;mot_ajoute;;;;[by].
-2Kgs;2 Rois;16;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6213;6213;And
+2Kgs;2 Rois;16;16;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;16;16;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0223;223;Urijah
 2Kgs;2 Rois;16;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h3548;3548;the priest
 2Kgs;2 Rois;16;16;DBY90;en;texte_brut;;;;did
@@ -8409,7 +8437,9 @@
 2Kgs;2 Rois;16;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";17/h5414;5414;and put
 2Kgs;2 Rois;16;17;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Singular";18/h0853;853;it
 2Kgs;2 Rois;16;17;DBY90;en;reference;Preposition;19/h5921;5921;upon
-2Kgs;2 Rois;16;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";20/h4837;4837;a stone pavement.
+2Kgs;2 Rois;16;17;DBY90;en;texte_brut;;;;a
+2Kgs;2 Rois;16;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";21/h0068;68;stone
+2Kgs;2 Rois;16;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";20/h4837;4837;pavement.
 2Kgs;2 Rois;16;18;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";1/h0853;853;And
 2Kgs;2 Rois;16;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h4329;4329;the covered
 2Kgs;2 Rois;16;18;DBY90;en;texte_brut;;;;way of
@@ -8424,8 +8454,7 @@
 2Kgs;2 Rois;16;18;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";11/h5437;5437;turned
 2Kgs;2 Rois;16;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h1004;1004;from the house
 2Kgs;2 Rois;16;18;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3068;3068;of Jehovah
-2Kgs;2 Rois;16;18;DBY90;en;texte_brut;;;;on account
-2Kgs;2 Rois;16;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";14/h6440;6440;of
+2Kgs;2 Rois;16;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";14/h6440;6440;on account of
 2Kgs;2 Rois;16;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";15/h4428;4428;the king
 2Kgs;2 Rois;16;18;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h0804;804;of Assyria.
 2Kgs;2 Rois;16;19;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";1/h3499;3499;And the rest
@@ -8512,8 +8541,7 @@
 2Kgs;2 Rois;17;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h4428;4428;king
 2Kgs;2 Rois;17;4;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h4714;4714;of Egypt,
 2Kgs;2 Rois;17;4;DBY90;en;texte_brut;;;;and
-2Kgs;2 Rois;17;4;DBY90;en;texte_brut;;;;sent
-2Kgs;2 Rois;17;4;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";14/h5927;5927;up
+2Kgs;2 Rois;17;4;DBY90;en;texte_brut;;;;sent up
 2Kgs;2 Rois;17;4;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";13/h3808;3808;no
 2Kgs;2 Rois;17;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";15/h4503;4503;present
 2Kgs;2 Rois;17;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";16/h4428;4428;to the king
@@ -8530,16 +8558,18 @@
 2Kgs;2 Rois;17;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";20/h6113;6113;shut him up
 2Kgs;2 Rois;17;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";23/h0631;631;and bound him
 2Kgs;2 Rois;17;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";24/h1004;1004, 3608;in prison.
-2Kgs;2 Rois;17;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5927;5927;And
+2Kgs;2 Rois;17;5;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;17;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h4428;4428;the king
 2Kgs;2 Rois;17;5;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h0804;804;of Assyria
-2Kgs;2 Rois;17;5;DBY90;en;texte_brut;;;;overran
-2Kgs;2 Rois;17;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";5/h0776;776;the whole land,
+2Kgs;2 Rois;17;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5927;5927;overran
+2Kgs;2 Rois;17;5;DBY90;en;texte_brut;;;;the
+2Kgs;2 Rois;17;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h3605;3605;whole
+2Kgs;2 Rois;17;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";5/h0776;776;land,
 2Kgs;2 Rois;17;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h5927;5927;and went up
-2Kgs;2 Rois;17;5;DBY90;en;texte_brut;;;;against
+2Kgs;2 Rois;17;5;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";9/h5921;5921;against
 2Kgs;2 Rois;17;5;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h8111;8111;Samaria,
 2Kgs;2 Rois;17;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h6696;6696;and besieged
-2Kgs;2 Rois;17;5;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";9/h5921;5921;it
+2Kgs;2 Rois;17;5;DBY90;en;texte_brut;;;;it
 2Kgs;2 Rois;17;5;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";10/h7969;7969;three
 2Kgs;2 Rois;17;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";11/h8141;8141;years.
 2Kgs;2 Rois;17;6;DBY90;en;texte_brut;;;;In
@@ -8608,13 +8638,17 @@
 2Kgs;2 Rois;17;9;DBY90;en;reference;Preposition;8/h5921;5921;against
 2Kgs;2 Rois;17;9;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3068;3068;Jehovah
 2Kgs;2 Rois;17;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";10/h0430;430;their God
-2Kgs;2 Rois;17;9;DBY90;en;texte_brut;;;;"things that were not right;"
+2Kgs;2 Rois;17;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";13/h3605;3605;things
+2Kgs;2 Rois;17;9;DBY90;en;texte_brut;;;;that were not
+2Kgs;2 Rois;17;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";7/h3651;3651;"right;"
 2Kgs;2 Rois;17;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";11/h1129;1129;and they built
 2Kgs;2 Rois;17;9;DBY90;en;texte_brut;;;;them
 2Kgs;2 Rois;17;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";12/h1116;1116;high places
-2Kgs;2 Rois;17;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";13/h3605;3605;in all
+2Kgs;2 Rois;17;9;DBY90;en;texte_brut;;;;in all
 2Kgs;2 Rois;17;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";14/h5892;5892;their cities,
-2Kgs;2 Rois;17;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";15/h4026;4026;from the watchmen's tower
+2Kgs;2 Rois;17;9;DBY90;en;texte_brut;;;;from the
+2Kgs;2 Rois;17;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";16/h5341;5341;watchmen's
+2Kgs;2 Rois;17;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";15/h4026;4026;tower
 2Kgs;2 Rois;17;9;DBY90;en;reference;Preposition;17/h5704;5704;to
 2Kgs;2 Rois;17;9;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;17;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";19/h4013;4013;fortified
@@ -8654,9 +8688,7 @@
 2Kgs;2 Rois;17;11;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";13/h3707;3707;"to anger;"
 2Kgs;2 Rois;17;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5647;5647;and they served
 2Kgs;2 Rois;17;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h1544;1544;idols,
-2Kgs;2 Rois;17;12;DBY90;en;texte_brut;;;;as
-2Kgs;2 Rois;17;12;DBY90;en;texte_brut;;;;to
-2Kgs;2 Rois;17;12;DBY90;en;reference;"Particle ; Particle: Relative";3/h0834;834;which
+2Kgs;2 Rois;17;12;DBY90;en;texte_brut;;;;as to which
 2Kgs;2 Rois;17;12;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3068;3068;Jehovah
 2Kgs;2 Rois;17;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h0559;559;had said
 2Kgs;2 Rois;17;12;DBY90;en;texte_brut;;;;to them,
@@ -8881,9 +8913,10 @@
 2Kgs;2 Rois;17;24;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";6/h5755;5755;and from Avva,
 2Kgs;2 Rois;17;24;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";7/h2574;2574;and from Hamath,
 2Kgs;2 Rois;17;24;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";8/h5617;5617;and from Sepharvaim,
-2Kgs;2 Rois;17;24;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h3427;3427;and made
+2Kgs;2 Rois;17;24;DBY90;en;texte_brut;;;;and
+2Kgs;2 Rois;17;24;DBY90;en;texte_brut;;;;made
 2Kgs;2 Rois;17;24;DBY90;en;texte_brut;;;;them
-2Kgs;2 Rois;17;24;DBY90;en;texte_brut;;;;dwell
+2Kgs;2 Rois;17;24;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h3427;3427;dwell
 2Kgs;2 Rois;17;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct";10/h5892;5892;in the cities
 2Kgs;2 Rois;17;24;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h8111;8111;of Samaria
 2Kgs;2 Rois;17;24;DBY90;en;reference;Preposition;12/h8478;8478;instead of
@@ -8922,8 +8955,8 @@
 2Kgs;2 Rois;17;26;DBY90;en;reference;"Particle ; Particle: Relative";6/h0834;834;that
 2Kgs;2 Rois;17;26;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 2nd Person Masculine Singular";7/h1540;1540;thou hast removed
 2Kgs;2 Rois;17;26;DBY90;en;texte_brut;;;;and
-2Kgs;2 Rois;17;26;DBY90;en;texte_brut;;;;made
-2Kgs;2 Rois;17;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 2nd Person Masculine Singular";8/h3427;3427;to dwell
+2Kgs;2 Rois;17;26;DBY90;en;texte_brut;;;;made to
+2Kgs;2 Rois;17;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 2nd Person Masculine Singular";8/h3427;3427;dwell
 2Kgs;2 Rois;17;26;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct";9/h5892;5892;in the cities
 2Kgs;2 Rois;17;26;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h8111;8111;of Samaria
 2Kgs;2 Rois;17;26;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";12/h3045;3045;know
@@ -8978,7 +9011,7 @@
 2Kgs;2 Rois;17;28;DBY90;en;reference;"Particle ; Particle: Interrogative";12/h0349;349;how
 2Kgs;2 Rois;17;28;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";13/h3372;3372;they should fear
 2Kgs;2 Rois;17;28;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3068;3068;Jehovah.
-2Kgs;2 Rois;17;29;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h1961;1961;And
+2Kgs;2 Rois;17;29;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;17;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h1471;1471, 1471;every nation
 2Kgs;2 Rois;17;29;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";2/h6213;6213;made
 2Kgs;2 Rois;17;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0430;430;gods of their own,
@@ -8991,8 +9024,7 @@
 2Kgs;2 Rois;17;29;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";9/h6213;6213;had made,
 2Kgs;2 Rois;17;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h1471;1471, 1471;every nation
 2Kgs;2 Rois;17;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";12/h5892;5892;in their cities
-2Kgs;2 Rois;17;29;DBY90;en;texte_brut;;;;in
-2Kgs;2 Rois;17;29;DBY90;en;reference;"Particle ; Particle: Relative";13/h0834;834;which
+2Kgs;2 Rois;17;29;DBY90;en;texte_brut;;;;in which
 2Kgs;2 Rois;17;29;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";14/h1992;1992;they
 2Kgs;2 Rois;17;29;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";15/h3427;3427;dwelt.
 2Kgs;2 Rois;17;30;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";1/h0376;376;And the people
@@ -9025,8 +9057,7 @@
 2Kgs;2 Rois;17;32;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;Jehovah,
 2Kgs;2 Rois;17;32;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";4/h6213;6213;and made
 2Kgs;2 Rois;17;32;DBY90;en;texte_brut;;;;to themselves
-2Kgs;2 Rois;17;32;DBY90;en;texte_brut;;;;from all classes
-2Kgs;2 Rois;17;32;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";5/h7098;7098;of them
+2Kgs;2 Rois;17;32;DBY90;en;texte_brut;;;;from all classes of them
 2Kgs;2 Rois;17;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";6/h3548;3548;priests
 2Kgs;2 Rois;17;32;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";7/h1116;1116;of the high places,
 2Kgs;2 Rois;17;32;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";8/h1961;1961;who offered
@@ -9130,7 +9161,9 @@
 2Kgs;2 Rois;17;37;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";13/h3372;3372;fear
 2Kgs;2 Rois;17;37;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";15/h0312;312;other
 2Kgs;2 Rois;17;37;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";14/h0430;430;gods.
-2Kgs;2 Rois;17;38;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";1/h1285;1285;And ye shall not forget the covenant
+2Kgs;2 Rois;17;38;DBY90;en;texte_brut;;;;And ye shall not
+2Kgs;2 Rois;17;38;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";6/h7911;7911;forget
+2Kgs;2 Rois;17;38;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";1/h1285;1285;the covenant
 2Kgs;2 Rois;17;38;DBY90;en;reference;"Particle ; Particle: Relative";2/h0834;834;that
 2Kgs;2 Rois;17;38;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";3/h3772;3772;I have made
 2Kgs;2 Rois;17;38;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Plural";4/h0854;854;with you,
@@ -9275,7 +9308,8 @@
 2Kgs;2 Rois;18;6;DBY90;en;texte_brut;;;;and
 2Kgs;2 Rois;18;6;DBY90;en;texte_brut;;;;did
 2Kgs;2 Rois;18;6;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;not
-2Kgs;2 Rois;18;6;DBY90;en;texte_brut;;;;turn aside
+2Kgs;2 Rois;18;6;DBY90;en;texte_brut;;;;turn
+2Kgs;2 Rois;18;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h5493;5493;aside
 2Kgs;2 Rois;18;6;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";5/h0310;310;from following him,
 2Kgs;2 Rois;18;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h8104;8104;but kept
 2Kgs;2 Rois;18;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h4687;4687;his commandments,
@@ -9304,7 +9338,9 @@
 2Kgs;2 Rois;18;8;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";6/h0853;853;and
 2Kgs;2 Rois;18;8;DBY90;en;texte_brut;;;;its
 2Kgs;2 Rois;18;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";7/h1366;1366;borders,
-2Kgs;2 Rois;18;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";8/h4026;4026;from the watchmen's tower
+2Kgs;2 Rois;18;8;DBY90;en;texte_brut;;;;from the
+2Kgs;2 Rois;18;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";9/h5341;5341;watchmen's
+2Kgs;2 Rois;18;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";8/h4026;4026;tower
 2Kgs;2 Rois;18;8;DBY90;en;reference;Preposition;10/h5704;5704;to
 2Kgs;2 Rois;18;8;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;18;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h4013;4013;fortified
@@ -9419,7 +9455,7 @@
 2Kgs;2 Rois;18;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";10/h2398;2398;"I have sinned;"
 2Kgs;2 Rois;18;14;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";11/h7725;7725;retire
 2Kgs;2 Rois;18;14;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";12/h5921;5921;from me:
-2Kgs;2 Rois;18;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";14/h5414;5414;I
+2Kgs;2 Rois;18;14;DBY90;en;texte_brut;;;;I
 2Kgs;2 Rois;18;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";16/h5375;5375;will bear
 2Kgs;2 Rois;18;14;DBY90;en;texte_brut;;;;what thou layest upon me.
 2Kgs;2 Rois;18;14;DBY90;en;texte_brut;;;;And
@@ -9480,7 +9516,8 @@
 2Kgs;2 Rois;18;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h7262;7262, 7262;Rab-shakeh
 2Kgs;2 Rois;18;17;DBY90;en;reference;Preposition;9/h4480;4480;from
 2Kgs;2 Rois;18;17;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3923;3923;Lachish,
-2Kgs;2 Rois;18;17;DBY90;en;reference;Preposition;11/h0413;413;with a strong force, against
+2Kgs;2 Rois;18;17;DBY90;en;texte_brut;;;;with a strong force,
+2Kgs;2 Rois;18;17;DBY90;en;reference;Preposition;11/h0413;413;against
 2Kgs;2 Rois;18;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";12/h4428;4428;king
 2Kgs;2 Rois;18;17;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h2396;2396;Hezekiah,
 2Kgs;2 Rois;18;17;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h3389;3389;to Jerusalem.
@@ -9664,13 +9701,13 @@
 2Kgs;2 Rois;18;25;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Feminine Singular";15/h2063;2063;this
 2Kgs;2 Rois;18;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";14/h0776;776;land
 2Kgs;2 Rois;18;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Imperative 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Feminine Singular";16/h7843;7843;and destroy it.
-2Kgs;2 Rois;18;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And
+2Kgs;2 Rois;18;26;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;18;26;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0471;471;Eliakim
 2Kgs;2 Rois;18;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1121;1121;the son
 2Kgs;2 Rois;18;26;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h2518;2518;of Hilkijah,
 2Kgs;2 Rois;18;26;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";5/h7644;7644;and Shebnah
 2Kgs;2 Rois;18;26;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";6/h3098;3098;and Joah
-2Kgs;2 Rois;18;26;DBY90;en;texte_brut;;;;said
+2Kgs;2 Rois;18;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 2Kgs;2 Rois;18;26;DBY90;en;reference;Preposition;7/h0413;413;to
 2Kgs;2 Rois;18;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h7262;7262, 7262;Rab-shakeh,
 2Kgs;2 Rois;18;26;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Singular";9/h1696;1696;Speak,
@@ -9789,7 +9826,7 @@
 2Kgs;2 Rois;18;31;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h0804;804;of Assyria:
 2Kgs;2 Rois;18;31;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";10/h6213;6213;Make
 2Kgs;2 Rois;18;31;DBY90;en;texte_brut;;;;peace
-2Kgs;2 Rois;18;31;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";11/h0854;854;with me,
+2Kgs;2 Rois;18;31;DBY90;en;texte_brut;;;;with me,
 2Kgs;2 Rois;18;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Plural";13/h3318;3318;and come out
 2Kgs;2 Rois;18;31;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";14/h0413;413;"to me;"
 2Kgs;2 Rois;18;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Plural";15/h0398;398;and eat
@@ -9800,7 +9837,9 @@
 2Kgs;2 Rois;18;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Plural";20/h8354;8354;and drink
 2Kgs;2 Rois;18;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";21/h0376;376;every one
 2Kgs;2 Rois;18;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";22/h4325;4325;the waters
-2Kgs;2 Rois;18;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";23/h0953;953;"of his own cistern;"
+2Kgs;2 Rois;18;31;DBY90;en;texte_brut;;;;of his
+2Kgs;2 Rois;18;31;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";11/h0854;854;own
+2Kgs;2 Rois;18;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";23/h0953;953;"cistern;"
 2Kgs;2 Rois;18;32;DBY90;en;reference;Preposition;1/h5704;5704;until
 2Kgs;2 Rois;18;32;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct ; Suffix: Pronominal First Person Common Singular";2/h0935;935;I come
 2Kgs;2 Rois;18;32;DBY90;en;texte_brut;;;;and take
@@ -9893,7 +9932,7 @@
 2Kgs;2 Rois;18;36;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";11/h0559;559;saying,
 2Kgs;2 Rois;18;36;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural ; Suffix: Pronominal 3rd Person Masculine Singular";13/h6030;6030;Answer him
 2Kgs;2 Rois;18;36;DBY90;en;reference;"Particle ; Particle: Negative";12/h3808;3808;not.
-2Kgs;2 Rois;18;37;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0935;935;And
+2Kgs;2 Rois;18;37;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;18;37;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0471;471;Eliakim
 2Kgs;2 Rois;18;37;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1121;1121;the son
 2Kgs;2 Rois;18;37;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h2518;2518;of Hilkijah,
@@ -10072,9 +10111,10 @@
 2Kgs;2 Rois;19;9;DBY90;en;texte_brut;;;;he
 2Kgs;2 Rois;19;9;DBY90;en;texte_brut;;;;has
 2Kgs;2 Rois;19;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";8/h3318;3318;come forth
-2Kgs;2 Rois;19;9;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";9/h3898;3898;to make war
-2Kgs;2 Rois;19;9;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Feminine Singular";10/h0854;854;with thee.
-2Kgs;2 Rois;19;9;DBY90;en;texte_brut;;;;And
+2Kgs;2 Rois;19;9;DBY90;en;texte_brut;;;;to
+2Kgs;2 Rois;19;9;DBY90;en;texte_brut;;;;make
+2Kgs;2 Rois;19;9;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";9/h3898;3898;war
+2Kgs;2 Rois;19;9;DBY90;en;texte_brut;;;;with thee. And
 2Kgs;2 Rois;19;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";12/h7971;7971;he sent
 2Kgs;2 Rois;19;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";13/h4397;4397;messengers
 2Kgs;2 Rois;19;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h7725;7725;again
@@ -10171,11 +10211,14 @@
 2Kgs;2 Rois;19;15;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;Jehovah,
 2Kgs;2 Rois;19;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";7/h0430;430;God
 2Kgs;2 Rois;19;15;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3478;3478;of Israel,
-2Kgs;2 Rois;19;15;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";9/h3427;3427;who sittest
+2Kgs;2 Rois;19;15;DBY90;en;texte_brut;;;;who
+2Kgs;2 Rois;19;15;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";9/h3427;3427;sittest
 2Kgs;2 Rois;19;15;DBY90;en;mot_ajoute;;;;[between]
 2Kgs;2 Rois;19;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";10/h3742;3742;the cherubim,
 2Kgs;2 Rois;19;15;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";11/h0859;859;thou,
-2Kgs;2 Rois;19;15;DBY90;en;texte_brut;;;;the Same, thou
+2Kgs;2 Rois;19;15;DBY90;en;texte_brut;;;;the
+2Kgs;2 Rois;19;15;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";21/h0853;853;Same,
+2Kgs;2 Rois;19;15;DBY90;en;texte_brut;;;;thou
 2Kgs;2 Rois;19;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";14/h0905;905;alone
 2Kgs;2 Rois;19;15;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";12/h1931;1931;art
 2Kgs;2 Rois;19;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";13/h0430;430;the God
@@ -10186,7 +10229,7 @@
 2Kgs;2 Rois;19;15;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";19/h6213;6213;hast made
 2Kgs;2 Rois;19;15;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;19;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";20/h8064;8064;heavens
-2Kgs;2 Rois;19;15;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";21/h0853;853;and
+2Kgs;2 Rois;19;15;DBY90;en;texte_brut;;;;and
 2Kgs;2 Rois;19;15;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;19;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";22/h0776;776;earth.
 2Kgs;2 Rois;19;16;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Singular";1/h5186;5186;Incline
@@ -10298,9 +10341,10 @@
 2Kgs;2 Rois;19;22;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 2nd Person Masculine Singular";6/h7311;7311;hast thou exalted
 2Kgs;2 Rois;19;22;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;19;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h6963;6963;voice?
-2Kgs;2 Rois;19;22;DBY90;en;texte_brut;;;;Against the
-2Kgs;2 Rois;19;22;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";12/h6918;6918;Holy
-2Kgs;2 Rois;19;22;DBY90;en;texte_brut;;;;one of
+2Kgs;2 Rois;19;22;DBY90;en;reference;Preposition;11/h5921;5921;Against
+2Kgs;2 Rois;19;22;DBY90;en;texte_brut;;;;the Holy
+2Kgs;2 Rois;19;22;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";12/h6918;6918;one
+2Kgs;2 Rois;19;22;DBY90;en;texte_brut;;;;of
 2Kgs;2 Rois;19;22;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3478;3478;Israel
 2Kgs;2 Rois;19;22;DBY90;en;texte_brut;;;;hast thou
 2Kgs;2 Rois;19;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 2nd Person Masculine Singular";8/h5375;5375;lifted up
@@ -10371,9 +10415,9 @@
 2Kgs;2 Rois;19;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Plural";1/h3427;3427;And their inhabitants were
 2Kgs;2 Rois;19;26;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";3/h3027;3027;powerless,
 2Kgs;2 Rois;19;26;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h2865;2865;They were dismayed
-2Kgs;2 Rois;19;26;DBY90;en;texte_brut;;;;and
-2Kgs;2 Rois;19;26;DBY90;en;texte_brut;;;;put
-2Kgs;2 Rois;19;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h0954;954;"to shame;"
+2Kgs;2 Rois;19;26;DBY90;en;texte_brut;;;;and put
+2Kgs;2 Rois;19;26;DBY90;en;texte_brut;;;;to
+2Kgs;2 Rois;19;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h0954;954;"shame;"
 2Kgs;2 Rois;19;26;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";6/h1961;1961;They were
 2Kgs;2 Rois;19;26;DBY90;en;mot_ajoute;;;;[as]
 2Kgs;2 Rois;19;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h6212;6212;the growing grass,
@@ -10420,8 +10464,7 @@
 2Kgs;2 Rois;19;29;DBY90;en;texte_brut;;;;unto thee:
 2Kgs;2 Rois;19;29;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";3/h0398;398;They shall eat
 2Kgs;2 Rois;19;29;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";4/h8141;8141;this year
-2Kgs;2 Rois;19;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h5599;5599;such as groweth of
-2Kgs;2 Rois;19;29;DBY90;en;texte_brut;;;;itself,
+2Kgs;2 Rois;19;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h5599;5599;such as groweth of itself,
 2Kgs;2 Rois;19;29;DBY90;en;texte_brut;;;;And in
 2Kgs;2 Rois;19;29;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Ordinal Number Feminine Singular Absolute";7/h8145;8145;the second
 2Kgs;2 Rois;19;29;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";6/h8141;8141;year
@@ -10453,7 +10496,8 @@
 2Kgs;2 Rois;19;31;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;19;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h2022;2022;out of mount
 2Kgs;2 Rois;19;31;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h6726;6726;Zion
-2Kgs;2 Rois;19;31;DBY90;en;texte_brut;;;;they that escape:
+2Kgs;2 Rois;19;31;DBY90;en;texte_brut;;;;they that
+2Kgs;2 Rois;19;31;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";5/h6413;6413;escape:
 2Kgs;2 Rois;19;31;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";8/h7068;7068;The zeal
 2Kgs;2 Rois;19;31;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3068;3068;of Jehovah
 2Kgs;2 Rois;19;31;DBY90;en;mot_ajoute;;;;[of hosts]
@@ -10597,9 +10641,7 @@
 2Kgs;2 Rois;20;3;DBY90;en;reference;"Particle ; Particle: Interjection";1/h0577;577;Ah!
 2Kgs;2 Rois;20;3;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;Jehovah,
 2Kgs;2 Rois;20;3;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";3/h2142;2142;remember,
-2Kgs;2 Rois;20;3;DBY90;en;texte_brut;;;;I
-2Kgs;2 Rois;20;3;DBY90;en;texte_brut;;;;beseech
-2Kgs;2 Rois;20;3;DBY90;en;reference;"Particle ; Particle: Exhortation";4/h4994;4994;thee,
+2Kgs;2 Rois;20;3;DBY90;en;reference;"Particle ; Particle: Exhortation";4/h4994;4994;I beseech thee,
 2Kgs;2 Rois;20;3;DBY90;en;reference;"Particle ; Particle: Relative";5/h0834;834;how
 2Kgs;2 Rois;20;3;DBY90;en;reference;"Verb ; Verb: Hithpael Perfect (qatal) First Person Common Singular";6/h1980;1980;I have walked
 2Kgs;2 Rois;20;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";7/h6440;6440;before thee
@@ -10737,7 +10779,7 @@
 2Kgs;2 Rois;20;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";5/h5186;5186;to go down
 2Kgs;2 Rois;20;10;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";6/h6235;6235;ten
 2Kgs;2 Rois;20;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";7/h4609;4609;degrees:
-2Kgs;2 Rois;20;10;DBY90;en;reference;"Particle ; Particle: Negative";8/h3808;3808;no,
+2Kgs;2 Rois;20;10;DBY90;en;texte_brut;;;;no,
 2Kgs;2 Rois;20;10;DBY90;en;reference;Conjunction;9/h3588;3588;but
 2Kgs;2 Rois;20;10;DBY90;en;texte_brut;;;;let
 2Kgs;2 Rois;20;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h6738;6738;the shadow
@@ -10805,12 +10847,12 @@
 2Kgs;2 Rois;20;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";20/h3605;3605;all
 2Kgs;2 Rois;20;13;DBY90;en;reference;"Particle ; Particle: Relative";21/h0834;834;that
 2Kgs;2 Rois;20;13;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";22/h4672;4672;was found
-2Kgs;2 Rois;20;13;DBY90;en;texte_brut;;;;among
+2Kgs;2 Rois;20;13;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";31/h3605;3605;among
 2Kgs;2 Rois;20;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";23/h0214;214;his treasures:
 2Kgs;2 Rois;20;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";25/h1961;1961;there was
 2Kgs;2 Rois;20;13;DBY90;en;reference;"Particle ; Particle: Negative";24/h3808;3808;nothing
 2Kgs;2 Rois;20;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";30/h1004;1004;in his house,
-2Kgs;2 Rois;20;13;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";31/h3605;3605;nor in all
+2Kgs;2 Rois;20;13;DBY90;en;texte_brut;;;;nor in all
 2Kgs;2 Rois;20;13;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";32/h4474;4474;his dominion,
 2Kgs;2 Rois;20;13;DBY90;en;reference;"Particle ; Particle: Relative";26/h0834;834;that
 2Kgs;2 Rois;20;13;DBY90;en;reference;"Noun ; Noun: Proper Name";29/h2396;2396;Hezekiah
@@ -10919,8 +10961,8 @@
 2Kgs;2 Rois;20;19;DBY90;en;texte_brut;;;;Is it
 2Kgs;2 Rois;20;19;DBY90;en;reference;"Particle ; Particle: Interrogative ; Particle: Negative";11/h3808;3808;not
 2Kgs;2 Rois;20;19;DBY90;en;texte_brut;;;;so?
-2Kgs;2 Rois;20;19;DBY90;en;reference;Conjunction;12/h0518;518;if
-2Kgs;2 Rois;20;19;DBY90;en;texte_brut;;;;only there shall be
+2Kgs;2 Rois;20;19;DBY90;en;reference;Conjunction;12/h0518;518;if only
+2Kgs;2 Rois;20;19;DBY90;en;texte_brut;;;;there shall be
 2Kgs;2 Rois;20;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h7965;7965;peace
 2Kgs;2 Rois;20;19;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";14/h0571;571;and truth
 2Kgs;2 Rois;20;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";16/h3117;3117;in my days!
@@ -11029,8 +11071,8 @@
 2Kgs;2 Rois;21;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h3605;3605;to all
 2Kgs;2 Rois;21;5;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";4/h6635;6635;the host
 2Kgs;2 Rois;21;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";5/h8064;8064;of heaven
-2Kgs;2 Rois;21;5;DBY90;en;texte_brut;;;;in
-2Kgs;2 Rois;21;5;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Feminine Dual Construct";6/h8147;8147;both
+2Kgs;2 Rois;21;5;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Feminine Dual Construct";6/h8147;8147;in
+2Kgs;2 Rois;21;5;DBY90;en;texte_brut;;;;both
 2Kgs;2 Rois;21;5;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";7/h2691;2691;courts
 2Kgs;2 Rois;21;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h1004;1004;of the house
 2Kgs;2 Rois;21;5;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3068;3068;of Jehovah.
@@ -11086,7 +11128,9 @@
 2Kgs;2 Rois;21;8;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular";2/h3254;3254;any more
 2Kgs;2 Rois;21;8;DBY90;en;reference;Preposition;6/h4480;4480;cause the
 2Kgs;2 Rois;21;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";4/h7272;7272;foot
-2Kgs;2 Rois;21;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";7/h0127;127;of Israel to wander away from the land
+2Kgs;2 Rois;21;8;DBY90;en;texte_brut;;;;of
+2Kgs;2 Rois;21;8;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3478;3478;Israel
+2Kgs;2 Rois;21;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";7/h0127;127;to wander away from the land
 2Kgs;2 Rois;21;8;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;that
 2Kgs;2 Rois;21;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";9/h5414;5414;I gave
 2Kgs;2 Rois;21;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";10/h0001;1;"their fathers;"
@@ -11218,11 +11262,11 @@
 2Kgs;2 Rois;21;15;DBY90;en;reference;"Preposition ; Conjunction";13/h5704;5704;even to
 2Kgs;2 Rois;21;15;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";15/h2088;2088;this
 2Kgs;2 Rois;21;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h3117;3117;day.
-2Kgs;2 Rois;21;16;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";1/h1571;1571;And
+2Kgs;2 Rois;21;16;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;21;16;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h4519;4519;Manasseh
 2Kgs;2 Rois;21;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h8210;8210;shed
 2Kgs;2 Rois;21;16;DBY90;en;reference;Adverb;7/h3966;3966;very
-2Kgs;2 Rois;21;16;DBY90;en;texte_brut;;;;much
+2Kgs;2 Rois;21;16;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Absolute";6/h7235;7235;much
 2Kgs;2 Rois;21;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";3/h5355;5355;innocent
 2Kgs;2 Rois;21;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h1818;1818;blood,
 2Kgs;2 Rois;21;16;DBY90;en;reference;Preposition;8/h5704;5704;till
@@ -11233,8 +11277,7 @@
 2Kgs;2 Rois;21;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";12/h6310;6310;"to another;"
 2Kgs;2 Rois;21;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";13/h0905;905;beside
 2Kgs;2 Rois;21;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h2403;2403;his sin
-2Kgs;2 Rois;21;16;DBY90;en;texte_brut;;;;with
-2Kgs;2 Rois;21;16;DBY90;en;reference;"Particle ; Particle: Relative";15/h0834;834;which
+2Kgs;2 Rois;21;16;DBY90;en;texte_brut;;;;with which
 2Kgs;2 Rois;21;16;DBY90;en;texte_brut;;;;he made
 2Kgs;2 Rois;21;16;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h3063;3063;Judah
 2Kgs;2 Rois;21;16;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";16/h2398;2398;to sin,
@@ -11475,7 +11518,7 @@
 2Kgs;2 Rois;22;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct";6/h0068;68;stone
 2Kgs;2 Rois;22;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";8/h2388;2388;to repair
 2Kgs;2 Rois;22;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h1004;1004;the house.
-2Kgs;2 Rois;22;7;DBY90;en;reference;"Particle ; Particle: Affirmation";1/h0389;389;But
+2Kgs;2 Rois;22;7;DBY90;en;texte_brut;;;;But
 2Kgs;2 Rois;22;7;DBY90;en;reference;"Particle ; Particle: Negative";2/h3808;3808;no
 2Kgs;2 Rois;22;7;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h2803;2803;reckoning was made
 2Kgs;2 Rois;22;7;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";4/h0854;854;with them
@@ -11617,7 +11660,7 @@
 2Kgs;2 Rois;22;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";31/h3605;3605;according to all
 2Kgs;2 Rois;22;13;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Passive Masculine Singular Absolute";32/h3789;3789;that is written
 2Kgs;2 Rois;22;13;DBY90;en;mot_ajoute;;;;[there]
-2Kgs;2 Rois;22;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";33/h5921;5921;for us.
+2Kgs;2 Rois;22;13;DBY90;en;texte_brut;;;;for us.
 2Kgs;2 Rois;22;14;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;22;14;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h2518;2518;Hilkijah
 2Kgs;2 Rois;22;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h3548;3548;the priest,
@@ -11752,7 +11795,7 @@
 2Kgs;2 Rois;22;19;DBY90;en;mot_ajoute;;;;[thee],
 2Kgs;2 Rois;22;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";25/h5002;5002;saith
 2Kgs;2 Rois;22;19;DBY90;en;reference;"Noun ; Noun: Proper Name";26/h3068;3068;Jehovah.
-2Kgs;2 Rois;22;20;DBY90;en;reference;"Adverb ; Preposition";1/h3651;3651;Therefore,
+2Kgs;2 Rois;22;20;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";16/h0589;589;Therefore,
 2Kgs;2 Rois;22;20;DBY90;en;reference;"Particle ; Particle: Demonstrative ; Suffix: Pronominal First Person Common Singular";2/h2005;2005;behold,
 2Kgs;2 Rois;22;20;DBY90;en;texte_brut;;;;I
 2Kgs;2 Rois;22;20;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";3/h0622;622;will gather thee
@@ -11770,7 +11813,7 @@
 2Kgs;2 Rois;22;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";13/h3605;3605;all
 2Kgs;2 Rois;22;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";14/h7451;7451;the evil
 2Kgs;2 Rois;22;20;DBY90;en;reference;"Particle ; Particle: Relative";15/h0834;834;that
-2Kgs;2 Rois;22;20;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";16/h0589;589;I
+2Kgs;2 Rois;22;20;DBY90;en;texte_brut;;;;I
 2Kgs;2 Rois;22;20;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";17/h0935;935;will bring
 2Kgs;2 Rois;22;20;DBY90;en;reference;Preposition;18/h5921;5921;upon
 2Kgs;2 Rois;22;20;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";20/h2088;2088;this
@@ -11822,8 +11865,7 @@
 2Kgs;2 Rois;23;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4428;4428;the king
 2Kgs;2 Rois;23;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5975;5975;stood
 2Kgs;2 Rois;23;3;DBY90;en;reference;Preposition;3/h5921;5921;on
-2Kgs;2 Rois;23;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h5982;5982;the
-2Kgs;2 Rois;23;3;DBY90;en;texte_brut;;;;dais,
+2Kgs;2 Rois;23;3;DBY90;en;texte_brut;;;;the dais,
 2Kgs;2 Rois;23;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h3772;3772;and made
 2Kgs;2 Rois;23;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";6/h1285;1285;a covenant
 2Kgs;2 Rois;23;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";7/h6440;6440;before
@@ -11952,7 +11994,7 @@
 2Kgs;2 Rois;23;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h1004;1004;tents
 2Kgs;2 Rois;23;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Proper Name";11/h0842;842;for the Asherah.
 2Kgs;2 Rois;23;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0935;935;And he brought
-2Kgs;2 Rois;23;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;all
+2Kgs;2 Rois;23;8;DBY90;en;texte_brut;;;;all
 2Kgs;2 Rois;23;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";3/h3548;3548;the priests
 2Kgs;2 Rois;23;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct";4/h5892;5892;out of the cities
 2Kgs;2 Rois;23;8;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3063;3063;of Judah,
@@ -11979,9 +12021,10 @@
 2Kgs;2 Rois;23;8;DBY90;en;mot_ajoute;;;;[and]
 2Kgs;2 Rois;23;8;DBY90;en;texte_brut;;;;those
 2Kgs;2 Rois;23;8;DBY90;en;reference;Preposition;24/h5921;5921;on
-2Kgs;2 Rois;23;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";26/h0376;376;the
+2Kgs;2 Rois;23;8;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;23;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";25/h8040;8040;left hand
-2Kgs;2 Rois;23;8;DBY90;en;texte_brut;;;;of any
+2Kgs;2 Rois;23;8;DBY90;en;texte_brut;;;;of
+2Kgs;2 Rois;23;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;any
 2Kgs;2 Rois;23;8;DBY90;en;mot_ajoute;;;;[going in]
 2Kgs;2 Rois;23;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";27/h8179;8179;at the gate
 2Kgs;2 Rois;23;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";28/h5892;5892;of the city.
@@ -12009,8 +12052,7 @@
 2Kgs;2 Rois;23;10;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h2011;2011;of Hinnom,
 2Kgs;2 Rois;23;10;DBY90;en;reference;"Conjunction ; Preposition";7/h1115;1115;that no
 2Kgs;2 Rois;23;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h0376;376;man
-2Kgs;2 Rois;23;10;DBY90;en;texte_brut;;;;might
-2Kgs;2 Rois;23;10;DBY90;en;texte_brut;;;;cause
+2Kgs;2 Rois;23;10;DBY90;en;texte_brut;;;;might cause
 2Kgs;2 Rois;23;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h1121;1121;his son
 2Kgs;2 Rois;23;10;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";11/h0853;853;or
 2Kgs;2 Rois;23;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h1323;1323;his daughter
@@ -12040,7 +12082,11 @@
 2Kgs;2 Rois;23;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";19/h8121;8121;of the sun,
 2Kgs;2 Rois;23;11;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";21/h0784;784;with fire.
 2Kgs;2 Rois;23;12;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";1/h0853;853;And
-2Kgs;2 Rois;23;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h4196;4196;the king broke down the altars
+2Kgs;2 Rois;23;12;DBY90;en;texte_brut;;;;the
+2Kgs;2 Rois;23;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";22/h4428;4428;king
+2Kgs;2 Rois;23;12;DBY90;en;texte_brut;;;;broke
+2Kgs;2 Rois;23;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";21/h5422;5422;down
+2Kgs;2 Rois;23;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h4196;4196;the altars
 2Kgs;2 Rois;23;12;DBY90;en;reference;"Particle ; Particle: Relative";3/h0834;834;that
 2Kgs;2 Rois;23;12;DBY90;en;texte_brut;;;;were
 2Kgs;2 Rois;23;12;DBY90;en;reference;Preposition;4/h5921;5921;on
@@ -12169,7 +12215,7 @@
 2Kgs;2 Rois;23;16;DBY90;en;reference;"Particle ; Particle: Relative";23/h0834;834;who
 2Kgs;2 Rois;23;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";24/h7121;7121;proclaimed
 2Kgs;2 Rois;23;16;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Common Plural";26/h0428;428;these
-2Kgs;2 Rois;23;16;DBY90;en;texte_brut;;;;things.
+2Kgs;2 Rois;23;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";25/h1697;1697;things.
 2Kgs;2 Rois;23;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;Then he said,
 2Kgs;2 Rois;23;17;DBY90;en;reference;"Particle ; Particle: Interrogative";2/h4100;4100;What
 2Kgs;2 Rois;23;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h6725;6725;tombstone
@@ -12207,7 +12253,7 @@
 2Kgs;2 Rois;23;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h0376;376;man
 2Kgs;2 Rois;23;18;DBY90;en;reference;"Verb ; Verb: Hiphil Jussive 3rd Person Masculine Singular";5/h5128;5128;move
 2Kgs;2 Rois;23;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h6106;6106;his bones.
-2Kgs;2 Rois;23;18;DBY90;en;texte_brut;;;;And they saved
+2Kgs;2 Rois;23;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";7/h4422;4422;And they saved
 2Kgs;2 Rois;23;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h6106;6106;his bones,
 2Kgs;2 Rois;23;18;DBY90;en;reference;Preposition;9/h0854;854;with
 2Kgs;2 Rois;23;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";10/h6106;6106;the bones
@@ -12241,7 +12287,8 @@
 2Kgs;2 Rois;23;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";19/h6213;6213;he had done
 2Kgs;2 Rois;23;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";20/h1008;1008;in Bethel.
 2Kgs;2 Rois;23;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h2076;2076;And he sacrificed
-2Kgs;2 Rois;23;20;DBY90;en;texte_brut;;;;upon the altars
+2Kgs;2 Rois;23;20;DBY90;en;texte_brut;;;;upon the
+2Kgs;2 Rois;23;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";8/h4196;4196;altars
 2Kgs;2 Rois;23;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;all
 2Kgs;2 Rois;23;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";3/h3548;3548;the priests
 2Kgs;2 Rois;23;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";4/h1116;1116;of the high places
@@ -12271,7 +12318,7 @@
 2Kgs;2 Rois;23;21;DBY90;en;texte_brut;;;;of
 2Kgs;2 Rois;23;21;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";14/h2088;2088;the
 2Kgs;2 Rois;23;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";13/h1285;1285;covenant.
-2Kgs;2 Rois;23;22;DBY90;en;reference;Conjunction;1/h3588;3588;For
+2Kgs;2 Rois;23;22;DBY90;en;texte_brut;;;;For
 2Kgs;2 Rois;23;22;DBY90;en;texte_brut;;;;there was
 2Kgs;2 Rois;23;22;DBY90;en;reference;"Particle ; Particle: Negative";2/h3808;3808;not
 2Kgs;2 Rois;23;22;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";3/h6213;6213;holden
@@ -12315,8 +12362,7 @@
 2Kgs;2 Rois;23;24;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3063;3063;of Judah
 2Kgs;2 Rois;23;24;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";16/h3389;3389;and in Jerusalem,
 2Kgs;2 Rois;23;24;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h2977;2977;Josiah
-2Kgs;2 Rois;23;24;DBY90;en;texte_brut;;;;took
-2Kgs;2 Rois;23;24;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";17/h1197;1197;away,
+2Kgs;2 Rois;23;24;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";17/h1197;1197;took away,
 2Kgs;2 Rois;23;24;DBY90;en;reference;Preposition;19/h4616;4616;that
 2Kgs;2 Rois;23;24;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Construct";20/h6965;6965;he might perform
 2Kgs;2 Rois;23;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";21/h1697;1697;the words
@@ -12331,16 +12377,14 @@
 2Kgs;2 Rois;23;24;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";27/h4672;4672;found
 2Kgs;2 Rois;23;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";30/h1004;1004;in the house
 2Kgs;2 Rois;23;24;DBY90;en;reference;"Noun ; Noun: Proper Name";31/h3068;3068;of Jehovah.
-2Kgs;2 Rois;23;25;DBY90;en;texte_brut;;;;And
-2Kgs;2 Rois;23;25;DBY90;en;texte_brut;;;;before
-2Kgs;2 Rois;23;25;DBY90;en;texte_brut;;;;him
+2Kgs;2 Rois;23;25;DBY90;en;texte_brut;;;;And before him
 2Kgs;2 Rois;23;25;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h1961;1961;there
 2Kgs;2 Rois;23;25;DBY90;en;texte_brut;;;;had been
 2Kgs;2 Rois;23;25;DBY90;en;reference;"Particle ; Particle: Negative";2/h3808;3808;no
 2Kgs;2 Rois;23;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h4428;4428;king
-2Kgs;2 Rois;23;25;DBY90;en;reference;"Preposition ; Conjunction ; Suffix: Pronominal 3rd Person Masculine Singular";1/h3644;3644;like
+2Kgs;2 Rois;23;25;DBY90;en;reference;"Particle ; Particle: Relative";6/h0834;834;like
 2Kgs;2 Rois;23;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h6440;6440;him
-2Kgs;2 Rois;23;25;DBY90;en;reference;"Particle ; Particle: Relative";6/h0834;834;that
+2Kgs;2 Rois;23;25;DBY90;en;texte_brut;;;;that
 2Kgs;2 Rois;23;25;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";7/h7725;7725;turned
 2Kgs;2 Rois;23;25;DBY90;en;reference;Preposition;8/h0413;413;to
 2Kgs;2 Rois;23;25;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3068;3068;Jehovah
@@ -12358,7 +12402,7 @@
 2Kgs;2 Rois;23;25;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";21/h6965;6965;arose there
 2Kgs;2 Rois;23;25;DBY90;en;texte_brut;;;;his
 2Kgs;2 Rois;23;25;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";22/h3644;3644;like.
-2Kgs;2 Rois;23;26;DBY90;en;reference;"Particle ; Particle: Affirmation";1/h0389;389;But
+2Kgs;2 Rois;23;26;DBY90;en;texte_brut;;;;But
 2Kgs;2 Rois;23;26;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;Jehovah
 2Kgs;2 Rois;23;26;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h7725;7725;turned
 2Kgs;2 Rois;23;26;DBY90;en;reference;"Particle ; Particle: Negative";2/h3808;3808;not
@@ -12498,7 +12542,10 @@
 2Kgs;2 Rois;23;33;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h2574;2574;of Hamath,
 2Kgs;2 Rois;23;33;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";6/h4427;4427;that he might not reign
 2Kgs;2 Rois;23;33;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";7/h3389;3389;"in Jerusalem;"
-2Kgs;2 Rois;23;33;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h5414;5414;and laid a tribute upon
+2Kgs;2 Rois;23;33;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h5414;5414;and laid
+2Kgs;2 Rois;23;33;DBY90;en;texte_brut;;;;a
+2Kgs;2 Rois;23;33;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h6066;6066;tribute
+2Kgs;2 Rois;23;33;DBY90;en;texte_brut;;;;upon
 2Kgs;2 Rois;23;33;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";11/h0776;776;the land
 2Kgs;2 Rois;23;33;DBY90;en;reference;Preposition;10/h5921;5921;of
 2Kgs;2 Rois;23;33;DBY90;en;texte_brut;;;;a
@@ -12535,7 +12582,8 @@
 2Kgs;2 Rois;23;35;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h2091;2091;and the gold
 2Kgs;2 Rois;23;35;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h6547;6547;"to Pharaoh;"
 2Kgs;2 Rois;23;35;DBY90;en;reference;"Particle ; Particle: Affirmation";6/h0389;389;but
-2Kgs;2 Rois;23;35;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";7/h6186;6186;he laid a proportional tax on
+2Kgs;2 Rois;23;35;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";7/h6186;6186;he laid
+2Kgs;2 Rois;23;35;DBY90;en;texte_brut;;;;a proportional tax on
 2Kgs;2 Rois;23;35;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";8/h0776;776;the land
 2Kgs;2 Rois;23;35;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";9/h5414;5414;to give
 2Kgs;2 Rois;23;35;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";10/h3701;3701;the money
@@ -12549,8 +12597,7 @@
 2Kgs;2 Rois;23;35;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";20/h5971;5971;of the people
 2Kgs;2 Rois;23;35;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";21/h0776;776;of the land,
 2Kgs;2 Rois;23;35;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h0376;376;of every one
-2Kgs;2 Rois;23;35;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";15/h6187;6187;according to his
-2Kgs;2 Rois;23;35;DBY90;en;texte_brut;;;;estimation,
+2Kgs;2 Rois;23;35;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";15/h6187;6187;according to his estimation,
 2Kgs;2 Rois;23;35;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";22/h5414;5414;to give
 2Kgs;2 Rois;23;35;DBY90;en;texte_brut;;;;it
 2Kgs;2 Rois;23;35;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";23/h6549;6549;to Pharaoh-Nechoh.
@@ -12587,9 +12634,9 @@
 2Kgs;2 Rois;24;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h4428;4428;king
 2Kgs;2 Rois;24;1;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h0894;894;of Babylon
 2Kgs;2 Rois;24;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h5927;5927;came up,
-2Kgs;2 Rois;24;1;DBY90;en;texte_brut;;;;and
+2Kgs;2 Rois;24;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h1961;1961;and
 2Kgs;2 Rois;24;1;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3079;3079;Jehoiakim
-2Kgs;2 Rois;24;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h1961;1961;was
+2Kgs;2 Rois;24;1;DBY90;en;texte_brut;;;;was
 2Kgs;2 Rois;24;1;DBY90;en;texte_brut;;;;his
 2Kgs;2 Rois;24;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h5650;5650;servant
 2Kgs;2 Rois;24;1;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";9/h7969;7969;three
@@ -12627,13 +12674,14 @@
 2Kgs;2 Rois;24;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";22/h3027;3027;through
 2Kgs;2 Rois;24;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";23/h5650;5650;his servants
 2Kgs;2 Rois;24;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";24/h5030;5030;the prophets.
-2Kgs;2 Rois;24;3;DBY90;en;texte_brut;;;;Verily,
+2Kgs;2 Rois;24;3;DBY90;en;reference;"Particle ; Particle: Affirmation";1/h0389;389;Verily,
 2Kgs;2 Rois;24;3;DBY90;en;reference;Preposition;2/h5921;5921;at
 2Kgs;2 Rois;24;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h6310;6310;the commandment
 2Kgs;2 Rois;24;3;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;of Jehovah
 2Kgs;2 Rois;24;3;DBY90;en;texte_brut;;;;it
 2Kgs;2 Rois;24;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";5/h1961;1961;came
-2Kgs;2 Rois;24;3;DBY90;en;texte_brut;;;;to pass against
+2Kgs;2 Rois;24;3;DBY90;en;texte_brut;;;;to pass
+2Kgs;2 Rois;24;3;DBY90;en;reference;"Particle ; Particle: Relative";13/h0834;834;against
 2Kgs;2 Rois;24;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h3063;3063;Judah,
 2Kgs;2 Rois;24;3;DBY90;en;texte_brut;;;;that they should be
 2Kgs;2 Rois;24;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";7/h5493;5493;removed
@@ -12642,7 +12690,7 @@
 2Kgs;2 Rois;24;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct";10/h2403;2403;for the sins
 2Kgs;2 Rois;24;3;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h4519;4519;of Manasseh,
 2Kgs;2 Rois;24;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";12/h3605;3605;according to all
-2Kgs;2 Rois;24;3;DBY90;en;reference;"Particle ; Particle: Relative";13/h0834;834;that
+2Kgs;2 Rois;24;3;DBY90;en;texte_brut;;;;that
 2Kgs;2 Rois;24;3;DBY90;en;texte_brut;;;;he
 2Kgs;2 Rois;24;3;DBY90;en;texte_brut;;;;had
 2Kgs;2 Rois;24;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";14/h6213;6213;"done;"
@@ -12824,7 +12872,7 @@
 2Kgs;2 Rois;24;14;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";16/h4525;4525;and smiths:
 2Kgs;2 Rois;24;14;DBY90;en;reference;"Particle ; Particle: Negative";17/h3808;3808;none
 2Kgs;2 Rois;24;14;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";18/h7604;7604;remained
-2Kgs;2 Rois;24;14;DBY90;en;reference;Preposition;19/h2108;2108;but
+2Kgs;2 Rois;24;14;DBY90;en;texte_brut;;;;but
 2Kgs;2 Rois;24;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";20/h1803;1803;the poorest sort
 2Kgs;2 Rois;24;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";21/h5971;5971;of the people
 2Kgs;2 Rois;24;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";22/h0776;776;of the land.
@@ -12842,8 +12890,7 @@
 2Kgs;2 Rois;24;15;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";12/h0853;853;and
 2Kgs;2 Rois;24;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";13/h0352;352;the mighty
 2Kgs;2 Rois;24;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";14/h0776;776;of the land,
-2Kgs;2 Rois;24;15;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";15/h3212;3212;he
-2Kgs;2 Rois;24;15;DBY90;en;texte_brut;;;;led
+2Kgs;2 Rois;24;15;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";15/h3212;3212;he led
 2Kgs;2 Rois;24;15;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";16/h1473;1473;into captivity
 2Kgs;2 Rois;24;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";17/h3389;3389;from Jerusalem
 2Kgs;2 Rois;24;15;DBY90;en;reference;"Noun ; Noun: Proper Name ; Suffix: Directional He";18/h0894;894;"to Babylon;"
@@ -12910,15 +12957,17 @@
 2Kgs;2 Rois;24;20;DBY90;en;reference;Preposition;2/h5921;5921;because
 2Kgs;2 Rois;24;20;DBY90;en;reference;"Particle ; Particle: Affirmation";3/h0639;639;the anger
 2Kgs;2 Rois;24;20;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;of Jehovah
-2Kgs;2 Rois;24;20;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";5/h1961;1961;was
-2Kgs;2 Rois;24;20;DBY90;en;texte_brut;;;;against
+2Kgs;2 Rois;24;20;DBY90;en;texte_brut;;;;was
+2Kgs;2 Rois;24;20;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Plural";10/h0853;853;against
 2Kgs;2 Rois;24;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h3389;3389;Jerusalem
-2Kgs;2 Rois;24;20;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";7/h3063;3063;and against Judah,
+2Kgs;2 Rois;24;20;DBY90;en;texte_brut;;;;and
+2Kgs;2 Rois;24;20;DBY90;en;reference;Preposition;11/h5921;5921;against
+2Kgs;2 Rois;24;20;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";7/h3063;3063;Judah,
 2Kgs;2 Rois;24;20;DBY90;en;reference;Preposition;8/h5704;5704;until
 2Kgs;2 Rois;24;20;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h7993;7993;he had cast
-2Kgs;2 Rois;24;20;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Plural";10/h0853;853;them
+2Kgs;2 Rois;24;20;DBY90;en;texte_brut;;;;them
 2Kgs;2 Rois;24;20;DBY90;en;texte_brut;;;;out
-2Kgs;2 Rois;24;20;DBY90;en;reference;Preposition;11/h5921;5921;from
+2Kgs;2 Rois;24;20;DBY90;en;texte_brut;;;;from
 2Kgs;2 Rois;24;20;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h6440;6440;his presence,
 2Kgs;2 Rois;24;20;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h6667;6667;Zedekiah
 2Kgs;2 Rois;24;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";13/h4775;4775;rebelled
@@ -13035,9 +13084,7 @@
 2Kgs;2 Rois;25;7;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct";7/h5869;5869;the eyes
 2Kgs;2 Rois;25;7;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h6667;6667;of Zedekiah,
 2Kgs;2 Rois;25;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";10/h0631;631;and bound him
-2Kgs;2 Rois;25;7;DBY90;en;texte_brut;;;;with
-2Kgs;2 Rois;25;7;DBY90;en;texte_brut;;;;chains
-2Kgs;2 Rois;25;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Dual Absolute";11/h5178;5178;of brass,
+2Kgs;2 Rois;25;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Dual Absolute";11/h5178;5178;with chains of brass,
 2Kgs;2 Rois;25;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";12/h0935;935;and carried him
 2Kgs;2 Rois;25;7;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h0894;894;to Babylon.
 2Kgs;2 Rois;25;8;DBY90;en;texte_brut;;;;And in
@@ -13092,11 +13139,15 @@
 2Kgs;2 Rois;25;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";2/h2346;2346;the walls
 2Kgs;2 Rois;25;10;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3389;3389;of Jerusalem
 2Kgs;2 Rois;25;10;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";4/h5439;5439;round about.
-2Kgs;2 Rois;25;11;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";1/h0853;853;And
+2Kgs;2 Rois;25;11;DBY90;en;texte_brut;;;;And
 2Kgs;2 Rois;25;11;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h5018;5018;Nebuzar-adan
-2Kgs;2 Rois;25;11;DBY90;en;texte_brut;;;;the captain of the
+2Kgs;2 Rois;25;11;DBY90;en;texte_brut;;;;the
+2Kgs;2 Rois;25;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";18/h7227;7227;captain
+2Kgs;2 Rois;25;11;DBY90;en;texte_brut;;;;of the
 2Kgs;2 Rois;25;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";19/h2876;2876;body-guard
-2Kgs;2 Rois;25;11;DBY90;en;texte_brut;;;;carried away captive
+2Kgs;2 Rois;25;11;DBY90;en;texte_brut;;;;carried
+2Kgs;2 Rois;25;11;DBY90;en;texte_brut;;;;away
+2Kgs;2 Rois;25;11;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";16/h1540;1540;captive
 2Kgs;2 Rois;25;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3499;3499;the rest
 2Kgs;2 Rois;25;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h5971;5971;of the people
 2Kgs;2 Rois;25;11;DBY90;en;texte_brut;;;;that were
@@ -13129,7 +13180,7 @@
 2Kgs;2 Rois;25;13;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;of Jehovah,
 2Kgs;2 Rois;25;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";7/h0853;853;and
 2Kgs;2 Rois;25;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";8/h4350;4350;the bases,
-2Kgs;2 Rois;25;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";9/h0853;853;and
+2Kgs;2 Rois;25;13;DBY90;en;texte_brut;;;;and
 2Kgs;2 Rois;25;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";11/h5178;5178;the brazen
 2Kgs;2 Rois;25;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h3220;3220;sea
 2Kgs;2 Rois;25;13;DBY90;en;reference;"Particle ; Particle: Relative";12/h0834;834;that
@@ -13140,7 +13191,7 @@
 2Kgs;2 Rois;25;13;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Common Plural";15/h7665;7665;broke in pieces,
 2Kgs;2 Rois;25;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";17/h5375;5375;and carried
 2Kgs;2 Rois;25;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";18/h5178;5178;the brass
-2Kgs;2 Rois;25;13;DBY90;en;texte_brut;;;;thereof
+2Kgs;2 Rois;25;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";9/h0853;853;thereof
 2Kgs;2 Rois;25;13;DBY90;en;reference;"Noun ; Noun: Proper Name ; Suffix: Directional He";19/h0894;894;to Babylon.
 2Kgs;2 Rois;25;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Plural Absolute";2/h5518;5518;The cauldrons also
 2Kgs;2 Rois;25;14;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";3/h0853;853;and
@@ -13161,8 +13212,7 @@
 2Kgs;2 Rois;25;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";2/h4289;4289;the censers
 2Kgs;2 Rois;25;15;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";3/h0853;853;and
 2Kgs;2 Rois;25;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";4/h4219;4219;the bowls,
-2Kgs;2 Rois;25;15;DBY90;en;reference;"Particle ; Particle: Relative";5/h0834;834;that which
-2Kgs;2 Rois;25;15;DBY90;en;texte_brut;;;;was
+2Kgs;2 Rois;25;15;DBY90;en;texte_brut;;;;that which was
 2Kgs;2 Rois;25;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h2091;2091;of gold
 2Kgs;2 Rois;25;15;DBY90;en;texte_brut;;;;in
 2Kgs;2 Rois;25;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h2091;2091;gold,
@@ -13193,7 +13243,7 @@
 2Kgs;2 Rois;25;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";16/h3627;3627;vessels
 2Kgs;2 Rois;25;16;DBY90;en;texte_brut;;;;there
 2Kgs;2 Rois;25;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";12/h1961;1961;was
-2Kgs;2 Rois;25;16;DBY90;en;reference;"Particle ; Particle: Negative";11/h3808;3808;no
+2Kgs;2 Rois;25;16;DBY90;en;texte_brut;;;;no
 2Kgs;2 Rois;25;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h4948;4948;weight.
 2Kgs;2 Rois;25;17;DBY90;en;texte_brut;;;;The
 2Kgs;2 Rois;25;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";3/h6967;6967;height
@@ -13260,7 +13310,9 @@
 2Kgs;2 Rois;25;19;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";19/h0853;853;and
 2Kgs;2 Rois;25;19;DBY90;en;texte_brut;;;;the
 2Kgs;2 Rois;25;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";20/h5608;5608;scribe
-2Kgs;2 Rois;25;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";22/h6635;6635;of the captain of the host,
+2Kgs;2 Rois;25;19;DBY90;en;texte_brut;;;;of the
+2Kgs;2 Rois;25;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";21/h8269;8269;captain
+2Kgs;2 Rois;25;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";22/h6635;6635;of the host,
 2Kgs;2 Rois;25;19;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Singular Absolute";23/h6633;6633;who enrolled
 2Kgs;2 Rois;25;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";24/h5971;5971;the people
 2Kgs;2 Rois;25;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";25/h0776;776;"of the land;"
@@ -13381,8 +13433,8 @@
 2Kgs;2 Rois;25;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h1121;1121;the son
 2Kgs;2 Rois;25;25;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h0476;476;of Elishama,
 2Kgs;2 Rois;25;25;DBY90;en;texte_brut;;;;of
-2Kgs;2 Rois;25;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";11/h4410;4410;the
-2Kgs;2 Rois;25;25;DBY90;en;texte_brut;;;;royal
+2Kgs;2 Rois;25;25;DBY90;en;texte_brut;;;;the
+2Kgs;2 Rois;25;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";11/h4410;4410;royal
 2Kgs;2 Rois;25;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";10/h2233;2233;seed,
 2Kgs;2 Rois;25;25;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h0935;935;came,
 2Kgs;2 Rois;25;25;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Masculine Singular Absolute";12/h6235;6235;and ten

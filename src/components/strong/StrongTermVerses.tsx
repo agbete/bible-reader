@@ -91,7 +91,7 @@ export const StrongTermVerses: React.FC<Props> = ({ title, words, occurrences, v
       {/* En-tête : mot ou code, totaux, fermeture */}
       <div className="flex items-center gap-2 px-4 py-2 bg-amber-50 dark:bg-amber-950/40 border-b border-amber-300/50 dark:border-amber-800">
         <BookOpenText className="w-4 h-4 text-amber-700 dark:text-amber-400" />
-        <span className="text-[16px] font-bold text-amber-900 dark:text-amber-200">{title}</span>
+        <span className="text-[16px] font-bold text-[#860000] dark:text-red-300">{title}</span>
         <span className="text-[12px] text-muted-foreground">
           {formatCount(occurrences.length)} occurrence{occurrences.length > 1 ? 's' : ''} · {formatCount(verseCount)} verset{verseCount > 1 ? 's' : ''} · {groups.length} livre{groups.length > 1 ? 's' : ''} · {versionLabel}
         </span>

@@ -204,7 +204,9 @@ export const ReferencePreview: React.FC<PassageProps & {
   /** Zone où placer la bulle (colonne voisine, à la hauteur du lien) */
   getAnchorRect?: (link: HTMLElement) => DOMRect | null;
   onOpenDocked?: () => void;
-}> = ({ label, className, title, getAnchorRect, onOpenDocked, ...passage }) => {
+  /** Classes de la bulle (plan d'affichage au-dessus de la Lecture multiple : « z-[80] ») */
+  popoverClassName?: string;
+}> = ({ label, className, title, getAnchorRect, onOpenDocked, popoverClassName, ...passage }) => {
   const [open, setOpen] = useState(false);
   const linkRef = useRef<HTMLButtonElement>(null);
   // Ancre virtuelle recalculée à chaque repositionnement (défilement compris)
@@ -245,7 +247,7 @@ export const ReferencePreview: React.FC<PassageProps & {
         onClick={e => e.stopPropagation()}
         className={`p-0 rounded-xl shadow-xl overflow-hidden ${
           getAnchorRect ? 'w-[var(--radix-popper-anchor-width)] min-w-[16rem] max-w-[92vw]' : 'w-[min(28rem,92vw)]'
-        }`}
+        } ${popoverClassName ?? ''}`}
       >
         <PassagePreview {...passage} onClose={() => setOpen(false)} />
       </PopoverContent>

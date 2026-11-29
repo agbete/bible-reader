@@ -12,7 +12,8 @@ Song;Cantique des Cantiques;1;2;DBY90;en;reference;"Noun ; Noun: Common Masculin
 Song;Cantique des Cantiques;1;2;DBY90;en;texte_brut;;;;is
 Song;Cantique des Cantiques;1;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";5/h2896;2896;better
 Song;Cantique des Cantiques;1;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";7/h3196;3196;than wine.
-Song;Cantique des Cantiques;1;3;DBY90;en;texte_brut;;;;Thine ointments
+Song;Cantique des Cantiques;1;3;DBY90;en;texte_brut;;;;Thine
+Song;Cantique des Cantiques;1;3;DBY90;en;texte_brut;;;;ointments
 Song;Cantique des Cantiques;1;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";1/h7381;7381;savour
 Song;Cantique des Cantiques;1;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h8081;8081;"sweetly; Thy"
 Song;Cantique des Cantiques;1;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";6/h8034;8034;name
@@ -38,7 +39,7 @@ Song;Cantique des Cantiques;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculin
 Song;Cantique des Cantiques;1;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";11/h3196;3196;more than wine.
 Song;Cantique des Cantiques;1;4;DBY90;en;texte_brut;;;;They
 Song;Cantique des Cantiques;1;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural ; Suffix: Pronominal 2nd Person Masculine Singular";13/h0157;157;love thee
-Song;Cantique des Cantiques;1;4;DBY90;en;texte_brut;;;;uprightly.
+Song;Cantique des Cantiques;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";12/h4339;4339;uprightly.
 Song;Cantique des Cantiques;1;5;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";2/h0589;589;I
 Song;Cantique des Cantiques;1;5;DBY90;en;texte_brut;;;;am
 Song;Cantique des Cantiques;1;5;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";1/h7838;7838;black,
@@ -87,7 +88,8 @@ Song;Cantique des Cantiques;1;7;DBY90;en;reference;"Noun ; Preposition: Definite
 Song;Cantique des Cantiques;1;7;DBY90;en;reference;"Particle ; Particle: Relative ; Preposition ; Particle: Interrogative";9/h4100;4100;For why
 Song;Cantique des Cantiques;1;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";10/h1961;1961;should I be
 Song;Cantique des Cantiques;1;7;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle Active Feminine Singular Absolute";11/h5844;5844;as one
-Song;Cantique des Cantiques;1;7;DBY90;en;reference;Preposition;12/h5921;5921;veiled Beside
+Song;Cantique des Cantiques;1;7;DBY90;en;texte_brut;;;;veiled
+Song;Cantique des Cantiques;1;7;DBY90;en;reference;Preposition;12/h5921;5921;Beside
 Song;Cantique des Cantiques;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";13/h5739;5739;the flocks
 Song;Cantique des Cantiques;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";14/h2270;2270;of thy companions?
 Song;Cantique des Cantiques;1;8;DBY90;en;reference;Conjunction;1/h0518;518;If
@@ -202,9 +204,7 @@ Song;Cantique des Cantiques;2;3;DBY90;en;reference;"Noun ; Preposition ; Noun: C
 Song;Cantique des Cantiques;2;3;DBY90;en;texte_brut;;;;have
 Song;Cantique des Cantiques;2;3;DBY90;en;texte_brut;;;;I
 Song;Cantique des Cantiques;2;3;DBY90;en;texte_brut;;;;rapture
-Song;Cantique des Cantiques;2;3;DBY90;en;texte_brut;;;;and
-Song;Cantique des Cantiques;2;3;DBY90;en;texte_brut;;;;sit
-Song;Cantique des Cantiques;2;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) First Person Common Singular";10/h3427;3427;"down;"
+Song;Cantique des Cantiques;2;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) First Person Common Singular";10/h3427;3427;"and sit down;"
 Song;Cantique des Cantiques;2;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h6529;6529;And his fruit
 Song;Cantique des Cantiques;2;3;DBY90;en;texte_brut;;;;is
 Song;Cantique des Cantiques;2;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";12/h4966;4966;sweet
@@ -219,8 +219,9 @@ Song;Cantique des Cantiques;2;4;DBY90;en;reference;"Noun ; Conjunction ; Noun: C
 Song;Cantique des Cantiques;2;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";6/h5921;5921;over me
 Song;Cantique des Cantiques;2;4;DBY90;en;texte_brut;;;;is
 Song;Cantique des Cantiques;2;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h0160;160;love.
-Song;Cantique des Cantiques;2;5;DBY90;en;texte_brut;;;;Sustain ye
-Song;Cantique des Cantiques;2;5;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Plural ; Suffix: Pronominal First Person Common Singular";1/h5564;5564;me
+Song;Cantique des Cantiques;2;5;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Plural ; Suffix: Pronominal First Person Common Singular";1/h5564;5564;Sustain
+Song;Cantique des Cantiques;2;5;DBY90;en;texte_brut;;;;ye
+Song;Cantique des Cantiques;2;5;DBY90;en;texte_brut;;;;me
 Song;Cantique des Cantiques;2;5;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Plural Absolute";2/h0809;809;with raisin-cakes,
 Song;Cantique des Cantiques;2;5;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Plural ; Suffix: Pronominal First Person Common Singular";3/h7502;7502;Refresh me
 Song;Cantique des Cantiques;2;5;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";4/h8598;8598;"with apples;"
@@ -307,16 +308,16 @@ Song;Cantique des Cantiques;2;12;DBY90;en;reference;"Noun ; Particle: Definite A
 Song;Cantique des Cantiques;2;12;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";9/h8085;8085;is heard
 Song;Cantique des Cantiques;2;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Plural";10/h0776;776;"in our land;"
 Song;Cantique des Cantiques;2;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";1/h8384;8384;The fig-tree
-Song;Cantique des Cantiques;2;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";2/h2590;2590;melloweth
+Song;Cantique des Cantiques;2;13;DBY90;en;texte_brut;;;;melloweth
 Song;Cantique des Cantiques;2;13;DBY90;en;texte_brut;;;;her
 Song;Cantique des Cantiques;2;13;DBY90;en;texte_brut;;;;winter
 Song;Cantique des Cantiques;2;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";3/h6291;6291;figs,
 Song;Cantique des Cantiques;2;13;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Both Plural Absolute";4/h1612;1612;And the vines
 Song;Cantique des Cantiques;2;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h5563;5563;in bloom
 Song;Cantique des Cantiques;2;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";6/h5414;5414;give
-Song;Cantique des Cantiques;2;13;DBY90;en;texte_brut;;;;forth
+Song;Cantique des Cantiques;2;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";2/h2590;2590;forth
 Song;Cantique des Cantiques;2;13;DBY90;en;mot_ajoute;;;;[their]
-Song;Cantique des Cantiques;2;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h7381;7381;fragrance.
+Song;Cantique des Cantiques;2;13;DBY90;en;texte_brut;;;;fragrance.
 Song;Cantique des Cantiques;2;13;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Feminine Singular";8/h6965;6965;Arise,
 Song;Cantique des Cantiques;2;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";9/h7474;7474;my love,
 Song;Cantique des Cantiques;2;13;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";10/h3303;3303;my fair one,
@@ -378,7 +379,8 @@ Song;Cantique des Cantiques;2;17;DBY90;en;reference;"Noun ; Noun: Common Masculi
 Song;Cantique des Cantiques;2;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";15/h1336;1336;of Bether.
 Song;Cantique des Cantiques;3;1;DBY90;en;reference;Preposition;1/h5921;5921;On
 Song;Cantique des Cantiques;3;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";2/h4904;4904;my bed,
-Song;Cantique des Cantiques;3;1;DBY90;en;texte_brut;;;;in the nights,
+Song;Cantique des Cantiques;3;1;DBY90;en;texte_brut;;;;in the
+Song;Cantique des Cantiques;3;1;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";3/h3915;3915;nights,
 Song;Cantique des Cantiques;3;1;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) First Person Common Singular";4/h1245;1245;I sought
 Song;Cantique des Cantiques;3;1;DBY90;en;texte_brut;;;;him whom
 Song;Cantique des Cantiques;3;1;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";6/h5315;5315;my soul
@@ -406,8 +408,8 @@ Song;Cantique des Cantiques;3;3;DBY90;en;reference;"Verb ; Particle: Definite Ar
 Song;Cantique des Cantiques;3;3;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";3/h5437;5437;that go about
 Song;Cantique des Cantiques;3;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";4/h5892;5892;the city
 Song;Cantique des Cantiques;3;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural ; Suffix: Pronominal First Person Common Singular";1/h4672;4672;found me:–
-Song;Cantique des Cantiques;3;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";7/h7200;7200;Have ye
-Song;Cantique des Cantiques;3;3;DBY90;en;texte_brut;;;;seen
+Song;Cantique des Cantiques;3;3;DBY90;en;texte_brut;;;;Have
+Song;Cantique des Cantiques;3;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";7/h7200;7200;ye seen
 Song;Cantique des Cantiques;3;3;DBY90;en;texte_brut;;;;him whom
 Song;Cantique des Cantiques;3;3;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";6/h5315;5315;my soul
 Song;Cantique des Cantiques;3;3;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";5/h0157;157;loveth?
@@ -553,13 +555,13 @@ Song;Cantique des Cantiques;4;1;DBY90;en;reference;"Noun ; Noun: Proper Name";15
 Song;Cantique des Cantiques;4;2;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct ; Suffix: Pronominal 2nd Person Feminine Singular";1/h8127;8127;Thy teeth
 Song;Cantique des Cantiques;4;2;DBY90;en;texte_brut;;;;are
 Song;Cantique des Cantiques;4;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h5739;5739;like a flock
-Song;Cantique des Cantiques;4;2;DBY90;en;texte_brut;;;;of shorn sheep,
+Song;Cantique des Cantiques;4;2;DBY90;en;texte_brut;;;;of
+Song;Cantique des Cantiques;4;2;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Passive Feminine Plural Absolute";3/h7094;7094;shorn
+Song;Cantique des Cantiques;4;2;DBY90;en;texte_brut;;;;sheep,
 Song;Cantique des Cantiques;4;2;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h5927;5927;Which go up
 Song;Cantique des Cantiques;4;2;DBY90;en;reference;Preposition;5/h4480;4480;from
 Song;Cantique des Cantiques;4;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";6/h7367;7367;"the washing;"
-Song;Cantique des Cantiques;4;2;DBY90;en;texte_brut;;;;Which have
-Song;Cantique des Cantiques;4;2;DBY90;en;reference;"Noun ; Particle: Relative ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h3605;3605;all
-Song;Cantique des Cantiques;4;2;DBY90;en;texte_brut;;;;borne
+Song;Cantique des Cantiques;4;2;DBY90;en;texte_brut;;;;Which have all borne
 Song;Cantique des Cantiques;4;2;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Feminine Plural Absolute";8/h8382;8382;twins,
 Song;Cantique des Cantiques;4;2;DBY90;en;texte_brut;;;;And
 Song;Cantique des Cantiques;4;2;DBY90;en;reference;"Particle ; Particle: Negative";10/h0369;369;none
@@ -587,7 +589,8 @@ Song;Cantique des Cantiques;4;4;DBY90;en;reference;"Verb ; Verb: Qal Participle 
 Song;Cantique des Cantiques;4;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Absolute";5/h8530;8530;for an armoury:
 Song;Cantique des Cantiques;4;4;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";6/h0505;505;A thousand
 Song;Cantique des Cantiques;4;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";7/h4043;4043;bucklers
-Song;Cantique des Cantiques;4;4;DBY90;en;texte_brut;;;;hang thereon,
+Song;Cantique des Cantiques;4;4;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";8/h8518;8518;hang
+Song;Cantique des Cantiques;4;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";9/h5921;5921;thereon,
 Song;Cantique des Cantiques;4;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h3605;3605;All
 Song;Cantique des Cantiques;4;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";11/h7982;7982;shields
 Song;Cantique des Cantiques;4;4;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";12/h1368;1368;of mighty men.
@@ -694,7 +697,8 @@ Song;Cantique des Cantiques;4;12;DBY90;en;reference;"Noun ; Noun: Common Masculi
 Song;Cantique des Cantiques;4;12;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";6/h5274;5274;shut up,
 Song;Cantique des Cantiques;4;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h4599;4599;a fountain
 Song;Cantique des Cantiques;4;12;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";8/h2856;2856;sealed.
-Song;Cantique des Cantiques;4;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Feminine Singular";1/h7973;7973;Thy shoots
+Song;Cantique des Cantiques;4;13;DBY90;en;texte_brut;;;;Thy
+Song;Cantique des Cantiques;4;13;DBY90;en;texte_brut;;;;shoots
 Song;Cantique des Cantiques;4;13;DBY90;en;texte_brut;;;;are
 Song;Cantique des Cantiques;4;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h6508;6508;a paradise
 Song;Cantique des Cantiques;4;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h7416;7416;of pomegranates,
@@ -704,7 +708,7 @@ Song;Cantique des Cantiques;4;13;DBY90;en;reference;"Noun ; Noun: Common Masculi
 Song;Cantique des Cantiques;4;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";7/h3724;3724;Henna
 Song;Cantique des Cantiques;4;13;DBY90;en;reference;Preposition;8/h5973;5973;with
 Song;Cantique des Cantiques;4;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h5373;5373;spikenard
-Song;Cantique des Cantiques;4;13;DBY90;en;texte_brut;;;;"plants;"
+Song;Cantique des Cantiques;4;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Feminine Singular";1/h7973;7973;"plants;"
 Song;Cantique des Cantiques;4;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h5373;5373;Spikenard
 Song;Cantique des Cantiques;4;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";2/h3750;3750;"and saffron;"
 Song;Cantique des Cantiques;4;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h7070;7070;Calamus
@@ -746,7 +750,8 @@ Song;Cantique des Cantiques;4;16;DBY90;en;reference;"Noun ; Noun: Common Masculi
 Song;Cantique des Cantiques;4;16;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";9/h0935;935;come
 Song;Cantique des Cantiques;4;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h1588;1588;into his garden,
 Song;Cantique des Cantiques;4;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Jussive 3rd Person Masculine Singular";12/h0398;398;And eat
-Song;Cantique des Cantiques;4;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h4022;4022;its precious
+Song;Cantique des Cantiques;4;16;DBY90;en;texte_brut;;;;its
+Song;Cantique des Cantiques;4;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h4022;4022;precious
 Song;Cantique des Cantiques;4;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";13/h6529;6529;fruits.
 Song;Cantique des Cantiques;5;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";1/h0935;935;I am come
 Song;Cantique des Cantiques;5;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";2/h1588;1588;into my garden,
@@ -781,11 +786,11 @@ Song;Cantique des Cantiques;5;2;DBY90;en;reference;"Noun ; Noun: Common Masculin
 Song;Cantique des Cantiques;5;2;DBY90;en;texte_brut;;;;he
 Song;Cantique des Cantiques;5;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";7/h1849;1849;knocketh:
 Song;Cantique des Cantiques;5;2;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Feminine Singular";8/h6605;6605;Open
-Song;Cantique des Cantiques;5;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";9/h0589;589;to me,
+Song;Cantique des Cantiques;5;2;DBY90;en;texte_brut;;;;to me,
 Song;Cantique des Cantiques;5;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";10/h0269;269;my sister,
 Song;Cantique des Cantiques;5;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";11/h7474;7474;my love,
 Song;Cantique des Cantiques;5;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";12/h3123;3123;my dove,
-Song;Cantique des Cantiques;5;2;DBY90;en;texte_brut;;;;mine
+Song;Cantique des Cantiques;5;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";9/h0589;589;mine
 Song;Cantique des Cantiques;5;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";13/h8535;8535;"undefiled;"
 Song;Cantique des Cantiques;5;2;DBY90;en;reference;"Noun ; Particle: Relative ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";14/h7218;7218;For my head
 Song;Cantique des Cantiques;5;2;DBY90;en;reference;"Verb ; Verb: Niphal Participle Passive Masculine Singular Absolute";15/h4390;4390;is filled
@@ -1019,8 +1024,7 @@ Song;Cantique des Cantiques;6;5;DBY90;en;reference;"Noun ; Noun: Common Masculin
 Song;Cantique des Cantiques;6;5;DBY90;en;texte_brut;;;;is
 Song;Cantique des Cantiques;6;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";7/h5739;5739;as a flock
 Song;Cantique des Cantiques;6;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";8/h5795;5795;of goats
-Song;Cantique des Cantiques;6;5;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";9/h1570;1570;On the slopes
-Song;Cantique des Cantiques;6;5;DBY90;en;reference;Preposition;10/h4480;4480;of
+Song;Cantique des Cantiques;6;5;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";9/h1570;1570;On the slopes of
 Song;Cantique des Cantiques;6;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";11/h1568;1568;Gilead.
 Song;Cantique des Cantiques;6;6;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct ; Suffix: Pronominal 2nd Person Feminine Singular";1/h8127;8127;Thy teeth
 Song;Cantique des Cantiques;6;6;DBY90;en;texte_brut;;;;are
@@ -1030,9 +1034,7 @@ Song;Cantique des Cantiques;6;6;DBY90;en;reference;"Noun ; Particle: Definite Ar
 Song;Cantique des Cantiques;6;6;DBY90;en;reference;"Verb ; Particle: Relative ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h5927;5927;Which go up
 Song;Cantique des Cantiques;6;6;DBY90;en;reference;Preposition;5/h4480;4480;from
 Song;Cantique des Cantiques;6;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";6/h7367;7367;"the washing;"
-Song;Cantique des Cantiques;6;6;DBY90;en;texte_brut;;;;Which have
-Song;Cantique des Cantiques;6;6;DBY90;en;reference;"Noun ; Particle: Relative ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h3605;3605;all
-Song;Cantique des Cantiques;6;6;DBY90;en;texte_brut;;;;borne
+Song;Cantique des Cantiques;6;6;DBY90;en;texte_brut;;;;Which have all borne
 Song;Cantique des Cantiques;6;6;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Feminine Plural Absolute";8/h8382;8382;twins,
 Song;Cantique des Cantiques;6;6;DBY90;en;texte_brut;;;;And
 Song;Cantique des Cantiques;6;6;DBY90;en;reference;"Particle ; Particle: Negative";10/h0369;369;none
@@ -1101,8 +1103,7 @@ Song;Cantique des Cantiques;6;11;DBY90;en;reference;"Noun ; Particle: Definite A
 Song;Cantique des Cantiques;6;11;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";8/h7200;7200;To see
 Song;Cantique des Cantiques;6;11;DBY90;en;texte_brut;;;;whether
 Song;Cantique des Cantiques;6;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";10/h1612;1612;the vine
-Song;Cantique des Cantiques;6;11;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";9/h6524;6524;budded,
-Song;Cantique des Cantiques;6;11;DBY90;en;texte_brut;;;;Whether
+Song;Cantique des Cantiques;6;11;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";9/h6524;6524;budded, Whether
 Song;Cantique des Cantiques;6;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";12/h7416;7416;the pomegranates
 Song;Cantique des Cantiques;6;11;DBY90;en;texte_brut;;;;blossomed.
 Song;Cantique des Cantiques;6;12;DBY90;en;texte_brut;;;;Before
@@ -1127,8 +1128,7 @@ Song;Cantique des Cantiques;6;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect 
 Song;Cantique des Cantiques;6;13;DBY90;en;texte_brut;;;;upon
 Song;Cantique des Cantiques;6;13;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Gentilic Feminine Singular Absolute";9/h7759;7759;in the Shulamite?–
 Song;Cantique des Cantiques;6;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";10/h4246;4246;As it were the dance
-Song;Cantique des Cantiques;6;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Dual Absolute";11/h4264;4264;of two
-Song;Cantique des Cantiques;6;13;DBY90;en;texte_brut;;;;camps.
+Song;Cantique des Cantiques;6;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Dual Absolute";11/h4264;4264;of two camps.
 Song;Cantique des Cantiques;7;1;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h4100;4100;How
 Song;Cantique des Cantiques;7;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h3303;3303;beautiful are
 Song;Cantique des Cantiques;7;1;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 2nd Person Feminine Singular";3/h6471;6471;thy footsteps in
@@ -1236,7 +1236,7 @@ Song;Cantique des Cantiques;7;9;DBY90;en;reference;"Verb ; Verb: Qal Participle 
 Song;Cantique des Cantiques;7;9;DBY90;en;texte_brut;;;;down
 Song;Cantique des Cantiques;7;9;DBY90;en;texte_brut;;;;smoothly for my
 Song;Cantique des Cantiques;7;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";5/h1730;1730;beloved,
-Song;Cantique des Cantiques;7;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";6/h4339;4339;And
+Song;Cantique des Cantiques;7;9;DBY90;en;texte_brut;;;;And
 Song;Cantique des Cantiques;7;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";7/h1680;1680;stealeth over
 Song;Cantique des Cantiques;7;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct";8/h8193;8193;the lips
 Song;Cantique des Cantiques;7;9;DBY90;en;texte_brut;;;;of
@@ -1265,8 +1265,8 @@ Song;Cantique des Cantiques;7;12;DBY90;en;reference;"Noun ; Particle: Definite A
 Song;Cantique des Cantiques;7;12;DBY90;en;texte_brut;;;;hath
 Song;Cantique des Cantiques;7;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";5/h6524;6524;budded,
 Song;Cantique des Cantiques;7;12;DBY90;en;mot_ajoute;;;;[If]
-Song;Cantique des Cantiques;7;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h5563;5563;the blossom
-Song;Cantique des Cantiques;7;12;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";7/h6605;6605;is opening,
+Song;Cantique des Cantiques;7;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h5563;5563;the blossom is
+Song;Cantique des Cantiques;7;12;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";7/h6605;6605;opening,
 Song;Cantique des Cantiques;7;12;DBY90;en;texte_brut;;;;And
 Song;Cantique des Cantiques;7;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";10/h7416;7416;the pomegranates
 Song;Cantique des Cantiques;7;12;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";9/h5132;5132;are in bloom:
@@ -1302,8 +1302,9 @@ Song;Cantique des Cantiques;8;1;DBY90;en;texte_brut;;;;Should
 Song;Cantique des Cantiques;8;1;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular ; Suffix: Pronominal 2nd Person Masculine Singular";8/h4672;4672;I find thee
 Song;Cantique des Cantiques;8;1;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";9/h2351;2351;without,
 Song;Cantique des Cantiques;8;1;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular ; Suffix: Pronominal 2nd Person Masculine Singular";10/h5401;5401;"I would kiss thee;"
-Song;Cantique des Cantiques;8;1;DBY90;en;reference;"Particle ; Particle: Affirmation";11/h1571;1571;And
-Song;Cantique des Cantiques;8;1;DBY90;en;texte_brut;;;;they would
+Song;Cantique des Cantiques;8;1;DBY90;en;texte_brut;;;;And
+Song;Cantique des Cantiques;8;1;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";14/h0589;589;they
+Song;Cantique des Cantiques;8;1;DBY90;en;texte_brut;;;;would
 Song;Cantique des Cantiques;8;1;DBY90;en;reference;"Particle ; Particle: Negative";12/h3808;3808;not
 Song;Cantique des Cantiques;8;1;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";13/h0936;936;despise
 Song;Cantique des Cantiques;8;1;DBY90;en;texte_brut;;;;me.
@@ -1445,8 +1446,7 @@ Song;Cantique des Cantiques;8;10;DBY90;en;reference;"Noun ; Preposition: Definit
 Song;Cantique des Cantiques;8;10;DBY90;en;reference;Adverb;5/h0227;227;Then
 Song;Cantique des Cantiques;8;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";6/h1961;1961;was I
 Song;Cantique des Cantiques;8;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h5869;5869;in his eyes
-Song;Cantique des Cantiques;8;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Participle Active Feminine Singular Absolute";8/h4672;4672;as one that
-Song;Cantique des Cantiques;8;10;DBY90;en;texte_brut;;;;findeth
+Song;Cantique des Cantiques;8;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Participle Active Feminine Singular Absolute";8/h4672;4672;as one that findeth
 Song;Cantique des Cantiques;8;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h7965;7965;peace.
 Song;Cantique des Cantiques;8;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h8010;8010;Solomon
 Song;Cantique des Cantiques;8;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h1961;1961;had
@@ -1474,7 +1474,7 @@ Song;Cantique des Cantiques;8;12;DBY90;en;texte_brut;;;;to
 Song;Cantique des Cantiques;8;12;DBY90;en;texte_brut;;;;thee,
 Song;Cantique des Cantiques;8;12;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h8010;8010;"Solomon;"
 Song;Cantique des Cantiques;8;12;DBY90;en;texte_brut;;;;And
-Song;Cantique des Cantiques;8;12;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle Active Masculine Plural Absolute";6/h5201;5201;to
+Song;Cantique des Cantiques;8;12;DBY90;en;texte_brut;;;;to
 Song;Cantique des Cantiques;8;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h6529;6529;the keepers of its fruit,
 Song;Cantique des Cantiques;8;12;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Both Dual Absolute";5/h3967;3967;two hundred.
 Song;Cantique des Cantiques;8;13;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Feminine Singular Absolute";1/h3427;3427;Thou that dwellest

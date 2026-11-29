@@ -93,15 +93,16 @@ Neh;Néhémie;1;6;DBY90;en;reference;"Particle ; Particle: Exhortation";2/h4994;
 Neh;Néhémie;1;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";4/h7183;7183;be attentive,
 Neh;Néhémie;1;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Dual Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h5869;5869;and thine eyes
 Neh;Néhémie;1;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Feminine Plural Absolute";6/h6605;6605;open,
-Neh;Néhémie;1;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";7/h8085;8085;to hear
+Neh;Néhémie;1;6;DBY90;en;texte_brut;;;;to
+Neh;Néhémie;1;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";7/h8085;8085;hear
 Neh;Néhémie;1;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";8/h8605;8605;the prayer
 Neh;Néhémie;1;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";9/h5650;5650;of thy servant,
 Neh;Néhémie;1;6;DBY90;en;reference;"Particle ; Particle: Relative";10/h0834;834;which
 Neh;Néhémie;1;6;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";11/h0595;595;I
 Neh;Néhémie;1;6;DBY90;en;reference;"Verb ; Verb: Hithpael Participle Active Masculine Singular Absolute";12/h6419;6419;pray
 Neh;Néhémie;1;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";13/h6440;6440;before thee
-Neh;Néhémie;1;6;DBY90;en;texte_brut;;;;at this time,
-Neh;Néhémie;1;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h3117;3117, 3119;day
+Neh;Néhémie;1;6;DBY90;en;texte_brut;;;;at this
+Neh;Néhémie;1;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h3117;3117, 3119;time, day
 Neh;Néhémie;1;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";15/h3915;3915;and night,
 Neh;Néhémie;1;6;DBY90;en;reference;Preposition;16/h5921;5921;for
 Neh;Néhémie;1;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";17/h1121;1121;the children
@@ -173,7 +174,7 @@ Neh;Néhémie;1;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Per
 Neh;Néhémie;1;9;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";19/h7931;7931;to set
 Neh;Néhémie;1;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";20/h8034;8034;my name
 Neh;Néhémie;1;9;DBY90;en;reference;Adverb;21/h8033;8033;there.
-Neh;Néhémie;1;10;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Plural";1/h1992;1992;And they
+Neh;Néhémie;1;10;DBY90;en;texte_brut;;;;And they
 Neh;Néhémie;1;10;DBY90;en;texte_brut;;;;are
 Neh;Néhémie;1;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h5650;5650;thy servants
 Neh;Néhémie;1;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";3/h5971;5971;and thy people,
@@ -211,8 +212,9 @@ Neh;Néhémie;1;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Pl
 Neh;Néhémie;1;11;DBY90;en;texte_brut;;;;of
 Neh;Néhémie;1;11;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";24/h2088;2088;this
 Neh;Néhémie;1;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";23/h0376;376;man.
-Neh;Néhémie;1;11;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";25/h0589;589;Now I
-Neh;Néhémie;1;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";26/h1961;1961;was
+Neh;Néhémie;1;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";26/h1961;1961;Now
+Neh;Néhémie;1;11;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";25/h0589;589;I
+Neh;Néhémie;1;11;DBY90;en;texte_brut;;;;was
 Neh;Néhémie;1;11;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";28/h4428;4428;the king's
 Neh;Néhémie;1;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";27/h4945;4945;cupbearer.
 Neh;Néhémie;2;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;And it came to pass
@@ -451,8 +453,7 @@ Neh;Néhémie;2;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Neh;Néhémie;2;12;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";14/h6213;6213;to do
 Neh;Néhémie;2;12;DBY90;en;texte_brut;;;;for
 Neh;Néhémie;2;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";15/h3389;3389;Jerusalem–
-Neh;Néhémie;2;12;DBY90;en;reference;"Particle ; Particle: Negative";17/h0369;369;and
-Neh;Néhémie;2;12;DBY90;en;texte_brut;;;;there
+Neh;Néhémie;2;12;DBY90;en;texte_brut;;;;and there
 Neh;Néhémie;2;12;DBY90;en;texte_brut;;;;was
 Neh;Néhémie;2;12;DBY90;en;texte_brut;;;;no
 Neh;Néhémie;2;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";16/h0929;929;beast
@@ -468,9 +469,9 @@ Neh;Néhémie;2;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Ab
 Neh;Néhémie;2;13;DBY90;en;texte_brut;;;;by the
 Neh;Néhémie;2;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";3/h1516;1516;valley-gate,
 Neh;Néhémie;2;13;DBY90;en;reference;"Preposition ; Conjunction";5/h0413;413;even
-Neh;Néhémie;2;13;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";6/h6440;6440;toward
+Neh;Néhémie;2;13;DBY90;en;reference;"Preposition ; Conjunction";9/h0413;413;toward
 Neh;Néhémie;2;13;DBY90;en;texte_brut;;;;the jackal-fountain,
-Neh;Néhémie;2;13;DBY90;en;reference;"Preposition ; Conjunction";9/h0413;413;and to
+Neh;Néhémie;2;13;DBY90;en;texte_brut;;;;and to
 Neh;Néhémie;2;13;DBY90;en;texte_brut;;;;"the dung-gate;"
 Neh;Néhémie;2;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";12/h1961;1961;and
 Neh;Néhémie;2;13;DBY90;en;texte_brut;;;;I
@@ -546,7 +547,7 @@ Neh;Néhémie;2;17;DBY90;en;reference;"Particle ; Particle: Relative";6/h0834;83
 Neh;Néhémie;2;17;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Plural";7/h0587;587;we
 Neh;Néhémie;2;17;DBY90;en;texte_brut;;;;are
 Neh;Néhémie;2;17;DBY90;en;texte_brut;;;;in,
-Neh;Néhémie;2;17;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;that
+Neh;Néhémie;2;17;DBY90;en;texte_brut;;;;that
 Neh;Néhémie;2;17;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3389;3389;Jerusalem
 Neh;Néhémie;2;17;DBY90;en;texte_brut;;;;lies
 Neh;Néhémie;2;17;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";10/h2717;2717;waste,
@@ -623,7 +624,7 @@ Neh;Néhémie;2;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun:
 Neh;Néhémie;2;20;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";6/h1931;1931;he
 Neh;Néhémie;2;20;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";7/h6743;6743;will prosper
 Neh;Néhémie;2;20;DBY90;en;texte_brut;;;;us,
-Neh;Néhémie;2;20;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Plural";8/h0587;587;and we
+Neh;Néhémie;2;20;DBY90;en;texte_brut;;;;and we
 Neh;Néhémie;2;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h5650;5650;his servants
 Neh;Néhémie;2;20;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";10/h6965;6965;will arise
 Neh;Néhémie;2;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) First Person Common Plural";11/h1129;1129;"and build;"
@@ -718,8 +719,7 @@ Neh;Néhémie;3;5;DBY90;en;reference;"Particle ; Particle: Negative";6/h3808;380
 Neh;Néhémie;3;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";8/h6677;6677;their necks
 Neh;Néhémie;3;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";9/h5656;5656;to the work
 Neh;Néhémie;3;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";10/h0113;113;of their Lord.
-Neh;Néhémie;3;6;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";1/h0853;853;And
-Neh;Néhémie;3;6;DBY90;en;texte_brut;;;;the
+Neh;Néhémie;3;6;DBY90;en;texte_brut;;;;And the
 Neh;Néhémie;3;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h8179;8179;gate
 Neh;Néhémie;3;6;DBY90;en;texte_brut;;;;of
 Neh;Néhémie;3;6;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3465;3465;the old
@@ -1045,7 +1045,9 @@ Neh;Néhémie;3;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Neh;Néhémie;3;25;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h0186;186;of Uzai,
 Neh;Néhémie;3;25;DBY90;en;reference;Preposition;4/h5048;5048;over against
 Neh;Néhémie;3;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h4740;4740;the angle,
-Neh;Néhémie;3;25;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Both Singular Absolute";6/h4026;4026;and the high tower
+Neh;Néhémie;3;25;DBY90;en;texte_brut;;;;and the
+Neh;Néhémie;3;25;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";10/h5945;5945;high
+Neh;Néhémie;3;25;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Both Singular Absolute";6/h4026;4026;tower
 Neh;Néhémie;3;25;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";7/h3318;3318;that lies out
 Neh;Néhémie;3;25;DBY90;en;texte_brut;;;;from
 Neh;Néhémie;3;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h4428;4428;the king's
@@ -1169,11 +1171,13 @@ Neh;Néhémie;4;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculin
 Neh;Néhémie;4;2;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h8111;8111;of Samaria,
 Neh;Néhémie;4;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h0559;559;and said,
 Neh;Néhémie;4;2;DBY90;en;reference;"Particle ; Particle: Interrogative";7/h4100;4100;What
-Neh;Néhémie;4;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";10/h6213;6213;do
+Neh;Néhémie;4;2;DBY90;en;texte_brut;;;;do
 Neh;Néhémie;4;2;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";9/h0537;537;these feeble
 Neh;Néhémie;4;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";8/h3064;3064;Jews?
 Neh;Néhémie;4;2;DBY90;en;reference;"Verb ; Particle: Interrogative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";11/h5800;5800;shall they be permitted to go on?
-Neh;Néhémie;4;2;DBY90;en;reference;"Verb ; Particle: Interrogative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";12/h2076;2076;Will they offer sacrifices?
+Neh;Néhémie;4;2;DBY90;en;texte_brut;;;;Will they
+Neh;Néhémie;4;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";10/h6213;6213;offer
+Neh;Néhémie;4;2;DBY90;en;reference;"Verb ; Particle: Interrogative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";12/h2076;2076;sacrifices?
 Neh;Néhémie;4;2;DBY90;en;reference;"Verb ; Particle: Interrogative ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural";13/h3615;3615;Will they finish
 Neh;Néhémie;4;2;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";14/h3117;3117;in a day?
 Neh;Néhémie;4;2;DBY90;en;reference;"Verb ; Particle: Interrogative ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural";15/h2421;2421;Will they revive
@@ -1318,8 +1322,7 @@ Neh;Néhémie;4;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun:
 Neh;Néhémie;4;12;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";5/h3427;3427;that dwelt
 Neh;Néhémie;4;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";6/h0681;681;by them
 Neh;Néhémie;4;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";3/h0935;935;came
-Neh;Néhémie;4;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";7/h0559;559;and
-Neh;Néhémie;4;12;DBY90;en;texte_brut;;;;told
+Neh;Néhémie;4;12;DBY90;en;texte_brut;;;;and told
 Neh;Néhémie;4;12;DBY90;en;texte_brut;;;;us
 Neh;Néhémie;4;12;DBY90;en;texte_brut;;;;so
 Neh;Néhémie;4;12;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";8/h6235;6235;ten
@@ -1470,7 +1473,8 @@ Neh;Néhémie;4;20;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd P
 Neh;Néhémie;4;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h6963;6963;the sound
 Neh;Néhémie;4;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h7782;7782;of the trumpet,
 Neh;Néhémie;4;20;DBY90;en;reference;"Adverb ; Suffix: Directional He";6/h8033;8033;thither
-Neh;Néhémie;4;20;DBY90;en;texte_brut;;;;shall ye assemble
+Neh;Néhémie;4;20;DBY90;en;texte_brut;;;;shall ye
+Neh;Néhémie;4;20;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 2nd Person Masculine Plural";7/h6908;6908;assemble
 Neh;Néhémie;4;20;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";8/h0413;413;"to us;"
 Neh;Néhémie;4;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";9/h0430;430;our God
 Neh;Néhémie;4;20;DBY90;en;texte_brut;;;;will
@@ -1510,7 +1514,7 @@ Neh;Néhémie;4;22;DBY90;en;mot_ajoute;;;;[be for]
 Neh;Néhémie;4;22;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";15/h4399;4399;labour
 Neh;Néhémie;4;22;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h3117;3117;in the day.
 Neh;Néhémie;4;23;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";1/h0369;369;And neither
-Neh;Néhémie;4;23;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";2/h0589;589;I,
+Neh;Néhémie;4;23;DBY90;en;texte_brut;;;;I,
 Neh;Néhémie;4;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";3/h0251;251;nor my brethren,
 Neh;Néhémie;4;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";4/h5288;5288;nor my servants,
 Neh;Néhémie;4;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";5/h0376;376;nor the men
@@ -1526,7 +1530,8 @@ Neh;Néhémie;4;23;DBY90;en;texte_brut;;;;had
 Neh;Néhémie;4;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h7973;7973;his weapon
 Neh;Néhémie;4;23;DBY90;en;texte_brut;;;;on
 Neh;Néhémie;4;23;DBY90;en;texte_brut;;;;his
-Neh;Néhémie;4;23;DBY90;en;texte_brut;;;;right side.
+Neh;Néhémie;4;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";15/h4325;4325;right
+Neh;Néhémie;4;23;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";2/h0589;589;side.
 Neh;Néhémie;5;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h1961;1961;And there was
 Neh;Néhémie;5;1;DBY90;en;texte_brut;;;;a
 Neh;Néhémie;5;1;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";5/h1419;1419;great
@@ -1554,7 +1559,10 @@ Neh;Néhémie;5;3;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonst
 Neh;Néhémie;5;3;DBY90;en;reference;"Particle ; Particle: Relative";2/h0834;834;that
 Neh;Néhémie;5;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";3/h0559;559;said,
 Neh;Néhémie;5;3;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Plural";7/h0587;587;We
-Neh;Néhémie;5;3;DBY90;en;texte_brut;;;;have had to pledge our fields, and our
+Neh;Néhémie;5;3;DBY90;en;texte_brut;;;;have had to pledge our
+Neh;Néhémie;5;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";4/h7704;7704;fields,
+Neh;Néhémie;5;3;DBY90;en;texte_brut;;;;and
+Neh;Néhémie;5;3;DBY90;en;texte_brut;;;;our
 Neh;Néhémie;5;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Plural";5/h3754;3754;vineyards,
 Neh;Néhémie;5;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";6/h1004;1004;and our houses,
 Neh;Néhémie;5;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Cohortative First Person Common Plural";9/h3947;3947;that we might
@@ -1657,9 +1665,9 @@ Neh;Néhémie;5;8;DBY90;en;texte_brut;;;;unto us?
 Neh;Néhémie;5;8;DBY90;en;texte_brut;;;;And they
 Neh;Néhémie;5;8;DBY90;en;texte_brut;;;;were
 Neh;Néhémie;5;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";14/h2790;2790;silent
-Neh;Néhémie;5;8;DBY90;en;texte_brut;;;;and
+Neh;Néhémie;5;8;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";15/h3808;3808;and
 Neh;Néhémie;5;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";16/h4672;4672;found
-Neh;Néhémie;5;8;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";15/h3808;3808;no
+Neh;Néhémie;5;8;DBY90;en;texte_brut;;;;no
 Neh;Néhémie;5;8;DBY90;en;texte_brut;;;;answer.
 Neh;Néhémie;5;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h0559;559;And I said,
 Neh;Néhémie;5;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h1697;1697;The thing
@@ -1677,7 +1685,7 @@ Neh;Néhémie;5;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine
 Neh;Néhémie;5;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";13/h1471;1471;of the nations
 Neh;Néhémie;5;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";14/h0341;341;our enemies?
 Neh;Néhémie;5;10;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";2/h0589;589;I
-Neh;Néhémie;5;10;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";1/h1571;1571;also,
+Neh;Néhémie;5;10;DBY90;en;texte_brut;;;;also,
 Neh;Néhémie;5;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";3/h0251;251;my brethren
 Neh;Néhémie;5;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";4/h5288;5288;and my servants,
 Neh;Néhémie;5;10;DBY90;en;texte_brut;;;;we
@@ -1808,7 +1816,7 @@ Neh;Néhémie;5;15;DBY90;en;reference;Preposition;12/h0310;310;besides
 Neh;Néhémie;5;15;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";15/h0705;705;forty
 Neh;Néhémie;5;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";14/h8255;8255;shekels
 Neh;Néhémie;5;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h3701;3701;of silver:
-Neh;Néhémie;5;15;DBY90;en;reference;"Particle ; Particle: Affirmation";16/h1571;1571;even
+Neh;Néhémie;5;15;DBY90;en;texte_brut;;;;even
 Neh;Néhémie;5;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";17/h5288;5288;their servants
 Neh;Néhémie;5;15;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";18/h7980;7980;bore rule
 Neh;Néhémie;5;15;DBY90;en;reference;Preposition;19/h5921;5921;over
@@ -1827,8 +1835,7 @@ Neh;Néhémie;5;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminin
 Neh;Néhémie;5;16;DBY90;en;texte_brut;;;;of
 Neh;Néhémie;5;16;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Feminine Singular";4/h2063;2063;the
 Neh;Néhémie;5;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h2346;2346;wall,
-Neh;Néhémie;5;16;DBY90;en;reference;"Particle ; Particle: Negative";7/h3808;3808;and
-Neh;Néhémie;5;16;DBY90;en;texte_brut;;;;we
+Neh;Néhémie;5;16;DBY90;en;texte_brut;;;;and we
 Neh;Néhémie;5;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";8/h7069;7069;bought
 Neh;Néhémie;5;16;DBY90;en;texte_brut;;;;no
 Neh;Néhémie;5;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";6/h7704;7704;"fields;"
@@ -1855,8 +1862,7 @@ Neh;Néhémie;5;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun:
 Neh;Néhémie;5;17;DBY90;en;reference;"Particle ; Particle: Relative";9/h0834;834;that
 Neh;Néhémie;5;17;DBY90;en;texte_brut;;;;were
 Neh;Néhémie;5;17;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Plural";10/h5439;5439;about us.
-Neh;Néhémie;5;18;DBY90;en;texte_brut;;;;And
-Neh;Néhémie;5;18;DBY90;en;reference;"Particle ; Conjunction ; Particle: Relative";1/h0834;834;that which
+Neh;Néhémie;5;18;DBY90;en;texte_brut;;;;And that which
 Neh;Néhémie;5;18;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h1961;1961;was
 Neh;Néhémie;5;18;DBY90;en;reference;"Verb ; Verb: Niphal Participle Passive Masculine Singular Absolute";3/h6213;6213;prepared
 Neh;Néhémie;5;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";4/h3117;3117, 259;daily
@@ -1875,11 +1881,11 @@ Neh;Néhémie;5;18;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Ma
 Neh;Néhémie;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";15/h3117;3117;days
 Neh;Néhémie;5;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";16/h3605;3605;all sorts
 Neh;Néhémie;5;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";17/h3196;3196;of wine
-Neh;Néhémie;5;18;DBY90;en;texte_brut;;;;in abundance.
+Neh;Néhémie;5;18;DBY90;en;texte_brut;;;;in
+Neh;Néhémie;5;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Absolute";18/h7235;7235;abundance.
 Neh;Néhémie;5;18;DBY90;en;reference;"Preposition ; Conjunction";19/h5973;5973;Yet for all
 Neh;Néhémie;5;18;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";20/h2088;2088;this
-Neh;Néhémie;5;18;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) First Person Common Singular";24/h1245;1245;I
-Neh;Néhémie;5;18;DBY90;en;texte_brut;;;;demanded
+Neh;Néhémie;5;18;DBY90;en;texte_brut;;;;I demanded
 Neh;Néhémie;5;18;DBY90;en;reference;"Particle ; Particle: Negative";23/h3808;3808;not
 Neh;Néhémie;5;18;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";21/h3899;3899;the bread
 Neh;Néhémie;5;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";22/h6346;6346;"of the governor;"
@@ -2066,7 +2072,7 @@ Neh;Néhémie;6;9;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd
 Neh;Néhémie;6;9;DBY90;en;reference;"Adverb ; Conjunction";12/h6258;6258;Now therefore
 Neh;Néhémie;6;9;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Singular";13/h2388;2388;strengthen
 Neh;Néhémie;6;9;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct ; Suffix: Pronominal First Person Common Singular";14/h3027;3027;my hands!
-Neh;Néhémie;6;10;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";1/h0589;589;And I
+Neh;Néhémie;6;10;DBY90;en;texte_brut;;;;And I
 Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";2/h0935;935;came
 Neh;Néhémie;6;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1004;1004;to the house
 Neh;Néhémie;6;10;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h8098;8098;of Shemaiah
@@ -2076,10 +2082,12 @@ Neh;Néhémie;6;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Neh;Néhémie;6;10;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h4105;4105;of Mehetabeel,
 Neh;Néhémie;6;10;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";9/h1931;1931;who
 Neh;Néhémie;6;10;DBY90;en;texte_brut;;;;had
-Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";10/h6113;6113;shut himself up.
+Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";10/h6113;6113;shut
+Neh;Néhémie;6;10;DBY90;en;reference;Preposition;13/h0413;413;himself
+Neh;Néhémie;6;10;DBY90;en;texte_brut;;;;up.
 Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h0559;559;And he said,
 Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) First Person Common Plural";12/h3259;3259;Let us meet together
-Neh;Néhémie;6;10;DBY90;en;reference;Preposition;13/h0413;413;in
+Neh;Néhémie;6;10;DBY90;en;texte_brut;;;;in
 Neh;Néhémie;6;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h1004;1004;the house
 Neh;Néhémie;6;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";15/h0430;430;of God,
 Neh;Néhémie;6;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h8432;8432, 413;within
@@ -2088,11 +2096,14 @@ Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Cohortativ
 Neh;Néhémie;6;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";19/h1817;1817;the doors
 Neh;Néhémie;6;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";20/h1964;1964;"of the temple;"
 Neh;Néhémie;6;10;DBY90;en;reference;Conjunction;21/h3588;3588;for
-Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";22/h0935;935;they are coming
+Neh;Néhémie;6;10;DBY90;en;texte_brut;;;;they
+Neh;Néhémie;6;10;DBY90;en;texte_brut;;;;are
+Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";22/h0935;935;coming
 Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 2nd Person Masculine Singular";23/h2026;2026;"to kill thee;"
 Neh;Néhémie;6;10;DBY90;en;texte_brut;;;;even
 Neh;Néhémie;6;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";24/h3915;3915;in the night
-Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";25/h0935;935;are they coming
+Neh;Néhémie;6;10;DBY90;en;texte_brut;;;;are
+Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";25/h0935;935;they coming
 Neh;Néhémie;6;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 2nd Person Masculine Singular";26/h2026;2026;to kill thee.
 Neh;Néhémie;6;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Paragogic He";1/h0559;559;And I said,
 Neh;Néhémie;6;11;DBY90;en;texte_brut;;;;Should
@@ -2182,8 +2193,7 @@ Neh;Néhémie;6;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun:
 Neh;Néhémie;6;16;DBY90;en;reference;"Particle ; Particle: Relative";9/h0834;834;that
 Neh;Néhémie;6;16;DBY90;en;texte_brut;;;;were
 Neh;Néhémie;6;16;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Plural";10/h5439;5439;about us
-Neh;Néhémie;6;16;DBY90;en;texte_brut;;;;were afraid
-Neh;Néhémie;6;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";6/h7200;7200;and
+Neh;Néhémie;6;16;DBY90;en;texte_brut;;;;were afraid and
 Neh;Néhémie;6;16;DBY90;en;texte_brut;;;;were
 Neh;Néhémie;6;16;DBY90;en;reference;Adverb;12/h3966;3966;much
 Neh;Néhémie;6;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";11/h5307;5307;cast down
@@ -2234,7 +2244,8 @@ Neh;Néhémie;6;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Neh;Néhémie;6;18;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h1296;1296;of Berechiah.
 Neh;Néhémie;6;19;DBY90;en;reference;"Particle ; Particle: Affirmation";1/h1571;1571;Also
 Neh;Néhémie;6;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";3/h1961;1961;they
-Neh;Néhémie;6;19;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";4/h0559;559;spoke of
+Neh;Néhémie;6;19;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";4/h0559;559;spoke
+Neh;Néhémie;6;19;DBY90;en;texte_brut;;;;of
 Neh;Néhémie;6;19;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h2896;2896;his good deeds
 Neh;Néhémie;6;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Singular";5/h6440;6440;before me,
 Neh;Néhémie;6;19;DBY90;en;texte_brut;;;;and
@@ -2287,14 +2298,16 @@ Neh;Néhémie;7;3;DBY90;en;reference;Preposition;6/h5704;5704;until
 Neh;Néhémie;7;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";8/h8121;8121;the sun
 Neh;Néhémie;7;3;DBY90;en;texte_brut;;;;was
 Neh;Néhémie;7;3;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";7/h2527;2527;hot,
-Neh;Néhémie;7;3;DBY90;en;texte_brut;;;;and that
+Neh;Néhémie;7;3;DBY90;en;texte_brut;;;;and
+Neh;Néhémie;7;3;DBY90;en;texte_brut;;;;that
 Neh;Néhémie;7;3;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";10/h1992;1992;they
 Neh;Néhémie;7;3;DBY90;en;texte_brut;;;;should
 Neh;Néhémie;7;3;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Plural";12/h1479;1479;shut
 Neh;Néhémie;7;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";13/h1817;1817;the doors
 Neh;Néhémie;7;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Plural";14/h0270;270;and bar
 Neh;Néhémie;7;3;DBY90;en;texte_brut;;;;them
-Neh;Néhémie;7;3;DBY90;en;texte_brut;;;;while they
+Neh;Néhémie;7;3;DBY90;en;reference;"Preposition ; Conjunction";9/h5704;5704;while
+Neh;Néhémie;7;3;DBY90;en;texte_brut;;;;they
 Neh;Néhémie;7;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";11/h5975;5975;stood
 Neh;Néhémie;7;3;DBY90;en;texte_brut;;;;"by;"
 Neh;Néhémie;7;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Infinitive Absolute";15/h5975;5975;and that there should be appointed
@@ -2840,7 +2853,7 @@ Neh;Néhémie;7;69;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Fe
 Neh;Néhémie;7;69;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";3/h3967;3967;hundred
 Neh;Néhémie;7;69;DBY90;en;texte_brut;;;;and
 Neh;Néhémie;7;69;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";4/h7970;7970;"thirty-five;"
-Neh;Néhémie;7;69;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Masculine Singular Absolute";5/h2568;2568;the
+Neh;Néhémie;7;69;DBY90;en;texte_brut;;;;the
 Neh;Néhémie;7;69;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";6/h2543;2543;asses,
 Neh;Néhémie;7;69;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Construct";7/h8337;8337;six
 Neh;Néhémie;7;69;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";8/h0505;505;thousand
@@ -2865,7 +2878,7 @@ Neh;Néhémie;7;70;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Bo
 Neh;Néhémie;7;70;DBY90;en;texte_brut;;;;and
 Neh;Néhémie;7;70;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";16/h7970;7970;thirty
 Neh;Néhémie;7;70;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";15/h3548;3548;priests'
-Neh;Néhémie;7;70;DBY90;en;texte_brut;;;;coats.
+Neh;Néhémie;7;70;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";14/h3801;3801;coats.
 Neh;Néhémie;7;71;DBY90;en;texte_brut;;;;And
 Neh;Néhémie;7;71;DBY90;en;mot_ajoute;;;;[some]
 Neh;Néhémie;7;71;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Plural Construct";1/h7218;7218;of the chief
@@ -2895,10 +2908,10 @@ Neh;Néhémie;7;72;DBY90;en;texte_brut;;;;and
 Neh;Néhémie;7;72;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";11/h0505;505;two thousand
 Neh;Néhémie;7;72;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h4488;4488;pounds
 Neh;Néhémie;7;72;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";9/h3701;3701;of silver,
-Neh;Néhémie;7;72;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct";12/h3801;3801;and
+Neh;Néhémie;7;72;DBY90;en;texte_brut;;;;and
 Neh;Néhémie;7;72;DBY90;en;texte_brut;;;;sixty-seven
 Neh;Néhémie;7;72;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";13/h3548;3548;priests'
-Neh;Néhémie;7;72;DBY90;en;texte_brut;;;;coats.
+Neh;Néhémie;7;72;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct";12/h3801;3801;coats.
 Neh;Néhémie;7;73;DBY90;en;texte_brut;;;;And
 Neh;Néhémie;7;73;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h3548;3548;the priests,
 Neh;Néhémie;7;73;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";3/h3881;3881;and the Levites,
@@ -2977,8 +2990,8 @@ Neh;Néhémie;8;3;DBY90;en;reference;Preposition;8/h4480;4480;from
 Neh;Néhémie;8;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";9/h0216;216;the morning
 Neh;Néhémie;8;3;DBY90;en;reference;Preposition;10/h5704;5704;until
 Neh;Néhémie;8;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";11/h4276;4276, 3117;midday,
-Neh;Néhémie;8;3;DBY90;en;reference;Preposition;12/h5048;5048;in
-Neh;Néhémie;8;3;DBY90;en;texte_brut;;;;presence of
+Neh;Néhémie;8;3;DBY90;en;reference;Preposition;12/h5048;5048;in presence
+Neh;Néhémie;8;3;DBY90;en;texte_brut;;;;of
 Neh;Néhémie;8;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";13/h0376;376;the men
 Neh;Néhémie;8;3;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";14/h0802;802;and the women,
 Neh;Néhémie;8;3;DBY90;en;reference;"Verb ; Conjunction ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Plural Absolute";15/h0995;995;and those that could understand.
@@ -3144,7 +3157,7 @@ Neh;Néhémie;8;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun:
 Neh;Néhémie;8;10;DBY90;en;texte_brut;;;;is
 Neh;Néhémie;8;10;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";12/h6918;6918;holy
 Neh;Néhémie;8;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";14/h0136;136;"to our Lord;"
-Neh;Néhémie;8;10;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";15/h0408;408;and
+Neh;Néhémie;8;10;DBY90;en;texte_brut;;;;and
 Neh;Néhémie;8;10;DBY90;en;texte_brut;;;;be
 Neh;Néhémie;8;10;DBY90;en;texte_brut;;;;not
 Neh;Néhémie;8;10;DBY90;en;reference;"Verb ; Verb: Niphal Jussive 2nd Person Masculine Plural";16/h6087;6087;grieved,
@@ -3195,7 +3208,11 @@ Neh;Néhémie;8;13;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite A
 Neh;Néhémie;8;13;DBY90;en;reference;Preposition;10/h0413;413;to
 Neh;Néhémie;8;13;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h5830;5830;Ezra
 Neh;Néhémie;8;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";12/h5608;5608;the scribe,
-Neh;Néhémie;8;13;DBY90;en;texte_brut;;;;even to gain wisdom as to
+Neh;Néhémie;8;13;DBY90;en;texte_brut;;;;even to
+Neh;Néhémie;8;13;DBY90;en;texte_brut;;;;gain
+Neh;Néhémie;8;13;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Hiphil Infinitive Construct";13/h7919;7919;wisdom
+Neh;Néhémie;8;13;DBY90;en;texte_brut;;;;as
+Neh;Néhémie;8;13;DBY90;en;texte_brut;;;;to
 Neh;Néhémie;8;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";14/h1697;1697;the words
 Neh;Néhémie;8;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";15/h8451;8451;of the law.
 Neh;Néhémie;8;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h4672;4672;And they found
@@ -3268,8 +3285,7 @@ Neh;Néhémie;8;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Neh;Néhémie;8;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h6951;6951;the congregation
 Neh;Néhémie;8;17;DBY90;en;texte_brut;;;;of them that
 Neh;Néhémie;8;17;DBY90;en;texte_brut;;;;had
-Neh;Néhémie;8;17;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";4/h7725;7725;come
-Neh;Néhémie;8;17;DBY90;en;texte_brut;;;;back
+Neh;Néhémie;8;17;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";4/h7725;7725;come back
 Neh;Néhémie;8;17;DBY90;en;reference;Preposition;5/h4480;4480;from
 Neh;Néhémie;8;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";6/h7628;7628;the captivity
 Neh;Néhémie;8;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h6213;6213;made
@@ -3318,10 +3334,8 @@ Neh;Néhémie;8;18;DBY90;en;reference;"Adjective ; Particle: Definite Article ; 
 Neh;Néhémie;8;18;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";17/h3117;3117;day
 Neh;Néhémie;8;18;DBY90;en;texte_brut;;;;was
 Neh;Néhémie;8;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";19/h6116;6116;a solemn assembly,
-Neh;Néhémie;8;18;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";20/h4941;4941;according to the
-Neh;Néhémie;8;18;DBY90;en;texte_brut;;;;ordinance.
-Neh;Néhémie;9;1;DBY90;en;texte_brut;;;;And
-Neh;Néhémie;9;1;DBY90;en;texte_brut;;;;on the
+Neh;Néhémie;8;18;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";20/h4941;4941;according to the ordinance.
+Neh;Néhémie;9;1;DBY90;en;texte_brut;;;;And on the
 Neh;Néhémie;9;1;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";2/h6242;6242;twenty-fourth
 Neh;Néhémie;9;1;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";1/h3117;3117;day
 Neh;Néhémie;9;1;DBY90;en;texte_brut;;;;of
@@ -3403,9 +3417,10 @@ Neh;Néhémie;9;5;DBY90;en;reference;Preposition;17/h5704;5704;And
 Neh;Néhémie;9;5;DBY90;en;texte_brut;;;;let
 Neh;Néhémie;9;5;DBY90;en;mot_ajoute;;;;[men]
 Neh;Néhémie;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Jussive 3rd Person Masculine Plural";19/h1288;1288;bless
-Neh;Néhémie;9;5;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";21/h3519;3519;the
+Neh;Néhémie;9;5;DBY90;en;texte_brut;;;;the
 Neh;Néhémie;9;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";20/h8034;8034;name
-Neh;Néhémie;9;5;DBY90;en;texte_brut;;;;of thy glory,
+Neh;Néhémie;9;5;DBY90;en;texte_brut;;;;of thy
+Neh;Néhémie;9;5;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";21/h3519;3519;glory,
 Neh;Néhémie;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Polal Participle Passive Masculine Singular Absolute";22/h7311;7311;which is exalted
 Neh;Néhémie;9;5;DBY90;en;reference;Preposition;23/h5921;5921;above
 Neh;Néhémie;9;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";24/h3605;3605;all
@@ -3786,9 +3801,9 @@ Neh;Néhémie;9;25;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminin
 Neh;Néhémie;9;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";6/h3423;3423;and possessed
 Neh;Néhémie;9;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";7/h1004;1004;houses
 Neh;Néhémie;9;25;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";8/h4392;4392;full
-Neh;Néhémie;9;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h3605;3605;of all
+Neh;Néhémie;9;25;DBY90;en;texte_brut;;;;of all
 Neh;Néhémie;9;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h2898;2898;good
-Neh;Néhémie;9;25;DBY90;en;texte_brut;;;;things,
+Neh;Néhémie;9;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h3605;3605;things,
 Neh;Néhémie;9;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";11/h0953;953;wells
 Neh;Néhémie;9;25;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Absolute";12/h2672;2672;digged,
 Neh;Néhémie;9;25;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";13/h3754;3754;vineyards
@@ -3823,9 +3838,7 @@ Neh;Néhémie;9;26;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Pers
 Neh;Néhémie;9;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";14/h6213;6213;and they wrought
 Neh;Néhémie;9;26;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Plural Absolute";16/h1419;1419;great
 Neh;Néhémie;9;26;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";15/h5007;5007;provocations.
-Neh;Néhémie;9;27;DBY90;en;texte_brut;;;;And thou
-Neh;Néhémie;9;27;DBY90;en;texte_brut;;;;gavest
-Neh;Néhémie;9;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";1/h5414;5414;them
+Neh;Néhémie;9;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";1/h5414;5414;And thou gavest them
 Neh;Néhémie;9;27;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";2/h3027;3027;into the hand
 Neh;Néhémie;9;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h6862;6862;of their oppressors,
 Neh;Néhémie;9;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";4/h3334;3334;and they oppressed
@@ -3877,8 +3890,7 @@ Neh;Néhémie;9;29;DBY90;en;texte_brut;;;;against them,
 Neh;Néhémie;9;29;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";2/h7725;7725;that thou mightest bring them again
 Neh;Néhémie;9;29;DBY90;en;reference;Preposition;3/h0413;413;unto
 Neh;Néhémie;9;29;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";4/h8451;8451;"thy law;"
-Neh;Néhémie;9;29;DBY90;en;texte_brut;;;;but
-Neh;Néhémie;9;29;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Plural";5/h1992;1992;they
+Neh;Néhémie;9;29;DBY90;en;texte_brut;;;;but they
 Neh;Néhémie;9;29;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";6/h2102;2102;dealt proudly,
 Neh;Néhémie;9;29;DBY90;en;texte_brut;;;;and
 Neh;Néhémie;9;29;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";8/h8085;8085;hearkened
@@ -3929,7 +3941,9 @@ Neh;Néhémie;9;31;DBY90;en;reference;"Adjective ; Particle: Definite Article ; 
 Neh;Néhémie;9;31;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Plural Construct";1/h7356;7356;mercies' sake,
 Neh;Néhémie;9;31;DBY90;en;texte_brut;;;;thou didst
 Neh;Néhémie;9;31;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;not
-Neh;Néhémie;9;31;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";4/h6213;6213, 3617;make a full end of them
+Neh;Néhémie;9;31;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";4/h6213;6213, 3617;make a full end
+Neh;Néhémie;9;31;DBY90;en;texte_brut;;;;of
+Neh;Néhémie;9;31;DBY90;en;texte_brut;;;;them
 Neh;Néhémie;9;31;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";5/h3808;3808;nor
 Neh;Néhémie;9;31;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";6/h5800;5800;"forsake them;"
 Neh;Néhémie;9;31;DBY90;en;reference;Conjunction;7/h3588;3588;for
@@ -3970,27 +3984,29 @@ Neh;Néhémie;9;32;DBY90;en;reference;"Noun ; Noun: Proper Name";26/h0804;804;of
 Neh;Néhémie;9;32;DBY90;en;reference;Preposition;27/h5704;5704;unto
 Neh;Néhémie;9;32;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";29/h2088;2088;this
 Neh;Néhémie;9;32;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";28/h3117;3117;day.
-Neh;Néhémie;9;33;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Singular";1/h0859;859;But thou
+Neh;Néhémie;9;33;DBY90;en;texte_brut;;;;But thou
 Neh;Néhémie;9;33;DBY90;en;texte_brut;;;;art
 Neh;Néhémie;9;33;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";2/h6662;6662;just
 Neh;Néhémie;9;33;DBY90;en;reference;Preposition;3/h5921;5921;in
 Neh;Néhémie;9;33;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h3605;3605;all
 Neh;Néhémie;9;33;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";5/h0935;935;that is come
-Neh;Néhémie;9;33;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";6/h5921;5921;"upon us;"
+Neh;Néhémie;9;33;DBY90;en;texte_brut;;;;"upon us;"
 Neh;Néhémie;9;33;DBY90;en;reference;Conjunction;7/h3588;3588;for
 Neh;Néhémie;9;33;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";9/h6213;6213;thou hast
-Neh;Néhémie;9;33;DBY90;en;texte_brut;;;;acted according
+Neh;Néhémie;9;33;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Plural";10/h0587;587;acted
+Neh;Néhémie;9;33;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";6/h5921;5921;according
 Neh;Néhémie;9;33;DBY90;en;texte_brut;;;;to
 Neh;Néhémie;9;33;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h0571;571;truth, and
-Neh;Néhémie;9;33;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Plural";10/h0587;587;we
+Neh;Néhémie;9;33;DBY90;en;texte_brut;;;;we
 Neh;Néhémie;9;33;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Plural";11/h7561;7561;have done wickedly.
-Neh;Néhémie;9;34;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";1/h0853;853;And
+Neh;Néhémie;9;34;DBY90;en;texte_brut;;;;And
 Neh;Néhémie;9;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";2/h4428;4428;our kings,
 Neh;Néhémie;9;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";3/h8269;8269;our princes,
 Neh;Néhémie;9;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";4/h3548;3548;our priests,
 Neh;Néhémie;9;34;DBY90;en;texte_brut;;;;and
 Neh;Néhémie;9;34;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";5/h0001;1;our fathers,
-Neh;Néhémie;9;34;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";6/h6213;6213;have not performed
+Neh;Néhémie;9;34;DBY90;en;texte_brut;;;;have not
+Neh;Néhémie;9;34;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";6/h6213;6213;performed
 Neh;Néhémie;9;34;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";7/h8451;8451;thy law,
 Neh;Néhémie;9;34;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";8/h3808;3808;nor
 Neh;Néhémie;9;34;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";9/h7181;7181;hearkened
@@ -4016,7 +4032,9 @@ Neh;Néhémie;9;35;DBY90;en;reference;"Adjective ; Particle: Definite Article ; 
 Neh;Néhémie;9;35;DBY90;en;reference;"Adjective ; Conjunction ; Particle: Definite Article ; Adjective: Adjective Feminine Singular Absolute";9/h8082;8082;and fat
 Neh;Néhémie;9;35;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Both Singular Construct";7/h0776;776;land
 Neh;Néhémie;9;35;DBY90;en;reference;"Particle ; Particle: Relative";10/h0834;834;that
-Neh;Néhémie;9;35;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";11/h5414;5414;thou didst set
+Neh;Néhémie;9;35;DBY90;en;texte_brut;;;;thou
+Neh;Néhémie;9;35;DBY90;en;texte_brut;;;;didst
+Neh;Néhémie;9;35;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";11/h5414;5414;set
 Neh;Néhémie;9;35;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";12/h6440;6440;before them,
 Neh;Néhémie;9;35;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";15/h3808;3808;neither
 Neh;Néhémie;9;35;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";16/h7725;7725;turned they
@@ -4079,8 +4097,7 @@ Neh;Néhémie;9;38;DBY90;en;texte_brut;;;;our
 Neh;Néhémie;9;38;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";11/h3548;3548;priests
 Neh;Néhémie;9;38;DBY90;en;texte_brut;;;;are at the
 Neh;Néhémie;9;38;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Passive Masculine Singular Absolute";8/h2856;2856;sealing.
-Neh;Néhémie;10;1;DBY90;en;reference;"Preposition ; Conjunction";1/h5921;5921;And
-Neh;Néhémie;10;1;DBY90;en;texte_brut;;;;at the head of
+Neh;Néhémie;10;1;DBY90;en;texte_brut;;;;And at the head of
 Neh;Néhémie;10;1;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Passive Masculine Plural Absolute";2/h2856;2856;those that sealed
 Neh;Néhémie;10;1;DBY90;en;texte_brut;;;;were
 Neh;Néhémie;10;1;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h5166;5166;Nehemiah
@@ -4315,16 +4332,16 @@ Neh;Néhémie;10;34;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infini
 Neh;Néhémie;10;34;DBY90;en;mot_ajoute;;;;[it]
 Neh;Néhémie;10;34;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";10/h1004;1004;into the house
 Neh;Néhémie;10;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";11/h0430;430;of our God,
-Neh;Néhémie;10;34;DBY90;en;texte_brut;;;;according
-Neh;Néhémie;10;34;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";12/h1004;1004;to
+Neh;Néhémie;10;34;DBY90;en;reference;Preposition;19/h5921;5921;according
+Neh;Néhémie;10;34;DBY90;en;texte_brut;;;;to
 Neh;Néhémie;10;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";13/h0001;1;our fathers'
-Neh;Néhémie;10;34;DBY90;en;texte_brut;;;;houses,
+Neh;Néhémie;10;34;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";12/h1004;1004;houses,
 Neh;Néhémie;10;34;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Absolute";14/h6256;6256;at times
 Neh;Néhémie;10;34;DBY90;en;reference;"Verb ; Verb: Pael Participle Passive Masculine Plural Absolute";15/h2163;2163;appointed
 Neh;Néhémie;10;34;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";16/h8141;8141;year
 Neh;Néhémie;10;34;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";17/h8141;8141;by year,
 Neh;Néhémie;10;34;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";18/h1197;1197;to burn
-Neh;Néhémie;10;34;DBY90;en;reference;Preposition;19/h5921;5921;upon
+Neh;Néhémie;10;34;DBY90;en;texte_brut;;;;upon
 Neh;Néhémie;10;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";20/h4196;4196;the altar
 Neh;Néhémie;10;34;DBY90;en;reference;"Noun ; Noun: Proper Name";21/h3068;3068;of Jehovah
 Neh;Néhémie;10;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";22/h0430;430;our God,
@@ -4353,7 +4370,8 @@ Neh;Néhémie;10;36;DBY90;en;texte_brut;;;;it is
 Neh;Néhémie;10;36;DBY90;en;reference;"Verb ; Preposition: Definite Article ; Verb: Qal Participle Passive Masculine Singular Absolute";5/h3789;3789;written
 Neh;Néhémie;10;36;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";6/h8451;8451;"in the law;"
 Neh;Néhémie;10;36;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";7/h0853;853;and
-Neh;Néhémie;10;36;DBY90;en;texte_brut;;;;to bring
+Neh;Néhémie;10;36;DBY90;en;texte_brut;;;;to
+Neh;Néhémie;10;36;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";11/h0935;935;bring
 Neh;Néhémie;10;36;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";8/h1060;1060;the firstlings
 Neh;Néhémie;10;36;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Plural";9/h1241;1241;of our herds
 Neh;Néhémie;10;36;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Plural";10/h6629;6629;and of our flocks
@@ -4469,7 +4487,7 @@ Neh;Néhémie;11;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun:
 Neh;Néhémie;11;2;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hithpael Participle Active Masculine Plural Absolute";5/h5068;5068;that willingly offered themselves
 Neh;Néhémie;11;2;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";6/h3427;3427;to dwell
 Neh;Néhémie;11;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";7/h3389;3389;in Jerusalem.
-Neh;Néhémie;11;3;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Common Plural";1/h0428;428;And these
+Neh;Néhémie;11;3;DBY90;en;texte_brut;;;;And these
 Neh;Néhémie;11;3;DBY90;en;texte_brut;;;;are
 Neh;Néhémie;11;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h7218;7218;the chiefs
 Neh;Néhémie;11;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h4082;4082;of the province
@@ -4827,7 +4845,9 @@ Neh;Néhémie;11;28;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun:
 Neh;Néhémie;11;29;DBY90;en;texte_brut;;;;and
 Neh;Néhémie;11;29;DBY90;en;texte_brut;;;;in
 Neh;Néhémie;11;29;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";1/h5884;5884, 5884;En-Rimmon,
-Neh;Néhémie;11;29;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";2/h6881;6881;and in Zorah,
+Neh;Néhémie;11;29;DBY90;en;texte_brut;;;;and
+Neh;Néhémie;11;29;DBY90;en;texte_brut;;;;in
+Neh;Néhémie;11;29;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";2/h6881;6881;Zorah,
 Neh;Néhémie;11;29;DBY90;en;texte_brut;;;;and
 Neh;Néhémie;11;29;DBY90;en;texte_brut;;;;in
 Neh;Néhémie;11;29;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";3/h3412;3412;Jarmuth,
@@ -4878,7 +4898,7 @@ Neh;Néhémie;11;36;DBY90;en;texte_brut;;;;of
 Neh;Néhémie;11;36;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3063;3063;Judah
 Neh;Néhémie;11;36;DBY90;en;mot_ajoute;;;;[dwelling]
 Neh;Néhémie;11;36;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h1144;1144;in Benjamin.
-Neh;Néhémie;12;1;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Common Plural";1/h0428;428;And these
+Neh;Néhémie;12;1;DBY90;en;texte_brut;;;;And these
 Neh;Néhémie;12;1;DBY90;en;texte_brut;;;;are
 Neh;Néhémie;12;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h3548;3548;the priests
 Neh;Néhémie;12;1;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";3/h3881;3881;and the Levites
@@ -5003,7 +5023,8 @@ Neh;Néhémie;12;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";
 Neh;Néhémie;12;21;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h5417;5417;Nethaneel.
 Neh;Néhémie;12;22;DBY90;en;texte_brut;;;;of
 Neh;Néhémie;12;22;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";1/h3881;3881;the Levites,
-Neh;Néhémie;12;22;DBY90;en;texte_brut;;;;the chief
+Neh;Néhémie;12;22;DBY90;en;texte_brut;;;;the
+Neh;Néhémie;12;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";8/h7218;7218;chief
 Neh;Néhémie;12;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h0001;1;fathers
 Neh;Néhémie;12;22;DBY90;en;texte_brut;;;;were recorded
 Neh;Néhémie;12;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";2/h3117;3117;in the days
@@ -5011,7 +5032,7 @@ Neh;Néhémie;12;22;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h0475;475;of
 Neh;Néhémie;12;22;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3111;3111;Joiada,
 Neh;Néhémie;12;22;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";5/h3110;3110;and Johanan,
 Neh;Néhémie;12;22;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";6/h3037;3037;and Jaddua,
-Neh;Néhémie;12;22;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Absolute";7/h3789;3789;and
+Neh;Néhémie;12;22;DBY90;en;texte_brut;;;;and
 Neh;Néhémie;12;22;DBY90;en;texte_brut;;;;the
 Neh;Néhémie;12;22;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";10/h3548;3548;priests,
 Neh;Néhémie;12;22;DBY90;en;reference;Preposition;11/h5921;5921;until
@@ -5098,7 +5119,8 @@ Neh;Néhémie;12;27;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun:
 Neh;Néhémie;12;28;DBY90;en;texte_brut;;;;And
 Neh;Néhémie;12;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1121;1121;the children
 Neh;Néhémie;12;28;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Polel Participle Active Masculine Plural Absolute";3/h7891;7891;of the singers
-Neh;Néhémie;12;28;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0622;622;were assembled,
+Neh;Néhémie;12;28;DBY90;en;texte_brut;;;;were
+Neh;Néhémie;12;28;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0622;622;assembled,
 Neh;Néhémie;12;28;DBY90;en;reference;"Preposition ; Conjunction";4/h4480;4480;both from
 Neh;Néhémie;12;28;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";5/h3603;3603;the plain
 Neh;Néhémie;12;28;DBY90;en;mot_ajoute;;;;[of Jordan]
@@ -5232,7 +5254,9 @@ Neh;Néhémie;12;39;DBY90;en;reference;"Preposition ; Conjunction";1/h5921;5921;
 Neh;Néhémie;12;39;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h8179;8179;the gate
 Neh;Néhémie;12;39;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h0669;669;of Ephraim,
 Neh;Néhémie;12;39;DBY90;en;reference;"Preposition ; Conjunction";4/h5921;5921;and above
-Neh;Néhémie;12;39;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3466;3466;the gate of the old
+Neh;Néhémie;12;39;DBY90;en;texte_brut;;;;the
+Neh;Néhémie;12;39;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";18/h8179;8179;gate
+Neh;Néhémie;12;39;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3466;3466;of the old
 Neh;Néhémie;12;39;DBY90;en;mot_ajoute;;;;[wall],
 Neh;Néhémie;12;39;DBY90;en;reference;"Preposition ; Conjunction";7/h5921;5921;and above
 Neh;Néhémie;12;39;DBY90;en;texte_brut;;;;the fish-gate,
@@ -5243,14 +5267,15 @@ Neh;Néhémie;12;39;DBY90;en;reference;"Adjective ; Particle: Definite Article ;
 Neh;Néhémie;12;39;DBY90;en;reference;"Preposition ; Conjunction";14/h5704;5704;even to
 Neh;Néhémie;12;39;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";16/h6629;6629;"the sheep-gate;"
 Neh;Néhémie;12;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";17/h5975;5975;and they stood still
-Neh;Néhémie;12;39;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";18/h8179;8179;in
+Neh;Néhémie;12;39;DBY90;en;texte_brut;;;;in
 Neh;Néhémie;12;39;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";19/h4307;4307;the prison-gate.
 Neh;Néhémie;12;40;DBY90;en;texte_brut;;;;And
-Neh;Néhémie;12;40;DBY90;en;texte_brut;;;;both choirs
+Neh;Néhémie;12;40;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";6/h0589;589;both
+Neh;Néhémie;12;40;DBY90;en;texte_brut;;;;choirs
 Neh;Néhémie;12;40;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Plural";1/h5975;5975;stood
 Neh;Néhémie;12;40;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h1004;1004;in the house
 Neh;Néhémie;12;40;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";5/h0430;430;of God,
-Neh;Néhémie;12;40;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";6/h0589;589;and I,
+Neh;Néhémie;12;40;DBY90;en;texte_brut;;;;and I,
 Neh;Néhémie;12;40;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";7/h2677;2677;and the half
 Neh;Néhémie;12;40;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";8/h5461;5461;of the rulers
 Neh;Néhémie;12;40;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";9/h5973;5973;"with me;"
@@ -5345,7 +5370,8 @@ Neh;Néhémie;12;45;DBY90;en;mot_ajoute;;;;[and]
 Neh;Néhémie;12;45;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h8010;8010;of Solomon
 Neh;Néhémie;12;45;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h1121;1121;his son.
 Neh;Néhémie;12;46;DBY90;en;reference;Conjunction;1/h3588;3588;For
-Neh;Néhémie;12;46;DBY90;en;texte_brut;;;;of old,
+Neh;Néhémie;12;46;DBY90;en;texte_brut;;;;of
+Neh;Néhémie;12;46;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";5/h6924;6924;old,
 Neh;Néhémie;12;46;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";2/h3117;3117;in the days
 Neh;Néhémie;12;46;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1732;1732;of David
 Neh;Néhémie;12;46;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";4/h0623;623;and Asaph,
@@ -5374,7 +5400,8 @@ Neh;Néhémie;12;47;DBY90;en;texte_brut;;;;things
 Neh;Néhémie;12;47;DBY90;en;texte_brut;;;;for
 Neh;Néhémie;12;47;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Gentilic Masculine Plural Absolute";14/h3881;3881;"the Levites;"
 Neh;Néhémie;12;47;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";15/h3881;3881;and the Levites
-Neh;Néhémie;12;47;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Absolute";16/h6942;6942;consecrated for
+Neh;Néhémie;12;47;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Absolute";16/h6942;6942;consecrated
+Neh;Néhémie;12;47;DBY90;en;texte_brut;;;;for
 Neh;Néhémie;12;47;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";17/h1121;1121;the children
 Neh;Néhémie;12;47;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h0175;175;of Aaron.
 Neh;Néhémie;13;1;DBY90;en;texte_brut;;;;On
@@ -5479,9 +5506,11 @@ Neh;Néhémie;13;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Pe
 Neh;Néhémie;13;6;DBY90;en;reference;Preposition;14/h0413;413;to
 Neh;Néhémie;13;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h4428;4428;"the king;"
 Neh;Néhémie;13;6;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";16/h7093;7093;and after
-Neh;Néhémie;13;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";17/h3117;3117;some time I
+Neh;Néhémie;13;6;DBY90;en;reference;Preposition;19/h4480;4480;some
+Neh;Néhémie;13;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";17/h3117;3117;time
+Neh;Néhémie;13;6;DBY90;en;texte_brut;;;;I
 Neh;Néhémie;13;6;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) First Person Common Singular";18/h7592;7592;obtained leave
-Neh;Néhémie;13;6;DBY90;en;reference;Preposition;19/h4480;4480;of
+Neh;Néhémie;13;6;DBY90;en;texte_brut;;;;of
 Neh;Néhémie;13;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";20/h4428;4428;the king.
 Neh;Néhémie;13;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h0935;935;And I came
 Neh;Néhémie;13;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";2/h3389;3389;to Jerusalem,
@@ -5550,15 +5579,16 @@ Neh;Néhémie;13;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequentia
 Neh;Néhémie;13;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";10/h5975;5975;and set them
 Neh;Néhémie;13;11;DBY90;en;reference;Preposition;11/h5921;5921;in
 Neh;Néhémie;13;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";12/h5977;5977;their place.
-Neh;Néhémie;13;12;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";3/h0935;935;And
+Neh;Néhémie;13;12;DBY90;en;texte_brut;;;;And
 Neh;Néhémie;13;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";1/h3605;3605;all
 Neh;Néhémie;13;12;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3063;3063;Judah
-Neh;Néhémie;13;12;DBY90;en;texte_brut;;;;brought
+Neh;Néhémie;13;12;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";3/h0935;935;brought
 Neh;Néhémie;13;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h4643;4643;the tithe
 Neh;Néhémie;13;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h1715;1715;of the corn
 Neh;Néhémie;13;12;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h8492;8492;and the new wine
 Neh;Néhémie;13;12;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h3323;3323;and the oil
-Neh;Néhémie;13;12;DBY90;en;texte_brut;;;;into the storehouses.
+Neh;Néhémie;13;12;DBY90;en;texte_brut;;;;into
+Neh;Néhémie;13;12;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";8/h0214;214;the storehouses.
 Neh;Néhémie;13;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Paragogic He";1/h0686;686;And I made
 Neh;Néhémie;13;13;DBY90;en;texte_brut;;;;storekeepers
 Neh;Néhémie;13;13;DBY90;en;reference;Preposition;2/h5921;5921;over
@@ -5637,7 +5667,7 @@ Neh;Néhémie;13;15;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct ; 
 Neh;Néhémie;13;15;DBY90;en;texte_brut;;;;the
 Neh;Néhémie;13;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";25/h6718;6718;victuals.
 Neh;Néhémie;13;16;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";1/h6876;6876;Men of Tyre also
-Neh;Néhémie;13;16;DBY90;en;texte_brut;;;;dwelt
+Neh;Néhémie;13;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h3427;3427;dwelt
 Neh;Néhémie;13;16;DBY90;en;texte_brut;;;;therein,
 Neh;Néhémie;13;16;DBY90;en;texte_brut;;;;who
 Neh;Néhémie;13;16;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Absolute";3/h0935;935;brought
@@ -5681,8 +5711,7 @@ Neh;Néhémie;13;18;DBY90;en;reference;"Preposition ; Suffix: Pronominal First P
 Neh;Néhémie;13;18;DBY90;en;reference;"Preposition ; Conjunction";11/h5921;5921;and upon
 Neh;Néhémie;13;18;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Feminine Singular";13/h2063;2063;this
 Neh;Néhémie;13;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";12/h5892;5892;city?
-Neh;Néhémie;13;18;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Plural";14/h0859;859;And ye
-Neh;Néhémie;13;18;DBY90;en;texte_brut;;;;will
+Neh;Néhémie;13;18;DBY90;en;texte_brut;;;;And ye will
 Neh;Néhémie;13;18;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Absolute";15/h0935;935;bring more
 Neh;Néhémie;13;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";16/h2740;2740;wrath
 Neh;Néhémie;13;18;DBY90;en;reference;Preposition;17/h5921;5921;against
@@ -5691,7 +5720,9 @@ Neh;Néhémie;13;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infiniti
 Neh;Néhémie;13;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";20/h7676;7676;the sabbath.
 Neh;Néhémie;13;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;And it came to pass,
 Neh;Néhémie;13;19;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";2/h0834;834;that when
-Neh;Néhémie;13;19;DBY90;en;texte_brut;;;;it began to be dark in
+Neh;Néhémie;13;19;DBY90;en;texte_brut;;;;it began to be
+Neh;Néhémie;13;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";3/h6751;6751;dark
+Neh;Néhémie;13;19;DBY90;en;texte_brut;;;;in
 Neh;Néhémie;13;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";4/h8179;8179;the gates
 Neh;Néhémie;13;19;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3389;3389;of Jerusalem
 Neh;Néhémie;13;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";6/h6440;6440;before
@@ -5709,7 +5740,8 @@ Neh;Néhémie;13;19;DBY90;en;reference;Preposition;15/h5704;5704;till
 Neh;Néhémie;13;19;DBY90;en;reference;Preposition;16/h0310;310;after
 Neh;Néhémie;13;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";17/h7676;7676;the sabbath.
 Neh;Néhémie;13;19;DBY90;en;texte_brut;;;;And
-Neh;Néhémie;13;19;DBY90;en;texte_brut;;;;I set
+Neh;Néhémie;13;19;DBY90;en;texte_brut;;;;I
+Neh;Néhémie;13;19;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular";19/h5975;5975;set
 Neh;Néhémie;13;19;DBY90;en;mot_ajoute;;;;[some]
 Neh;Néhémie;13;19;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Plural Construct";18/h5288;5288;of my servants
 Neh;Néhémie;13;19;DBY90;en;reference;Preposition;20/h5921;5921;at
@@ -5741,10 +5773,9 @@ Neh;Néhémie;13;21;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Per
 Neh;Néhémie;13;21;DBY90;en;reference;"Particle ; Particle: Interrogative";4/h4069;4069;Why
 Neh;Néhémie;13;21;DBY90;en;texte_brut;;;;do
 Neh;Néhémie;13;21;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Plural";5/h0859;859;ye
-Neh;Néhémie;13;21;DBY90;en;texte_brut;;;;pass
-Neh;Néhémie;13;21;DBY90;en;texte_brut;;;;the
-Neh;Néhémie;13;21;DBY90;en;texte_brut;;;;night
-Neh;Néhémie;13;21;DBY90;en;reference;Preposition;7/h5048;5048;before
+Neh;Néhémie;13;21;DBY90;en;texte_brut;;;;pass the
+Neh;Néhémie;13;21;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";6/h3885;3885;night
+Neh;Néhémie;13;21;DBY90;en;texte_brut;;;;before
 Neh;Néhémie;13;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";8/h2346;2346;the wall?
 Neh;Néhémie;13;21;DBY90;en;reference;Conjunction;9/h0518;518;if
 Neh;Néhémie;13;21;DBY90;en;texte_brut;;;;ye do
@@ -5763,8 +5794,7 @@ Neh;Néhémie;13;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequentia
 Neh;Néhémie;13;22;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Gentilic Masculine Plural Absolute";2/h3881;3881;the Levites
 Neh;Néhémie;13;22;DBY90;en;reference;"Particle ; Particle: Relative";3/h0834;834;that
 Neh;Néhémie;13;22;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";4/h1961;1961;they should
-Neh;Néhémie;13;22;DBY90;en;texte_brut;;;;purify
-Neh;Néhémie;13;22;DBY90;en;reference;"Verb ; Verb: Hithpael Participle Active Masculine Plural Absolute";5/h2891;2891;themselves,
+Neh;Néhémie;13;22;DBY90;en;reference;"Verb ; Verb: Hithpael Participle Active Masculine Plural Absolute";5/h2891;2891;purify themselves,
 Neh;Néhémie;13;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Absolute";6/h0935;935;and that they should come
 Neh;Néhémie;13;22;DBY90;en;texte_brut;;;;and
 Neh;Néhémie;13;22;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";7/h8104;8104;keep
@@ -5858,8 +5888,7 @@ Neh;Néhémie;13;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular A
 Neh;Néhémie;13;26;DBY90;en;reference;Preposition;20/h5921;5921;over
 Neh;Néhémie;13;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";21/h3605;3605;all
 Neh;Néhémie;13;26;DBY90;en;reference;"Noun ; Noun: Proper Name";22/h3478;3478;"Israel;"
-Neh;Néhémie;13;26;DBY90;en;texte_brut;;;;but
-Neh;Néhémie;13;26;DBY90;en;reference;"Particle ; Particle: Affirmation";23/h1571;1571;even
+Neh;Néhémie;13;26;DBY90;en;texte_brut;;;;but even
 Neh;Néhémie;13;26;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Singular";24/h0853;853;him
 Neh;Néhémie;13;26;DBY90;en;texte_brut;;;;did
 Neh;Néhémie;13;26;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Feminine Plural Absolute";27/h5237;5237;foreign

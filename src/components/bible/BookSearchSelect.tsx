@@ -154,7 +154,8 @@ export const BookSearchSelect: React.FC<BookSearchSelectProps> = ({
                     <div className="space-y-2">
                       {column.groups.map((group, groupIndex) => (
                         <div key={groupIndex}>
-                          <div className="flex items-center gap-1.5 px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-muted-foreground">
+                          {/* Classement (Pentateuque, Historiques…) : même police et même couleur que les titres de la page Code Strong */}
+                          <div className="flex items-center gap-1.5 px-2 py-1 font-copperplate font-bold text-[13px] tracking-wide text-[#860000] dark:text-red-300">
                             <Layers className="w-3 h-3" />
                             <span className="truncate">{group.classificationName}</span>
                           </div>

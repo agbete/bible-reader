@@ -49,10 +49,11 @@ Dan;Daniel;1;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construc
 Dan;Daniel;1;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";6/h0935;935;that he should bring
 Dan;Daniel;1;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";7/h1121;1121;of the children
 Dan;Daniel;1;3;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3478;3478;of Israel,
-Dan;Daniel;1;3;DBY90;en;texte_brut;;;;both of
+Dan;Daniel;1;3;DBY90;en;reference;"Preposition ; Conjunction";11/h4480;4480;both
+Dan;Daniel;1;3;DBY90;en;texte_brut;;;;of
 Dan;Daniel;1;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";10/h4410;4410;the royal
 Dan;Daniel;1;3;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";9/h2233;2233;seed
-Dan;Daniel;1;3;DBY90;en;reference;"Preposition ; Conjunction";11/h4480;4480;and of
+Dan;Daniel;1;3;DBY90;en;texte_brut;;;;and of
 Dan;Daniel;1;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";12/h6579;6579;the nobles,
 Dan;Daniel;1;4;DBY90;en;texte_brut;;;;youths
 Dan;Daniel;1;4;DBY90;en;texte_brut;;;;in
@@ -61,8 +62,8 @@ Dan;Daniel;1;4;DBY90;en;texte_brut;;;;was
 Dan;Daniel;1;4;DBY90;en;reference;"Particle ; Particle: Negative";3/h0369;369;no
 Dan;Daniel;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h3971;3971;blemish,
 Dan;Daniel;1;4;DBY90;en;texte_brut;;;;and
-Dan;Daniel;1;4;DBY90;en;texte_brut;;;;of goodly
-Dan;Daniel;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h4758;4758;countenance,
+Dan;Daniel;1;4;DBY90;en;texte_brut;;;;of
+Dan;Daniel;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h4758;4758;goodly countenance,
 Dan;Daniel;1;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Participle Active Masculine Plural Absolute";7/h7919;7919;and skilful
 Dan;Daniel;1;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";8/h3605;3605;in all
 Dan;Daniel;1;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";9/h2451;2451;wisdom,
@@ -258,7 +259,8 @@ Dan;Daniel;1;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Dan;Daniel;1;15;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";12/h0398;398;ate
 Dan;Daniel;1;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h4428;4428;of the king's
 Dan;Daniel;1;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";13/h6598;6598;delicate food.
-Dan;Daniel;1;16;DBY90;en;texte_brut;;;;So the steward
+Dan;Daniel;1;16;DBY90;en;texte_brut;;;;So
+Dan;Daniel;1;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4453;4453;the steward
 Dan;Daniel;1;16;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";3/h5375;5375;took away
 Dan;Daniel;1;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h6598;6598;their delicate food,
 Dan;Daniel;1;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";5/h3196;3196;and the wine
@@ -383,9 +385,9 @@ Dan;Daniel;2;3;DBY90;en;texte_brut;;;;is
 Dan;Daniel;2;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";5/h6470;6470;troubled
 Dan;Daniel;2;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";7/h3045;3045;to know
 Dan;Daniel;2;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h2472;2472;the dream.
-Dan;Daniel;2;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h1696;1696;And
+Dan;Daniel;2;4;DBY90;en;texte_brut;;;;And
 Dan;Daniel;2;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";2/h3778;3778;the Chaldeans
-Dan;Daniel;2;4;DBY90;en;texte_brut;;;;spoke
+Dan;Daniel;2;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h1696;1696;spoke
 Dan;Daniel;2;4;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";3/h4428;4428;to the king
 Dan;Daniel;2;4;DBY90;en;reference;"Noun ; Noun: Gentilic Feminine Singular Absolute";4/h0762;762;in Aramaic,
 Dan;Daniel;2;4;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";5/h4430;4430;O king,
@@ -516,8 +518,8 @@ Dan;Daniel;2;10;DBY90;en;texte_brut;;;;there is
 Dan;Daniel;2;10;DBY90;en;reference;"Particle ; Particle: Negative";22/h3809;3809;no
 Dan;Daniel;2;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";17/h4430;4430;king,
 Dan;Daniel;2;10;DBY90;en;texte_brut;;;;however
-Dan;Daniel;2;10;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";18/h7229;7229;great and
-Dan;Daniel;2;10;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Absolute";19/h7990;7990;powerful,
+Dan;Daniel;2;10;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";18/h7229;7229;great
+Dan;Daniel;2;10;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Absolute";19/h7990;7990;and powerful,
 Dan;Daniel;2;10;DBY90;en;texte_brut;;;;that
 Dan;Daniel;2;10;DBY90;en;texte_brut;;;;hath
 Dan;Daniel;2;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";23/h7593;7593;asked
@@ -535,7 +537,8 @@ Dan;Daniel;2;11;DBY90;en;texte_brut;;;;the
 Dan;Daniel;2;11;DBY90;en;reference;"Particle ; Conjunction ; Noun: Common Feminine Singular Determined ; Particle: Definite Article";1/h4406;4406;thing
 Dan;Daniel;2;11;DBY90;en;reference;"Particle ; Particle: Relative";2/h1768;1768;that
 Dan;Daniel;2;11;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";3/h4430;4430;the king
-Dan;Daniel;2;11;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";4/h7593;7593;demandeth is extraordinary,
+Dan;Daniel;2;11;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";4/h7593;7593;demandeth
+Dan;Daniel;2;11;DBY90;en;texte_brut;;;;is extraordinary,
 Dan;Daniel;2;11;DBY90;en;texte_brut;;;;and
 Dan;Daniel;2;11;DBY90;en;reference;"Particle ; Particle: Affirmation";8/h0383;383;there is
 Dan;Daniel;2;11;DBY90;en;reference;"Particle ; Particle: Negative";7/h3809;3809;none
@@ -588,8 +591,7 @@ Dan;Daniel;2;14;DBY90;en;texte_brut;;;;of
 Dan;Daniel;2;14;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";9/h4430;4430;the king's
 Dan;Daniel;2;14;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";8/h2877;2877;bodyguard,
 Dan;Daniel;2;14;DBY90;en;reference;"Particle ; Particle: Relative";10/h1768;1768;who
-Dan;Daniel;2;14;DBY90;en;texte_brut;;;;had
-Dan;Daniel;2;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";11/h5312;5312;gone forth
+Dan;Daniel;2;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";11/h5312;5312;had gone forth
 Dan;Daniel;2;14;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";12/h6992;6992;to slay
 Dan;Daniel;2;14;DBY90;en;reference;"Noun ; Particle: Direct Object Marker ; Noun: Common Masculine Plural Construct";13/h2445;2445;the wise
 Dan;Daniel;2;14;DBY90;en;texte_brut;;;;men
@@ -612,8 +614,7 @@ Dan;Daniel;2;15;DBY90;en;texte_brut;;;;made
 Dan;Daniel;2;15;DBY90;en;reference;"Particle ; Noun: Common Feminine Singular Determined ; Particle: Definite Article";12/h4406;4406;the thing
 Dan;Daniel;2;15;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";13/h3046;3046;known
 Dan;Daniel;2;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";15/h1841;1841;to Daniel.
-Dan;Daniel;2;16;DBY90;en;texte_brut;;;;And
-Dan;Daniel;2;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h1841;1841;Daniel
+Dan;Daniel;2;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h1841;1841;And Daniel
 Dan;Daniel;2;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h5954;5954;went in,
 Dan;Daniel;2;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h1156;1156;and requested
 Dan;Daniel;2;16;DBY90;en;reference;Preposition;4/h4481;4481;of
@@ -822,7 +823,8 @@ Dan;Daniel;2;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolut
 Dan;Daniel;2;27;DBY90;en;texte_brut;;;;men,
 Dan;Daniel;2;27;DBY90;en;texte_brut;;;;the
 Dan;Daniel;2;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";13/h2749;2749;magicians,
-Dan;Daniel;2;27;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";14/h1505;1505;the scribes, the astrologers,
+Dan;Daniel;2;27;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";14/h1505;1505;the scribes, the
+Dan;Daniel;2;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";12/h0826;826;astrologers,
 Dan;Daniel;2;27;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";15/h2324;2324, 3202;shew
 Dan;Daniel;2;27;DBY90;en;reference;"Particle ; Preposition ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";16/h4430;4430;"unto the king;"
 Dan;Daniel;2;28;DBY90;en;reference;Conjunction;1/h1297;1297;but
@@ -881,7 +883,8 @@ Dan;Daniel;2;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Dan;Daniel;2;30;DBY90;en;reference;"Particle ; Adjective: Adjective Masculine Plural Determined ; Particle: Definite Article";8/h2417;2417;living,
 Dan;Daniel;2;30;DBY90;en;reference;Conjunction;13/h3861;3861;but
 Dan;Daniel;2;30;DBY90;en;reference;Preposition;14/h5922;5922;to
-Dan;Daniel;2;30;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";15/h1701;1701;the intent
+Dan;Daniel;2;30;DBY90;en;texte_brut;;;;the
+Dan;Daniel;2;30;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";15/h1701;1701;intent
 Dan;Daniel;2;30;DBY90;en;reference;"Particle ; Particle: Relative";16/h1768;1768;that
 Dan;Daniel;2;30;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";17/h6591;6591;the interpretation
 Dan;Daniel;2;30;DBY90;en;texte_brut;;;;should be made
@@ -1030,7 +1033,8 @@ Dan;Daniel;2;38;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Constr
 Dan;Daniel;2;38;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";6/h1251;1251;of the field,
 Dan;Daniel;2;38;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";7/h5776;5776;and the fowl
 Dan;Daniel;2;38;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";8/h8065;8065;of the heavens
-Dan;Daniel;2;38;DBY90;en;texte_brut;;;;dwell, he
+Dan;Daniel;2;38;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";2/h1753;1753;dwell,
+Dan;Daniel;2;38;DBY90;en;texte_brut;;;;he
 Dan;Daniel;2;38;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";9/h3052;3052;hath given
 Dan;Daniel;2;38;DBY90;en;texte_brut;;;;them
 Dan;Daniel;2;38;DBY90;en;texte_brut;;;;into
@@ -1239,7 +1243,10 @@ Dan;Daniel;2;47;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolut
 Dan;Daniel;2;47;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Construct";13/h1541;1541;and a revealer
 Dan;Daniel;2;47;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";14/h7328;7328;of secrets,
 Dan;Daniel;2;47;DBY90;en;texte_brut;;;;because
-Dan;Daniel;2;47;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";16/h3202;3202;thou wast able to
+Dan;Daniel;2;47;DBY90;en;texte_brut;;;;thou
+Dan;Daniel;2;47;DBY90;en;texte_brut;;;;wast
+Dan;Daniel;2;47;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";16/h3202;3202;able
+Dan;Daniel;2;47;DBY90;en;texte_brut;;;;to
 Dan;Daniel;2;47;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";17/h1541;1541;reveal
 Dan;Daniel;2;47;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";19/h1836;1836;this
 Dan;Daniel;2;47;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";18/h7328;7328;secret.
@@ -1267,8 +1274,7 @@ Dan;Daniel;2;48;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Dan;Daniel;2;48;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";18/h2445;2445;the wise
 Dan;Daniel;2;48;DBY90;en;texte_brut;;;;men
 Dan;Daniel;2;48;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h0895;895;of Babylon.
-Dan;Daniel;2;49;DBY90;en;texte_brut;;;;And
-Dan;Daniel;2;49;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h1841;1841;Daniel
+Dan;Daniel;2;49;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h1841;1841;And Daniel
 Dan;Daniel;2;49;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h1156;1156;requested
 Dan;Daniel;2;49;DBY90;en;reference;Preposition;3/h4481;4481;of
 Dan;Daniel;2;49;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";4/h4430;4430;the king,
@@ -1281,8 +1287,7 @@ Dan;Daniel;2;49;DBY90;en;reference;"Particle ; Noun: Common Feminine Singular De
 Dan;Daniel;2;49;DBY90;en;reference;"Particle ; Particle: Relative";8/h1768;1768;of
 Dan;Daniel;2;49;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";9/h4083;4083;the province
 Dan;Daniel;2;49;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h0895;895;of Babylon.
-Dan;Daniel;2;49;DBY90;en;texte_brut;;;;And
-Dan;Daniel;2;49;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";14/h1841;1841;Daniel
+Dan;Daniel;2;49;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";14/h1841;1841;And Daniel
 Dan;Daniel;2;49;DBY90;en;texte_brut;;;;was
 Dan;Daniel;2;49;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";15/h8651;8651;in the gate
 Dan;Daniel;2;49;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";16/h4430;4430;of the king.
@@ -1486,8 +1491,7 @@ Dan;Daniel;3;12;DBY90;en;reference;"Particle ; Particle: Affirmation";1/h0383;38
 Dan;Daniel;3;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h1400;1400;certain
 Dan;Daniel;3;12;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Plural Absolute";3/h3062;3062;Jews
 Dan;Daniel;3;12;DBY90;en;reference;"Particle ; Particle: Relative";4/h1768;1768;whom
-Dan;Daniel;3;12;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 2nd Person Masculine Singular";5/h4483;4483;thou hast
-Dan;Daniel;3;12;DBY90;en;texte_brut;;;;appointed
+Dan;Daniel;3;12;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 2nd Person Masculine Singular";5/h4483;4483;thou hast appointed
 Dan;Daniel;3;12;DBY90;en;reference;Preposition;6/h5922;5922;over
 Dan;Daniel;3;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";7/h5673;5673;the administration
 Dan;Daniel;3;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";8/h4083;4083;of the province
@@ -1601,7 +1605,7 @@ Dan;Daniel;3;16;DBY90;en;reference;"Particle ; Preposition ; Noun: Common Mascul
 Dan;Daniel;3;16;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h5020;5020;O Nebuchadnezzar,
 Dan;Daniel;3;16;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Plural";10/h0586;586;we
 Dan;Daniel;3;16;DBY90;en;texte_brut;;;;have
-Dan;Daniel;3;16;DBY90;en;reference;"Particle ; Particle: Negative";8/h3809;3809;no
+Dan;Daniel;3;16;DBY90;en;texte_brut;;;;no
 Dan;Daniel;3;16;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";9/h2818;2818;need
 Dan;Daniel;3;16;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct ; Suffix: Pronominal 2nd Person Masculine Singular";14/h8421;8421;to answer thee
 Dan;Daniel;3;16;DBY90;en;reference;Preposition;11/h5922;5922;in
@@ -1721,7 +1725,8 @@ Dan;Daniel;3;22;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person
 Dan;Daniel;3;22;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";10/h0479;479;those
 Dan;Daniel;3;22;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";9/h1400;1400;men
 Dan;Daniel;3;22;DBY90;en;reference;"Particle ; Particle: Relative";11/h1768;1768;that
-Dan;Daniel;3;22;DBY90;en;reference;"Verb ; Verb: Haphel Perfect (qatal) 3rd Person Masculine Plural";12/h5267;5267;had taken up
+Dan;Daniel;3;22;DBY90;en;texte_brut;;;;had
+Dan;Daniel;3;22;DBY90;en;reference;"Verb ; Verb: Haphel Perfect (qatal) 3rd Person Masculine Plural";12/h5267;5267;taken up
 Dan;Daniel;3;22;DBY90;en;reference;"Noun ; Particle: Direct Object Marker ; Noun: Proper Name";13/h7715;7715;Shadrach,
 Dan;Daniel;3;22;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h4336;4336;Meshach,
 Dan;Daniel;3;22;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";15/h5665;5665, 5665;and Abed-nego.
@@ -1916,7 +1921,8 @@ Dan;Daniel;3;29;DBY90;en;reference;"Particle ; Particle: Negative";24/h3809;3809
 Dan;Daniel;3;29;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";27/h0321;321;other
 Dan;Daniel;3;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";26/h0426;426;God
 Dan;Daniel;3;29;DBY90;en;reference;"Particle ; Particle: Relative";28/h1768;1768;that
-Dan;Daniel;3;29;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";29/h3202;3202;is able to
+Dan;Daniel;3;29;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";29/h3202;3202;is able
+Dan;Daniel;3;29;DBY90;en;texte_brut;;;;to
 Dan;Daniel;3;29;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";30/h5338;5338;deliver
 Dan;Daniel;3;29;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Demonstrative Masculine Singular";31/h1836;1836;after this sort.
 Dan;Daniel;3;30;DBY90;en;reference;"Adverb ; Preposition";1/h0116;116;Then
@@ -1987,7 +1993,7 @@ Dan;Daniel;4;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constr
 Dan;Daniel;4;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";7/h2376;2376;and the visions
 Dan;Daniel;4;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";8/h7217;7217;of my head
 Dan;Daniel;4;5;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal First Person Common Singular";9/h0927;927;troubled me.
-Dan;Daniel;4;6;DBY90;en;reference;"Preposition ; Conjunction ; Suffix: Pronominal First Person Common Singular";1/h4481;4481;And I
+Dan;Daniel;4;6;DBY90;en;texte_brut;;;;And I
 Dan;Daniel;4;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h7761;7761;made
 Dan;Daniel;4;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h2942;2942;a decree
 Dan;Daniel;4;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";4/h5954;5954;to bring
@@ -2005,7 +2011,8 @@ Dan;Daniel;4;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine 
 Dan;Daniel;4;7;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";3/h2749;2749;the scribes, the magicians,
 Dan;Daniel;4;7;DBY90;en;texte_brut;;;;the
 Dan;Daniel;4;7;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";5/h3779;3779;Chaldeans,
-Dan;Daniel;4;7;DBY90;en;reference;"Particle ; Conjunction ; Verb: Peal Participle Active Masculine Plural Determined ; Particle: Definite Article";6/h1505;1505;"and the astrologers;"
+Dan;Daniel;4;7;DBY90;en;texte_brut;;;;and the
+Dan;Daniel;4;7;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";4/h0826;826;"astrologers;"
 Dan;Daniel;4;7;DBY90;en;texte_brut;;;;and
 Dan;Daniel;4;7;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";9/h0576;576;I
 Dan;Daniel;4;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";8/h0560;560;told
@@ -2111,7 +2118,9 @@ Dan;Daniel;4;12;DBY90;en;texte_brut;;;;and
 Dan;Daniel;4;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";13/h6853;6853;the birds
 Dan;Daniel;4;12;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";14/h8065;8065;of the heavens
 Dan;Daniel;4;12;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";12/h1753;1753;dwelt
-Dan;Daniel;4;12;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Plural Construct";11/h6056;6056;in its branches,
+Dan;Daniel;4;12;DBY90;en;texte_brut;;;;in
+Dan;Daniel;4;12;DBY90;en;texte_brut;;;;its
+Dan;Daniel;4;12;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Plural Construct";11/h6056;6056;branches,
 Dan;Daniel;4;12;DBY90;en;texte_brut;;;;and
 Dan;Daniel;4;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";17/h3606;3606;all
 Dan;Daniel;4;12;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";18/h1321;1321;flesh
@@ -2139,7 +2148,8 @@ Dan;Daniel;4;14;DBY90;en;reference;"Adverb ; Conjunction";3/h3652;3652;thus:
 Dan;Daniel;4;14;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";5/h1414;1414;Hew down
 Dan;Daniel;4;14;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";6/h0363;363;the tree,
 Dan;Daniel;4;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Imperative 2nd Person Masculine Plural";7/h7113;7113;and cut off
-Dan;Daniel;4;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h6056;6056;its branches,
+Dan;Daniel;4;14;DBY90;en;texte_brut;;;;its
+Dan;Daniel;4;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h6056;6056;branches,
 Dan;Daniel;4;14;DBY90;en;reference;"Verb ; Verb: Aphel Imperative 2nd Person Masculine Plural";9/h5426;5426;shake off
 Dan;Daniel;4;14;DBY90;en;texte_brut;;;;its
 Dan;Daniel;4;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h6074;6074;leaves,
@@ -2153,7 +2163,8 @@ Dan;Daniel;4;14;DBY90;en;reference;Preposition;15/h4481;4481;from
 Dan;Daniel;4;14;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";16/h8479;8479;under it,
 Dan;Daniel;4;14;DBY90;en;reference;"Particle ; Conjunction ; Noun: Common Feminine Plural Determined ; Particle: Definite Article";17/h6853;6853;and the birds
 Dan;Daniel;4;14;DBY90;en;reference;Preposition;18/h4481;4481;from
-Dan;Daniel;4;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";19/h6056;6056;its branches.
+Dan;Daniel;4;14;DBY90;en;texte_brut;;;;its
+Dan;Daniel;4;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";19/h6056;6056;branches.
 Dan;Daniel;4;15;DBY90;en;reference;Conjunction;1/h1297;1297;Nevertheless
 Dan;Daniel;4;15;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";5/h7662;7662;leave
 Dan;Daniel;4;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h6136;6136;the stump
@@ -2229,7 +2240,7 @@ Dan;Daniel;4;18;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Com
 Dan;Daniel;4;18;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";5/h4430;4430;king
 Dan;Daniel;4;18;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h5020;5020;Nebuchadnezzar,
 Dan;Daniel;4;18;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";3/h2370;2370;"have seen;"
-Dan;Daniel;4;18;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Singular";7/h0607;607;and thou,
+Dan;Daniel;4;18;DBY90;en;texte_brut;;;;and thou,
 Dan;Daniel;4;18;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h1096;1096;Belteshazzar,
 Dan;Daniel;4;18;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";10/h0560;560;tell
 Dan;Daniel;4;18;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";9/h6591;6591;the interpretation,
@@ -2435,7 +2446,9 @@ Dan;Daniel;4;26;DBY90;en;reference;"Verb ; Verb: Peal Perfect (qatal) 3rd Person
 Dan;Daniel;4;26;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";3/h7662;7662;to leave
 Dan;Daniel;4;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h6136;6136;the stump
 Dan;Daniel;4;26;DBY90;en;reference;"Particle ; Particle: Relative";6/h1768;1768;of
-Dan;Daniel;4;26;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";7/h0363;363;"the roots of the tree;"
+Dan;Daniel;4;26;DBY90;en;texte_brut;;;;the
+Dan;Daniel;4;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h8330;8330;roots
+Dan;Daniel;4;26;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";7/h0363;363;"of the tree;"
 Dan;Daniel;4;26;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";8/h4437;4437;thy kingdom
 Dan;Daniel;4;26;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";9/h7011;7011;shall remain
 Dan;Daniel;4;26;DBY90;en;texte_brut;;;;unto thee,
@@ -2445,7 +2458,7 @@ Dan;Daniel;4;26;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Pers
 Dan;Daniel;4;26;DBY90;en;reference;"Particle ; Particle: Relative";13/h1768;1768;that
 Dan;Daniel;4;26;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";15/h8065;8065;the heavens
 Dan;Daniel;4;26;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";14/h7990;7990;do rule.
-Dan;Daniel;4;27;DBY90;en;texte_brut;;;;Therefore,
+Dan;Daniel;4;27;DBY90;en;reference;Conjunction;12/h2006;2006;Therefore,
 Dan;Daniel;4;27;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";2/h4430;4430;O king,
 Dan;Daniel;4;27;DBY90;en;texte_brut;;;;let
 Dan;Daniel;4;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";3/h4431;4431;my counsel
@@ -2458,7 +2471,7 @@ Dan;Daniel;4;27;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine S
 Dan;Daniel;4;27;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";9/h5758;5758;and thine iniquities
 Dan;Daniel;4;27;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";10/h2604;2604;by shewing mercy
 Dan;Daniel;4;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";11/h6033;6033;"to the poor;"
-Dan;Daniel;4;27;DBY90;en;reference;Conjunction;12/h2006;2006;if
+Dan;Daniel;4;27;DBY90;en;texte_brut;;;;if
 Dan;Daniel;4;27;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";13/h1934;1934;it may be
 Dan;Daniel;4;27;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";14/h0754;754;a lengthening
 Dan;Daniel;4;27;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";15/h7963;7963;of thy tranquillity.
@@ -2887,7 +2900,7 @@ Dan;Daniel;5;11;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine S
 Dan;Daniel;5;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";20/h2749;2749;of the scribes, magicians,
 Dan;Daniel;5;11;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Plural Absolute";22/h3779;3779;Chaldeans,
 Dan;Daniel;5;11;DBY90;en;mot_ajoute;;;;[and]
-Dan;Daniel;5;11;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";23/h1505;1505;"astrologers;"
+Dan;Daniel;5;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";21/h0826;826;"astrologers;"
 Dan;Daniel;5;12;DBY90;en;reference;Conjunction;1/h6903;6903, 3606, 1768;forasmuch as
 Dan;Daniel;5;12;DBY90;en;texte_brut;;;;an
 Dan;Daniel;5;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";3/h3493;3493;excellent
@@ -3073,9 +3086,10 @@ Dan;Daniel;5;20;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Pers
 Dan;Daniel;5;20;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";6/h2103;2103;unto presumption,
 Dan;Daniel;5;20;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";7/h5182;5182;he was deposed
 Dan;Daniel;5;20;DBY90;en;reference;Preposition;8/h4481;4481;from
-Dan;Daniel;5;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h4437;4437;the
+Dan;Daniel;5;20;DBY90;en;texte_brut;;;;the
 Dan;Daniel;5;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h3764;3764;throne
-Dan;Daniel;5;20;DBY90;en;texte_brut;;;;of his kingdom,
+Dan;Daniel;5;20;DBY90;en;texte_brut;;;;of his
+Dan;Daniel;5;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h4437;4437;kingdom,
 Dan;Daniel;5;20;DBY90;en;texte_brut;;;;and
 Dan;Daniel;5;20;DBY90;en;reference;"Verb ; Verb: Haphel Perfect (qatal) 3rd Person Masculine Plural";12/h5709;5709;they took
 Dan;Daniel;5;20;DBY90;en;reference;"Particle ; Conjunction ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";11/h3367;3367;his glory
@@ -3108,7 +3122,8 @@ Dan;Daniel;5;21;DBY90;en;reference;"Particle ; Particle: Relative";21/h1768;1768
 Dan;Daniel;5;21;DBY90;en;texte_brut;;;;the
 Dan;Daniel;5;21;DBY90;en;reference;"Particle ; Adjective: Adjective Masculine Singular Determined ; Particle: Definite Article";24/h5943;5943;Most High
 Dan;Daniel;5;21;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";23/h0426;426;God
-Dan;Daniel;5;21;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";22/h7990;7990;ruleth over
+Dan;Daniel;5;21;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";22/h7990;7990;ruleth
+Dan;Daniel;5;21;DBY90;en;texte_brut;;;;over
 Dan;Daniel;5;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";25/h4437;4437;the kingdom
 Dan;Daniel;5;21;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";26/h0606;606;of men,
 Dan;Daniel;5;21;DBY90;en;texte_brut;;;;and that
@@ -3122,8 +3137,7 @@ Dan;Daniel;5;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Dan;Daniel;5;22;DBY90;en;texte_brut;;;;hast
 Dan;Daniel;5;22;DBY90;en;reference;"Particle ; Particle: Negative";4/h3809;3809;not
 Dan;Daniel;5;22;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 2nd Person Masculine Singular";5/h8214;8214;humbled
-Dan;Daniel;5;22;DBY90;en;texte_brut;;;;thy
-Dan;Daniel;5;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";6/h3825;3825;heart,
+Dan;Daniel;5;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";6/h3825;3825;thy heart,
 Dan;Daniel;5;22;DBY90;en;reference;Conjunction;7/h6903;6903, 3606, 1768;although
 Dan;Daniel;5;22;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";10/h3046;3046;thou knewest
 Dan;Daniel;5;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h3606;3606;all
@@ -3282,14 +3296,14 @@ Dan;Daniel;6;2;DBY90;en;texte_brut;;;;to
 Dan;Daniel;6;2;DBY90;en;reference;"Particle ; Particle: Relative";9/h1768;1768;whom
 Dan;Daniel;6;2;DBY90;en;texte_brut;;;;these
 Dan;Daniel;6;2;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";11/h0324;324;satraps
-Dan;Daniel;6;2;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";10/h1934;1934;should
+Dan;Daniel;6;2;DBY90;en;texte_brut;;;;should
 Dan;Daniel;6;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";12/h3052;3052;render
 Dan;Daniel;6;2;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";13/h2941;2941;account,
 Dan;Daniel;6;2;DBY90;en;reference;"Particle ; Conjunction ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";14/h4430;4430;and that the king
 Dan;Daniel;6;2;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";16/h1934;1934;should suffer
 Dan;Daniel;6;2;DBY90;en;reference;"Particle ; Particle: Negative";15/h3809;3809;no
 Dan;Daniel;6;2;DBY90;en;texte_brut;;;;loss.
-Dan;Daniel;6;3;DBY90;en;texte_brut;;;;Now
+Dan;Daniel;6;3;DBY90;en;reference;Adverb;1/h0116;116;Now
 Dan;Daniel;6;3;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";3/h1836;1836;this
 Dan;Daniel;6;3;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1841;1841;Daniel
 Dan;Daniel;6;3;DBY90;en;texte_brut;;;;surpassed
@@ -3321,10 +3335,10 @@ Dan;Daniel;6;4;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine S
 Dan;Daniel;6;4;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";14/h3202;3202;they could
 Dan;Daniel;6;4;DBY90;en;texte_brut;;;;not
 Dan;Daniel;6;4;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";15/h7912;7912;find
-Dan;Daniel;6;4;DBY90;en;reference;"Particle ; Particle: Negative";13/h3809;3809;any
-Dan;Daniel;6;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";11/h5931;5931;pretext or
-Dan;Daniel;6;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Passive Feminine Singular Absolute";12/h7844;7844;"fault;"
-Dan;Daniel;6;4;DBY90;en;reference;Conjunction;16/h6903;6903, 3606, 1768;inasmuch
+Dan;Daniel;6;4;DBY90;en;reference;Conjunction;16/h6903;6903, 3606, 1768;any
+Dan;Daniel;6;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";11/h5931;5931;pretext
+Dan;Daniel;6;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Passive Feminine Singular Absolute";12/h7844;7844;"or fault;"
+Dan;Daniel;6;4;DBY90;en;texte_brut;;;;inasmuch
 Dan;Daniel;6;4;DBY90;en;texte_brut;;;;as
 Dan;Daniel;6;4;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";18/h1932;1932;he
 Dan;Daniel;6;4;DBY90;en;texte_brut;;;;was
@@ -3945,7 +3959,9 @@ Dan;Daniel;7;6;DBY90;en;texte_brut;;;;had
 Dan;Daniel;7;6;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";8/h0703;703;four
 Dan;Daniel;7;6;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";7/h1611;1611;wings
 Dan;Daniel;7;6;DBY90;en;reference;"Particle ; Particle: Relative";9/h1768;1768;of
-Dan;Daniel;7;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h5776;5776;"a bird upon its back; and"
+Dan;Daniel;7;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h5776;5776;a bird upon its
+Dan;Daniel;7;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";12/h1355;1355;"back;"
+Dan;Daniel;7;6;DBY90;en;texte_brut;;;;and
 Dan;Daniel;7;6;DBY90;en;reference;"Particle ; Preposition ; Noun: Common Feminine Singular Determined ; Particle: Definite Article";15/h2423;2423;the beast had
 Dan;Daniel;7;6;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Both Singular Absolute";13/h0703;703;four
 Dan;Daniel;7;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";14/h7217;7217;"heads;"
@@ -3964,7 +3980,9 @@ Dan;Daniel;7;7;DBY90;en;reference;"Adjective ; Adjective: Ordinal Number Feminin
 Dan;Daniel;7;7;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h2423;2423;beast,
 Dan;Daniel;7;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Feminine Singular Absolute";9/h1763;1763;dreadful
 Dan;Daniel;7;7;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Feminine Singular Absolute";10/h0574;574;and terrible,
-Dan;Daniel;7;7;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Feminine Singular Absolute";11/h8624;8624;"and exceeding strong;"
+Dan;Daniel;7;7;DBY90;en;texte_brut;;;;and
+Dan;Daniel;7;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";12/h3493;3493;exceeding
+Dan;Daniel;7;7;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Feminine Singular Absolute";11/h8624;8624;"strong;"
 Dan;Daniel;7;7;DBY90;en;texte_brut;;;;and
 Dan;Daniel;7;7;DBY90;en;texte_brut;;;;it had
 Dan;Daniel;7;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Plural Absolute";15/h7260;7260;great
@@ -4065,8 +4083,7 @@ Dan;Daniel;7;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person 
 Dan;Daniel;7;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";16/h5609;5609;and the books
 Dan;Daniel;7;10;DBY90;en;reference;"Verb ; Verb: Peal Perfect (qatal) 3rd Person Masculine Plural";17/h6606;6606;were opened.
 Dan;Daniel;7;11;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";1/h2370;2370, 1934;I beheld
-Dan;Daniel;7;11;DBY90;en;reference;"Adverb ; Preposition";2/h0116;116;therefore,
-Dan;Daniel;7;11;DBY90;en;reference;Preposition;3/h4481;4481;because of
+Dan;Daniel;7;11;DBY90;en;reference;Preposition;3/h4481;4481;therefore, because of
 Dan;Daniel;7;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h7032;7032;the voice
 Dan;Daniel;7;11;DBY90;en;texte_brut;;;;of the
 Dan;Daniel;7;11;DBY90;en;reference;"Particle ; Adjective: Adjective Feminine Plural Determined ; Particle: Definite Article";6/h7260;7260;great
@@ -4110,7 +4127,10 @@ Dan;Daniel;7;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine 
 Dan;Daniel;7;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";4/h0718;718;and behold,
 Dan;Daniel;7;13;DBY90;en;texte_brut;;;;there
 Dan;Daniel;7;13;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";10/h0858;858, 1934;came
-Dan;Daniel;7;13;DBY90;en;texte_brut;;;;with the clouds of heaven
+Dan;Daniel;7;13;DBY90;en;texte_brut;;;;with the
+Dan;Daniel;7;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";6/h6050;6050;clouds
+Dan;Daniel;7;13;DBY90;en;texte_brut;;;;of
+Dan;Daniel;7;13;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";7/h8065;8065;heaven
 Dan;Daniel;7;13;DBY90;en;mot_ajoute;;;;[one]
 Dan;Daniel;7;13;DBY90;en;texte_brut;;;;like
 Dan;Daniel;7;13;DBY90;en;texte_brut;;;;a
@@ -4273,8 +4293,7 @@ Dan;Daniel;7;20;DBY90;en;texte_brut;;;;than
 Dan;Daniel;7;20;DBY90;en;texte_brut;;;;its
 Dan;Daniel;7;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";21/h2273;2273;fellows.
 Dan;Daniel;7;21;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";1/h2370;2370, 1934;I beheld,
-Dan;Daniel;7;21;DBY90;en;texte_brut;;;;and
-Dan;Daniel;7;21;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Singular";3/h1797;1797;that
+Dan;Daniel;7;21;DBY90;en;texte_brut;;;;and that
 Dan;Daniel;7;21;DBY90;en;reference;"Particle ; Conjunction ; Noun: Common Feminine Singular Determined ; Particle: Definite Article";2/h7162;7162;horn
 Dan;Daniel;7;21;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Feminine Singular Absolute";4/h5648;5648;made
 Dan;Daniel;7;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h7129;7129;war
@@ -4294,8 +4313,7 @@ Dan;Daniel;7;22;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjecti
 Dan;Daniel;7;22;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";8/h5946;5946;of the most high
 Dan;Daniel;7;22;DBY90;en;mot_ajoute;;;;"[places];"
 Dan;Daniel;7;22;DBY90;en;reference;"Particle ; Conjunction ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";9/h2166;2166;and the appointed time
-Dan;Daniel;7;22;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";10/h4291;4291;arrived,
-Dan;Daniel;7;22;DBY90;en;texte_brut;;;;and
+Dan;Daniel;7;22;DBY90;en;texte_brut;;;;arrived, and
 Dan;Daniel;7;22;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";13/h6922;6922;the saints
 Dan;Daniel;7;22;DBY90;en;reference;"Verb ; Verb: Haphel Perfect (qatal) 3rd Person Masculine Plural";12/h2631;2631;possessed
 Dan;Daniel;7;22;DBY90;en;reference;"Particle ; Conjunction ; Noun: Common Feminine Singular Determined ; Particle: Definite Article";11/h4437;4437;the kingdom.
@@ -4326,7 +4344,8 @@ Dan;Daniel;7;24;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both 
 Dan;Daniel;7;24;DBY90;en;reference;"Particle ; Conjunction ; Noun: Common Feminine Plural Determined ; Particle: Definite Article";1/h7162;7162;horns,
 Dan;Daniel;7;24;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";3/h4481;4481;out of this
 Dan;Daniel;7;24;DBY90;en;reference;"Particle ; Noun: Common Feminine Singular Determined ; Particle: Definite Article";4/h4437;4437;kingdom
-Dan;Daniel;7;24;DBY90;en;texte_brut;;;;shall arise
+Dan;Daniel;7;24;DBY90;en;texte_brut;;;;shall
+Dan;Daniel;7;24;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";7/h6966;6966;arise
 Dan;Daniel;7;24;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";5/h6236;6236;ten
 Dan;Daniel;7;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";6/h4430;4430;"kings;"
 Dan;Daniel;7;24;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Absolute";8/h0321;321;and another
@@ -4418,8 +4437,9 @@ Dan;Daniel;8;1;DBY90;en;texte_brut;;;;In the
 Dan;Daniel;8;1;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";2/h7969;7969;third
 Dan;Daniel;8;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";1/h8141;8141;year
 Dan;Daniel;8;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";3/h4438;4438;of the reign
-Dan;Daniel;8;1;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h1112;1112;of
-Dan;Daniel;8;1;DBY90;en;texte_brut;;;;Belshazzar the
+Dan;Daniel;8;1;DBY90;en;texte_brut;;;;of
+Dan;Daniel;8;1;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h1112;1112;Belshazzar
+Dan;Daniel;8;1;DBY90;en;texte_brut;;;;the
 Dan;Daniel;8;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h4428;4428;king,
 Dan;Daniel;8;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h2377;2377;a vision
 Dan;Daniel;8;1;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";7/h7200;7200;appeared
@@ -4470,7 +4490,8 @@ Dan;Daniel;8;3;DBY90;en;reference;"Noun ; Noun: Common Both Dual Absolute";10/h7
 Dan;Daniel;8;3;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Both Dual Absolute";11/h7161;7161;and the two horns
 Dan;Daniel;8;3;DBY90;en;texte_brut;;;;were
 Dan;Daniel;8;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Plural Absolute";12/h1364;1364;"high;"
-Dan;Daniel;8;3;DBY90;en;reference;"Adjective ; Conjunction ; Particle: Definite Article ; Adjective: Cardinal Number Feminine Singular Absolute";13/h0259;259;and one
+Dan;Daniel;8;3;DBY90;en;texte_brut;;;;and
+Dan;Daniel;8;3;DBY90;en;reference;"Adjective ; Conjunction ; Particle: Definite Article ; Adjective: Cardinal Number Feminine Singular Absolute";13/h0259;259;one
 Dan;Daniel;8;3;DBY90;en;texte_brut;;;;was
 Dan;Daniel;8;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";14/h1364;1364;higher
 Dan;Daniel;8;3;DBY90;en;reference;Preposition;15/h4480;4480;than
@@ -4543,7 +4564,7 @@ Dan;Daniel;8;7;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculi
 Dan;Daniel;8;7;DBY90;en;reference;Preposition;3/h0681;681;close to
 Dan;Daniel;8;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h0352;352;the ram,
 Dan;Daniel;8;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpalpel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h4843;4843;and he was enraged with
-Dan;Daniel;8;7;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";6/h0413;413;him,
+Dan;Daniel;8;7;DBY90;en;texte_brut;;;;him,
 Dan;Daniel;8;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h5221;5221;and smote
 Dan;Daniel;8;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h0352;352;the ram,
 Dan;Daniel;8;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h7665;7665;and broke
@@ -4605,9 +4626,7 @@ Dan;Daniel;8;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Com
 Dan;Daniel;8;9;DBY90;en;reference;"Preposition ; Conjunction";14/h0413;413;and toward
 Dan;Daniel;8;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h6643;6643;the beauty
 Dan;Daniel;8;9;DBY90;en;mot_ajoute;;;;[of the earth].
-Dan;Daniel;8;10;DBY90;en;texte_brut;;;;And it
-Dan;Daniel;8;10;DBY90;en;texte_brut;;;;became
-Dan;Daniel;8;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h1431;1431;great,
+Dan;Daniel;8;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h1431;1431;And it became great,
 Dan;Daniel;8;10;DBY90;en;texte_brut;;;;even
 Dan;Daniel;8;10;DBY90;en;reference;Preposition;2/h5704;5704;to
 Dan;Daniel;8;10;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";3/h6635;6635;the host
@@ -4636,7 +4655,7 @@ Dan;Daniel;8;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Dan;Daniel;8;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";8/h7993;7993;was cast down.
 Dan;Daniel;8;12;DBY90;en;texte_brut;;;;And a time of trial
 Dan;Daniel;8;12;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Feminine Singular";2/h5414;5414;was appointed
-Dan;Daniel;8;12;DBY90;en;reference;Preposition;3/h5921;5921;unto
+Dan;Daniel;8;12;DBY90;en;texte_brut;;;;unto
 Dan;Daniel;8;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h8548;8548;the continual
 Dan;Daniel;8;12;DBY90;en;mot_ajoute;;;;[sacrifice]
 Dan;Daniel;8;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";5/h6588;6588;by reason of transgression.)
@@ -4819,7 +4838,8 @@ Dan;Daniel;8;24;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine P
 Dan;Daniel;8;24;DBY90;en;texte_brut;;;;ones,
 Dan;Daniel;8;24;DBY90;en;texte_brut;;;;and the
 Dan;Daniel;8;24;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";11/h5971;5971;people
-Dan;Daniel;8;24;DBY90;en;texte_brut;;;;of the saints.
+Dan;Daniel;8;24;DBY90;en;texte_brut;;;;of the
+Dan;Daniel;8;24;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";12/h6918;6918;saints.
 Dan;Daniel;8;25;DBY90;en;reference;"Preposition ; Conjunction";1/h5921;5921;And through
 Dan;Daniel;8;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h7922;7922;his cunning
 Dan;Daniel;8;25;DBY90;en;texte_brut;;;;shall he cause
@@ -4833,7 +4853,8 @@ Dan;Daniel;8;25;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd P
 Dan;Daniel;8;25;DBY90;en;mot_ajoute;;;;[himself]
 Dan;Daniel;8;25;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";6/h3824;3824;in his heart,
 Dan;Daniel;8;25;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Absolute";8/h7962;7962;and by prosperity
-Dan;Daniel;8;25;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";9/h7843;7843;will corrupt
+Dan;Daniel;8;25;DBY90;en;texte_brut;;;;will
+Dan;Daniel;8;25;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";9/h7843;7843;corrupt
 Dan;Daniel;8;25;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";10/h7227;7227;"many;"
 Dan;Daniel;8;25;DBY90;en;texte_brut;;;;and he will
 Dan;Daniel;8;25;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";14/h5975;5975;stand up
@@ -4913,10 +4934,11 @@ Dan;Daniel;9;2;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3414;3414;Jerem
 Dan;Daniel;9;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";16/h5030;5030;the prophet,
 Dan;Daniel;9;2;DBY90;en;texte_brut;;;;for the
 Dan;Daniel;9;2;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";17/h4390;4390;accomplishment
-Dan;Daniel;9;2;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";20/h7657;7657;of
+Dan;Daniel;9;2;DBY90;en;texte_brut;;;;of
 Dan;Daniel;9;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct";18/h2723;2723;the desolations
 Dan;Daniel;9;2;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h3389;3389;of Jerusalem,
-Dan;Daniel;9;2;DBY90;en;texte_brut;;;;was seventy
+Dan;Daniel;9;2;DBY90;en;texte_brut;;;;was
+Dan;Daniel;9;2;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";20/h7657;7657;seventy
 Dan;Daniel;9;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";21/h8141;8141;years.
 Dan;Daniel;9;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Paragogic He";1/h5414;5414;And I set
 Dan;Daniel;9;3;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Singular";2/h6440;6440;my face
@@ -4951,15 +4973,12 @@ Dan;Daniel;9;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person
 Dan;Daniel;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) First Person Common Plural";2/h5753;5753;and have committed iniquity,
 Dan;Daniel;9;5;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Plural";3/h7561;7561;and have done wickedly,
 Dan;Daniel;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) First Person Common Plural";4/h4775;4775;and have rebelled,
-Dan;Daniel;9;5;DBY90;en;texte_brut;;;;even
-Dan;Daniel;9;5;DBY90;en;texte_brut;;;;turning
-Dan;Daniel;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Infinitive Absolute";5/h5493;5493;aside
+Dan;Daniel;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Infinitive Absolute";5/h5493;5493;even turning aside
 Dan;Daniel;9;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";6/h4687;4687;from thy commandments
 Dan;Daniel;9;5;DBY90;en;texte_brut;;;;and from
 Dan;Daniel;9;5;DBY90;en;texte_brut;;;;thine
 Dan;Daniel;9;5;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Plural Construct";7/h4941;4941;ordinances.
-Dan;Daniel;9;6;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";1/h3808;3808;And
-Dan;Daniel;9;6;DBY90;en;texte_brut;;;;we
+Dan;Daniel;9;6;DBY90;en;texte_brut;;;;And we
 Dan;Daniel;9;6;DBY90;en;texte_brut;;;;have
 Dan;Daniel;9;6;DBY90;en;texte_brut;;;;not
 Dan;Daniel;9;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";2/h8085;8085;hearkened
@@ -5023,14 +5042,14 @@ Dan;Daniel;9;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construc
 Dan;Daniel;9;9;DBY90;en;texte_brut;;;;are
 Dan;Daniel;9;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";3/h7356;7356;mercies
 Dan;Daniel;9;9;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";4/h5547;5547;and pardons,
-Dan;Daniel;9;9;DBY90;en;reference;Conjunction;5/h3588;3588;for
+Dan;Daniel;9;9;DBY90;en;texte_brut;;;;for
 Dan;Daniel;9;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";6/h4775;4775;we have rebelled
 Dan;Daniel;9;9;DBY90;en;texte_brut;;;;"against him;"
-Dan;Daniel;9;10;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";1/h3808;3808;and
-Dan;Daniel;9;10;DBY90;en;texte_brut;;;;we
+Dan;Daniel;9;10;DBY90;en;texte_brut;;;;and we
 Dan;Daniel;9;10;DBY90;en;texte_brut;;;;have
 Dan;Daniel;9;10;DBY90;en;texte_brut;;;;not
-Dan;Daniel;9;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";2/h8085;8085;hearkened unto
+Dan;Daniel;9;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";2/h8085;8085;hearkened
+Dan;Daniel;9;10;DBY90;en;texte_brut;;;;unto
 Dan;Daniel;9;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h6963;6963;the voice
 Dan;Daniel;9;10;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;of Jehovah
 Dan;Daniel;9;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";5/h0430;430;our God,
@@ -5042,18 +5061,14 @@ Dan;Daniel;9;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plura
 Dan;Daniel;9;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";11/h3027;3027;through
 Dan;Daniel;9;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h5650;5650;his servants
 Dan;Daniel;9;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";13/h5030;5030;the prophets.
-Dan;Daniel;9;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";1/h3605;3605;And all
+Dan;Daniel;9;11;DBY90;en;texte_brut;;;;And all
 Dan;Daniel;9;11;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3478;3478;Israel
 Dan;Daniel;9;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";3/h5674;5674;have transgressed
 Dan;Daniel;9;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";4/h8451;8451;thy law,
-Dan;Daniel;9;11;DBY90;en;texte_brut;;;;even
-Dan;Daniel;9;11;DBY90;en;texte_brut;;;;turning
-Dan;Daniel;9;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Infinitive Absolute";5/h5493;5493;aside
+Dan;Daniel;9;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Infinitive Absolute";5/h5493;5493;even turning aside
 Dan;Daniel;9;11;DBY90;en;texte_brut;;;;so as
 Dan;Daniel;9;11;DBY90;en;reference;"Conjunction ; Preposition";6/h1115;1115;not
-Dan;Daniel;9;11;DBY90;en;texte_brut;;;;to
-Dan;Daniel;9;11;DBY90;en;texte_brut;;;;listen
-Dan;Daniel;9;11;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";7/h8085;8085;unto
+Dan;Daniel;9;11;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";7/h8085;8085;to listen unto
 Dan;Daniel;9;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";8/h6963;6963;thy voice.
 Dan;Daniel;9;11;DBY90;en;texte_brut;;;;And
 Dan;Daniel;9;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";11/h0423;423;the curse
@@ -5089,7 +5104,8 @@ Dan;Daniel;9;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Si
 Dan;Daniel;9;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";12/h7451;7451;"evil;"
 Dan;Daniel;9;12;DBY90;en;texte_brut;;;;so
 Dan;Daniel;9;12;DBY90;en;reference;"Particle ; Particle: Relative";14/h0834;834;that
-Dan;Daniel;9;12;DBY90;en;texte_brut;;;;there hath not been done
+Dan;Daniel;9;12;DBY90;en;texte_brut;;;;there hath not been
+Dan;Daniel;9;12;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Feminine Singular";16/h6213;6213;done
 Dan;Daniel;9;12;DBY90;en;reference;Preposition;17/h8478;8478;under
 Dan;Daniel;9;12;DBY90;en;texte_brut;;;;the
 Dan;Daniel;9;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";18/h3605;3605;whole
@@ -5108,8 +5124,8 @@ Dan;Daniel;9;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Dan;Daniel;9;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";8/h0935;935;is come
 Dan;Daniel;9;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";9/h5921;5921;"upon us;"
 Dan;Daniel;9;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";10/h3808;3808;yet
-Dan;Daniel;9;13;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) First Person Common Plural";11/h2470;2470;we
-Dan;Daniel;9;13;DBY90;en;texte_brut;;;;besought
+Dan;Daniel;9;13;DBY90;en;texte_brut;;;;we
+Dan;Daniel;9;13;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) First Person Common Plural";11/h2470;2470;besought
 Dan;Daniel;9;13;DBY90;en;texte_brut;;;;not
 Dan;Daniel;9;13;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3068;3068;Jehovah
 Dan;Daniel;9;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";14/h0430;430;our God,
@@ -5140,7 +5156,8 @@ Dan;Daniel;9;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person 
 Dan;Daniel;9;14;DBY90;en;texte_brut;;;;and
 Dan;Daniel;9;14;DBY90;en;texte_brut;;;;we have
 Dan;Daniel;9;14;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";16/h3808;3808;not
-Dan;Daniel;9;14;DBY90;en;texte_brut;;;;hearkened unto
+Dan;Daniel;9;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";17/h8085;8085;hearkened
+Dan;Daniel;9;14;DBY90;en;texte_brut;;;;unto
 Dan;Daniel;9;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";18/h6963;6963;his voice.
 Dan;Daniel;9;15;DBY90;en;reference;"Adverb ; Conjunction";1/h6258;6258;–And now,
 Dan;Daniel;9;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";2/h0136;136;O Lord
@@ -5193,7 +5210,8 @@ Dan;Daniel;9;16;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; 
 Dan;Daniel;9;17;DBY90;en;texte_brut;;;;And
 Dan;Daniel;9;17;DBY90;en;reference;"Adverb ; Conjunction";1/h6258;6258;now,
 Dan;Daniel;9;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";3/h0430;430;our God,
-Dan;Daniel;9;17;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";2/h8085;8085;hearken to
+Dan;Daniel;9;17;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";2/h8085;8085;hearken
+Dan;Daniel;9;17;DBY90;en;texte_brut;;;;to
 Dan;Daniel;9;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";4/h8605;8605;the prayer
 Dan;Daniel;9;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h5650;5650;of thy servant,
 Dan;Daniel;9;17;DBY90;en;reference;"Preposition ; Conjunction";6/h0413;413;and
@@ -5274,9 +5292,9 @@ Dan;Daniel;9;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Dan;Daniel;9;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h2022;2022;mountain
 Dan;Daniel;9;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";18/h0430;430;"of my God;"
 Dan;Daniel;9;21;DBY90;en;reference;"Adverb ; Conjunction";1/h5750;5750;whilst
-Dan;Daniel;9;21;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";2/h0589;589;I
+Dan;Daniel;9;21;DBY90;en;texte_brut;;;;I
 Dan;Daniel;9;21;DBY90;en;texte_brut;;;;was
-Dan;Daniel;9;21;DBY90;en;texte_brut;;;;yet
+Dan;Daniel;9;21;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";2/h0589;589;yet
 Dan;Daniel;9;21;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";3/h1696;1696;speaking
 Dan;Daniel;9;21;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";4/h8605;8605;in prayer,
 Dan;Daniel;9;21;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h0376;376;the man
@@ -5302,7 +5320,9 @@ Dan;Daniel;9;22;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h1840;1840;Danie
 Dan;Daniel;9;22;DBY90;en;texte_brut;;;;I am
 Dan;Daniel;9;22;DBY90;en;reference;Adverb;6/h6258;6258;now
 Dan;Daniel;9;22;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";7/h3318;3318;come forth
-Dan;Daniel;9;22;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct ; Suffix: Pronominal 2nd Person Masculine Singular";8/h7919;7919;to make thee skilful
+Dan;Daniel;9;22;DBY90;en;texte_brut;;;;to
+Dan;Daniel;9;22;DBY90;en;texte_brut;;;;make
+Dan;Daniel;9;22;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct ; Suffix: Pronominal 2nd Person Masculine Singular";8/h7919;7919;thee skilful
 Dan;Daniel;9;22;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";9/h0998;998;of understanding.
 Dan;Daniel;9;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";1/h8462;8462;At the beginning
 Dan;Daniel;9;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h8469;8469;of thy supplications
@@ -5319,7 +5339,9 @@ Dan;Daniel;9;23;DBY90;en;texte_brut;;;;one
 Dan;Daniel;9;23;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";9/h2530;2530;greatly beloved.
 Dan;Daniel;9;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";11/h0995;995;Therefore
 Dan;Daniel;9;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Imperative 2nd Person Masculine Singular";13/h0995;995;consider
-Dan;Daniel;9;23;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";14/h4758;4758;the word, and have understanding in the vision:
+Dan;Daniel;9;23;DBY90;en;texte_brut;;;;the
+Dan;Daniel;9;23;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";12/h1697;1697;word,
+Dan;Daniel;9;23;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";14/h4758;4758;and have understanding in the vision:
 Dan;Daniel;9;24;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";2/h7657;7657;Seventy
 Dan;Daniel;9;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";1/h7620;7620;weeks
 Dan;Daniel;9;24;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";3/h2852;2852;are apportioned out
@@ -5369,14 +5391,14 @@ Dan;Daniel;9;25;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Pers
 Dan;Daniel;9;25;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";21/h6695;6695;even in troublous
 Dan;Daniel;9;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Plural Absolute";22/h6256;6256;times.
 Dan;Daniel;9;26;DBY90;en;reference;"Preposition ; Conjunction";1/h0310;310;And after
-Dan;Daniel;9;26;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Masculine Dual Absolute";4/h8147;8147;the
-Dan;Daniel;9;26;DBY90;en;texte_brut;;;;sixty-two
+Dan;Daniel;9;26;DBY90;en;texte_brut;;;;the sixty-two
 Dan;Daniel;9;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h7620;7620;weeks
 Dan;Daniel;9;26;DBY90;en;texte_brut;;;;shall
 Dan;Daniel;9;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h4899;4899;Messiah
 Dan;Daniel;9;26;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";5/h3772;3772;be cut off,
-Dan;Daniel;9;26;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";7/h0369;369;and
-Dan;Daniel;9;26;DBY90;en;texte_brut;;;;"shall have nothing;"
+Dan;Daniel;9;26;DBY90;en;texte_brut;;;;and
+Dan;Daniel;9;26;DBY90;en;texte_brut;;;;shall have
+Dan;Daniel;9;26;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";7/h0369;369;"nothing;"
 Dan;Daniel;9;26;DBY90;en;texte_brut;;;;and
 Dan;Daniel;9;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h5971;5971;the people
 Dan;Daniel;9;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h5057;5057;of the prince
@@ -5520,8 +5542,7 @@ Dan;Daniel;10;6;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";
 Dan;Daniel;10;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h2220;2220;and his arms
 Dan;Daniel;10;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h4772;4772;and his feet
 Dan;Daniel;10;6;DBY90;en;texte_brut;;;;as
-Dan;Daniel;10;6;DBY90;en;texte_brut;;;;the
-Dan;Daniel;10;6;DBY90;en;texte_brut;;;;look
+Dan;Daniel;10;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";11/h5869;5869;the look
 Dan;Daniel;10;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";13/h7044;7044;of burnished
 Dan;Daniel;10;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";12/h5178;5178;brass,
 Dan;Daniel;10;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";14/h6963;6963;and the voice
@@ -5549,7 +5570,7 @@ Dan;Daniel;10;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person 
 Dan;Daniel;10;7;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";17/h5921;5921;on them,
 Dan;Daniel;10;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";18/h1272;1272;and they fled
 Dan;Daniel;10;7;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";19/h2244;2244;to hide themselves.
-Dan;Daniel;10;8;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";1/h0589;589;And I
+Dan;Daniel;10;8;DBY90;en;texte_brut;;;;And I
 Dan;Daniel;10;8;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) First Person Common Singular";2/h7604;7604;was left
 Dan;Daniel;10;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";3/h0905;905;alone,
 Dan;Daniel;10;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";4/h7200;7200;and saw
@@ -5576,7 +5597,7 @@ Dan;Daniel;10;9;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal
 Dan;Daniel;10;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h6963;6963;the voice
 Dan;Daniel;10;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h1697;1697;of his words,
 Dan;Daniel;10;9;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";7/h0589;589;I
-Dan;Daniel;10;9;DBY90;en;texte_brut;;;;fell
+Dan;Daniel;10;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";8/h1961;1961;fell
 Dan;Daniel;10;9;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";9/h7290;7290;into a deep
 Dan;Daniel;10;9;DBY90;en;texte_brut;;;;stupor
 Dan;Daniel;10;9;DBY90;en;reference;Preposition;10/h5921;5921;on
@@ -5635,9 +5656,7 @@ Dan;Daniel;10;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person
 Dan;Daniel;10;12;DBY90;en;texte_brut;;;;thy
 Dan;Daniel;10;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";12/h3820;3820;heart
 Dan;Daniel;10;12;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";13/h0995;995;to understand,
-Dan;Daniel;10;12;DBY90;en;texte_brut;;;;and to
-Dan;Daniel;10;12;DBY90;en;texte_brut;;;;humble
-Dan;Daniel;10;12;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Hithpael Infinitive Construct";14/h6031;6031;thyself
+Dan;Daniel;10;12;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Hithpael Infinitive Construct";14/h6031;6031;and to humble thyself
 Dan;Daniel;10;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";15/h6440;6440;before
 Dan;Daniel;10;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";16/h0430;430;thy God,
 Dan;Daniel;10;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";18/h1697;1697;thy words
@@ -5673,7 +5692,8 @@ Dan;Daniel;10;14;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitiv
 Dan;Daniel;10;14;DBY90;en;reference;"Particle ; Particle: Relative";3/h0834;834;what
 Dan;Daniel;10;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";4/h7136;7136;shall befall
 Dan;Daniel;10;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h5971;5971;thy people
-Dan;Daniel;10;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";6/h0319;319;at the end of
+Dan;Daniel;10;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";6/h0319;319;at the end
+Dan;Daniel;10;14;DBY90;en;texte_brut;;;;of
 Dan;Daniel;10;14;DBY90;en;texte_brut;;;;the
 Dan;Daniel;10;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";7/h3117;3117;days:
 Dan;Daniel;10;14;DBY90;en;reference;Conjunction;8/h3588;3588;for
@@ -5683,8 +5703,12 @@ Dan;Daniel;10;14;DBY90;en;reference;Adverb;9/h5750;5750;yet
 Dan;Daniel;10;14;DBY90;en;texte_brut;;;;for
 Dan;Daniel;10;14;DBY90;en;mot_ajoute;;;;[many]
 Dan;Daniel;10;14;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";11/h3117;3117;days.
-Dan;Daniel;10;15;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Piel Infinitive Construct";1/h1696;1696;And as he was speaking with me according to
-Dan;Daniel;10;15;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Common Plural";4/h0428;428;these
+Dan;Daniel;10;15;DBY90;en;texte_brut;;;;And
+Dan;Daniel;10;15;DBY90;en;texte_brut;;;;as
+Dan;Daniel;10;15;DBY90;en;texte_brut;;;;he
+Dan;Daniel;10;15;DBY90;en;texte_brut;;;;was
+Dan;Daniel;10;15;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Piel Infinitive Construct";1/h1696;1696;speaking
+Dan;Daniel;10;15;DBY90;en;texte_brut;;;;with me according to these
 Dan;Daniel;10;15;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";3/h1697;1697;words,
 Dan;Daniel;10;15;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";5/h5414;5414;I set
 Dan;Daniel;10;15;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Singular";6/h6440;6440;my face
@@ -5738,7 +5762,7 @@ Dan;Daniel;10;17;DBY90;en;texte_brut;;;;in me.
 Dan;Daniel;10;18;DBY90;en;texte_brut;;;;Then there
 Dan;Daniel;10;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";2/h5060;5060;touched
 Dan;Daniel;10;18;DBY90;en;texte_brut;;;;me
-Dan;Daniel;10;18;DBY90;en;texte_brut;;;;again
+Dan;Daniel;10;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3254;3254;again
 Dan;Daniel;10;18;DBY90;en;texte_brut;;;;one
 Dan;Daniel;10;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h4758;4758;like the appearance
 Dan;Daniel;10;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h0120;120;of a man,
@@ -5753,7 +5777,11 @@ Dan;Daniel;10;19;DBY90;en;texte_brut;;;;be
 Dan;Daniel;10;19;DBY90;en;texte_brut;;;;unto thee,
 Dan;Daniel;10;19;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";7/h2388;2388;be strong,
 Dan;Daniel;10;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";8/h2388;2388;yea, be strong.
-Dan;Daniel;10;19;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Piel Infinitive Construct";9/h1696;1696;And as he was speaking
+Dan;Daniel;10;19;DBY90;en;texte_brut;;;;And
+Dan;Daniel;10;19;DBY90;en;texte_brut;;;;as
+Dan;Daniel;10;19;DBY90;en;texte_brut;;;;he
+Dan;Daniel;10;19;DBY90;en;texte_brut;;;;was
+Dan;Daniel;10;19;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Piel Infinitive Construct";9/h1696;1696;speaking
 Dan;Daniel;10;19;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";10/h5973;5973;with me
 Dan;Daniel;10;19;DBY90;en;reference;"Verb ; Verb: Hithpael Perfect (qatal) First Person Common Singular";11/h2388;2388;I was strengthened,
 Dan;Daniel;10;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Paragogic He";12/h0559;559;and I said,
@@ -5787,8 +5815,8 @@ Dan;Daniel;10;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine
 Dan;Daniel;10;21;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";5/h0571;571;"of truth;"
 Dan;Daniel;10;21;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";6/h0369;369, 259;and there is not one
 Dan;Daniel;10;21;DBY90;en;texte_brut;;;;that
-Dan;Daniel;10;21;DBY90;en;texte_brut;;;;sheweth himself
-Dan;Daniel;10;21;DBY90;en;reference;"Verb ; Verb: Hithpael Participle Active Masculine Singular Absolute";7/h2388;2388;strong
+Dan;Daniel;10;21;DBY90;en;texte_brut;;;;sheweth
+Dan;Daniel;10;21;DBY90;en;reference;"Verb ; Verb: Hithpael Participle Active Masculine Singular Absolute";7/h2388;2388;himself strong
 Dan;Daniel;10;21;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";8/h5973;5973;with me
 Dan;Daniel;10;21;DBY90;en;reference;Preposition;9/h5921;5921;against
 Dan;Daniel;10;21;DBY90;en;texte_brut;;;;these,
@@ -5820,12 +5848,14 @@ Dan;Daniel;11;2;DBY90;en;texte_brut;;;;shall enrich
 Dan;Daniel;11;2;DBY90;en;texte_brut;;;;himself with
 Dan;Daniel;11;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";12/h1419;1419;great
 Dan;Daniel;11;2;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";11/h6238;6238, 6239;riches
-Dan;Daniel;11;2;DBY90;en;texte_brut;;;;more
+Dan;Daniel;11;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";17/h3605;3605;more
 Dan;Daniel;11;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";13/h3605;3605;"than all;"
-Dan;Daniel;11;2;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Construct";14/h2393;2393;and when he hath become strong
+Dan;Daniel;11;2;DBY90;en;texte_brut;;;;and when he
+Dan;Daniel;11;2;DBY90;en;texte_brut;;;;hath become
+Dan;Daniel;11;2;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Construct";14/h2393;2393;strong
 Dan;Daniel;11;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";15/h6239;6239;through his riches,
 Dan;Daniel;11;2;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";16/h5782;5782;he shall stir up
-Dan;Daniel;11;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";17/h3605;3605;all
+Dan;Daniel;11;2;DBY90;en;texte_brut;;;;all
 Dan;Daniel;11;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";18/h4438;4438;against the realm
 Dan;Daniel;11;2;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h3120;3120;of Greece.
 Dan;Daniel;11;3;DBY90;en;texte_brut;;;;And
@@ -5860,7 +5890,7 @@ Dan;Daniel;11;4;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd P
 Dan;Daniel;11;4;DBY90;en;reference;"Adjective ; Conjunction ; Preposition ; Adjective: Adjective Masculine Plural Absolute";17/h0312;312;even for others
 Dan;Daniel;11;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";18/h0905;905;beside
 Dan;Daniel;11;4;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";19/h0428;428;these.
-Dan;Daniel;11;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";1/h2388;2388;And
+Dan;Daniel;11;5;DBY90;en;texte_brut;;;;And
 Dan;Daniel;11;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h4428;4428;the king
 Dan;Daniel;11;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h5045;5045;of the south,
 Dan;Daniel;11;5;DBY90;en;texte_brut;;;;who is
@@ -5869,7 +5899,9 @@ Dan;Daniel;11;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Constru
 Dan;Daniel;11;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";6/h2388;2388;"shall be strong;"
 Dan;Daniel;11;5;DBY90;en;texte_brut;;;;but
 Dan;Daniel;11;5;DBY90;en;mot_ajoute;;;;[another]
-Dan;Daniel;11;5;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";7/h5921;5921;shall be stronger than he,
+Dan;Daniel;11;5;DBY90;en;texte_brut;;;;shall be
+Dan;Daniel;11;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";1/h2388;2388;stronger
+Dan;Daniel;11;5;DBY90;en;texte_brut;;;;than he,
 Dan;Daniel;11;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";8/h4910;4910;and have dominion:
 Dan;Daniel;11;5;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h4475;4475;his dominion
 Dan;Daniel;11;5;DBY90;en;texte_brut;;;;shall be
@@ -5915,7 +5947,8 @@ Dan;Daniel;11;7;DBY90;en;texte_brut;;;;But
 Dan;Daniel;11;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h5342;5342;out of a shoot from
 Dan;Daniel;11;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";3/h8328;8328;her roots
 Dan;Daniel;11;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h5975;5975;shall one stand up
-Dan;Daniel;11;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h3653;3653;in his place, who
+Dan;Daniel;11;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h3653;3653;in his place,
+Dan;Daniel;11;7;DBY90;en;texte_brut;;;;who
 Dan;Daniel;11;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";5/h0935;935;shall come
 Dan;Daniel;11;7;DBY90;en;reference;Preposition;6/h0413;413;to
 Dan;Daniel;11;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h2428;2428;the army,
@@ -5925,7 +5958,9 @@ Dan;Daniel;11;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Dan;Daniel;11;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";11/h6828;6828;of the north,
 Dan;Daniel;11;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";12/h6213;6213;and shall deal
 Dan;Daniel;11;7;DBY90;en;texte_brut;;;;against them,
-Dan;Daniel;11;7;DBY90;en;texte_brut;;;;and shew himself mighty.
+Dan;Daniel;11;7;DBY90;en;texte_brut;;;;and
+Dan;Daniel;11;7;DBY90;en;texte_brut;;;;shew
+Dan;Daniel;11;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) 3rd Person Masculine Singular";13/h2388;2388;himself mighty.
 Dan;Daniel;11;8;DBY90;en;texte_brut;;;;He
 Dan;Daniel;11;8;DBY90;en;texte_brut;;;;shall
 Dan;Daniel;11;8;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";1/h1571;1571;also
@@ -5949,7 +5984,9 @@ Dan;Daniel;11;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Dan;Daniel;11;9;DBY90;en;texte_brut;;;;and
 Dan;Daniel;11;9;DBY90;en;mot_ajoute;;;;[the same]
 Dan;Daniel;11;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h0935;935;shall come
-Dan;Daniel;11;9;DBY90;en;texte_brut;;;;into the realm of
+Dan;Daniel;11;9;DBY90;en;texte_brut;;;;into the
+Dan;Daniel;11;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";2/h4438;4438;realm
+Dan;Daniel;11;9;DBY90;en;texte_brut;;;;of
 Dan;Daniel;11;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h4428;4428;the king
 Dan;Daniel;11;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h5045;5045;of the south,
 Dan;Daniel;11;9;DBY90;en;texte_brut;;;;but shall
@@ -6021,7 +6058,7 @@ Dan;Daniel;11;13;DBY90;en;texte_brut;;;;shall
 Dan;Daniel;11;13;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";13/h0935;935;certainly
 Dan;Daniel;11;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";12/h0935;935;come
 Dan;Daniel;11;13;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";9/h7093;7093;at the end of the
-Dan;Daniel;11;13;DBY90;en;texte_brut;;;;times
+Dan;Daniel;11;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Plural Absolute";10/h6256;6256;times
 Dan;Daniel;11;13;DBY90;en;texte_brut;;;;of
 Dan;Daniel;11;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";11/h8141;8141;years
 Dan;Daniel;11;13;DBY90;en;texte_brut;;;;with a
@@ -6081,7 +6118,8 @@ Dan;Daniel;11;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (y
 Dan;Daniel;11;16;DBY90;en;texte_brut;;;;in
 Dan;Daniel;11;16;DBY90;en;texte_brut;;;;the
 Dan;Daniel;11;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";9/h0776;776;land
-Dan;Daniel;11;16;DBY90;en;texte_brut;;;;of beauty,
+Dan;Daniel;11;16;DBY90;en;texte_brut;;;;of
+Dan;Daniel;11;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";10/h6643;6643;beauty,
 Dan;Daniel;11;16;DBY90;en;texte_brut;;;;and
 Dan;Daniel;11;16;DBY90;en;texte_brut;;;;destruction
 Dan;Daniel;11;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";11/h3615;3615;shall
@@ -6128,27 +6166,25 @@ Dan;Daniel;11;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequentia
 Dan;Daniel;11;18;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";11/h7725;7725;he shall turn
 Dan;Daniel;11;18;DBY90;en;texte_brut;;;;it
 Dan;Daniel;11;18;DBY90;en;texte_brut;;;;upon him,
-Dan;Daniel;11;18;DBY90;en;texte_brut;;;;without
+Dan;Daniel;11;18;DBY90;en;reference;Conjunction;9/h1115;1115;without
 Dan;Daniel;11;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h2781;2781;reproach
 Dan;Daniel;11;18;DBY90;en;texte_brut;;;;for himself.
 Dan;Daniel;11;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Jussive 3rd Person Masculine Singular";1/h7725;7725;And he shall turn
 Dan;Daniel;11;19;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h6440;6440;his face
-Dan;Daniel;11;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";3/h4581;4581;toward the
-Dan;Daniel;11;19;DBY90;en;texte_brut;;;;fortresses
+Dan;Daniel;11;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";3/h4581;4581;toward the fortresses
 Dan;Daniel;11;19;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0776;776;"of his own land;"
 Dan;Daniel;11;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential Perfect (weqatal) 3rd Person Masculine Singular";5/h3782;3782;and he shall stumble
 Dan;Daniel;11;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";6/h5307;5307;and fall,
 Dan;Daniel;11;19;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";7/h3808;3808;and not
 Dan;Daniel;11;19;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";8/h4672;4672;be found.
 Dan;Daniel;11;20;DBY90;en;texte_brut;;;;And
-Dan;Daniel;11;20;DBY90;en;texte_brut;;;;in his place
+Dan;Daniel;11;20;DBY90;en;texte_brut;;;;in his
+Dan;Daniel;11;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h3653;3653;place
 Dan;Daniel;11;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h5975;5975;shall one stand up
-Dan;Daniel;11;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h3653;3653;who
-Dan;Daniel;11;20;DBY90;en;texte_brut;;;;shall
+Dan;Daniel;11;20;DBY90;en;reference;Preposition;2/h5921;5921;who shall
 Dan;Daniel;11;20;DBY90;en;texte_brut;;;;cause
-Dan;Daniel;11;20;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";5/h5065;5065;the
-Dan;Daniel;11;20;DBY90;en;texte_brut;;;;exactor to
-Dan;Daniel;11;20;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";4/h5674;5674;pass
+Dan;Daniel;11;20;DBY90;en;texte_brut;;;;the exactor
+Dan;Daniel;11;20;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";4/h5674;5674;to pass
 Dan;Daniel;11;20;DBY90;en;texte_brut;;;;through
 Dan;Daniel;11;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h1925;1925;the glory
 Dan;Daniel;11;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h4438;4438;"of the kingdom;"
@@ -6196,7 +6232,9 @@ Dan;Daniel;11;23;DBY90;en;texte_brut;;;;with
 Dan;Daniel;11;23;DBY90;en;texte_brut;;;;a
 Dan;Daniel;11;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";8/h4592;4592;small
 Dan;Daniel;11;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h1471;1471;people.
-Dan;Daniel;11;24;DBY90;en;texte_brut;;;;In time of peace shall
+Dan;Daniel;11;24;DBY90;en;texte_brut;;;;In time of
+Dan;Daniel;11;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";1/h7962;7962;peace
+Dan;Daniel;11;24;DBY90;en;texte_brut;;;;shall
 Dan;Daniel;11;24;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";4/h0935;935;he enter
 Dan;Daniel;11;24;DBY90;en;texte_brut;;;;even
 Dan;Daniel;11;24;DBY90;en;texte_brut;;;;into
@@ -6308,8 +6346,7 @@ Dan;Daniel;11;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolu
 Dan;Daniel;11;30;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3794;3794;of Chittim
 Dan;Daniel;11;30;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Common Plural";1/h0935;935;shall come
 Dan;Daniel;11;30;DBY90;en;texte_brut;;;;"against him;"
-Dan;Daniel;11;30;DBY90;en;texte_brut;;;;and
-Dan;Daniel;11;30;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential Perfect (weqatal) 3rd Person Masculine Singular";4/h3512;3512;he shall be grieved,
+Dan;Daniel;11;30;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential Perfect (weqatal) 3rd Person Masculine Singular";4/h3512;3512;and he shall be grieved,
 Dan;Daniel;11;30;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";5/h7725;7725;and return,
 Dan;Daniel;11;30;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";6/h2194;2194;and have indignation
 Dan;Daniel;11;30;DBY90;en;reference;Preposition;7/h5921;5921;against
@@ -6373,7 +6410,8 @@ Dan;Daniel;11;34;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine 
 Dan;Daniel;11;35;DBY90;en;texte_brut;;;;And
 Dan;Daniel;11;35;DBY90;en;mot_ajoute;;;;[some]
 Dan;Daniel;11;35;DBY90;en;reference;"Preposition ; Conjunction";1/h4480;4480;of
-Dan;Daniel;11;35;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Plural Absolute";2/h7919;7919;the wise
+Dan;Daniel;11;35;DBY90;en;texte_brut;;;;the
+Dan;Daniel;11;35;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Plural Absolute";2/h7919;7919;wise
 Dan;Daniel;11;35;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Plural";3/h3782;3782;shall fall,
 Dan;Daniel;11;35;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h6884;6884;to try
 Dan;Daniel;11;35;DBY90;en;texte_brut;;;;them,
@@ -6413,7 +6451,7 @@ Dan;Daniel;11;36;DBY90;en;texte_brut;;;;that
 Dan;Daniel;11;36;DBY90;en;texte_brut;;;;which
 Dan;Daniel;11;36;DBY90;en;reference;"Verb ; Verb: Niphal Participle Passive Feminine Singular Absolute";19/h2782;2782;is determined
 Dan;Daniel;11;36;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Feminine Singular";20/h6213;6213;shall be done.
-Dan;Daniel;11;37;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;And
+Dan;Daniel;11;37;DBY90;en;texte_brut;;;;And
 Dan;Daniel;11;37;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";4/h0995;995;he will not regard
 Dan;Daniel;11;37;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";1/h0430;430;the God
 Dan;Daniel;11;37;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h0001;1;of his fathers,
@@ -6432,8 +6470,8 @@ Dan;Daniel;11;37;DBY90;en;reference;Preposition;13/h5921;5921;above
 Dan;Daniel;11;37;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h3605;3605;all.
 Dan;Daniel;11;38;DBY90;en;texte_brut;;;;And
 Dan;Daniel;11;38;DBY90;en;reference;Preposition;3/h5921;5921;in
-Dan;Daniel;11;38;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h3653;3653;his place will
-Dan;Daniel;11;38;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";5/h3513;3513;he honour
+Dan;Daniel;11;38;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h3653;3653;his place
+Dan;Daniel;11;38;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";5/h3513;3513;will he honour
 Dan;Daniel;11;38;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";1/h0433;433;the †god
 Dan;Daniel;11;38;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h4581;4581;"of fortresses;"
 Dan;Daniel;11;38;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Absolute";6/h0433;433;and a god
@@ -6497,7 +6535,8 @@ Dan;Daniel;11;41;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential P
 Dan;Daniel;11;41;DBY90;en;texte_brut;;;;into
 Dan;Daniel;11;41;DBY90;en;texte_brut;;;;the
 Dan;Daniel;11;41;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";2/h0776;776;land
-Dan;Daniel;11;41;DBY90;en;texte_brut;;;;of beauty,
+Dan;Daniel;11;41;DBY90;en;texte_brut;;;;of
+Dan;Daniel;11;41;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h6643;6643;beauty,
 Dan;Daniel;11;41;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Feminine Plural Absolute";4/h7227;7227;and many
 Dan;Daniel;11;41;DBY90;en;mot_ajoute;;;;[countries]
 Dan;Daniel;11;41;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Plural";5/h3782;3782;"shall be overthrown;"
@@ -6547,9 +6586,9 @@ Dan;Daniel;11;45;DBY90;en;reference;Preposition;4/h0996;996;between
 Dan;Daniel;11;45;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";5/h3220;3220;the sea
 Dan;Daniel;11;45;DBY90;en;texte_brut;;;;and the
 Dan;Daniel;11;45;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h2022;2022;mountain
-Dan;Daniel;11;45;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h6643;6643;of
+Dan;Daniel;11;45;DBY90;en;texte_brut;;;;of
 Dan;Daniel;11;45;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h6944;6944;holy
-Dan;Daniel;11;45;DBY90;en;texte_brut;;;;"beauty;"
+Dan;Daniel;11;45;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h6643;6643;"beauty;"
 Dan;Daniel;11;45;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";9/h0935;935;and he shall come
 Dan;Daniel;11;45;DBY90;en;reference;Preposition;10/h5704;5704;to
 Dan;Daniel;11;45;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h7093;7093;his end,
@@ -6690,13 +6729,15 @@ Dan;Daniel;12;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine 
 Dan;Daniel;12;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";19/h4150;4150;times,
 Dan;Daniel;12;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";20/h2677;2677;"and a half;"
 Dan;Daniel;12;7;DBY90;en;texte_brut;;;;and when
-Dan;Daniel;12;7;DBY90;en;reference;"Verb ; Verb: Piel Infinitive Construct";22/h5310;5310;the scattering
+Dan;Daniel;12;7;DBY90;en;texte_brut;;;;the
+Dan;Daniel;12;7;DBY90;en;reference;"Verb ; Verb: Piel Infinitive Construct";22/h5310;5310;scattering
 Dan;Daniel;12;7;DBY90;en;texte_brut;;;;of
 Dan;Daniel;12;7;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";23/h3027;3027;the power
 Dan;Daniel;12;7;DBY90;en;texte_brut;;;;of the
 Dan;Daniel;12;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";25/h6944;6944;holy
 Dan;Daniel;12;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";24/h5971;5971;people
-Dan;Daniel;12;7;DBY90;en;texte_brut;;;;shall be accomplished,
+Dan;Daniel;12;7;DBY90;en;texte_brut;;;;shall be
+Dan;Daniel;12;7;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Piel Infinitive Construct";21/h3615;3615;accomplished,
 Dan;Daniel;12;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";27/h3605;3605;all
 Dan;Daniel;12;7;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";28/h0428;428;these
 Dan;Daniel;12;7;DBY90;en;texte_brut;;;;things

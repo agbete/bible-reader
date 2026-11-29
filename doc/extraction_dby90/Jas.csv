@@ -13,8 +13,7 @@ Jas;Jacques;1;1;DBY90;en;reference;Indeclinable Numeral (Adjective);9/g1427;1427
 Jas;Jacques;1;1;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";10/g5443;5443;tribes
 Jas;Jacques;1;1;DBY90;en;reference;Preposition;11/g1722;1722;which
 Jas;Jacques;1;1;DBY90;en;mot_ajoute;;;;[are]
-Jas;Jacques;1;1;DBY90;en;texte_brut;;;;in
-Jas;Jacques;1;1;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";12/g1290;1290;the dispersion,
+Jas;Jacques;1;1;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";12/g1290;1290;in the dispersion,
 Jas;Jacques;1;1;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";13/g5463;5463;greeting.
 Jas;Jacques;1;2;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Indicative ; 2nd Person ; Plural";3/g2233;2233;Count it
 Jas;Jacques;1;2;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";1/g3956;3956;all
@@ -45,19 +44,21 @@ Jas;Jacques;1;4;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Subjunc
 Jas;Jacques;1;4;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";8/g5046;5046;perfect
 Jas;Jacques;1;4;DBY90;en;reference;Conjunction;9/g2532;2532;and
 Jas;Jacques;1;4;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";10/g3648;3648;complete,
-Jas;Jacques;1;4;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";12/g3007;3007;lacking in
+Jas;Jacques;1;4;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";12/g3007;3007;lacking
+Jas;Jacques;1;4;DBY90;en;texte_brut;;;;in
 Jas;Jacques;1;4;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";11/g3367;3367;nothing.
 Jas;Jacques;1;5;DBY90;en;texte_brut;;;;But
 Jas;Jacques;1;5;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;if
 Jas;Jacques;1;5;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";2/g5100;5100;any
-Jas;Jacques;1;5;DBY90;en;texte_brut;;;;one
+Jas;Jacques;1;5;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";17/g0846;846;one
 Jas;Jacques;1;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";3/g5216;5216;of you
 Jas;Jacques;1;5;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";4/g3007;3007;lack
 Jas;Jacques;1;5;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g4678;4678;wisdom,
 Jas;Jacques;1;5;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 3rd Person ; Singular";6/g0154;154;let him ask
 Jas;Jacques;1;5;DBY90;en;reference;Preposition;7/g3844;3844;of
 Jas;Jacques;1;5;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";9/g2316;2316;God,
-Jas;Jacques;1;5;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Singular";8/g1325;1325;who gives
+Jas;Jacques;1;5;DBY90;en;texte_brut;;;;who
+Jas;Jacques;1;5;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Singular";8/g1325;1325;gives
 Jas;Jacques;1;5;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Plural";10/g3956;3956;to all
 Jas;Jacques;1;5;DBY90;en;reference;Adverb;11/g0574;574;freely
 Jas;Jacques;1;5;DBY90;en;reference;Conjunction;12/g2532;2532;and
@@ -66,10 +67,10 @@ Jas;Jacques;1;5;DBY90;en;reference;Particle, Disjunctive Particle;13/g3361;3361;
 Jas;Jacques;1;5;DBY90;en;reference;Conjunction;15/g2532;2532;and
 Jas;Jacques;1;5;DBY90;en;reference;"Verb ; Future ; Passive ; Indicative ; 3rd Person ; Singular";16/g1325;1325;it shall be given
 Jas;Jacques;1;5;DBY90;en;texte_brut;;;;to
-Jas;Jacques;1;5;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";17/g0846;846;him:
+Jas;Jacques;1;5;DBY90;en;texte_brut;;;;him:
 Jas;Jacques;1;6;DBY90;en;reference;Conjunction;2/g1161;1161;but
 Jas;Jacques;1;6;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 3rd Person ; Singular";1/g0154;154;let him ask
-Jas;Jacques;1;6;DBY90;en;reference;Preposition;3/g1722;1722;in
+Jas;Jacques;1;6;DBY90;en;texte_brut;;;;in
 Jas;Jacques;1;6;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";4/g4102;4102;faith,
 Jas;Jacques;1;6;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";5/g3367;3367;nothing
 Jas;Jacques;1;6;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Nominative ; Masculine ; Singular";6/g1252;1252;doubting.
@@ -83,7 +84,7 @@ Jas;Jacques;1;6;DBY90;en;texte_brut;;;;by
 Jas;Jacques;1;6;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Dative ; Masculine ; Singular";12/g0416;416;the wind
 Jas;Jacques;1;6;DBY90;en;reference;Conjunction;13/g2532;2532;and
 Jas;Jacques;1;6;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Dative ; Masculine ; Singular";14/g4494;4494;tossed
-Jas;Jacques;1;6;DBY90;en;texte_brut;;;;"about;"
+Jas;Jacques;1;6;DBY90;en;reference;Preposition;3/g1722;1722;"about;"
 Jas;Jacques;1;7;DBY90;en;reference;Conjunction;2/g1063;1063;for
 Jas;Jacques;1;7;DBY90;en;texte_brut;;;;let
 Jas;Jacques;1;7;DBY90;en;reference;Particle, Disjunctive Particle;1/g3361;3361;not
@@ -122,14 +123,16 @@ Jas;Jacques;1;10;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";5/g501
 Jas;Jacques;1;10;DBY90;en;reference;Conjunction;7/g3754;3754;because
 Jas;Jacques;1;10;DBY90;en;reference;Adverb;8/g5613;5613;as
 Jas;Jacques;1;10;DBY90;en;mot_ajoute;;;;[the]
-Jas;Jacques;1;10;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";9/g0438;438;grass's flower
+Jas;Jacques;1;10;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";10/g5528;5528;grass's
+Jas;Jacques;1;10;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";9/g0438;438;flower
 Jas;Jacques;1;10;DBY90;en;texte_brut;;;;he
 Jas;Jacques;1;10;DBY90;en;texte_brut;;;;will
 Jas;Jacques;1;10;DBY90;en;reference;"Verb ; Future ; Middle Deponent ; Indicative ; 3rd Person ; Singular";11/g3928;3928;pass away.
 Jas;Jacques;1;11;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Jas;Jacques;1;11;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";3/g3588;3588;the
 Jas;Jacques;1;11;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g2246;2246;sun
-Jas;Jacques;1;11;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";1/g0393;393;has risen
+Jas;Jacques;1;11;DBY90;en;texte_brut;;;;has
+Jas;Jacques;1;11;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";1/g0393;393;risen
 Jas;Jacques;1;11;DBY90;en;reference;Preposition;5/g4862;4862;with
 Jas;Jacques;1;11;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";6/g3588;3588;its
 Jas;Jacques;1;11;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";7/g2742;2742;burning heat,
@@ -175,7 +178,8 @@ Jas;Jacques;1;12;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dati
 Jas;Jacques;1;12;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";19/g0846;846;him.
 Jas;Jacques;1;13;DBY90;en;texte_brut;;;;Let
 Jas;Jacques;1;13;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g3367;3367;no man,
-Jas;Jacques;1;13;DBY90;en;texte_brut;;;;being tempted,
+Jas;Jacques;1;13;DBY90;en;texte_brut;;;;being
+Jas;Jacques;1;13;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Singular";2/g3985;3985;tempted,
 Jas;Jacques;1;13;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 3rd Person ; Singular";3/g3004;3004;say,
 Jas;Jacques;1;13;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 1st Person ; Singular";6/g3985;3985;I am tempted
 Jas;Jacques;1;13;DBY90;en;reference;Preposition;4/g0575;575;of
@@ -185,23 +189,24 @@ Jas;Jacques;1;13;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";8
 Jas;Jacques;1;13;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";9/g0551;551;cannot be tempted
 Jas;Jacques;1;13;DBY90;en;texte_brut;;;;by
 Jas;Jacques;1;13;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural";10/g2556;2556;evil
-Jas;Jacques;1;13;DBY90;en;texte_brut;;;;things,
-Jas;Jacques;1;13;DBY90;en;reference;Conjunction;12/g1161;1161;and
-Jas;Jacques;1;13;DBY90;en;texte_brut;;;;himself
+Jas;Jacques;1;13;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";14/g3762;3762;things,
+Jas;Jacques;1;13;DBY90;en;texte_brut;;;;and himself
 Jas;Jacques;1;13;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";11/g3985;3985;tempts
-Jas;Jacques;1;13;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";14/g3762;3762;no one.
+Jas;Jacques;1;13;DBY90;en;texte_brut;;;;no
+Jas;Jacques;1;13;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Singular";13/g0846;846;one.
 Jas;Jacques;1;14;DBY90;en;reference;Conjunction;2/g1161;1161;But
 Jas;Jacques;1;14;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g1538;1538;every one
 Jas;Jacques;1;14;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";3/g3985;3985;is tempted,
 Jas;Jacques;1;14;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Singular";7/g1828;1828;drawn away,
-Jas;Jacques;1;14;DBY90;en;texte_brut;;;;and enticed
+Jas;Jacques;1;14;DBY90;en;texte_brut;;;;and
+Jas;Jacques;1;14;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Singular";9/g1185;1185;enticed
 Jas;Jacques;1;14;DBY90;en;reference;Preposition;4/g5259;5259;by
 Jas;Jacques;1;14;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";5/g2398;2398;his own
 Jas;Jacques;1;14;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g1939;1939;"lust;"
 Jas;Jacques;1;15;DBY90;en;reference;Adverb;1/g1534;1534;then
 Jas;Jacques;1;15;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";2/g1939;1939;lust,
 Jas;Jacques;1;15;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Feminine ; Singular";3/g4815;4815;having conceived,
-Jas;Jacques;1;15;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";4/g5088;5088;gives birth to
+Jas;Jacques;1;15;DBY90;en;texte_brut;;;;gives birth to
 Jas;Jacques;1;15;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";5/g0266;266;"sin;"
 Jas;Jacques;1;15;DBY90;en;reference;Conjunction;6/g1161;1161;but
 Jas;Jacques;1;15;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";7/g0266;266;sin
@@ -249,7 +254,7 @@ Jas;Jacques;1;18;DBY90;en;reference;"Indefinite Pronoun ; Accusative ; Feminine 
 Jas;Jacques;1;18;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";9/g0536;536;first-fruits
 Jas;Jacques;1;18;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";11/g0846;846;of his
 Jas;Jacques;1;18;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";12/g2938;2938;creatures.
-Jas;Jacques;1;19;DBY90;en;reference;Conjunction;1/g5620;5620;So that,
+Jas;Jacques;1;19;DBY90;en;texte_brut;;;;So that,
 Jas;Jacques;1;19;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";3/g3450;3450;my
 Jas;Jacques;1;19;DBY90;en;reference;"Adjective ; Vocative ; Masculine ; Plural";4/g0027;27;beloved
 Jas;Jacques;1;19;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";2/g0080;80;brethren,
@@ -267,7 +272,7 @@ Jas;Jacques;1;19;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singul
 Jas;Jacques;1;19;DBY90;en;reference;Preposition;15/g1519;1519;to
 Jas;Jacques;1;19;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";16/g3709;3709;"wrath;"
 Jas;Jacques;1;20;DBY90;en;reference;Conjunction;2/g1063;1063;for
-Jas;Jacques;1;20;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";3/g0435;435;man's
+Jas;Jacques;1;20;DBY90;en;reference;Particle, Disjunctive Particle;6/g3756;3756;man's
 Jas;Jacques;1;20;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";1/g3709;3709;wrath
 Jas;Jacques;1;20;DBY90;en;texte_brut;;;;does not
 Jas;Jacques;1;20;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";7/g2716;2716;work
@@ -306,7 +311,7 @@ Jas;Jacques;1;22;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative
 Jas;Jacques;1;23;DBY90;en;reference;Conjunction;1/g3754;3754;For
 Jas;Jacques;1;23;DBY90;en;reference;Conditional Particle or Conjunction;2/g1487;1487;if
 Jas;Jacques;1;23;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";3/g5100;5100;any
-Jas;Jacques;1;23;DBY90;en;texte_brut;;;;man
+Jas;Jacques;1;23;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";16/g0846;846;man
 Jas;Jacques;1;23;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";6/g2076;2076;be
 Jas;Jacques;1;23;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g0202;202;a hearer
 Jas;Jacques;1;23;DBY90;en;texte_brut;;;;of
@@ -319,20 +324,23 @@ Jas;Jacques;1;23;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Mascul
 Jas;Jacques;1;23;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";11/g1503;1503;is like
 Jas;Jacques;1;23;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";12/g0435;435;to a man
 Jas;Jacques;1;23;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Singular";13/g2657;2657;considering
-Jas;Jacques;1;23;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";16/g0846;846;his
+Jas;Jacques;1;23;DBY90;en;texte_brut;;;;his
 Jas;Jacques;1;23;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";15/g1078;1078;natural
 Jas;Jacques;1;23;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";14/g4383;4383;face
 Jas;Jacques;1;23;DBY90;en;reference;Preposition;17/g1722;1722;in
 Jas;Jacques;1;23;DBY90;en;texte_brut;;;;a mirror:
 Jas;Jacques;1;24;DBY90;en;reference;Conjunction;2/g1063;1063;for
-Jas;Jacques;1;24;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";1/g2657;2657;he has considered
+Jas;Jacques;1;24;DBY90;en;texte_brut;;;;he
+Jas;Jacques;1;24;DBY90;en;texte_brut;;;;has
+Jas;Jacques;1;24;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";1/g2657;2657;considered
 Jas;Jacques;1;24;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Singular";3/g1438;1438;himself
 Jas;Jacques;1;24;DBY90;en;reference;Conjunction;4/g2532;2532;and
-Jas;Jacques;1;24;DBY90;en;texte_brut;;;;is gone
-Jas;Jacques;1;24;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Singular";5/g0565;565;away,
+Jas;Jacques;1;24;DBY90;en;texte_brut;;;;is
+Jas;Jacques;1;24;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Singular";5/g0565;565;gone away,
 Jas;Jacques;1;24;DBY90;en;reference;Conjunction;6/g2532;2532;and
 Jas;Jacques;1;24;DBY90;en;reference;Adverb;7/g2112;2112;straightway
-Jas;Jacques;1;24;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Singular";8/g1950;1950;he has forgotten
+Jas;Jacques;1;24;DBY90;en;texte_brut;;;;he has
+Jas;Jacques;1;24;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Singular";8/g1950;1950;forgotten
 Jas;Jacques;1;24;DBY90;en;texte_brut;;;;what
 Jas;Jacques;1;24;DBY90;en;reference;"Verb ; Imperfect ; (No voice stated) ; Indicative ; 3rd Person ; Singular";10/g2258;2258;he was
 Jas;Jacques;1;24;DBY90;en;texte_brut;;;;like.
@@ -348,7 +356,7 @@ Jas;Jacques;1;25;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g1
 Jas;Jacques;1;25;DBY90;en;reference;Conjunction;7/g2532;2532;and
 Jas;Jacques;1;25;DBY90;en;texte_brut;;;;abides in
 Jas;Jacques;1;25;DBY90;en;mot_ajoute;;;;[it],
-Jas;Jacques;1;25;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Participle ; Nominative ; Masculine ; Singular";13/g1096;1096;being
+Jas;Jacques;1;25;DBY90;en;texte_brut;;;;being
 Jas;Jacques;1;25;DBY90;en;reference;Particle, Disjunctive Particle;10/g3756;3756;not
 Jas;Jacques;1;25;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";12/g1953;1953;a forgetful
 Jas;Jacques;1;25;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";11/g0202;202;hearer
@@ -357,12 +365,12 @@ Jas;Jacques;1;25;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";1
 Jas;Jacques;1;25;DBY90;en;texte_brut;;;;of
 Jas;Jacques;1;25;DBY90;en;mot_ajoute;;;;[the]
 Jas;Jacques;1;25;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";16/g2041;2041;work,
-Jas;Jacques;1;25;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculine ; Singular";17/g3778;3778;he
+Jas;Jacques;1;25;DBY90;en;texte_brut;;;;he
 Jas;Jacques;1;25;DBY90;en;reference;"Verb ; Future ; (No voice stated) ; Indicative ; 3rd Person ; Singular";22/g2071;2071;shall be
 Jas;Jacques;1;25;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";18/g3107;3107;blessed
 Jas;Jacques;1;25;DBY90;en;reference;Preposition;19/g1722;1722;in
 Jas;Jacques;1;25;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";21/g0846;846;his
-Jas;Jacques;1;25;DBY90;en;texte_brut;;;;doing.
+Jas;Jacques;1;25;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Participle ; Nominative ; Masculine ; Singular";13/g1096;1096;doing.
 Jas;Jacques;1;26;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;If
 Jas;Jacques;1;26;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";2/g5100;5100;any one
 Jas;Jacques;1;26;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";3/g1380;1380;think himself
@@ -430,7 +438,8 @@ Jas;Jacques;2;2;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";11
 Jas;Jacques;2;2;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";10/g2066;2066;apparel,
 Jas;Jacques;2;2;DBY90;en;reference;Conjunction;13/g1161;1161;and
 Jas;Jacques;2;2;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";15/g4434;4434;a poor man
-Jas;Jacques;2;2;DBY90;en;texte_brut;;;;also come
+Jas;Jacques;2;2;DBY90;en;texte_brut;;;;also
+Jas;Jacques;2;2;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";12/g1525;1525;come
 Jas;Jacques;2;2;DBY90;en;reference;Preposition;16/g1722;1722;in
 Jas;Jacques;2;2;DBY90;en;texte_brut;;;;in
 Jas;Jacques;2;2;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";17/g4508;4508;vile
@@ -522,15 +531,14 @@ Jas;Jacques;2;7;DBY90;en;texte_brut;;;;And
 Jas;Jacques;2;7;DBY90;en;mot_ajoute;;;;[do not]
 Jas;Jacques;2;7;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Plural";2/g0846;846;they
 Jas;Jacques;2;7;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";3/g0987;987;blaspheme
-Jas;Jacques;2;7;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";4/g2570;2570;the
-Jas;Jacques;2;7;DBY90;en;texte_brut;;;;excellent
+Jas;Jacques;2;7;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";4/g2570;2570;the excellent
 Jas;Jacques;2;7;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";5/g3686;3686;name
 Jas;Jacques;2;7;DBY90;en;texte_brut;;;;which has been
 Jas;Jacques;2;7;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Accusative ; Neuter ; Singular";6/g1941;1941;called
 Jas;Jacques;2;7;DBY90;en;texte_brut;;;;upon you?
 Jas;Jacques;2;8;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;If
-Jas;Jacques;2;8;DBY90;en;texte_brut;;;;indeed
-Jas;Jacques;2;8;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";3/g5055;5055;ye keep
+Jas;Jacques;2;8;DBY90;en;texte_brut;;;;indeed ye
+Jas;Jacques;2;8;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";14/g4160;4160;keep
 Jas;Jacques;2;8;DBY90;en;mot_ajoute;;;;[the]
 Jas;Jacques;2;8;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";4/g0937;937;royal
 Jas;Jacques;2;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";2/g3551;3551;law
@@ -542,7 +550,7 @@ Jas;Jacques;2;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ;
 Jas;Jacques;2;8;DBY90;en;reference;Adverb;9/g4139;4139;neighbour
 Jas;Jacques;2;8;DBY90;en;reference;Adverb;11/g5613;5613;as
 Jas;Jacques;2;8;DBY90;en;reference;"Reflexive Pronoun ; 2nd Person ; Accusative ; Masculine ; Singular";12/g4572;4572;thyself,
-Jas;Jacques;2;8;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";14/g4160;4160;ye do
+Jas;Jacques;2;8;DBY90;en;texte_brut;;;;ye do
 Jas;Jacques;2;8;DBY90;en;reference;Adverb;13/g2573;2573;well.
 Jas;Jacques;2;9;DBY90;en;reference;Conjunction;2/g1161;1161;But
 Jas;Jacques;2;9;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;if
@@ -567,7 +575,10 @@ Jas;Jacques;2;10;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd P
 Jas;Jacques;2;10;DBY90;en;reference;Preposition;8/g1722;1722;in
 Jas;Jacques;2;10;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Singular";9/g1520;1520;one
 Jas;Jacques;2;10;DBY90;en;mot_ajoute;;;;[point],
-Jas;Jacques;2;10;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Singular";10/g1096;1096;he has come under the
+Jas;Jacques;2;10;DBY90;en;texte_brut;;;;he
+Jas;Jacques;2;10;DBY90;en;texte_brut;;;;has
+Jas;Jacques;2;10;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Singular";10/g1096;1096;come
+Jas;Jacques;2;10;DBY90;en;texte_brut;;;;under the
 Jas;Jacques;2;10;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";12/g1777;1777;guilt
 Jas;Jacques;2;10;DBY90;en;texte_brut;;;;of
 Jas;Jacques;2;10;DBY90;en;mot_ajoute;;;;[breaking]
@@ -587,7 +598,7 @@ Jas;Jacques;2;11;DBY90;en;reference;Conjunction;11/g1161;1161;Now
 Jas;Jacques;2;11;DBY90;en;reference;Conditional Particle or Conjunction;10/g1487;1487;if
 Jas;Jacques;2;11;DBY90;en;texte_brut;;;;thou dost not commit
 Jas;Jacques;2;11;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 2nd Person ; Singular";13/g3431;3431;adultery,
-Jas;Jacques;2;11;DBY90;en;reference;Conjunction;15/g1161;1161;but
+Jas;Jacques;2;11;DBY90;en;texte_brut;;;;but
 Jas;Jacques;2;11;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 2nd Person ; Singular";14/g5407;5407;killest,
 Jas;Jacques;2;11;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 2nd Person ; Singular";16/g1096;1096;thou art become
 Jas;Jacques;2;11;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";17/g3848;3848;transgressor
@@ -601,7 +612,9 @@ Jas;Jacques;2;12;DBY90;en;reference;Adverb;4/g3779;3779;so
 Jas;Jacques;2;12;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Plural";5/g4160;4160;act,
 Jas;Jacques;2;12;DBY90;en;reference;Adverb;6/g5613;5613;as
 Jas;Jacques;2;12;DBY90;en;texte_brut;;;;those
-Jas;Jacques;2;12;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";10/g3195;3195;that are to be
+Jas;Jacques;2;12;DBY90;en;texte_brut;;;;that
+Jas;Jacques;2;12;DBY90;en;texte_brut;;;;are
+Jas;Jacques;2;12;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";10/g3195;3195;to be
 Jas;Jacques;2;12;DBY90;en;reference;"Verb ; Present ; Passive ; Infinitive";11/g2919;2919;judged
 Jas;Jacques;2;12;DBY90;en;reference;Preposition;7/g1223;1223;by
 Jas;Jacques;2;12;DBY90;en;mot_ajoute;;;;[the]
@@ -624,7 +637,7 @@ Jas;Jacques;2;14;DBY90;en;texte_brut;;;;the
 Jas;Jacques;2;14;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";2/g3786;3786;profit,
 Jas;Jacques;2;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";4/g3450;3450;my
 Jas;Jacques;2;14;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";3/g0080;80;brethren,
-Jas;Jacques;2;14;DBY90;en;reference;Conditional Particle or Conjunction;5/g1437;1437;if
+Jas;Jacques;2;14;DBY90;en;texte_brut;;;;if
 Jas;Jacques;2;14;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";8/g5100;5100;any one
 Jas;Jacques;2;14;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 3rd Person ; Singular";7/g3004;3004;say
 Jas;Jacques;2;14;DBY90;en;texte_brut;;;;he have
@@ -637,7 +650,7 @@ Jas;Jacques;2;14;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent
 Jas;Jacques;2;14;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";15/g4102;4102;faith
 Jas;Jacques;2;14;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";16/g4982;4982;save
 Jas;Jacques;2;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";17/g0846;846;him?
-Jas;Jacques;2;15;DBY90;en;texte_brut;;;;Now
+Jas;Jacques;2;15;DBY90;en;reference;Conjunction;7/g2532;2532;Now
 Jas;Jacques;2;15;DBY90;en;reference;Conditional Particle or Conjunction;1/g1437;1437;if
 Jas;Jacques;2;15;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";2/g0080;80;a brother
 Jas;Jacques;2;15;DBY90;en;reference;Particle, Disjunctive Particle;3/g2228;2228;or
@@ -645,14 +658,13 @@ Jas;Jacques;2;15;DBY90;en;texte_brut;;;;a
 Jas;Jacques;2;15;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";4/g0079;79;sister
 Jas;Jacques;2;15;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 3rd Person ; Plural";6/g5225;5225;is
 Jas;Jacques;2;15;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";5/g1131;1131;naked
-Jas;Jacques;2;15;DBY90;en;reference;Conjunction;7/g2532;2532;and
+Jas;Jacques;2;15;DBY90;en;texte_brut;;;;and
 Jas;Jacques;2;15;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";8/g3007;3007;destitute
 Jas;Jacques;2;15;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";9/g2184;2184;of daily
 Jas;Jacques;2;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g5160;5160;food,
 Jas;Jacques;2;16;DBY90;en;reference;Conjunction;2/g1161;1161;and
 Jas;Jacques;2;16;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";3/g5100;5100;one
-Jas;Jacques;2;16;DBY90;en;reference;Preposition;5/g1537;1537;from
-Jas;Jacques;2;16;DBY90;en;texte_brut;;;;amongst
+Jas;Jacques;2;16;DBY90;en;reference;Preposition;5/g1537;1537;from amongst
 Jas;Jacques;2;16;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";6/g5216;5216;you
 Jas;Jacques;2;16;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";1/g2036;2036;say
 Jas;Jacques;2;16;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Plural";4/g0846;846;to them,
@@ -663,12 +675,12 @@ Jas;Jacques;2;16;DBY90;en;texte_brut;;;;be
 Jas;Jacques;2;16;DBY90;en;reference;"Verb ; Present ; Either Middle or Passive ; Imperative ; 2nd Person ; Plural";10/g2328;2328;warmed
 Jas;Jacques;2;16;DBY90;en;reference;Conjunction;11/g2532;2532;and
 Jas;Jacques;2;16;DBY90;en;reference;"Verb ; Present ; Passive ; Imperative ; 2nd Person ; Plural";12/g5526;5526;"filled;"
-Jas;Jacques;2;16;DBY90;en;reference;Conjunction;15/g1161;1161;but
+Jas;Jacques;2;16;DBY90;en;texte_brut;;;;but
 Jas;Jacques;2;16;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 2nd Person ; Plural";14/g1325;1325;give
 Jas;Jacques;2;16;DBY90;en;texte_brut;;;;not to
 Jas;Jacques;2;16;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Plural";16/g0846;846;them
 Jas;Jacques;2;16;DBY90;en;texte_brut;;;;the
-Jas;Jacques;2;16;DBY90;en;texte_brut;;;;needful
+Jas;Jacques;2;16;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";18/g2006;2006;needful
 Jas;Jacques;2;16;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";17/g3588;3588;things
 Jas;Jacques;2;16;DBY90;en;reference;"Definite article ; Genitive ; Neuter ; Singular";19/g3588;3588;for the
 Jas;Jacques;2;16;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";20/g4983;4983;body,
@@ -685,9 +697,8 @@ Jas;Jacques;2;17;DBY90;en;reference;Particle, Disjunctive Particle;5/g3361;3361;
 Jas;Jacques;2;17;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";6/g2041;2041;works,
 Jas;Jacques;2;17;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";9/g2076;2076;is
 Jas;Jacques;2;17;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";8/g3498;3498;dead
-Jas;Jacques;2;17;DBY90;en;reference;Preposition;10/g2596;2596, 1438;by
-Jas;Jacques;2;17;DBY90;en;texte_brut;;;;itself.
-Jas;Jacques;2;18;DBY90;en;reference;Conjunction;1/g0235;235;But
+Jas;Jacques;2;17;DBY90;en;reference;Preposition;10/g2596;2596, 1438;by itself.
+Jas;Jacques;2;18;DBY90;en;texte_brut;;;;But
 Jas;Jacques;2;18;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";3/g5100;5100;some one
 Jas;Jacques;2;18;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd Person ; Singular";2/g2046;2046;will say,
 Jas;Jacques;2;18;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Nominative ; Singular";4/g4771;4771;Thou
@@ -752,7 +763,7 @@ Jas;Jacques;2;21;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Si
 Jas;Jacques;2;21;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";14/g2379;2379;altar?
 Jas;Jacques;2;22;DBY90;en;texte_brut;;;;Thou
 Jas;Jacques;2;22;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Singular";1/g0991;991;seest
-Jas;Jacques;2;22;DBY90;en;reference;Conjunction;2/g3754;3754;that
+Jas;Jacques;2;22;DBY90;en;texte_brut;;;;that
 Jas;Jacques;2;22;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g4102;4102;faith
 Jas;Jacques;2;22;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Singular";4/g4903;4903;wrought
 Jas;Jacques;2;22;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";6/g0846;846;with his
@@ -783,7 +794,7 @@ Jas;Jacques;2;23;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd 
 Jas;Jacques;2;23;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";16/g5384;5384;Friend
 Jas;Jacques;2;23;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";17/g2316;2316;of God.
 Jas;Jacques;2;24;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";1/g3708;3708;Ye see
-Jas;Jacques;2;24;DBY90;en;reference;Conjunction;3/g3754;3754;that
+Jas;Jacques;2;24;DBY90;en;texte_brut;;;;that
 Jas;Jacques;2;24;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";7/g0444;444;a man
 Jas;Jacques;2;24;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";6/g1344;1344;is justified
 Jas;Jacques;2;24;DBY90;en;texte_brut;;;;on the principle of
@@ -798,8 +809,9 @@ Jas;Jacques;2;24;DBY90;en;reference;Adverb;12/g3440;3440;only.
 Jas;Jacques;2;25;DBY90;en;texte_brut;;;;But
 Jas;Jacques;2;25;DBY90;en;texte_brut;;;;was
 Jas;Jacques;2;25;DBY90;en;reference;Particle, Disjunctive Particle;6/g3756;3756;not
-Jas;Jacques;2;25;DBY90;en;texte_brut;;;;in like
-Jas;Jacques;2;25;DBY90;en;reference;Adverb;1/g3668;3668;manner
+Jas;Jacques;2;25;DBY90;en;texte_brut;;;;in
+Jas;Jacques;2;25;DBY90;en;reference;Adverb;1/g3668;3668;like
+Jas;Jacques;2;25;DBY90;en;reference;Conjunction;13/g2532;2532;manner
 Jas;Jacques;2;25;DBY90;en;texte_brut;;;;also
 Jas;Jacques;2;25;DBY90;en;reference;Indeclinable Proper Noun;3/g4460;4460;Rahab
 Jas;Jacques;2;25;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";4/g3588;3588;the
@@ -812,10 +824,11 @@ Jas;Jacques;2;25;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";8/g2041;
 Jas;Jacques;2;25;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Participle ; Nominative ; Feminine ; Singular";10/g5264;5264;when she had received
 Jas;Jacques;2;25;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";11/g3588;3588;the
 Jas;Jacques;2;25;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";12/g0032;32;messengers
-Jas;Jacques;2;25;DBY90;en;reference;Conjunction;13/g2532;2532;and
+Jas;Jacques;2;25;DBY90;en;texte_brut;;;;and
 Jas;Jacques;2;25;DBY90;en;texte_brut;;;;put
 Jas;Jacques;2;25;DBY90;en;mot_ajoute;;;;[them]
-Jas;Jacques;2;25;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Feminine ; Singular";16/g1544;1544;forth by
+Jas;Jacques;2;25;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Feminine ; Singular";16/g1544;1544;forth
+Jas;Jacques;2;25;DBY90;en;texte_brut;;;;by
 Jas;Jacques;2;25;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";14/g2087;2087;another
 Jas;Jacques;2;25;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";15/g3598;3598;way?
 Jas;Jacques;2;26;DBY90;en;reference;Conjunction;2/g1063;1063;For
@@ -837,8 +850,8 @@ Jas;Jacques;2;26;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singula
 Jas;Jacques;3;1;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Imperative ; 2nd Person ; Plural";4/g1096;1096;Be
 Jas;Jacques;3;1;DBY90;en;reference;Particle, Disjunctive Particle;1/g3361;3361;not
 Jas;Jacques;3;1;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";2/g4183;4183;many
-Jas;Jacques;3;1;DBY90;en;texte_brut;;;;teachers,
-Jas;Jacques;3;1;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";3/g1320;1320;my
+Jas;Jacques;3;1;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";3/g1320;1320;teachers,
+Jas;Jacques;3;1;DBY90;en;texte_brut;;;;my
 Jas;Jacques;3;1;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";5/g0080;80;brethren,
 Jas;Jacques;3;1;DBY90;en;reference;"Verb ; Perfect ; Active ; Participle ; Nominative ; Masculine ; Plural";7/g1492;1492;knowing
 Jas;Jacques;3;1;DBY90;en;reference;Conjunction;8/g3754;3754;that
@@ -853,7 +866,7 @@ Jas;Jacques;3;2;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd P
 Jas;Jacques;3;2;DBY90;en;reference;Particle, Disjunctive Particle;9/g3756;3756;not
 Jas;Jacques;3;2;DBY90;en;reference;Preposition;7/g1722;1722;in
 Jas;Jacques;3;2;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";8/g3056;3056;word,
-Jas;Jacques;3;2;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculine ; Singular";11/g3778;3778;he
+Jas;Jacques;3;2;DBY90;en;texte_brut;;;;he
 Jas;Jacques;3;2;DBY90;en;mot_ajoute;;;;[is]
 Jas;Jacques;3;2;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";12/g5046;5046;a perfect
 Jas;Jacques;3;2;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";13/g0435;435;man,
@@ -869,7 +882,8 @@ Jas;Jacques;3;3;DBY90;en;texte_brut;;;;the
 Jas;Jacques;3;3;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";4/g5469;5469;bits
 Jas;Jacques;3;3;DBY90;en;reference;Preposition;5/g1519;1519;in
 Jas;Jacques;3;3;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";2/g3588;3588;the
-Jas;Jacques;3;3;DBY90;en;texte_brut;;;;mouths of the
+Jas;Jacques;3;3;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";6/g4750;4750;mouths
+Jas;Jacques;3;3;DBY90;en;texte_brut;;;;of the
 Jas;Jacques;3;3;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";3/g2462;2462;horses,
 Jas;Jacques;3;3;DBY90;en;reference;Preposition;8/g4314;4314;that
 Jas;Jacques;3;3;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Plural";10/g0846;846;they
@@ -895,12 +909,12 @@ Jas;Jacques;3;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";10/g04
 Jas;Jacques;3;4;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";12/g3329;3329;are turned about
 Jas;Jacques;3;4;DBY90;en;reference;Preposition;13/g5259;5259;by
 Jas;Jacques;3;4;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Singular";14/g1646;1646;a very small
-Jas;Jacques;3;4;DBY90;en;texte_brut;;;;rudder, wherever
-Jas;Jacques;3;4;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";15/g4079;4079;the
-Jas;Jacques;3;4;DBY90;en;reference;Adverb;16/g3699;3699;pleasure of
+Jas;Jacques;3;4;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";15/g4079;4079;rudder,
+Jas;Jacques;3;4;DBY90;en;reference;Adverb;16/g3699;3699;wherever
+Jas;Jacques;3;4;DBY90;en;texte_brut;;;;the pleasure of
 Jas;Jacques;3;4;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";17/g3588;3588;the
 Jas;Jacques;3;4;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Singular";18/g2116;2116;helmsman
-Jas;Jacques;3;4;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Subjunctive ; 3rd Person ; Singular";19/g1014;1014;will.
+Jas;Jacques;3;4;DBY90;en;texte_brut;;;;will.
 Jas;Jacques;3;5;DBY90;en;reference;Adverb;1/g3779;3779;Thus
 Jas;Jacques;3;5;DBY90;en;texte_brut;;;;also
 Jas;Jacques;3;5;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g1100;1100;the tongue
@@ -928,7 +942,7 @@ Jas;Jacques;3;6;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; S
 Jas;Jacques;3;6;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";10/g1100;1100;tongue
 Jas;Jacques;3;6;DBY90;en;texte_brut;;;;is
 Jas;Jacques;3;6;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";11/g2525;2525;set
-Jas;Jacques;3;6;DBY90;en;reference;Preposition;12/g1722;1722;in
+Jas;Jacques;3;6;DBY90;en;texte_brut;;;;in
 Jas;Jacques;3;6;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";14/g2257;2257;our
 Jas;Jacques;3;6;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";13/g3196;3196;members,
 Jas;Jacques;3;6;DBY90;en;texte_brut;;;;the
@@ -949,27 +963,30 @@ Jas;Jacques;3;6;DBY90;en;reference;Preposition;25/g5259;5259;of
 Jas;Jacques;3;6;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";26/g1067;1067;hell.
 Jas;Jacques;3;7;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Jas;Jacques;3;7;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";1/g3956;3956;every
-Jas;Jacques;3;7;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g5449;5449;species both
+Jas;Jacques;3;7;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g5449;5449;species
+Jas;Jacques;3;7;DBY90;en;reference;Conjunction;8/g2532;2532;both
 Jas;Jacques;3;7;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";4/g2342;2342;of beasts
 Jas;Jacques;3;7;DBY90;en;reference;Conjunction;5/g2532;2532;and
 Jas;Jacques;3;7;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";6/g4071;4071;of birds,
-Jas;Jacques;3;7;DBY90;en;texte_brut;;;;both
+Jas;Jacques;3;7;DBY90;en;reference;Conjunction;11/g2532;2532;both
 Jas;Jacques;3;7;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";7/g2062;2062;of creeping
 Jas;Jacques;3;7;DBY90;en;texte_brut;;;;things
 Jas;Jacques;3;7;DBY90;en;texte_brut;;;;and of
 Jas;Jacques;3;7;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural";9/g1724;1724;sea
 Jas;Jacques;3;7;DBY90;en;texte_brut;;;;animals,
 Jas;Jacques;3;7;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";10/g1150;1150;is tamed
-Jas;Jacques;3;7;DBY90;en;reference;Conjunction;11/g2532;2532;and
+Jas;Jacques;3;7;DBY90;en;texte_brut;;;;and
 Jas;Jacques;3;7;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 3rd Person ; Singular";12/g1150;1150;has been tamed
-Jas;Jacques;3;7;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";13/g5449;5449, 442;by the human
-Jas;Jacques;3;7;DBY90;en;texte_brut;;;;"species;"
+Jas;Jacques;3;7;DBY90;en;texte_brut;;;;by
+Jas;Jacques;3;7;DBY90;en;texte_brut;;;;the
+Jas;Jacques;3;7;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";13/g5449;5449, 442;"human species;"
 Jas;Jacques;3;8;DBY90;en;reference;Conjunction;2/g1161;1161;but
-Jas;Jacques;3;8;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";1/g3588;3588;the
+Jas;Jacques;3;8;DBY90;en;texte_brut;;;;the
 Jas;Jacques;3;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";3/g1100;1100;tongue
 Jas;Jacques;3;8;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";5/g1410;1410;can
-Jas;Jacques;3;8;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";4/g3762;3762;no one
-Jas;Jacques;3;8;DBY90;en;texte_brut;;;;among
+Jas;Jacques;3;8;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";4/g3762;3762;no
+Jas;Jacques;3;8;DBY90;en;texte_brut;;;;one
+Jas;Jacques;3;8;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";1/g3588;3588;among
 Jas;Jacques;3;8;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";6/g0444;444;men
 Jas;Jacques;3;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";7/g1150;1150;"tame;"
 Jas;Jacques;3;8;DBY90;en;mot_ajoute;;;;[it is]
@@ -1013,7 +1030,8 @@ Jas;Jacques;3;11;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/
 Jas;Jacques;3;11;DBY90;en;reference;Preposition;4/g1537;1537;out of
 Jas;Jacques;3;11;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";5/g3588;3588;the
 Jas;Jacques;3;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Feminine ; Singular";6/g0846;846;same
-Jas;Jacques;3;11;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";7/g3692;3692;opening, pour forth
+Jas;Jacques;3;11;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";7/g3692;3692;opening, pour
+Jas;Jacques;3;11;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";8/g1032;1032;forth
 Jas;Jacques;3;11;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";9/g1099;1099;sweet
 Jas;Jacques;3;11;DBY90;en;reference;Conjunction;10/g2532;2532;and
 Jas;Jacques;3;11;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";11/g4089;4089;bitter?
@@ -1022,14 +1040,14 @@ Jas;Jacques;3;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person 
 Jas;Jacques;3;12;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";2/g0080;80;brethren,
 Jas;Jacques;3;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";6/g4160;4160;a fig produce
 Jas;Jacques;3;12;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";5/g1636;1636;olives,
-Jas;Jacques;3;12;DBY90;en;reference;Particle, Disjunctive Particle;7/g2228;2228;or
+Jas;Jacques;3;12;DBY90;en;texte_brut;;;;or
 Jas;Jacques;3;12;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";8/g0288;288;a vine
 Jas;Jacques;3;12;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";9/g4810;4810;figs?
-Jas;Jacques;3;12;DBY90;en;reference;Adverb;10/g3779;3779;Neither
+Jas;Jacques;3;12;DBY90;en;reference;Conjunction;14/g2532;2532;Neither
 Jas;Jacques;3;12;DBY90;en;mot_ajoute;;;;[can]
 Jas;Jacques;3;12;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";13/g0252;252;salt
 Jas;Jacques;3;12;DBY90;en;mot_ajoute;;;;[water]
-Jas;Jacques;3;12;DBY90;en;reference;Conjunction;14/g2532;2532;make
+Jas;Jacques;3;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";16/g4160;4160;make
 Jas;Jacques;3;12;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";15/g1099;1099;sweet
 Jas;Jacques;3;12;DBY90;en;texte_brut;;;;water.
 Jas;Jacques;3;13;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Nominative ; Masculine ; Singular";1/g5101;5101;Who
@@ -1061,7 +1079,7 @@ Jas;Jacques;3;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person 
 Jas;Jacques;3;14;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";9/g2588;2588;hearts,
 Jas;Jacques;3;14;DBY90;en;texte_brut;;;;do
 Jas;Jacques;3;14;DBY90;en;reference;Particle, Disjunctive Particle;11/g3361;3361;not
-Jas;Jacques;3;14;DBY90;en;texte_brut;;;;boast
+Jas;Jacques;3;14;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Imperative ; 2nd Person ; Plural";12/g2620;2620;boast
 Jas;Jacques;3;14;DBY90;en;reference;Conjunction;13/g2532;2532;and
 Jas;Jacques;3;14;DBY90;en;reference;"Verb ; Present ; Middle ; Imperative ; 2nd Person ; Plural";14/g5574;5574;lie
 Jas;Jacques;3;14;DBY90;en;reference;Preposition;15/g2596;2596;against
@@ -1070,7 +1088,8 @@ Jas;Jacques;3;14;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";17/g
 Jas;Jacques;3;15;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Feminine ; Singular";2/g3778;3778;This
 Jas;Jacques;3;15;DBY90;en;texte_brut;;;;is not the
 Jas;Jacques;3;15;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g4678;4678;wisdom
-Jas;Jacques;3;15;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Feminine ; Singular";5/g2718;2718;which comes down
+Jas;Jacques;3;15;DBY90;en;texte_brut;;;;which
+Jas;Jacques;3;15;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Feminine ; Singular";5/g2718;2718;comes down
 Jas;Jacques;3;15;DBY90;en;reference;Adverb;4/g0509;509;from above,
 Jas;Jacques;3;15;DBY90;en;reference;Conjunction;6/g0235;235;but
 Jas;Jacques;3;15;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";7/g1919;1919;earthly,
@@ -1088,7 +1107,7 @@ Jas;Jacques;3;16;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";7/
 Jas;Jacques;3;16;DBY90;en;reference;Conjunction;8/g2532;2532;and
 Jas;Jacques;3;16;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";9/g3956;3956;every
 Jas;Jacques;3;16;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";10/g5337;5337;evil
-Jas;Jacques;3;16;DBY90;en;texte_brut;;;;thing.
+Jas;Jacques;3;16;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";11/g4229;4229;thing.
 Jas;Jacques;3;17;DBY90;en;reference;Conjunction;2/g1161;1161;But
 Jas;Jacques;3;17;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";1/g3588;3588;the
 Jas;Jacques;3;17;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";4/g4678;4678;wisdom
@@ -1105,7 +1124,8 @@ Jas;Jacques;3;17;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";13/g16
 Jas;Jacques;3;17;DBY90;en;reference;Conjunction;14/g2532;2532;and
 Jas;Jacques;3;17;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";16/g0018;18;good
 Jas;Jacques;3;17;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";15/g2590;2590;fruits,
-Jas;Jacques;3;17;DBY90;en;texte_brut;;;;unquestioning, unfeigned.
+Jas;Jacques;3;17;DBY90;en;texte_brut;;;;unquestioning,
+Jas;Jacques;3;17;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";19/g0505;505;unfeigned.
 Jas;Jacques;3;18;DBY90;en;reference;Conjunction;2/g1161;1161;But
 Jas;Jacques;3;18;DBY90;en;mot_ajoute;;;;[the]
 Jas;Jacques;3;18;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";1/g2590;2590;fruit
@@ -1113,7 +1133,8 @@ Jas;Jacques;3;18;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";3/g1
 Jas;Jacques;3;18;DBY90;en;texte_brut;;;;in
 Jas;Jacques;3;18;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";5/g1515;1515;peace
 Jas;Jacques;3;18;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";6/g4687;4687;is sown
-Jas;Jacques;3;18;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Plural";7/g3588;3588;for them
+Jas;Jacques;3;18;DBY90;en;texte_brut;;;;for
+Jas;Jacques;3;18;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Plural";7/g3588;3588;them
 Jas;Jacques;3;18;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Plural";8/g4160;4160;that make
 Jas;Jacques;3;18;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";9/g1515;1515;peace.
 Jas;Jacques;4;1;DBY90;en;reference;Adverb;1/g4159;4159;Whence
@@ -1129,7 +1150,8 @@ Jas;Jacques;4;1;DBY90;en;reference;Particle, Disjunctive Particle;7/g3756;3756;n
 Jas;Jacques;4;1;DBY90;en;texte_brut;;;;thence,–
 Jas;Jacques;4;1;DBY90;en;reference;Preposition;9/g1537;1537;from
 Jas;Jacques;4;1;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";11/g5216;5216;your
-Jas;Jacques;4;1;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";10/g2237;2237;pleasures, which
+Jas;Jacques;4;1;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";10/g2237;2237;pleasures,
+Jas;Jacques;4;1;DBY90;en;texte_brut;;;;which
 Jas;Jacques;4;1;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Genitive ; Feminine ; Plural";12/g4754;4754;war
 Jas;Jacques;4;1;DBY90;en;reference;Preposition;13/g1722;1722;in
 Jas;Jacques;4;1;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";15/g5216;5216;your
@@ -1140,9 +1162,9 @@ Jas;Jacques;4;2;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd P
 Jas;Jacques;4;2;DBY90;en;reference;Particle, Disjunctive Particle;3/g3756;3756;not:
 Jas;Jacques;4;2;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";5/g5407;5407;ye kill
 Jas;Jacques;4;2;DBY90;en;reference;Conjunction;6/g2532;2532;and
-Jas;Jacques;4;2;DBY90;en;texte_brut;;;;are full
-Jas;Jacques;4;2;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";7/g2206;2206;of
-Jas;Jacques;4;2;DBY90;en;texte_brut;;;;envy,
+Jas;Jacques;4;2;DBY90;en;texte_brut;;;;are
+Jas;Jacques;4;2;DBY90;en;texte_brut;;;;full
+Jas;Jacques;4;2;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";7/g2206;2206;of envy,
 Jas;Jacques;4;2;DBY90;en;reference;Conjunction;8/g2532;2532;and
 Jas;Jacques;4;2;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 2nd Person ; Plural";9/g1410;1410, 3756;cannot
 Jas;Jacques;4;2;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";10/g2013;2013;"obtain;"
@@ -1338,8 +1360,7 @@ Jas;Jacques;4;13;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singul
 Jas;Jacques;4;13;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";15/g1763;1763;year
 Jas;Jacques;4;13;DBY90;en;texte_brut;;;;there,
 Jas;Jacques;4;13;DBY90;en;reference;Conjunction;17/g2532;2532;and
-Jas;Jacques;4;13;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Subjunctive ; 1st Person ; Plural";18/g1710;1710;traffic and
-Jas;Jacques;4;13;DBY90;en;texte_brut;;;;make
+Jas;Jacques;4;13;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Subjunctive ; 1st Person ; Plural";18/g1710;1710;traffic and make
 Jas;Jacques;4;13;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 1st Person ; Plural";20/g2770;2770;gain,
 Jas;Jacques;4;14;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 2nd Person ; Plural";3/g1987;1987;ye who do not know
 Jas;Jacques;4;14;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";4/g3588;3588;what
@@ -1356,8 +1377,7 @@ Jas;Jacques;4;14;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indica
 Jas;Jacques;4;14;DBY90;en;reference;Conjunction;12/g1063;1063;even
 Jas;Jacques;4;14;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";11/g0822;822;a vapour,
 Jas;Jacques;4;14;DBY90;en;reference;"Verb ; Present ; Either Middle or Passive ; Participle ; Nominative ; Feminine ; Singular";16/g5316;5316;appearing for
-Jas;Jacques;4;14;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";15/g3641;3641;a little
-Jas;Jacques;4;14;DBY90;en;texte_brut;;;;while,
+Jas;Jacques;4;14;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";15/g3641;3641;a little while,
 Jas;Jacques;4;14;DBY90;en;reference;Conjunction;18/g1161;1161;and
 Jas;Jacques;4;14;DBY90;en;reference;Adverb;17/g1899;1899;then
 Jas;Jacques;4;14;DBY90;en;texte_brut;;;;disappearing,)
@@ -1419,7 +1439,9 @@ Jas;Jacques;5;1;DBY90;en;mot_ajoute;;;;[are]
 Jas;Jacques;5;1;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Dative ; Feminine ; Plural";9/g1904;1904;coming upon
 Jas;Jacques;5;1;DBY90;en;mot_ajoute;;;;[you].
 Jas;Jacques;5;2;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";2/g5216;5216;Your
-Jas;Jacques;5;2;DBY90;en;texte_brut;;;;wealth is become rotten,
+Jas;Jacques;5;2;DBY90;en;texte_brut;;;;wealth is
+Jas;Jacques;5;2;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Singular";8/g1096;1096;become
+Jas;Jacques;5;2;DBY90;en;texte_brut;;;;rotten,
 Jas;Jacques;5;2;DBY90;en;reference;Conjunction;4/g2532;2532;and
 Jas;Jacques;5;2;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";6/g5216;5216;your
 Jas;Jacques;5;2;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Plural";5/g2440;2440;garments
@@ -1456,7 +1478,8 @@ Jas;Jacques;5;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ;
 Jas;Jacques;5;4;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";8/g5561;5561;fields,
 Jas;Jacques;5;4;DBY90;en;texte_brut;;;;wrongfully
 Jas;Jacques;5;4;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Nominative ; Masculine ; Singular";11/g0650;650;kept back by
-Jas;Jacques;5;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";14/g2896;2896;you, cry,
+Jas;Jacques;5;4;DBY90;en;texte_brut;;;;you,
+Jas;Jacques;5;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";14/g2896;2896;cry,
 Jas;Jacques;5;4;DBY90;en;reference;Conjunction;15/g2532;2532;and
 Jas;Jacques;5;4;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Plural";16/g3588;3588;the
 Jas;Jacques;5;4;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Plural";17/g0995;995;cries
@@ -1476,9 +1499,10 @@ Jas;Jacques;5;5;DBY90;en;reference;Preposition;2/g1909;1909;on
 Jas;Jacques;5;5;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";3/g3588;3588;the
 Jas;Jacques;5;5;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";4/g1093;1093;earth
 Jas;Jacques;5;5;DBY90;en;reference;Conjunction;5/g2532;2532;and
-Jas;Jacques;5;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd Person ; Plural";6/g4684;4684;"indulged yourselves;"
+Jas;Jacques;5;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd Person ; Plural";6/g4684;4684;indulged
+Jas;Jacques;5;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";9/g5216;5216;"yourselves;"
 Jas;Jacques;5;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd Person ; Plural";7/g5142;5142;ye have nourished
-Jas;Jacques;5;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";9/g5216;5216;your
+Jas;Jacques;5;5;DBY90;en;texte_brut;;;;your
 Jas;Jacques;5;5;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";8/g2588;2588;hearts
 Jas;Jacques;5;5;DBY90;en;mot_ajoute;;;;[as]
 Jas;Jacques;5;5;DBY90;en;reference;Preposition;11/g1722;1722;in
@@ -1509,7 +1533,8 @@ Jas;Jacques;5;7;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singula
 Jas;Jacques;5;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";15/g2590;2590;fruit
 Jas;Jacques;5;7;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";16/g3588;3588;of the
 Jas;Jacques;5;7;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";17/g1093;1093;earth,
-Jas;Jacques;5;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";18/g3114;3114;having patience
+Jas;Jacques;5;7;DBY90;en;texte_brut;;;;having
+Jas;Jacques;5;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";18/g3114;3114;patience
 Jas;Jacques;5;7;DBY90;en;reference;Preposition;19/g1909;1909;for
 Jas;Jacques;5;7;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";20/g0846;846;it
 Jas;Jacques;5;7;DBY90;en;reference;Conjunction;21/g2193;2193;until
@@ -1533,14 +1558,16 @@ Jas;Jacques;5;8;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; S
 Jas;Jacques;5;8;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";9/g3952;3952;coming
 Jas;Jacques;5;8;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";10/g3588;3588;of the
 Jas;Jacques;5;8;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";11/g2962;2962;Lord
-Jas;Jacques;5;8;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";12/g1448;1448;is drawn nigh.
+Jas;Jacques;5;8;DBY90;en;texte_brut;;;;is
+Jas;Jacques;5;8;DBY90;en;texte_brut;;;;drawn
+Jas;Jacques;5;8;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";12/g1448;1448;nigh.
 Jas;Jacques;5;9;DBY90;en;texte_brut;;;;Complain
 Jas;Jacques;5;9;DBY90;en;reference;Particle, Disjunctive Particle;1/g3361;3361;not
 Jas;Jacques;5;9;DBY90;en;texte_brut;;;;one
 Jas;Jacques;5;9;DBY90;en;reference;Preposition;3/g2596;2596;against
 Jas;Jacques;5;9;DBY90;en;reference;"Reciprocal Pronoun ; Genitive ; Masculine ; Plural";4/g0240;240;another,
 Jas;Jacques;5;9;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";5/g0080;80;brethren,
-Jas;Jacques;5;9;DBY90;en;reference;Particle, Disjunctive Particle;6/g3361;3361, 2443;that
+Jas;Jacques;5;9;DBY90;en;texte_brut;;;;that
 Jas;Jacques;5;9;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 2nd Person ; Plural";7/g2632;2632;ye be not judged.
 Jas;Jacques;5;9;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Imperative ; 2nd Person ; Singular";8/g2400;2400;Behold,
 Jas;Jacques;5;9;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";9/g2923;2923;the judge
@@ -1550,9 +1577,11 @@ Jas;Jacques;5;9;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Plu
 Jas;Jacques;5;9;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";12/g2374;2374;door.
 Jas;Jacques;5;10;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Imperative ; 2nd Person ; Plural";2/g2983;2983;Take
 Jas;Jacques;5;10;DBY90;en;mot_ajoute;;;;[as]
-Jas;Jacques;5;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";5/g3450;3450;an example,
+Jas;Jacques;5;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";5/g3450;3450;an
+Jas;Jacques;5;10;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";1/g5262;5262;example,
 Jas;Jacques;5;10;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";4/g0080;80;brethren,
-Jas;Jacques;5;10;DBY90;en;texte_brut;;;;of suffering and having patience,
+Jas;Jacques;5;10;DBY90;en;texte_brut;;;;of suffering and having
+Jas;Jacques;5;10;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";7/g3115;3115;patience,
 Jas;Jacques;5;10;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";8/g3588;3588;the
 Jas;Jacques;5;10;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";9/g4396;4396;prophets,
 Jas;Jacques;5;10;DBY90;en;reference;"Relative Pronoun ; Nominative ; Masculine ; Plural";10/g3739;3739;who
@@ -1579,13 +1608,12 @@ Jas;Jacques;5;11;DBY90;en;reference;Conjunction;14/g3754;3754;that
 Jas;Jacques;5;11;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";17/g3588;3588;the
 Jas;Jacques;5;11;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";18/g2962;2962;Lord
 Jas;Jacques;5;11;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";16/g2076;2076;is
-Jas;Jacques;5;11;DBY90;en;texte_brut;;;;full
+Jas;Jacques;5;11;DBY90;en;reference;Conjunction;19/g2532;2532;full
 Jas;Jacques;5;11;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";20/g3629;3629;of tender
-Jas;Jacques;5;11;DBY90;en;texte_brut;;;;compassion
-Jas;Jacques;5;11;DBY90;en;texte_brut;;;;and
-Jas;Jacques;5;11;DBY90;en;texte_brut;;;;pitiful.
+Jas;Jacques;5;11;DBY90;en;texte_brut;;;;compassion and
+Jas;Jacques;5;11;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";15/g4184;4184;pitiful.
 Jas;Jacques;5;12;DBY90;en;reference;Conjunction;3/g1161;1161;But
-Jas;Jacques;5;12;DBY90;en;reference;Preposition;1/g4253;4253;before
+Jas;Jacques;5;12;DBY90;en;texte_brut;;;;before
 Jas;Jacques;5;12;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural";2/g3956;3956;all things,
 Jas;Jacques;5;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";5/g3450;3450;my
 Jas;Jacques;5;12;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";4/g0080;80;brethren,
@@ -1593,10 +1621,10 @@ Jas;Jacques;5;12;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd 
 Jas;Jacques;5;12;DBY90;en;reference;Particle, Disjunctive Particle;6/g3361;3361;not,
 Jas;Jacques;5;12;DBY90;en;reference;Conjunction;8/g3383;3383;neither
 Jas;Jacques;5;12;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";9/g3772;3772;by heaven,
-Jas;Jacques;5;12;DBY90;en;reference;Conjunction;10/g3383;3383;nor
+Jas;Jacques;5;12;DBY90;en;texte_brut;;;;nor
 Jas;Jacques;5;12;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";11/g3588;3588;by the
 Jas;Jacques;5;12;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g1093;1093;earth,
-Jas;Jacques;5;12;DBY90;en;reference;Conjunction;13/g3383;3383;nor
+Jas;Jacques;5;12;DBY90;en;texte_brut;;;;nor
 Jas;Jacques;5;12;DBY90;en;reference;"Indefinite Pronoun ; Accusative ; Masculine ; Singular";15/g5100;5100;by any
 Jas;Jacques;5;12;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";14/g0243;243;other
 Jas;Jacques;5;12;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";16/g3727;3727;"oath;"
@@ -1610,7 +1638,7 @@ Jas;Jacques;5;12;DBY90;en;reference;Conjunction;22/g2532;2532;and
 Jas;Jacques;5;12;DBY90;en;texte_brut;;;;your
 Jas;Jacques;5;12;DBY90;en;reference;Particle, Disjunctive Particle;23/g3756;3756;nay,
 Jas;Jacques;5;12;DBY90;en;reference;Particle, Disjunctive Particle;24/g3756;3756;nay,
-Jas;Jacques;5;12;DBY90;en;reference;Particle, Disjunctive Particle;25/g3361;3361, 2443;that
+Jas;Jacques;5;12;DBY90;en;texte_brut;;;;that
 Jas;Jacques;5;12;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 2nd Person ; Plural";28/g4098;4098;ye do not fall
 Jas;Jacques;5;12;DBY90;en;texte_brut;;;;under judgment.
 Jas;Jacques;5;13;DBY90;en;texte_brut;;;;Does
@@ -1663,18 +1691,21 @@ Jas;Jacques;5;15;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd P
 Jas;Jacques;5;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";10/g0846;846;him
 Jas;Jacques;5;15;DBY90;en;texte_brut;;;;"up;"
 Jas;Jacques;5;15;DBY90;en;reference;"Conditional Particle or Conjunction ; Comparative";13/g2579;2579;and if
-Jas;Jacques;5;15;DBY90;en;texte_brut;;;;he be one who has
+Jas;Jacques;5;15;DBY90;en;texte_brut;;;;he be
+Jas;Jacques;5;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";18/g0846;846;one
+Jas;Jacques;5;15;DBY90;en;texte_brut;;;;who has
 Jas;Jacques;5;15;DBY90;en;reference;"Verb ; Perfect ; Active ; Participle ; Nominative ; Masculine ; Singular";16/g4160;4160;committed
 Jas;Jacques;5;15;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";14/g0266;266;sins,
 Jas;Jacques;5;15;DBY90;en;texte_brut;;;;it
 Jas;Jacques;5;15;DBY90;en;reference;"Verb ; Future ; Passive ; Indicative ; 3rd Person ; Singular";17/g0863;863;shall be forgiven
-Jas;Jacques;5;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";18/g0846;846;him.
+Jas;Jacques;5;15;DBY90;en;texte_brut;;;;him.
 Jas;Jacques;5;16;DBY90;en;reference;"Verb ; Present ; Middle ; Imperative ; 2nd Person ; Plural";1/g1843;1843;Confess
-Jas;Jacques;5;16;DBY90;en;texte_brut;;;;therefore
+Jas;Jacques;5;16;DBY90;en;reference;Conjunction;4/g2532;2532;therefore
 Jas;Jacques;5;16;DBY90;en;texte_brut;;;;your
-Jas;Jacques;5;16;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";3/g3900;3900;offences to
+Jas;Jacques;5;16;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";3/g3900;3900;offences
+Jas;Jacques;5;16;DBY90;en;texte_brut;;;;to
 Jas;Jacques;5;16;DBY90;en;reference;"Reciprocal Pronoun ; Dative ; Masculine ; Plural";2/g0240;240;one another,
-Jas;Jacques;5;16;DBY90;en;reference;Conjunction;4/g2532;2532;and
+Jas;Jacques;5;16;DBY90;en;texte_brut;;;;and
 Jas;Jacques;5;16;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Imperative ; 2nd Person ; Plural";5/g2172;2172;pray
 Jas;Jacques;5;16;DBY90;en;texte_brut;;;;for
 Jas;Jacques;5;16;DBY90;en;texte_brut;;;;one
@@ -1724,13 +1755,13 @@ Jas;Jacques;5;18;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; 
 Jas;Jacques;5;18;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";11/g1093;1093;earth
 Jas;Jacques;5;18;DBY90;en;texte_brut;;;;caused its
 Jas;Jacques;5;18;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";13/g2590;2590;fruit
-Jas;Jacques;5;18;DBY90;en;texte_brut;;;;to spring
-Jas;Jacques;5;18;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";12/g0985;985;forth.
+Jas;Jacques;5;18;DBY90;en;texte_brut;;;;to
+Jas;Jacques;5;18;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";12/g0985;985;spring forth.
 Jas;Jacques;5;19;DBY90;en;texte_brut;;;;My
 Jas;Jacques;5;19;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";1/g0080;80;brethren,
 Jas;Jacques;5;19;DBY90;en;reference;Conditional Particle or Conjunction;2/g1437;1437;if
 Jas;Jacques;5;19;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";3/g5100;5100;any
-Jas;Jacques;5;19;DBY90;en;texte_brut;;;;one
+Jas;Jacques;5;19;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";13/g0846;846;one
 Jas;Jacques;5;19;DBY90;en;reference;Preposition;4/g1722;1722;among
 Jas;Jacques;5;19;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";5/g5213;5213;you
 Jas;Jacques;5;19;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";6/g4105;4105;err
@@ -1740,13 +1771,13 @@ Jas;Jacques;5;19;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";9/g0
 Jas;Jacques;5;19;DBY90;en;reference;Conjunction;10/g2532;2532;and
 Jas;Jacques;5;19;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";12/g5100;5100;one
 Jas;Jacques;5;19;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";11/g1994;1994;bring
-Jas;Jacques;5;19;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";13/g0846;846;him
+Jas;Jacques;5;19;DBY90;en;texte_brut;;;;him
 Jas;Jacques;5;19;DBY90;en;texte_brut;;;;back,
 Jas;Jacques;5;20;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 3rd Person ; Singular";1/g1097;1097;let him know
 Jas;Jacques;5;20;DBY90;en;reference;Conjunction;2/g3754;3754;that
 Jas;Jacques;5;20;DBY90;en;texte_brut;;;;he that
-Jas;Jacques;5;20;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";4/g1994;1994;brings
-Jas;Jacques;5;20;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";5/g0268;268;back a sinner
+Jas;Jacques;5;20;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";4/g1994;1994;brings back
+Jas;Jacques;5;20;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";5/g0268;268;a sinner
 Jas;Jacques;5;20;DBY90;en;reference;Preposition;6/g1537;1537;from
 Jas;Jacques;5;20;DBY90;en;mot_ajoute;;;;[the]
 Jas;Jacques;5;20;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";7/g4106;4106;error

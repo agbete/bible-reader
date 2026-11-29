@@ -53,7 +53,7 @@
 2Sam;2 Samuel;1;4;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1732;1732;David
 2Sam;2 Samuel;1;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 2Sam;2 Samuel;1;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";2/h0413;413;to him,
-2Sam;2 Samuel;1;4;DBY90;en;reference;"Particle ; Particle: Interrogative";4/h4100;4100;What
+2Sam;2 Samuel;1;4;DBY90;en;texte_brut;;;;What
 2Sam;2 Samuel;1;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";5/h1961;1961;has taken
 2Sam;2 Samuel;1;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h1697;1697;place?
 2Sam;2 Samuel;1;4;DBY90;en;reference;"Particle ; Particle: Exhortation";8/h4994;4994;I pray thee,
@@ -144,9 +144,7 @@
 2Sam;2 Samuel;1;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Polel Imperative 2nd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";6/h4191;4191;"and slay me;"
 2Sam;2 Samuel;1;9;DBY90;en;reference;Conjunction;7/h3588;3588;for
 2Sam;2 Samuel;1;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h7661;7661;anguish
-2Sam;2 Samuel;1;9;DBY90;en;texte_brut;;;;has
-2Sam;2 Samuel;1;9;DBY90;en;texte_brut;;;;seized
-2Sam;2 Samuel;1;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";8/h0270;270;"me;"
+2Sam;2 Samuel;1;9;DBY90;en;texte_brut;;;;"has seized me;"
 2Sam;2 Samuel;1;9;DBY90;en;reference;Conjunction;10/h3588;3588;for
 2Sam;2 Samuel;1;9;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";13/h5315;5315;my life
 2Sam;2 Samuel;1;9;DBY90;en;texte_brut;;;;is
@@ -193,7 +191,7 @@
 2Sam;2 Samuel;1;11;DBY90;en;texte_brut;;;;were
 2Sam;2 Samuel;1;11;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";9/h0854;854;with him
 2Sam;2 Samuel;1;11;DBY90;en;mot_ajoute;;;;[did]
-2Sam;2 Samuel;1;11;DBY90;en;texte_brut;;;;likewise.
+2Sam;2 Samuel;1;11;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";5/h1571;1571;likewise.
 2Sam;2 Samuel;1;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5594;5594;And they mourned,
 2Sam;2 Samuel;1;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";2/h1058;1058;and wept,
 2Sam;2 Samuel;1;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";3/h6684;6684;and fasted
@@ -250,7 +248,8 @@
 2Sam;2 Samuel;1;15;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Masculine Singular Absolute";3/h0259;259;one
 2Sam;2 Samuel;1;15;DBY90;en;reference;"Noun ; Preposition ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";4/h5288;5288;of the young men
 2Sam;2 Samuel;1;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h0559;559;and said,
-2Sam;2 Samuel;1;15;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";6/h5066;5066;Draw near,
+2Sam;2 Samuel;1;15;DBY90;en;texte_brut;;;;Draw
+2Sam;2 Samuel;1;15;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";6/h5066;5066;near,
 2Sam;2 Samuel;1;15;DBY90;en;mot_ajoute;;;;[and]
 2Sam;2 Samuel;1;15;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";7/h6293;6293;fall
 2Sam;2 Samuel;1;15;DBY90;en;texte_brut;;;;on him.
@@ -328,7 +327,7 @@
 2Sam;2 Samuel;1;21;DBY90;en;texte_brut;;;;let there be
 2Sam;2 Samuel;1;21;DBY90;en;reference;"Particle ; Particle: Negative";3/h0408;408;no
 2Sam;2 Samuel;1;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h2919;2919;dew,
-2Sam;2 Samuel;1;21;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";5/h0408;408;no
+2Sam;2 Samuel;1;21;DBY90;en;texte_brut;;;;no
 2Sam;2 Samuel;1;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h4306;4306;rain
 2Sam;2 Samuel;1;21;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Plural";7/h5921;5921;upon you,
 2Sam;2 Samuel;1;21;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";8/h7704;7704;nor fields
@@ -413,7 +412,7 @@
 2Sam;2 Samuel;1;26;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";10/h0589;589;to me
 2Sam;2 Samuel;1;26;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Feminine Singular";8/h6381;6381;was wonderful,
 2Sam;2 Samuel;1;26;DBY90;en;texte_brut;;;;passing
-2Sam;2 Samuel;1;26;DBY90;en;texte_brut;;;;women's
+2Sam;2 Samuel;1;26;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";12/h0802;802;women's
 2Sam;2 Samuel;1;26;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";11/h0160;160;love.
 2Sam;2 Samuel;1;27;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h0349;349;How
 2Sam;2 Samuel;1;27;DBY90;en;texte_brut;;;;are
@@ -640,7 +639,7 @@
 2Sam;2 Samuel;2;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";9/h1295;1295;the pool
 2Sam;2 Samuel;2;13;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h1391;1391;"of Gibeon;"
 2Sam;2 Samuel;2;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";12/h3427;3427;and they sat down,
-2Sam;2 Samuel;2;13;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";13/h0428;428;these
+2Sam;2 Samuel;2;13;DBY90;en;texte_brut;;;;these
 2Sam;2 Samuel;2;13;DBY90;en;reference;Preposition;14/h5921;5921;on
 2Sam;2 Samuel;2;13;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Demonstrative Masculine Singular";16/h2088;2088;the one side
 2Sam;2 Samuel;2;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";15/h1295;1295;of the pool,
@@ -707,11 +706,12 @@
 2Sam;2 Samuel;2;17;DBY90;en;texte_brut;;;;was
 2Sam;2 Samuel;2;17;DBY90;en;reference;Adverb;4/h3966;3966;very
 2Sam;2 Samuel;2;17;DBY90;en;texte_brut;;;;"severe;"
-2Sam;2 Samuel;2;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h5062;5062;and
+2Sam;2 Samuel;2;17;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;2;17;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h0074;74;Abner
 2Sam;2 Samuel;2;17;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";9/h0376;376;and the men
 2Sam;2 Samuel;2;17;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3478;3478;of Israel
-2Sam;2 Samuel;2;17;DBY90;en;texte_brut;;;;were routed
+2Sam;2 Samuel;2;17;DBY90;en;texte_brut;;;;were
+2Sam;2 Samuel;2;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h5062;5062;routed
 2Sam;2 Samuel;2;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";11/h6440;6440;before
 2Sam;2 Samuel;2;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";12/h5650;5650;the servants
 2Sam;2 Samuel;2;17;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h1732;1732;of David.
@@ -719,11 +719,11 @@
 2Sam;2 Samuel;2;18;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";3/h7969;7969;three
 2Sam;2 Samuel;2;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";4/h1121;1121;sons
 2Sam;2 Samuel;2;18;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h6870;6870;of Zeruiah
-2Sam;2 Samuel;2;18;DBY90;en;reference;Adverb;2/h8033;8033;there,
+2Sam;2 Samuel;2;18;DBY90;en;texte_brut;;;;there,
 2Sam;2 Samuel;2;18;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3097;3097;Joab,
 2Sam;2 Samuel;2;18;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";7/h0052;52;and Abishai,
 2Sam;2 Samuel;2;18;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";8/h6214;6214;and Asahel.
-2Sam;2 Samuel;2;18;DBY90;en;texte_brut;;;;Now
+2Sam;2 Samuel;2;18;DBY90;en;reference;Adverb;2/h8033;8033;Now
 2Sam;2 Samuel;2;18;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";9/h6214;6214;Asahel
 2Sam;2 Samuel;2;18;DBY90;en;texte_brut;;;;was
 2Sam;2 Samuel;2;18;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";10/h7031;7031;swift
@@ -810,8 +810,7 @@
 2Sam;2 Samuel;2;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";6/h2595;2595;of the spear
 2Sam;2 Samuel;2;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";3/h5221;5221;smote him
 2Sam;2 Samuel;2;23;DBY90;en;reference;Preposition;7/h0413;413;in
-2Sam;2 Samuel;2;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h2570;2570;the belly,
-2Sam;2 Samuel;2;23;DBY90;en;texte_brut;;;;so
+2Sam;2 Samuel;2;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h2570;2570;the belly, so
 2Sam;2 Samuel;2;23;DBY90;en;texte_brut;;;;that
 2Sam;2 Samuel;2;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";10/h2595;2595;the spear
 2Sam;2 Samuel;2;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";9/h3318;3318;came out
@@ -989,10 +988,9 @@
 2Sam;2 Samuel;2;32;DBY90;en;texte_brut;;;;they came
 2Sam;2 Samuel;2;32;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";14/h2275;2275;to Hebron
 2Sam;2 Samuel;2;32;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";13/h0215;215;at break of day.
-2Sam;2 Samuel;3;1;DBY90;en;texte_brut;;;;And
-2Sam;2 Samuel;3;1;DBY90;en;texte_brut;;;;the
+2Sam;2 Samuel;3;1;DBY90;en;texte_brut;;;;And the
 2Sam;2 Samuel;3;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";2/h4421;4421;war
-2Sam;2 Samuel;3;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h1961;1961;was
+2Sam;2 Samuel;3;1;DBY90;en;texte_brut;;;;was
 2Sam;2 Samuel;3;1;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";3/h0752;752;long
 2Sam;2 Samuel;3;1;DBY90;en;reference;Preposition;4/h0996;996;between
 2Sam;2 Samuel;3;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h1004;1004;the house
@@ -1001,11 +999,13 @@
 2Sam;2 Samuel;3;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h1004;1004;the house
 2Sam;2 Samuel;3;1;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h1732;1732;"of David;"
 2Sam;2 Samuel;3;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";10/h1732;1732;but David
-2Sam;2 Samuel;3;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";11/h1980;1980;became continually
+2Sam;2 Samuel;3;1;DBY90;en;texte_brut;;;;became
+2Sam;2 Samuel;3;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";11/h1980;1980;continually
 2Sam;2 Samuel;3;1;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Absolute";12/h2390;2390;stronger, and
 2Sam;2 Samuel;3;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";13/h1004;1004;the house
 2Sam;2 Samuel;3;1;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h7586;7586;of Saul
-2Sam;2 Samuel;3;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";15/h1980;1980;became continually
+2Sam;2 Samuel;3;1;DBY90;en;texte_brut;;;;became
+2Sam;2 Samuel;3;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";15/h1980;1980;continually
 2Sam;2 Samuel;3;1;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Absolute";16/h1800;1800;weaker.
 2Sam;2 Samuel;3;2;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;3;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";2/h1732;1732;to David
@@ -1188,7 +1188,8 @@
 2Sam;2 Samuel;3;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";6/h1285;1285;a covenant
 2Sam;2 Samuel;3;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";5/h0854;854;"with thee;"
 2Sam;2 Samuel;3;13;DBY90;en;reference;"Particle ; Particle: Affirmation";7/h0389;389;only
-2Sam;2 Samuel;3;13;DBY90;en;texte_brut;;;;I require
+2Sam;2 Samuel;3;13;DBY90;en;texte_brut;;;;I
+2Sam;2 Samuel;3;13;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";11/h7592;7592;require
 2Sam;2 Samuel;3;13;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";9/h0259;259;one
 2Sam;2 Samuel;3;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";8/h1697;1697;thing
 2Sam;2 Samuel;3;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";12/h0854;854;of thee,
@@ -1252,7 +1253,7 @@
 2Sam;2 Samuel;3;16;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";12/h3212;3212;Go,
 2Sam;2 Samuel;3;16;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";13/h7725;7725;return.
 2Sam;2 Samuel;3;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";14/h7725;7725;And he returned.
-2Sam;2 Samuel;3;17;DBY90;en;texte_brut;;;;Now
+2Sam;2 Samuel;3;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";9/h1961;1961;Now
 2Sam;2 Samuel;3;17;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0074;74;Abner
 2Sam;2 Samuel;3;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h1961;1961;had
 2Sam;2 Samuel;3;17;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";1/h1697;1697;communicated
@@ -1260,7 +1261,7 @@
 2Sam;2 Samuel;3;17;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Construct";5/h2205;2205;the elders
 2Sam;2 Samuel;3;17;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3478;3478;of Israel,
 2Sam;2 Samuel;3;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";7/h0559;559;saying,
-2Sam;2 Samuel;3;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";9/h1961;1961;Ye
+2Sam;2 Samuel;3;17;DBY90;en;texte_brut;;;;Ye
 2Sam;2 Samuel;3;17;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Absolute";10/h1245;1245;sought for
 2Sam;2 Samuel;3;17;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h1732;1732;David
 2Sam;2 Samuel;3;17;DBY90;en;reference;Adverb;8/h8543;8543, 1571, 1571, 8032;aforetime
@@ -1472,8 +1473,7 @@
 2Sam;2 Samuel;3;27;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";11/h7987;7987;secretly,
 2Sam;2 Samuel;3;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";12/h5221;5221;and smote him
 2Sam;2 Samuel;3;27;DBY90;en;reference;Adverb;13/h8033;8033;there
-2Sam;2 Samuel;3;27;DBY90;en;texte_brut;;;;in
-2Sam;2 Samuel;3;27;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h2570;2570;the belly,
+2Sam;2 Samuel;3;27;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h2570;2570;in the belly,
 2Sam;2 Samuel;3;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";15/h4191;4191;that he died,
 2Sam;2 Samuel;3;27;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";16/h1818;1818;for the blood
 2Sam;2 Samuel;3;27;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h6214;6214, 6214;of Asahel
@@ -1788,10 +1788,9 @@
 2Sam;2 Samuel;4;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h1004;1004;the house
 2Sam;2 Samuel;4;5;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h0378;378, 378;of Ishbosheth,
 2Sam;2 Samuel;4;5;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";13/h1931;1931;who
-2Sam;2 Samuel;4;5;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";14/h7901;7901;was taking
-2Sam;2 Samuel;4;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";15/h4904;4904;his
+2Sam;2 Samuel;4;5;DBY90;en;texte_brut;;;;was taking his
 2Sam;2 Samuel;4;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";16/h6672;6672;noonday
-2Sam;2 Samuel;4;5;DBY90;en;texte_brut;;;;rest.
+2Sam;2 Samuel;4;5;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";14/h7901;7901;rest.
 2Sam;2 Samuel;4;6;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Feminine Plural";1/h2007;2007;And they
 2Sam;2 Samuel;4;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h0935;935;came thither
 2Sam;2 Samuel;4;6;DBY90;en;reference;Preposition;3/h5704;5704;into
@@ -1847,12 +1846,12 @@
 2Sam;2 Samuel;4;8;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";18/h5315;5315;"thy life;"
 2Sam;2 Samuel;4;8;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;4;8;DBY90;en;reference;"Noun ; Noun: Proper Name";20/h3068;3068;Jehovah
-2Sam;2 Samuel;4;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";19/h5414;5414;has
-2Sam;2 Samuel;4;8;DBY90;en;texte_brut;;;;given
-2Sam;2 Samuel;4;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";23/h5360;5360;to
+2Sam;2 Samuel;4;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";19/h5414;5414;has given
+2Sam;2 Samuel;4;8;DBY90;en;texte_brut;;;;to
 2Sam;2 Samuel;4;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";21/h0113;113;my lord
 2Sam;2 Samuel;4;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";22/h4428;4428;the king
-2Sam;2 Samuel;4;8;DBY90;en;texte_brut;;;;to be avenged
+2Sam;2 Samuel;4;8;DBY90;en;texte_brut;;;;to be
+2Sam;2 Samuel;4;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";23/h5360;5360;avenged
 2Sam;2 Samuel;4;8;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";25/h2088;2088;this
 2Sam;2 Samuel;4;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";24/h3117;3117;day
 2Sam;2 Samuel;4;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";26/h7586;7586;of Saul
@@ -1879,17 +1878,17 @@
 2Sam;2 Samuel;4;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";17/h6869;6869;distress,
 2Sam;2 Samuel;4;10;DBY90;en;reference;Conjunction;1/h3588;3588;when
 2Sam;2 Samuel;4;10;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Singular Absolute";2/h5046;5046;one told
-2Sam;2 Samuel;4;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";3/h0589;589;me,
+2Sam;2 Samuel;4;10;DBY90;en;texte_brut;;;;me,
 2Sam;2 Samuel;4;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h0559;559;saying,
 2Sam;2 Samuel;4;10;DBY90;en;reference;"Particle ; Particle: Demonstrative";5/h2009;2009;Behold,
 2Sam;2 Samuel;4;10;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h7586;7586;Saul
 2Sam;2 Samuel;4;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";6/h4191;4191;is dead!
 2Sam;2 Samuel;4;10;DBY90;en;texte_brut;;;;and he was
 2Sam;2 Samuel;4;10;DBY90;en;texte_brut;;;;in his
-2Sam;2 Samuel;4;10;DBY90;en;texte_brut;;;;own
+2Sam;2 Samuel;4;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";3/h0589;589;own
 2Sam;2 Samuel;4;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h5869;5869;sight
-2Sam;2 Samuel;4;10;DBY90;en;texte_brut;;;;a messenger
-2Sam;2 Samuel;4;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Participle Active Masculine Singular Absolute";8/h1319;1319;of good,
+2Sam;2 Samuel;4;10;DBY90;en;texte_brut;;;;a
+2Sam;2 Samuel;4;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Participle Active Masculine Singular Absolute";8/h1319;1319;messenger of good,
 2Sam;2 Samuel;4;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Paragogic He";10/h0270;270;I took hold
 2Sam;2 Samuel;4;10;DBY90;en;texte_brut;;;;of him,
 2Sam;2 Samuel;4;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Singular";11/h2026;2026;and slew him
@@ -2057,11 +2056,14 @@
 2Sam;2 Samuel;5;6;DBY90;en;texte_brut;;;;but the
 2Sam;2 Samuel;5;6;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";17/h5787;5787;blind
 2Sam;2 Samuel;5;6;DBY90;en;texte_brut;;;;and
-2Sam;2 Samuel;5;6;DBY90;en;texte_brut;;;;"the lame will drive thee back; as much as to"
+2Sam;2 Samuel;5;6;DBY90;en;texte_brut;;;;the
+2Sam;2 Samuel;5;6;DBY90;en;reference;"Adjective ; Conjunction ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";18/h6452;6452;lame
+2Sam;2 Samuel;5;6;DBY90;en;texte_brut;;;;will drive thee
+2Sam;2 Samuel;5;6;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 2nd Person Masculine Singular";16/h5493;5493;"back;"
+2Sam;2 Samuel;5;6;DBY90;en;texte_brut;;;;as much as to
 2Sam;2 Samuel;5;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";19/h0559;559;say,
 2Sam;2 Samuel;5;6;DBY90;en;reference;"Noun ; Noun: Proper Name";22/h1732;1732;David
-2Sam;2 Samuel;5;6;DBY90;en;texte_brut;;;;will
-2Sam;2 Samuel;5;6;DBY90;en;reference;"Particle ; Particle: Negative";20/h3808;3808;not
+2Sam;2 Samuel;5;6;DBY90;en;texte_brut;;;;will not
 2Sam;2 Samuel;5;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";21/h0935;935;come in
 2Sam;2 Samuel;5;6;DBY90;en;reference;Adverb;23/h2008;2008;hither.
 2Sam;2 Samuel;5;7;DBY90;en;texte_brut;;;;But
@@ -2135,8 +2137,9 @@
 2Sam;2 Samuel;5;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";5/h4397;4397;messengers
 2Sam;2 Samuel;5;11;DBY90;en;reference;Preposition;6/h0413;413;to
 2Sam;2 Samuel;5;11;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h1732;1732;David,
-2Sam;2 Samuel;5;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";8/h6086;6086;and
-2Sam;2 Samuel;5;11;DBY90;en;texte_brut;;;;timber of
+2Sam;2 Samuel;5;11;DBY90;en;texte_brut;;;;and
+2Sam;2 Samuel;5;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";8/h6086;6086;timber
+2Sam;2 Samuel;5;11;DBY90;en;texte_brut;;;;of
 2Sam;2 Samuel;5;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h0730;730;cedars,
 2Sam;2 Samuel;5;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h6086;6086, 2796;and carpenters,
 2Sam;2 Samuel;5;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";11/h0068;68, 2796, 7023;"and masons;"
@@ -2242,9 +2245,9 @@
 2Sam;2 Samuel;5;19;DBY90;en;reference;Preposition;12/h0413;413;to
 2Sam;2 Samuel;5;19;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h1732;1732;David,
 2Sam;2 Samuel;5;19;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";14/h5927;5927;"Go up;"
-2Sam;2 Samuel;5;19;DBY90;en;reference;Conjunction;15/h3588;3588;for
+2Sam;2 Samuel;5;19;DBY90;en;texte_brut;;;;for
 2Sam;2 Samuel;5;19;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";17/h5414;5414;I will
-2Sam;2 Samuel;5;19;DBY90;en;texte_brut;;;;certainly
+2Sam;2 Samuel;5;19;DBY90;en;reference;Conjunction;15/h3588;3588;certainly
 2Sam;2 Samuel;5;19;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";16/h5414;5414;give
 2Sam;2 Samuel;5;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";18/h6430;6430;the Philistines
 2Sam;2 Samuel;5;19;DBY90;en;texte_brut;;;;into
@@ -2318,8 +2321,8 @@
 2Sam;2 Samuel;5;24;DBY90;en;reference;Adverb;10/h0227;227;then
 2Sam;2 Samuel;5;24;DBY90;en;texte_brut;;;;will
 2Sam;2 Samuel;5;24;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h3068;3068;Jehovah
-2Sam;2 Samuel;5;24;DBY90;en;texte_brut;;;;have gone
-2Sam;2 Samuel;5;24;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";11/h3318;3318;forth
+2Sam;2 Samuel;5;24;DBY90;en;texte_brut;;;;have
+2Sam;2 Samuel;5;24;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";11/h3318;3318;gone forth
 2Sam;2 Samuel;5;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";13/h6440;6440;before thee,
 2Sam;2 Samuel;5;24;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";14/h5221;5221;to smite
 2Sam;2 Samuel;5;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";15/h4264;4264;the army
@@ -2369,7 +2372,8 @@
 2Sam;2 Samuel;6;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";16/h8034;8034;name
 2Sam;2 Samuel;6;2;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h3068;3068;of Jehovah
 2Sam;2 Samuel;6;2;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";19/h6635;6635;of hosts
-2Sam;2 Samuel;6;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";20/h3427;3427;who sitteth
+2Sam;2 Samuel;6;2;DBY90;en;texte_brut;;;;who
+2Sam;2 Samuel;6;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";20/h3427;3427;sitteth
 2Sam;2 Samuel;6;2;DBY90;en;texte_brut;;;;between
 2Sam;2 Samuel;6;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";21/h3742;3742;the cherubim.
 2Sam;2 Samuel;6;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h7392;7392;And they set
@@ -2558,8 +2562,8 @@
 2Sam;2 Samuel;6;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h2076;2076;he sacrificed
 2Sam;2 Samuel;6;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h7794;7794;an ox
 2Sam;2 Samuel;6;13;DBY90;en;texte_brut;;;;and
-2Sam;2 Samuel;6;13;DBY90;en;texte_brut;;;;a
-2Sam;2 Samuel;6;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";11/h4806;4806;fatted beast.
+2Sam;2 Samuel;6;13;DBY90;en;texte_brut;;;;a fatted
+2Sam;2 Samuel;6;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";11/h4806;4806;beast.
 2Sam;2 Samuel;6;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h1732;1732;And David
 2Sam;2 Samuel;6;14;DBY90;en;reference;"Verb ; Verb: Pilpel Participle Active Masculine Singular Absolute";2/h3769;3769;danced
 2Sam;2 Samuel;6;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";5/h6440;6440;before
@@ -2643,7 +2647,7 @@
 2Sam;2 Samuel;6;18;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3068;3068;of Jehovah
 2Sam;2 Samuel;6;18;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";10/h6635;6635;of hosts.
 2Sam;2 Samuel;6;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h2505;2505;And he dealt
-2Sam;2 Samuel;6;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h3605;3605;to all
+2Sam;2 Samuel;6;19;DBY90;en;texte_brut;;;;to all
 2Sam;2 Samuel;6;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h5971;5971;the people,
 2Sam;2 Samuel;6;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h3605;3605;to the whole
 2Sam;2 Samuel;6;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h1995;1995;multitude
@@ -2722,8 +2726,7 @@
 2Sam;2 Samuel;6;21;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h3068;3068;of Jehovah,
 2Sam;2 Samuel;6;21;DBY90;en;reference;Preposition;18/h5921;5921;over
 2Sam;2 Samuel;6;21;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h3478;3478;"Israel;"
-2Sam;2 Samuel;6;21;DBY90;en;texte_brut;;;;and
-2Sam;2 Samuel;6;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential Perfect (weqatal) First Person Common Singular";20/h7832;7832;I played
+2Sam;2 Samuel;6;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential Perfect (weqatal) First Person Common Singular";20/h7832;7832;and I played
 2Sam;2 Samuel;6;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";21/h6440;6440;before
 2Sam;2 Samuel;6;21;DBY90;en;reference;"Noun ; Noun: Proper Name";22/h3068;3068;Jehovah.
 2Sam;2 Samuel;6;22;DBY90;en;texte_brut;;;;And I will
@@ -2824,7 +2827,7 @@
 2Sam;2 Samuel;7;5;DBY90;en;texte_brut;;;;a
 2Sam;2 Samuel;7;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h1004;1004;house
 2Sam;2 Samuel;7;5;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal First Person Common Singular";11/h3427;3427;for me to dwell in?
-2Sam;2 Samuel;7;6;DBY90;en;reference;Conjunction;1/h3588;3588;For
+2Sam;2 Samuel;7;6;DBY90;en;texte_brut;;;;For
 2Sam;2 Samuel;7;6;DBY90;en;texte_brut;;;;I have
 2Sam;2 Samuel;7;6;DBY90;en;reference;"Particle ; Particle: Negative";2/h3808;3808;not
 2Sam;2 Samuel;7;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";3/h3427;3427;dwelt
@@ -2845,8 +2848,9 @@
 2Sam;2 Samuel;7;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";15/h0168;168;in a tent
 2Sam;2 Samuel;7;6;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Absolute";16/h4908;4908;and in a tabernacle.
 2Sam;2 Samuel;7;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";1/h3605;3605;In all
-2Sam;2 Samuel;7;7;DBY90;en;reference;"Particle ; Particle: Relative";2/h0834;834;my going
-2Sam;2 Samuel;7;7;DBY90;en;reference;"Verb ; Verb: Hithpael Perfect (qatal) First Person Common Singular";3/h1980;1980;about
+2Sam;2 Samuel;7;7;DBY90;en;texte_brut;;;;my
+2Sam;2 Samuel;7;7;DBY90;en;reference;"Verb ; Verb: Hithpael Perfect (qatal) First Person Common Singular";3/h1980;1980;going
+2Sam;2 Samuel;7;7;DBY90;en;texte_brut;;;;about
 2Sam;2 Samuel;7;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h3605;3605;with all
 2Sam;2 Samuel;7;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";5/h1121;1121;the children
 2Sam;2 Samuel;7;7;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3478;3478;of Israel,
@@ -2899,7 +2903,7 @@
 2Sam;2 Samuel;7;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Directional He";5/h3772;3772;and have cut off
 2Sam;2 Samuel;7;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h3605;3605;all
 2Sam;2 Samuel;7;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";7/h0341;341;thine enemies
-2Sam;2 Samuel;7;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";8/h6440;6440;from before thee,
+2Sam;2 Samuel;7;9;DBY90;en;texte_brut;;;;from before thee,
 2Sam;2 Samuel;7;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) First Person Common Singular";9/h6213;6213;and have made
 2Sam;2 Samuel;7;9;DBY90;en;texte_brut;;;;thee
 2Sam;2 Samuel;7;9;DBY90;en;texte_brut;;;;a
@@ -2921,8 +2925,7 @@
 2Sam;2 Samuel;7;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";6/h7931;7931;that they may dwell in
 2Sam;2 Samuel;7;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";7/h8478;8478;a place of their own,
 2Sam;2 Samuel;7;10;DBY90;en;texte_brut;;;;and
-2Sam;2 Samuel;7;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h7264;7264;be
-2Sam;2 Samuel;7;10;DBY90;en;texte_brut;;;;disturbed
+2Sam;2 Samuel;7;10;DBY90;en;texte_brut;;;;be disturbed
 2Sam;2 Samuel;7;10;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";8/h3808;3808;no
 2Sam;2 Samuel;7;10;DBY90;en;reference;Adverb;10/h5750;5750;"more;"
 2Sam;2 Samuel;7;10;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";11/h3808;3808;neither
@@ -3017,12 +3020,14 @@
 2Sam;2 Samuel;7;16;DBY90;en;texte_brut;;;;thy
 2Sam;2 Samuel;7;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h1004;1004;house
 2Sam;2 Samuel;7;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";3/h4467;4467;and thy kingdom
-2Sam;2 Samuel;7;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h0539;539;shall be made firm
+2Sam;2 Samuel;7;16;DBY90;en;texte_brut;;;;shall be
+2Sam;2 Samuel;7;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";8/h1961;1961;made
+2Sam;2 Samuel;7;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h0539;539;firm
 2Sam;2 Samuel;7;16;DBY90;en;reference;Preposition;4/h5704;5704;for
 2Sam;2 Samuel;7;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h5769;5769;ever
 2Sam;2 Samuel;7;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";6/h6440;6440;before thee:
 2Sam;2 Samuel;7;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";7/h3678;3678;thy throne
-2Sam;2 Samuel;7;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";8/h1961;1961;shall be
+2Sam;2 Samuel;7;16;DBY90;en;texte_brut;;;;shall be
 2Sam;2 Samuel;7;16;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";9/h3559;3559;established
 2Sam;2 Samuel;7;16;DBY90;en;reference;Preposition;10/h5704;5704;for
 2Sam;2 Samuel;7;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h5769;5769;ever.
@@ -3315,7 +3320,7 @@
 2Sam;2 Samuel;8;4;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1732;1732;David
 2Sam;2 Samuel;8;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3920;3920;took
 2Sam;2 Samuel;8;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";3/h4480;4480;from him
-2Sam;2 Samuel;8;4;DBY90;en;texte_brut;;;;one
+2Sam;2 Samuel;8;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";16/h4480;4480;one
 2Sam;2 Samuel;8;4;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";4/h0505;505;thousand
 2Sam;2 Samuel;8;4;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Feminine Singular Absolute";5/h7651;7651;seven
 2Sam;2 Samuel;8;4;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";6/h3967;3967;hundred
@@ -3330,7 +3335,7 @@
 2Sam;2 Samuel;8;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h7393;7393;the chariot
 2Sam;2 Samuel;8;4;DBY90;en;mot_ajoute;;;;[horses],
 2Sam;2 Samuel;8;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";15/h3498;3498;but reserved
-2Sam;2 Samuel;8;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";16/h4480;4480;of them
+2Sam;2 Samuel;8;4;DBY90;en;texte_brut;;;;of them
 2Sam;2 Samuel;8;4;DBY90;en;mot_ajoute;;;;[for]
 2Sam;2 Samuel;8;4;DBY90;en;texte_brut;;;;a
 2Sam;2 Samuel;8;4;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";17/h3967;3967;hundred
@@ -3411,7 +3416,11 @@
 2Sam;2 Samuel;8;10;DBY90;en;reference;Preposition;5/h0413;413;to
 2Sam;2 Samuel;8;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h4428;4428;king
 2Sam;2 Samuel;8;10;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h1732;1732;David,
-2Sam;2 Samuel;8;10;DBY90;en;texte_brut;;;;to inquire of his welfare,
+2Sam;2 Samuel;8;10;DBY90;en;texte_brut;;;;to
+2Sam;2 Samuel;8;10;DBY90;en;texte_brut;;;;inquire
+2Sam;2 Samuel;8;10;DBY90;en;texte_brut;;;;of
+2Sam;2 Samuel;8;10;DBY90;en;texte_brut;;;;his
+2Sam;2 Samuel;8;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";8/h7592;7592, 7965;welfare,
 2Sam;2 Samuel;8;10;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Piel Infinitive Construct";9/h1288;1288;and to congratulate him,
 2Sam;2 Samuel;8;10;DBY90;en;reference;Preposition;10/h5921;5921;because
 2Sam;2 Samuel;8;10;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";11/h3898;3898;he had fought
@@ -3664,9 +3673,9 @@
 2Sam;2 Samuel;9;7;DBY90;en;texte_brut;;;;to him,
 2Sam;2 Samuel;9;7;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Singular";4/h3372;3372;Fear
 2Sam;2 Samuel;9;7;DBY90;en;reference;"Particle ; Particle: Negative";3/h0408;408;"not;"
-2Sam;2 Samuel;9;7;DBY90;en;reference;Conjunction;5/h3588;3588;for
+2Sam;2 Samuel;9;7;DBY90;en;texte_brut;;;;for
 2Sam;2 Samuel;9;7;DBY90;en;texte_brut;;;;I will
-2Sam;2 Samuel;9;7;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";6/h6213;6213;certainly
+2Sam;2 Samuel;9;7;DBY90;en;reference;Conjunction;5/h3588;3588;certainly
 2Sam;2 Samuel;9;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";7/h6213;6213;shew
 2Sam;2 Samuel;9;7;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";8/h5973;5973;thee
 2Sam;2 Samuel;9;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h2617;2617;kindness
@@ -3879,10 +3888,12 @@
 2Sam;2 Samuel;10;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3947;3947;took
 2Sam;2 Samuel;10;4;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h1732;1732;David's
 2Sam;2 Samuel;10;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";3/h5650;5650;servants,
-2Sam;2 Samuel;10;4;DBY90;en;texte_brut;;;;and had
+2Sam;2 Samuel;10;4;DBY90;en;texte_brut;;;;and
+2Sam;2 Samuel;10;4;DBY90;en;texte_brut;;;;had
 2Sam;2 Samuel;10;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h2677;2677;the one half
 2Sam;2 Samuel;10;4;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h2206;2206;of their beards
-2Sam;2 Samuel;10;4;DBY90;en;texte_brut;;;;shaved off,
+2Sam;2 Samuel;10;4;DBY90;en;texte_brut;;;;shaved
+2Sam;2 Samuel;10;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h1548;1548;off,
 2Sam;2 Samuel;10;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h3772;3772;and their raiment cut off
 2Sam;2 Samuel;10;4;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";10/h2677;2677;in the midst,
 2Sam;2 Samuel;10;4;DBY90;en;reference;Preposition;11/h5704;5704;as far as
@@ -3915,7 +3926,12 @@
 2Sam;2 Samuel;10;6;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h5983;5983;of Ammon
 2Sam;2 Samuel;10;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h7200;7200;saw
 2Sam;2 Samuel;10;6;DBY90;en;reference;Conjunction;4/h3588;3588;that
-2Sam;2 Samuel;10;6;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Common Plural";5/h0887;887;they had made themselves odious to
+2Sam;2 Samuel;10;6;DBY90;en;texte_brut;;;;they
+2Sam;2 Samuel;10;6;DBY90;en;texte_brut;;;;had
+2Sam;2 Samuel;10;6;DBY90;en;texte_brut;;;;made
+2Sam;2 Samuel;10;6;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";19/h0853;853;themselves
+2Sam;2 Samuel;10;6;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Common Plural";5/h0887;887;odious
+2Sam;2 Samuel;10;6;DBY90;en;texte_brut;;;;to
 2Sam;2 Samuel;10;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h1732;1732;"David;"
 2Sam;2 Samuel;10;6;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;10;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";8/h1121;1121;the children
@@ -3930,7 +3946,7 @@
 2Sam;2 Samuel;10;6;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";16/h6242;6242;twenty
 2Sam;2 Samuel;10;6;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";17/h0505;505;thousand
 2Sam;2 Samuel;10;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";18/h7273;7273;footmen,
-2Sam;2 Samuel;10;6;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";19/h0853;853;and
+2Sam;2 Samuel;10;6;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;10;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";20/h4428;4428;the king
 2Sam;2 Samuel;10;6;DBY90;en;texte_brut;;;;of
 2Sam;2 Samuel;10;6;DBY90;en;reference;"Noun ; Noun: Proper Name";21/h4601;4601;Maacah
@@ -4023,17 +4039,20 @@
 2Sam;2 Samuel;10;11;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";14/h3467;3467;and help
 2Sam;2 Samuel;10;11;DBY90;en;texte_brut;;;;thee.
 2Sam;2 Samuel;10;12;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";1/h2388;2388;Be strong,
-2Sam;2 Samuel;10;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Cohortative First Person Common Plural";2/h2388;2388;and let us shew ourselves valiant
+2Sam;2 Samuel;10;12;DBY90;en;texte_brut;;;;and let us
+2Sam;2 Samuel;10;12;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h6213;6213;shew
+2Sam;2 Samuel;10;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Cohortative First Person Common Plural";2/h2388;2388;ourselves valiant
 2Sam;2 Samuel;10;12;DBY90;en;reference;Preposition;3/h1157;1157;for
 2Sam;2 Samuel;10;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Plural";4/h5971;5971;our people
 2Sam;2 Samuel;10;12;DBY90;en;reference;"Preposition ; Conjunction";5/h1157;1157;and for
 2Sam;2 Samuel;10;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";6/h5892;5892;the cities
 2Sam;2 Samuel;10;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";7/h0430;430;"of our God;"
 2Sam;2 Samuel;10;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";8/h3068;3068;and Jehovah
-2Sam;2 Samuel;10;12;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h6213;6213;do
+2Sam;2 Samuel;10;12;DBY90;en;texte_brut;;;;do
 2Sam;2 Samuel;10;12;DBY90;en;texte_brut;;;;what is
 2Sam;2 Samuel;10;12;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";10/h2896;2896;good
-2Sam;2 Samuel;10;12;DBY90;en;texte_brut;;;;in his sight.
+2Sam;2 Samuel;10;12;DBY90;en;texte_brut;;;;in his
+2Sam;2 Samuel;10;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h5869;5869;sight.
 2Sam;2 Samuel;10;13;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;10;13;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3097;3097;Joab
 2Sam;2 Samuel;10;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5066;5066;drew near,
@@ -4494,7 +4513,7 @@
 2Sam;2 Samuel;11;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";3/h5046;5046;and told
 2Sam;2 Samuel;11;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h1732;1732;David
 2Sam;2 Samuel;11;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h3605;3605;all
-2Sam;2 Samuel;11;18;DBY90;en;texte_brut;;;;the matters of
+2Sam;2 Samuel;11;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";6/h1697;1697;the matters of
 2Sam;2 Samuel;11;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";7/h4421;4421;"the war;"
 2Sam;2 Samuel;11;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6680;6680;and charged
 2Sam;2 Samuel;11;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4397;4397;the messenger,
@@ -4544,9 +4563,8 @@
 2Sam;2 Samuel;11;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";15/h8405;8405;in Thebez?
 2Sam;2 Samuel;11;21;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";16/h4100;4100;why
 2Sam;2 Samuel;11;21;DBY90;en;texte_brut;;;;did
-2Sam;2 Samuel;11;21;DBY90;en;texte_brut;;;;ye
-2Sam;2 Samuel;11;21;DBY90;en;reference;Preposition;18/h0413;413;go
-2Sam;2 Samuel;11;21;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 2nd Person Masculine Plural";17/h5066;5066;near
+2Sam;2 Samuel;11;21;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 2nd Person Masculine Plural";17/h5066;5066;ye go
+2Sam;2 Samuel;11;21;DBY90;en;reference;Preposition;18/h0413;413;near
 2Sam;2 Samuel;11;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";19/h2346;2346;the wall?–
 2Sam;2 Samuel;11;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Singular";20/h0559;559;then say thou,
 2Sam;2 Samuel;11;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";22/h5650;5650;Thy servant
@@ -4912,7 +4930,7 @@
 2Sam;2 Samuel;12;13;DBY90;en;reference;"Particle ; Particle: Negative";15/h3808;3808;not
 2Sam;2 Samuel;12;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";16/h4191;4191;die.
 2Sam;2 Samuel;12;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h0657;657;Howbeit,
-2Sam;2 Samuel;12;14;DBY90;en;reference;Conjunction;2/h3588;3588;because
+2Sam;2 Samuel;12;14;DBY90;en;texte_brut;;;;because
 2Sam;2 Samuel;12;14;DBY90;en;texte_brut;;;;by
 2Sam;2 Samuel;12;14;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";8/h2088;2088;this
 2Sam;2 Samuel;12;14;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";7/h1697;1697;deed
@@ -4928,7 +4946,7 @@
 2Sam;2 Samuel;12;14;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";11/h3209;3209;born
 2Sam;2 Samuel;12;14;DBY90;en;texte_brut;;;;to thee
 2Sam;2 Samuel;12;14;DBY90;en;texte_brut;;;;shall
-2Sam;2 Samuel;12;14;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";12/h4191;4191;certainly
+2Sam;2 Samuel;12;14;DBY90;en;reference;Conjunction;2/h3588;3588;certainly
 2Sam;2 Samuel;12;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";13/h4191;4191;die.
 2Sam;2 Samuel;12;15;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;12;15;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h5416;5416;Nathan
@@ -4972,7 +4990,7 @@
 2Sam;2 Samuel;12;17;DBY90;en;texte_brut;;;;but
 2Sam;2 Samuel;12;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";9/h0014;14;he would
 2Sam;2 Samuel;12;17;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";8/h3808;3808;not,
-2Sam;2 Samuel;12;17;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";10/h3808;3808;and
+2Sam;2 Samuel;12;17;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;12;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";11/h1262;1262;he ate no
 2Sam;2 Samuel;12;17;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";13/h3899;3899;bread
 2Sam;2 Samuel;12;17;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";12/h0854;854;with them.
@@ -5014,7 +5032,8 @@
 2Sam;2 Samuel;12;18;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";26/h0413;413;him,
 2Sam;2 Samuel;12;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";28/h3206;3206;The child
 2Sam;2 Samuel;12;18;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";27/h4191;4191;is dead?
-2Sam;2 Samuel;12;18;DBY90;en;texte_brut;;;;he may do some harm.
+2Sam;2 Samuel;12;18;DBY90;en;texte_brut;;;;he may do some
+2Sam;2 Samuel;12;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";29/h6213;6213, 7451;harm.
 2Sam;2 Samuel;12;19;DBY90;en;texte_brut;;;;But
 2Sam;2 Samuel;12;19;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1732;1732;David
 2Sam;2 Samuel;12;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7200;7200;saw
@@ -5059,9 +5078,9 @@
 2Sam;2 Samuel;12;20;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";17/h3899;3899;bread
 2Sam;2 Samuel;12;20;DBY90;en;texte_brut;;;;before him,
 2Sam;2 Samuel;12;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";18/h0398;398;and he ate.
-2Sam;2 Samuel;12;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0559;559;And
+2Sam;2 Samuel;12;21;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;12;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h5650;5650;his servants
-2Sam;2 Samuel;12;21;DBY90;en;texte_brut;;;;said
+2Sam;2 Samuel;12;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0559;559;said
 2Sam;2 Samuel;12;21;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";3/h0413;413;to him,
 2Sam;2 Samuel;12;21;DBY90;en;reference;"Particle ; Particle: Interrogative";4/h4100;4100;What
 2Sam;2 Samuel;12;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h1697;1697;thing
@@ -5074,7 +5093,7 @@
 2Sam;2 Samuel;12;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";9/h5668;5668;for
 2Sam;2 Samuel;12;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";10/h3206;3206;the child
 2Sam;2 Samuel;12;21;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";11/h2416;2416;"alive;"
-2Sam;2 Samuel;12;21;DBY90;en;texte_brut;;;;but as soon as
+2Sam;2 Samuel;12;21;DBY90;en;reference;"Particle ; Conjunction ; Preposition ; Particle: Relative";14/h0834;834;but as soon as
 2Sam;2 Samuel;12;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";16/h3206;3206;the child
 2Sam;2 Samuel;12;21;DBY90;en;texte_brut;;;;is
 2Sam;2 Samuel;12;21;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";15/h4191;4191;dead,
@@ -5276,12 +5295,13 @@
 2Sam;2 Samuel;13;2;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Feminine Singular";9/h1931;1931;she
 2Sam;2 Samuel;13;2;DBY90;en;texte_brut;;;;was
 2Sam;2 Samuel;13;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h1330;1330;"a virgin;"
-2Sam;2 Samuel;13;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";10/h6381;6381;and
-2Sam;2 Samuel;13;2;DBY90;en;texte_brut;;;;it seemed difficult for
+2Sam;2 Samuel;13;2;DBY90;en;texte_brut;;;;and
+2Sam;2 Samuel;13;2;DBY90;en;texte_brut;;;;it
+2Sam;2 Samuel;13;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";10/h6381;6381, 5869;seemed
+2Sam;2 Samuel;13;2;DBY90;en;texte_brut;;;;difficult for
 2Sam;2 Samuel;13;2;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h0550;550;Amnon
 2Sam;2 Samuel;13;2;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";12/h6213;6213;to do
-2Sam;2 Samuel;13;2;DBY90;en;texte_brut;;;;the least
-2Sam;2 Samuel;13;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";13/h3972;3972;thing
+2Sam;2 Samuel;13;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";13/h3972;3972;the least thing
 2Sam;2 Samuel;13;2;DBY90;en;texte_brut;;;;to her.
 2Sam;2 Samuel;13;3;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;13;3;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";1/h0550;550;Amnon had
@@ -5429,7 +5449,8 @@
 2Sam;2 Samuel;13;9;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;13;9;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h0550;550;Amnon
 2Sam;2 Samuel;13;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h0559;559;said,
-2Sam;2 Samuel;13;9;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Plural";9/h3318;3318;Put every
+2Sam;2 Samuel;13;9;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Plural";9/h3318;3318;Put
+2Sam;2 Samuel;13;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h3605;3605;every
 2Sam;2 Samuel;13;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h0376;376;man
 2Sam;2 Samuel;13;9;DBY90;en;texte_brut;;;;out
 2Sam;2 Samuel;13;9;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";12/h5921;5921;from me.
@@ -5476,7 +5497,7 @@
 2Sam;2 Samuel;13;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h0559;559;And she said
 2Sam;2 Samuel;13;12;DBY90;en;texte_brut;;;;to
 2Sam;2 Samuel;13;12;DBY90;en;texte_brut;;;;him,
-2Sam;2 Samuel;13;12;DBY90;en;reference;"Particle ; Particle: Negative";2/h0408;408;No,
+2Sam;2 Samuel;13;12;DBY90;en;texte_brut;;;;No,
 2Sam;2 Samuel;13;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";3/h0251;251;my brother,
 2Sam;2 Samuel;13;12;DBY90;en;texte_brut;;;;do
 2Sam;2 Samuel;13;12;DBY90;en;reference;"Particle ; Particle: Negative";4/h0408;408;not
@@ -5531,14 +5552,12 @@
 2Sam;2 Samuel;13;15;DBY90;en;texte_brut;;;;great
 2Sam;2 Samuel;13;15;DBY90;en;reference;Conjunction;4/h3588;3588, 8135;hatred, for
 2Sam;2 Samuel;13;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";6/h8135;8135;the hatred
-2Sam;2 Samuel;13;15;DBY90;en;texte_brut;;;;with
-2Sam;2 Samuel;13;15;DBY90;en;reference;"Particle ; Particle: Relative";7/h0834;834;which
+2Sam;2 Samuel;13;15;DBY90;en;texte_brut;;;;with which
 2Sam;2 Samuel;13;15;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Feminine Singular";8/h8130;8130;he hated her
 2Sam;2 Samuel;13;15;DBY90;en;texte_brut;;;;was
 2Sam;2 Samuel;13;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";5/h1419;1419;greater
 2Sam;2 Samuel;13;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";9/h0160;160;than the love
-2Sam;2 Samuel;13;15;DBY90;en;texte_brut;;;;with
-2Sam;2 Samuel;13;15;DBY90;en;reference;"Particle ; Particle: Relative";10/h0834;834;which
+2Sam;2 Samuel;13;15;DBY90;en;texte_brut;;;;with which
 2Sam;2 Samuel;13;15;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Feminine Singular";11/h0157;157;he had loved her.
 2Sam;2 Samuel;13;15;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;13;15;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h0550;550;Amnon
@@ -5580,7 +5599,7 @@
 2Sam;2 Samuel;13;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";10/h5274;5274;and bolt
 2Sam;2 Samuel;13;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";11/h1817;1817;the door
 2Sam;2 Samuel;13;17;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";12/h0310;310;after her.
-2Sam;2 Samuel;13;18;DBY90;en;texte_brut;;;;Now
+2Sam;2 Samuel;13;18;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";17/h0310;310;Now
 2Sam;2 Samuel;13;18;DBY90;en;texte_brut;;;;she had
 2Sam;2 Samuel;13;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";2/h3801;3801;a vest
 2Sam;2 Samuel;13;18;DBY90;en;texte_brut;;;;of
@@ -5588,7 +5607,7 @@
 2Sam;2 Samuel;13;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h6446;6446;colours
 2Sam;2 Samuel;13;18;DBY90;en;reference;"Preposition ; Conjunction ; Suffix: Pronominal 3rd Person Feminine Singular";1/h5921;5921;"upon her;"
 2Sam;2 Samuel;13;18;DBY90;en;reference;Conjunction;4/h3588;3588;for
-2Sam;2 Samuel;13;18;DBY90;en;reference;Adverb;5/h3651;3651;so
+2Sam;2 Samuel;13;18;DBY90;en;texte_brut;;;;so
 2Sam;2 Samuel;13;18;DBY90;en;texte_brut;;;;were
 2Sam;2 Samuel;13;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h4428;4428;the king's
 2Sam;2 Samuel;13;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";7/h1323;1323;daughters
@@ -5602,7 +5621,7 @@
 2Sam;2 Samuel;13;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h2351;2351;out,
 2Sam;2 Samuel;13;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";15/h5274;5274;and bolted
 2Sam;2 Samuel;13;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";16/h1817;1817;the door
-2Sam;2 Samuel;13;18;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";17/h0310;310;after her.
+2Sam;2 Samuel;13;18;DBY90;en;texte_brut;;;;after her.
 2Sam;2 Samuel;13;19;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;13;19;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h8559;8559;Tamar
 2Sam;2 Samuel;13;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h3947;3947;put
@@ -5639,7 +5658,8 @@
 2Sam;2 Samuel;13;20;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;13;20;DBY90;en;reference;"Adverb ; Conjunction";9/h6258;6258;now,
 2Sam;2 Samuel;13;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";10/h0269;269;my sister,
-2Sam;2 Samuel;13;20;DBY90;en;texte_brut;;;;be still:
+2Sam;2 Samuel;13;20;DBY90;en;texte_brut;;;;be
+2Sam;2 Samuel;13;20;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Feminine Singular";11/h2790;2790;still:
 2Sam;2 Samuel;13;20;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";13/h1931;1931;he
 2Sam;2 Samuel;13;20;DBY90;en;texte_brut;;;;is
 2Sam;2 Samuel;13;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Feminine Singular";12/h0251;251;"thy brother;"
@@ -5727,7 +5747,7 @@
 2Sam;2 Samuel;13;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 2Sam;2 Samuel;13;25;DBY90;en;reference;Preposition;3/h0413;413;to
 2Sam;2 Samuel;13;25;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h0053;53;Absalom,
-2Sam;2 Samuel;13;25;DBY90;en;reference;"Particle ; Particle: Negative";5/h0408;408;No,
+2Sam;2 Samuel;13;25;DBY90;en;texte_brut;;;;No,
 2Sam;2 Samuel;13;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";6/h1121;1121;my son,
 2Sam;2 Samuel;13;25;DBY90;en;texte_brut;;;;let us
 2Sam;2 Samuel;13;25;DBY90;en;reference;"Particle ; Particle: Negative";7/h0408;408;not
@@ -5967,13 +5987,13 @@
 2Sam;2 Samuel;13;37;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h1121;1121;his son
 2Sam;2 Samuel;13;37;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";13/h3605;3605;every
 2Sam;2 Samuel;13;37;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";14/h3117;3117;day.
-2Sam;2 Samuel;13;38;DBY90;en;texte_brut;;;;Now
+2Sam;2 Samuel;13;38;DBY90;en;reference;Adverb;6/h8033;8033;Now
 2Sam;2 Samuel;13;38;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h0053;53;Absalom
 2Sam;2 Samuel;13;38;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h1272;1272;fled,
 2Sam;2 Samuel;13;38;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";3/h3212;3212;and went
 2Sam;2 Samuel;13;38;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h1650;1650;to Geshur,
 2Sam;2 Samuel;13;38;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h1961;1961;and was
-2Sam;2 Samuel;13;38;DBY90;en;reference;Adverb;6/h8033;8033;there
+2Sam;2 Samuel;13;38;DBY90;en;texte_brut;;;;there
 2Sam;2 Samuel;13;38;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";7/h7969;7969;three
 2Sam;2 Samuel;13;38;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";8/h8141;8141;years.
 2Sam;2 Samuel;13;39;DBY90;en;texte_brut;;;;And
@@ -6166,7 +6186,8 @@
 2Sam;2 Samuel;14;10;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;14;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4428;4428;the king
 2Sam;2 Samuel;14;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said,
-2Sam;2 Samuel;14;10;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Piel Participle Active Masculine Singular Absolute";3/h1696;1696;Whoever speaks
+2Sam;2 Samuel;14;10;DBY90;en;texte_brut;;;;Whoever
+2Sam;2 Samuel;14;10;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Piel Participle Active Masculine Singular Absolute";3/h1696;1696;speaks
 2Sam;2 Samuel;14;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Feminine Singular";4/h0413;413;to thee,
 2Sam;2 Samuel;14;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Perfect (qatal) 2nd Person Feminine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";5/h0935;935;bring him
 2Sam;2 Samuel;14;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";6/h0413;413;to me,
@@ -6228,7 +6249,7 @@
 2Sam;2 Samuel;14;13;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;14;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";10/h4428;4428;the king
 2Sam;2 Samuel;14;13;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Piel Infinitive Construct";9/h1696;1696;in saying
-2Sam;2 Samuel;14;13;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";12/h2088;2088;this
+2Sam;2 Samuel;14;13;DBY90;en;texte_brut;;;;this
 2Sam;2 Samuel;14;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h1697;1697;thing,
 2Sam;2 Samuel;14;13;DBY90;en;texte_brut;;;;is
 2Sam;2 Samuel;14;13;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Singular Absolute";13/h0818;818;as one guilty,
@@ -6238,7 +6259,7 @@
 2Sam;2 Samuel;14;13;DBY90;en;reference;"Conjunction ; Preposition";14/h1115;1115;not
 2Sam;2 Samuel;14;13;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Construct";15/h7725;7725;bring back
 2Sam;2 Samuel;14;13;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";17/h5080;5080;his banished
-2Sam;2 Samuel;14;13;DBY90;en;texte_brut;;;;one.
+2Sam;2 Samuel;14;13;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";12/h2088;2088;one.
 2Sam;2 Samuel;14;14;DBY90;en;reference;Conjunction;1/h3588;3588;For
 2Sam;2 Samuel;14;14;DBY90;en;texte_brut;;;;we
 2Sam;2 Samuel;14;14;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";2/h4191;4191;must
@@ -6251,9 +6272,10 @@
 2Sam;2 Samuel;14;14;DBY90;en;reference;"Particle ; Particle: Relative";7/h0834;834;which
 2Sam;2 Samuel;14;14;DBY90;en;reference;"Particle ; Particle: Negative";8/h3808;3808;cannot
 2Sam;2 Samuel;14;14;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Plural";9/h0622;622;"be gathered up again;"
-2Sam;2 Samuel;14;14;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";10/h3808;3808;and
+2Sam;2 Samuel;14;14;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;14;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";12/h0430;430;God
-2Sam;2 Samuel;14;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";11/h5375;5375;has not taken away
+2Sam;2 Samuel;14;14;DBY90;en;texte_brut;;;;has not
+2Sam;2 Samuel;14;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";11/h5375;5375;taken away
 2Sam;2 Samuel;14;14;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";13/h5315;5315;his life,
 2Sam;2 Samuel;14;14;DBY90;en;texte_brut;;;;but
 2Sam;2 Samuel;14;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";14/h2803;2803;devises
@@ -6261,11 +6283,11 @@
 2Sam;2 Samuel;14;14;DBY90;en;texte_brut;;;;that
 2Sam;2 Samuel;14;14;DBY90;en;texte_brut;;;;the
 2Sam;2 Samuel;14;14;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";19/h5080;5080;banished
-2Sam;2 Samuel;14;14;DBY90;en;texte_brut;;;;one
+2Sam;2 Samuel;14;14;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";18/h4480;4480;one
 2Sam;2 Samuel;14;14;DBY90;en;texte_brut;;;;be
 2Sam;2 Samuel;14;14;DBY90;en;reference;"Conjunction ; Preposition";16/h1115;1115;not
 2Sam;2 Samuel;14;14;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";17/h5080;5080;expelled
-2Sam;2 Samuel;14;14;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";18/h4480;4480;from him.
+2Sam;2 Samuel;14;14;DBY90;en;texte_brut;;;;from him.
 2Sam;2 Samuel;14;15;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;14;15;DBY90;en;reference;"Adverb ; Conjunction";1/h6258;6258;now
 2Sam;2 Samuel;14;15;DBY90;en;reference;"Particle ; Particle: Relative";2/h0834;834;that
@@ -6376,8 +6398,7 @@
 2Sam;2 Samuel;14;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";13/h0113;113;my lord,
 2Sam;2 Samuel;14;19;DBY90;en;texte_brut;;;;O
 2Sam;2 Samuel;14;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h4428;4428;king,
-2Sam;2 Samuel;14;19;DBY90;en;reference;"Particle ; Particle: Affirmation";16/h0786;786;there
-2Sam;2 Samuel;14;19;DBY90;en;texte_brut;;;;is no
+2Sam;2 Samuel;14;19;DBY90;en;texte_brut;;;;there is no
 2Sam;2 Samuel;14;19;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";17/h3231;3231;turning to the right hand
 2Sam;2 Samuel;14;19;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Hiphil Infinitive Construct";18/h8041;8041;or to the left
 2Sam;2 Samuel;14;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";19/h3605;3605;from aught
@@ -6401,8 +6422,7 @@
 2Sam;2 Samuel;14;20;DBY90;en;texte_brut;;;;in order
 2Sam;2 Samuel;14;20;DBY90;en;reference;Preposition;1/h5668;5668;to
 2Sam;2 Samuel;14;20;DBY90;en;reference;"Verb ; Verb: Piel Infinitive Construct";2/h5437;5437;turn
-2Sam;2 Samuel;14;20;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";3/h6440;6440;the
-2Sam;2 Samuel;14;20;DBY90;en;texte_brut;;;;appearance
+2Sam;2 Samuel;14;20;DBY90;en;texte_brut;;;;the appearance
 2Sam;2 Samuel;14;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h1697;1697;of the thing
 2Sam;2 Samuel;14;20;DBY90;en;texte_brut;;;;has
 2Sam;2 Samuel;14;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";6/h5650;5650;thy servant
@@ -6846,8 +6866,7 @@
 2Sam;2 Samuel;15;10;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;15;10;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0053;53;Absalom
 2Sam;2 Samuel;15;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7971;7971;sent
-2Sam;2 Samuel;15;10;DBY90;en;texte_brut;;;;emissaries into
-2Sam;2 Samuel;15;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h3605;3605;all
+2Sam;2 Samuel;15;10;DBY90;en;texte_brut;;;;emissaries into all
 2Sam;2 Samuel;15;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";5/h7626;7626;the tribes
 2Sam;2 Samuel;15;10;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3478;3478;of Israel,
 2Sam;2 Samuel;15;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";7/h0559;559;saying,
@@ -6869,9 +6888,9 @@
 2Sam;2 Samuel;15;11;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Plural Absolute";7/h7121;7121;"invited;"
 2Sam;2 Samuel;15;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Absolute";8/h1980;1980;and they went
 2Sam;2 Samuel;15;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";9/h8537;8537;in their simplicity,
-2Sam;2 Samuel;15;11;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";10/h3808;3808;and
+2Sam;2 Samuel;15;11;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;15;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";11/h3045;3045;they knew
-2Sam;2 Samuel;15;11;DBY90;en;texte_brut;;;;nothing.
+2Sam;2 Samuel;15;11;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";10/h3808;3808;nothing.
 2Sam;2 Samuel;15;12;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;15;12;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0053;53;Absalom
 2Sam;2 Samuel;15;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7971;7971;sent
@@ -6886,18 +6905,19 @@
 2Sam;2 Samuel;15;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";10/h2077;2077;sacrifices.
 2Sam;2 Samuel;15;12;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;15;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";12/h7195;7195;the conspiracy
-2Sam;2 Samuel;15;12;DBY90;en;texte_brut;;;;"gathered strength;"
-2Sam;2 Samuel;15;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h1961;1961;and
+2Sam;2 Samuel;15;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h1961;1961;gathered
+2Sam;2 Samuel;15;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";13/h0533;533;"strength; and"
 2Sam;2 Samuel;15;12;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h5971;5971;the people
 2Sam;2 Samuel;15;12;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Absolute";16/h7227;7227;increased
 2Sam;2 Samuel;15;12;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";15/h1980;1980;continually
 2Sam;2 Samuel;15;12;DBY90;en;reference;Preposition;17/h0854;854;with
 2Sam;2 Samuel;15;12;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h0053;53;Absalom.
 2Sam;2 Samuel;15;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0935;935;And there came
-2Sam;2 Samuel;15;13;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Singular Absolute";2/h5046;5046;one
+2Sam;2 Samuel;15;13;DBY90;en;texte_brut;;;;one
 2Sam;2 Samuel;15;13;DBY90;en;reference;Preposition;3/h0413;413;to
 2Sam;2 Samuel;15;13;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h1732;1732;David
-2Sam;2 Samuel;15;13;DBY90;en;texte_brut;;;;who reported
+2Sam;2 Samuel;15;13;DBY90;en;texte_brut;;;;who
+2Sam;2 Samuel;15;13;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Singular Absolute";2/h5046;5046;reported
 2Sam;2 Samuel;15;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";5/h0559;559;saying,
 2Sam;2 Samuel;15;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h3820;3820;The hearts
 2Sam;2 Samuel;15;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h0376;376;of the men
@@ -6969,7 +6989,8 @@
 2Sam;2 Samuel;15;17;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";3/h3605;3605;and all
 2Sam;2 Samuel;15;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h5971;5971;the people
 2Sam;2 Samuel;15;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h7272;7272;after him,
-2Sam;2 Samuel;15;17;DBY90;en;texte_brut;;;;and stayed at the remote house.
+2Sam;2 Samuel;15;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";6/h5975;5975;and stayed
+2Sam;2 Samuel;15;17;DBY90;en;texte_brut;;;;at the remote house.
 2Sam;2 Samuel;15;18;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";1/h3605;3605;And all
 2Sam;2 Samuel;15;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h5650;5650;his servants
 2Sam;2 Samuel;15;18;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";3/h5674;5674;passed
@@ -6992,10 +7013,10 @@
 2Sam;2 Samuel;15;18;DBY90;en;reference;Preposition;20/h5921;5921;over
 2Sam;2 Samuel;15;18;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";21/h6440;6440;before
 2Sam;2 Samuel;15;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";22/h4428;4428;the king.
-2Sam;2 Samuel;15;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And
+2Sam;2 Samuel;15;19;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;15;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4428;4428;the king
-2Sam;2 Samuel;15;19;DBY90;en;texte_brut;;;;said
-2Sam;2 Samuel;15;19;DBY90;en;reference;Preposition;3/h0413;413;to
+2Sam;2 Samuel;15;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
+2Sam;2 Samuel;15;19;DBY90;en;texte_brut;;;;to
 2Sam;2 Samuel;15;19;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h0863;863;Ittai
 2Sam;2 Samuel;15;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";5/h1663;1663;the Gittite,
 2Sam;2 Samuel;15;19;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";6/h4100;4100;Why
@@ -7014,7 +7035,9 @@
 2Sam;2 Samuel;15;19;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";17/h0859;859;thou
 2Sam;2 Samuel;15;19;DBY90;en;texte_brut;;;;art
 2Sam;2 Samuel;15;19;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";16/h5237;5237;a foreigner,
-2Sam;2 Samuel;15;19;DBY90;en;texte_brut;;;;and besides, thou hast emigrated to the place where thou
+2Sam;2 Samuel;15;19;DBY90;en;texte_brut;;;;and besides, thou hast emigrated to the place
+2Sam;2 Samuel;15;19;DBY90;en;reference;Preposition;3/h0413;413;where
+2Sam;2 Samuel;15;19;DBY90;en;texte_brut;;;;thou
 2Sam;2 Samuel;15;19;DBY90;en;mot_ajoute;;;;[dwellest].
 2Sam;2 Samuel;15;20;DBY90;en;texte_brut;;;;Thou
 2Sam;2 Samuel;15;20;DBY90;en;texte_brut;;;;didst
@@ -7314,10 +7337,9 @@
 2Sam;2 Samuel;15;35;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h6659;6659;Zadok
 2Sam;2 Samuel;15;35;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";5/h0054;54;and Abiathar
 2Sam;2 Samuel;15;35;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";6/h3548;3548;the priests?
-2Sam;2 Samuel;15;35;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";7/h1961;1961;and it shall be,
+2Sam;2 Samuel;15;35;DBY90;en;texte_brut;;;;and it shall be,
 2Sam;2 Samuel;15;35;DBY90;en;mot_ajoute;;;;[that]
-2Sam;2 Samuel;15;35;DBY90;en;texte_brut;;;;whatsoever
-2Sam;2 Samuel;15;35;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h1697;1697, 3605;thing
+2Sam;2 Samuel;15;35;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h1697;1697, 3605;whatsoever thing
 2Sam;2 Samuel;15;35;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";10/h8085;8085;thou shalt hear
 2Sam;2 Samuel;15;35;DBY90;en;texte_brut;;;;out of
 2Sam;2 Samuel;15;35;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";12/h4428;4428;the king's
@@ -7438,9 +7460,9 @@
 2Sam;2 Samuel;16;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";17/h0589;589;me
 2Sam;2 Samuel;16;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";20/h4468;4468;the kingdom
 2Sam;2 Samuel;16;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";21/h0001;1;of my father.
-2Sam;2 Samuel;16;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And
+2Sam;2 Samuel;16;4;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;16;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4428;4428;the king
-2Sam;2 Samuel;16;4;DBY90;en;texte_brut;;;;said
+2Sam;2 Samuel;16;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 2Sam;2 Samuel;16;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h6717;6717;to Ziba,
 2Sam;2 Samuel;16;4;DBY90;en;reference;"Particle ; Particle: Demonstrative";4/h2009;2009;Behold,
 2Sam;2 Samuel;16;4;DBY90;en;texte_brut;;;;thine
@@ -7452,8 +7474,7 @@
 2Sam;2 Samuel;16;4;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;16;4;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h6717;6717;Ziba
 2Sam;2 Samuel;16;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h0559;559;said,
-2Sam;2 Samuel;16;4;DBY90;en;reference;"Verb ; Verb: Hishtaphel Perfect (qatal) First Person Common Singular";10/h7812;7812;I humbly bow
-2Sam;2 Samuel;16;4;DBY90;en;texte_brut;;;;myself:
+2Sam;2 Samuel;16;4;DBY90;en;reference;"Verb ; Verb: Hishtaphel Perfect (qatal) First Person Common Singular";10/h7812;7812;I humbly bow myself:
 2Sam;2 Samuel;16;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";11/h4672;4672;may I find
 2Sam;2 Samuel;16;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h2580;2580;favour
 2Sam;2 Samuel;16;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 2nd Person Masculine Singular";13/h5869;5869;in thy sight,
@@ -7531,20 +7552,21 @@
 2Sam;2 Samuel;16;8;DBY90;en;texte_brut;;;;art
 2Sam;2 Samuel;16;8;DBY90;en;mot_ajoute;;;;[taken]
 2Sam;2 Samuel;16;8;DBY90;en;texte_brut;;;;in
-2Sam;2 Samuel;16;8;DBY90;en;texte_brut;;;;thine own
+2Sam;2 Samuel;16;8;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";22/h0859;859;thine
+2Sam;2 Samuel;16;8;DBY90;en;texte_brut;;;;own
 2Sam;2 Samuel;16;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";18/h7451;7451;evil,
 2Sam;2 Samuel;16;8;DBY90;en;reference;Conjunction;19/h3588;3588;for
-2Sam;2 Samuel;16;8;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";22/h0859;859;thou
+2Sam;2 Samuel;16;8;DBY90;en;texte_brut;;;;thou
 2Sam;2 Samuel;16;8;DBY90;en;texte_brut;;;;art
 2Sam;2 Samuel;16;8;DBY90;en;texte_brut;;;;a
 2Sam;2 Samuel;16;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";20/h0376;376;man
 2Sam;2 Samuel;16;8;DBY90;en;texte_brut;;;;of
 2Sam;2 Samuel;16;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";21/h1818;1818;blood.
-2Sam;2 Samuel;16;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And
+2Sam;2 Samuel;16;9;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;16;9;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0052;52;Abishai
 2Sam;2 Samuel;16;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1121;1121;the son
 2Sam;2 Samuel;16;9;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h6870;6870;of Zeruiah
-2Sam;2 Samuel;16;9;DBY90;en;texte_brut;;;;said
+2Sam;2 Samuel;16;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 2Sam;2 Samuel;16;9;DBY90;en;reference;Preposition;5/h0413;413;to
 2Sam;2 Samuel;16;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h4428;4428;the king,
 2Sam;2 Samuel;16;9;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";7/h4100;4100;Why
@@ -7600,7 +7622,7 @@
 2Sam;2 Samuel;16;11;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";14/h5315;5315;my life:
 2Sam;2 Samuel;16;11;DBY90;en;reference;Conjunction;15/h3588;3588, 637;how much more
 2Sam;2 Samuel;16;11;DBY90;en;reference;Adverb;16/h6258;6258;now
-2Sam;2 Samuel;16;11;DBY90;en;reference;;;1145;a
+2Sam;2 Samuel;16;11;DBY90;en;texte_brut;;;;a
 2Sam;2 Samuel;16;11;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Singular Construct";17/h1145;1145;Benjaminite?
 2Sam;2 Samuel;16;11;DBY90;en;texte_brut;;;;let
 2Sam;2 Samuel;16;11;DBY90;en;texte_brut;;;;him
@@ -7695,9 +7717,10 @@
 2Sam;2 Samuel;16;17;DBY90;en;reference;Preposition;7/h0854;854;to
 2Sam;2 Samuel;16;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";8/h7453;7453;thy friend?
 2Sam;2 Samuel;16;17;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";9/h4100;4100;why
-2Sam;2 Samuel;16;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";11/h1980;1980;didst thou
+2Sam;2 Samuel;16;17;DBY90;en;texte_brut;;;;didst
+2Sam;2 Samuel;16;17;DBY90;en;texte_brut;;;;thou
 2Sam;2 Samuel;16;17;DBY90;en;reference;"Particle ; Particle: Negative";10/h3808;3808;not
-2Sam;2 Samuel;16;17;DBY90;en;texte_brut;;;;go
+2Sam;2 Samuel;16;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";11/h1980;1980;go
 2Sam;2 Samuel;16;17;DBY90;en;reference;Preposition;12/h0854;854;with
 2Sam;2 Samuel;16;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";13/h7453;7453;thy friend?
 2Sam;2 Samuel;16;18;DBY90;en;texte_brut;;;;And
@@ -7705,7 +7728,7 @@
 2Sam;2 Samuel;16;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 2Sam;2 Samuel;16;18;DBY90;en;reference;Preposition;3/h0413;413;to
 2Sam;2 Samuel;16;18;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h0053;53;Absalom,
-2Sam;2 Samuel;16;18;DBY90;en;reference;"Particle ; Particle: Negative";5/h3808;3808;"No;"
+2Sam;2 Samuel;16;18;DBY90;en;texte_brut;;;;"No;"
 2Sam;2 Samuel;16;18;DBY90;en;reference;Conjunction;6/h3588;3588;but
 2Sam;2 Samuel;16;18;DBY90;en;reference;"Particle ; Particle: Relative";7/h0834;834;whom
 2Sam;2 Samuel;16;18;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3068;3068;Jehovah,
@@ -7767,7 +7790,9 @@
 2Sam;2 Samuel;16;21;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3478;3478;Israel
 2Sam;2 Samuel;16;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";13/h8085;8085;shall hear
 2Sam;2 Samuel;16;21;DBY90;en;reference;Conjunction;16/h3588;3588;that
-2Sam;2 Samuel;16;21;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 2nd Person Masculine Singular";17/h0887;887;thou art become odious
+2Sam;2 Samuel;16;21;DBY90;en;texte_brut;;;;thou art
+2Sam;2 Samuel;16;21;DBY90;en;texte_brut;;;;become
+2Sam;2 Samuel;16;21;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 2nd Person Masculine Singular";17/h0887;887;odious
 2Sam;2 Samuel;16;21;DBY90;en;texte_brut;;;;with
 2Sam;2 Samuel;16;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";18/h0001;1;"thy father;"
 2Sam;2 Samuel;16;21;DBY90;en;texte_brut;;;;and
@@ -7867,7 +7892,9 @@
 2Sam;2 Samuel;17;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h7965;7965;in peace.
 2Sam;2 Samuel;17;4;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;17;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h1697;1697;the saying
-2Sam;2 Samuel;17;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3474;3474;was right in the
+2Sam;2 Samuel;17;4;DBY90;en;texte_brut;;;;was
+2Sam;2 Samuel;17;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3474;3474;right
+2Sam;2 Samuel;17;4;DBY90;en;texte_brut;;;;in the
 2Sam;2 Samuel;17;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct";3/h5869;5869;eyes
 2Sam;2 Samuel;17;4;DBY90;en;texte_brut;;;;of
 2Sam;2 Samuel;17;4;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h0053;53;Absalom,
@@ -7889,7 +7916,7 @@
 2Sam;2 Samuel;17;5;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;17;5;DBY90;en;texte_brut;;;;we will
 2Sam;2 Samuel;17;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Cohortative First Person Common Plural";8/h8085;8085;hear
-2Sam;2 Samuel;17;5;DBY90;en;reference;"Particle ; Particle: Affirmation";11/h1571;1571;also
+2Sam;2 Samuel;17;5;DBY90;en;texte_brut;;;;also
 2Sam;2 Samuel;17;5;DBY90;en;reference;"Particle ; Particle: Interrogative";9/h4100;4100;what
 2Sam;2 Samuel;17;5;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";12/h1931;1931;he
 2Sam;2 Samuel;17;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h6310;6310;says.
@@ -7923,7 +7950,8 @@
 2Sam;2 Samuel;17;7;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;that
 2Sam;2 Samuel;17;7;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h0302;302;Ahithophel
 2Sam;2 Samuel;17;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";9/h3289;3289;has given
-2Sam;2 Samuel;17;7;DBY90;en;texte_brut;;;;this time
+2Sam;2 Samuel;17;7;DBY90;en;texte_brut;;;;this
+2Sam;2 Samuel;17;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";11/h6471;6471;time
 2Sam;2 Samuel;17;7;DBY90;en;texte_brut;;;;is
 2Sam;2 Samuel;17;7;DBY90;en;reference;"Particle ; Particle: Negative";5/h3808;3808;not
 2Sam;2 Samuel;17;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";6/h2896;2896;good.
@@ -7939,10 +7967,9 @@
 2Sam;2 Samuel;17;8;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";10/h1992;1992;they
 2Sam;2 Samuel;17;8;DBY90;en;texte_brut;;;;are
 2Sam;2 Samuel;17;8;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";9/h1368;1368;mighty men,
-2Sam;2 Samuel;17;8;DBY90;en;texte_brut;;;;and
+2Sam;2 Samuel;17;8;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Construct";11/h4751;4751;and
 2Sam;2 Samuel;17;8;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";13/h1992;1992;they
-2Sam;2 Samuel;17;8;DBY90;en;texte_brut;;;;are
-2Sam;2 Samuel;17;8;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Construct";11/h4751;4751;of
+2Sam;2 Samuel;17;8;DBY90;en;texte_brut;;;;are of
 2Sam;2 Samuel;17;8;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";12/h5315;5315;exasperated spirit,
 2Sam;2 Samuel;17;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";14/h1677;1677;as a bear
 2Sam;2 Samuel;17;8;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";15/h7909;7909;robbed of her whelps
@@ -7965,7 +7992,7 @@
 2Sam;2 Samuel;17;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";6/h6354;6354;pit,
 2Sam;2 Samuel;17;9;DBY90;en;reference;Conjunction;7/h0176;176;or
 2Sam;2 Samuel;17;9;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Masculine Singular Construct";8/h0259;259;some
-2Sam;2 Samuel;17;9;DBY90;en;texte_brut;;;;such
+2Sam;2 Samuel;17;9;DBY90;en;reference;"Particle ; Particle: Relative";19/h0834;834;such
 2Sam;2 Samuel;17;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";9/h4725;4725;"place;"
 2Sam;2 Samuel;17;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";10/h1961;1961;and it will come to pass,
 2Sam;2 Samuel;17;9;DBY90;en;texte_brut;;;;when
@@ -7978,14 +8005,14 @@
 2Sam;2 Samuel;17;9;DBY90;en;texte_brut;;;;There has been
 2Sam;2 Samuel;17;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";17/h4046;4046;slaughter
 2Sam;2 Samuel;17;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";18/h5971;5971;among the people
-2Sam;2 Samuel;17;9;DBY90;en;reference;"Particle ; Particle: Relative";19/h0834;834;that
+2Sam;2 Samuel;17;9;DBY90;en;texte_brut;;;;that
 2Sam;2 Samuel;17;9;DBY90;en;reference;Preposition;20/h0310;310;follow
 2Sam;2 Samuel;17;9;DBY90;en;reference;"Noun ; Noun: Proper Name";21/h0053;53;Absalom,
 2Sam;2 Samuel;17;10;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;17;10;DBY90;en;reference;Adverb;2/h1571;1571;even
 2Sam;2 Samuel;17;10;DBY90;en;texte_brut;;;;the
 2Sam;2 Samuel;17;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h2428;2428, 1121;valiant
-2Sam;2 Samuel;17;10;DBY90;en;texte_brut;;;;man
+2Sam;2 Samuel;17;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h3605;3605;man
 2Sam;2 Samuel;17;10;DBY90;en;reference;"Particle ; Particle: Relative";4/h0834;834;whose
 2Sam;2 Samuel;17;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h3820;3820;heart
 2Sam;2 Samuel;17;10;DBY90;en;texte_brut;;;;is
@@ -7995,7 +8022,7 @@
 2Sam;2 Samuel;17;10;DBY90;en;reference;"Verb ; Verb: Niphal Infinitive Absolute";8/h4549;4549;utterly
 2Sam;2 Samuel;17;10;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h4549;4549;"melt;"
 2Sam;2 Samuel;17;10;DBY90;en;reference;Conjunction;10/h3588;3588;for
-2Sam;2 Samuel;17;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h3605;3605;all
+2Sam;2 Samuel;17;10;DBY90;en;texte_brut;;;;all
 2Sam;2 Samuel;17;10;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3478;3478;Israel
 2Sam;2 Samuel;17;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";11/h3045;3045;knows
 2Sam;2 Samuel;17;10;DBY90;en;reference;Conjunction;14/h3588;3588;that
@@ -8059,7 +8086,7 @@
 2Sam;2 Samuel;17;12;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";15/h3498;3498;be left
 2Sam;2 Samuel;17;12;DBY90;en;reference;"Particle ; Particle: Affirmation";20/h1571;1571;so much as
 2Sam;2 Samuel;17;12;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";21/h0259;259;one.
-2Sam;2 Samuel;17;13;DBY90;en;reference;Conjunction;1/h0518;518;And if
+2Sam;2 Samuel;17;13;DBY90;en;texte_brut;;;;And if
 2Sam;2 Samuel;17;13;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";4/h0622;622;he withdraw
 2Sam;2 Samuel;17;13;DBY90;en;reference;Preposition;2/h0413;413;into
 2Sam;2 Samuel;17;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";3/h5892;5892;a city,
@@ -8158,9 +8185,9 @@
 2Sam;2 Samuel;17;17;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";2/h0290;290;and Ahimaaz
 2Sam;2 Samuel;17;17;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";3/h5975;5975;stayed
 2Sam;2 Samuel;17;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h5883;5883, 5883;"by En-rogel;"
-2Sam;2 Samuel;17;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";16/h7200;7200;and
+2Sam;2 Samuel;17;17;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;17;17;DBY90;en;texte_brut;;;;the
-2Sam;2 Samuel;17;17;DBY90;en;texte_brut;;;;maid
+2Sam;2 Samuel;17;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";6/h8198;8198;maid
 2Sam;2 Samuel;17;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Feminine Singular";5/h1980;1980;went
 2Sam;2 Samuel;17;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) 3rd Person Feminine Singular";7/h5046;5046;and told
 2Sam;2 Samuel;17;17;DBY90;en;texte_brut;;;;"them;"
@@ -8169,7 +8196,9 @@
 2Sam;2 Samuel;17;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) 3rd Person Common Plural";10/h5046;5046;and told
 2Sam;2 Samuel;17;17;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";11/h4428;4428;king
 2Sam;2 Samuel;17;17;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h1732;1732;David,
-2Sam;2 Samuel;17;17;DBY90;en;texte_brut;;;;for they might not be seen to
+2Sam;2 Samuel;17;17;DBY90;en;texte_brut;;;;for they might not be
+2Sam;2 Samuel;17;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";16/h7200;7200;seen
+2Sam;2 Samuel;17;17;DBY90;en;texte_brut;;;;to
 2Sam;2 Samuel;17;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";17/h0935;935;come
 2Sam;2 Samuel;17;17;DBY90;en;texte_brut;;;;into the
 2Sam;2 Samuel;17;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute ; Suffix: Directional He";18/h5892;5892;city.
@@ -8197,7 +8226,7 @@
 2Sam;2 Samuel;17;18;DBY90;en;texte_brut;;;;had
 2Sam;2 Samuel;17;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";14/h0875;875;a well
 2Sam;2 Samuel;17;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";15/h2691;2691;"in his court;"
-2Sam;2 Samuel;17;18;DBY90;en;reference;Adverb;17/h8033;8033;and
+2Sam;2 Samuel;17;18;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;17;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";16/h3381;3381;they went down
 2Sam;2 Samuel;17;18;DBY90;en;texte_brut;;;;there.
 2Sam;2 Samuel;17;19;DBY90;en;texte_brut;;;;And
@@ -8210,8 +8239,7 @@
 2Sam;2 Samuel;17;19;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";6/h6440;6440;mouth,
 2Sam;2 Samuel;17;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";8/h7849;7849;and spread
 2Sam;2 Samuel;17;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";10/h7383;7383;ground corn
-2Sam;2 Samuel;17;19;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";9/h5921;5921;on
-2Sam;2 Samuel;17;19;DBY90;en;texte_brut;;;;"it;"
+2Sam;2 Samuel;17;19;DBY90;en;texte_brut;;;;"on it;"
 2Sam;2 Samuel;17;19;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;17;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h1697;1697;the thing
 2Sam;2 Samuel;17;19;DBY90;en;texte_brut;;;;was
@@ -8311,7 +8339,8 @@
 2Sam;2 Samuel;17;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h1004;1004;his house,
 2Sam;2 Samuel;17;23;DBY90;en;reference;Preposition;13/h0413;413;to
 2Sam;2 Samuel;17;23;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h5892;5892;his city,
-2Sam;2 Samuel;17;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";15/h6680;6680;and gave charge to
+2Sam;2 Samuel;17;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";15/h6680;6680;and gave charge
+2Sam;2 Samuel;17;23;DBY90;en;texte_brut;;;;to
 2Sam;2 Samuel;17;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";16/h1004;1004;his household,
 2Sam;2 Samuel;17;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";17/h2614;2614;and hanged himself,
 2Sam;2 Samuel;17;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";18/h4191;4191;"and he died;"
@@ -8346,8 +8375,7 @@
 2Sam;2 Samuel;17;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h0376;376;a man
 2Sam;2 Samuel;17;25;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h8034;8034;whose name
 2Sam;2 Samuel;17;25;DBY90;en;texte_brut;;;;was
-2Sam;2 Samuel;17;25;DBY90;en;texte_brut;;;;Jithra
-2Sam;2 Samuel;17;25;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h3501;3501;the
+2Sam;2 Samuel;17;25;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h3501;3501;Jithra the
 2Sam;2 Samuel;17;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";13/h3481;3481;Israelite,
 2Sam;2 Samuel;17;25;DBY90;en;reference;"Particle ; Particle: Relative";14/h0834;834;that
 2Sam;2 Samuel;17;25;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";15/h0935;935;went in
@@ -8470,7 +8498,9 @@
 2Sam;2 Samuel;18;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";4/h3318;3318;go forth,
 2Sam;2 Samuel;18;3;DBY90;en;reference;Conjunction;5/h3588;3588;for
 2Sam;2 Samuel;18;3;DBY90;en;reference;Conjunction;6/h0518;518;if
-2Sam;2 Samuel;18;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";7/h5127;5127, 5127;we should in any case flee,
+2Sam;2 Samuel;18;3;DBY90;en;texte_brut;;;;we should in
+2Sam;2 Samuel;18;3;DBY90;en;reference;Conjunction;26/h3588;3588;any
+2Sam;2 Samuel;18;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";7/h5127;5127, 5127;case flee,
 2Sam;2 Samuel;18;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";9/h7760;7760;they will
 2Sam;2 Samuel;18;3;DBY90;en;reference;"Particle ; Particle: Negative";8/h3808;3808;not
 2Sam;2 Samuel;18;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h3820;3820;care
@@ -8491,7 +8521,7 @@
 2Sam;2 Samuel;18;3;DBY90;en;reference;"Adverb ; Conjunction";24/h6258;6258;and now
 2Sam;2 Samuel;18;3;DBY90;en;texte_brut;;;;it is
 2Sam;2 Samuel;18;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";25/h2896;2896;better
-2Sam;2 Samuel;18;3;DBY90;en;reference;Conjunction;26/h3588;3588;that
+2Sam;2 Samuel;18;3;DBY90;en;texte_brut;;;;that
 2Sam;2 Samuel;18;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";27/h1961;1961;thou
 2Sam;2 Samuel;18;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";29/h5826;5826;succour
 2Sam;2 Samuel;18;3;DBY90;en;texte_brut;;;;us
@@ -8501,7 +8531,10 @@
 2Sam;2 Samuel;18;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 2Sam;2 Samuel;18;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";2/h0413;413;to them,
 2Sam;2 Samuel;18;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";7/h6213;6213;I will do
-2Sam;2 Samuel;18;4;DBY90;en;texte_brut;;;;what is good in your sight.
+2Sam;2 Samuel;18;4;DBY90;en;texte_brut;;;;what is
+2Sam;2 Samuel;18;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";5/h3190;3190;good
+2Sam;2 Samuel;18;4;DBY90;en;texte_brut;;;;in your
+2Sam;2 Samuel;18;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 2nd Person Masculine Plural";6/h5869;5869;sight.
 2Sam;2 Samuel;18;4;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;18;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h4428;4428;the king
 2Sam;2 Samuel;18;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h5975;5975;stood
@@ -8548,7 +8581,7 @@
 2Sam;2 Samuel;18;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";6/h1961;1961;was
 2Sam;2 Samuel;18;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";8/h3293;3293;in the forest
 2Sam;2 Samuel;18;6;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h0669;669;of Ephraim.
-2Sam;2 Samuel;18;7;DBY90;en;reference;Adverb;2/h8033;8033;And
+2Sam;2 Samuel;18;7;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;18;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h5971;5971;the people
 2Sam;2 Samuel;18;7;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3478;3478;of Israel
 2Sam;2 Samuel;18;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5062;5062;were routed
@@ -8692,7 +8725,7 @@
 2Sam;2 Samuel;18;12;DBY90;en;texte_brut;;;;of
 2Sam;2 Samuel;18;12;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";30/h5288;5288;the young man
 2Sam;2 Samuel;18;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";31/h0053;53;Absalom.
-2Sam;2 Samuel;18;13;DBY90;en;reference;Conjunction;1/h0176;176;Or
+2Sam;2 Samuel;18;13;DBY90;en;texte_brut;;;;Or
 2Sam;2 Samuel;18;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";2/h6213;6213;I should have acted
 2Sam;2 Samuel;18;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h8267;8267;falsely
 2Sam;2 Samuel;18;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";3/h5315;5315;against mine own life,
@@ -8750,8 +8783,7 @@
 2Sam;2 Samuel;18;16;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3478;3478;"Israel;"
 2Sam;2 Samuel;18;16;DBY90;en;reference;Conjunction;9/h3588;3588;for
 2Sam;2 Samuel;18;16;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3097;3097;Joab
-2Sam;2 Samuel;18;16;DBY90;en;texte_brut;;;;kept
-2Sam;2 Samuel;18;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";10/h2820;2820;back
+2Sam;2 Samuel;18;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";10/h2820;2820;kept back
 2Sam;2 Samuel;18;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";12/h5971;5971;the people.
 2Sam;2 Samuel;18;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h3947;3947;And they took
 2Sam;2 Samuel;18;17;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0053;53;Absalom,
@@ -8806,20 +8838,18 @@
 2Sam;2 Samuel;18;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";25/h3117;3117;day,
 2Sam;2 Samuel;18;18;DBY90;en;reference;"Noun ; Noun: Proper Name";23/h0053;53;Absalom's
 2Sam;2 Samuel;18;18;DBY90;en;texte_brut;;;;memorial.
-2Sam;2 Samuel;18;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h0559;559;And
+2Sam;2 Samuel;18;19;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;18;19;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h0290;290;Ahimaaz
 2Sam;2 Samuel;18;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h1121;1121;the son
 2Sam;2 Samuel;18;19;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h6659;6659;of Zadok
-2Sam;2 Samuel;18;19;DBY90;en;texte_brut;;;;said,
+2Sam;2 Samuel;18;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h0559;559;said,
 2Sam;2 Samuel;18;19;DBY90;en;texte_brut;;;;Let me
 2Sam;2 Samuel;18;19;DBY90;en;reference;"Verb ; Verb: Qal Cohortative First Person Common Singular";5/h7323;7323;run,
 2Sam;2 Samuel;18;19;DBY90;en;texte_brut;;;;I
 2Sam;2 Samuel;18;19;DBY90;en;reference;"Particle ; Particle: Interjection";6/h4994;4994;pray,
 2Sam;2 Samuel;18;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Cohortative First Person Common Singular";7/h1319;1319;and carry
 2Sam;2 Samuel;18;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h4428;4428;the king
-2Sam;2 Samuel;18;19;DBY90;en;texte_brut;;;;the
-2Sam;2 Samuel;18;19;DBY90;en;texte_brut;;;;news
-2Sam;2 Samuel;18;19;DBY90;en;reference;Conjunction;9/h3588;3588;that
+2Sam;2 Samuel;18;19;DBY90;en;texte_brut;;;;the news that
 2Sam;2 Samuel;18;19;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3068;3068;Jehovah
 2Sam;2 Samuel;18;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";10/h8199;8199;has avenged him
 2Sam;2 Samuel;18;19;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h0341;341, 3027;of his enemies.
@@ -8833,9 +8863,7 @@
 2Sam;2 Samuel;18;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h1309;1309;be a bearer of news
 2Sam;2 Samuel;18;20;DBY90;en;texte_brut;;;;to-day,
 2Sam;2 Samuel;18;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential Perfect (weqatal) 2nd Person Masculine Singular";8/h1319;1319;but thou shalt
-2Sam;2 Samuel;18;20;DBY90;en;texte_brut;;;;carry
-2Sam;2 Samuel;18;20;DBY90;en;texte_brut;;;;the
-2Sam;2 Samuel;18;20;DBY90;en;texte_brut;;;;news
+2Sam;2 Samuel;18;20;DBY90;en;texte_brut;;;;carry the news
 2Sam;2 Samuel;18;20;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";10/h0312;312;another
 2Sam;2 Samuel;18;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";9/h3117;3117;"day;"
 2Sam;2 Samuel;18;20;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h3117;3117;but
@@ -8862,18 +8890,17 @@
 2Sam;2 Samuel;18;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h7812;7812;bowed himself
 2Sam;2 Samuel;18;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";11/h3097;3097;to Joab,
 2Sam;2 Samuel;18;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";12/h7323;7323;and ran.
-2Sam;2 Samuel;18;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h0559;559;And
+2Sam;2 Samuel;18;22;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;18;22;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h0290;290;Ahimaaz
 2Sam;2 Samuel;18;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h1121;1121;the son
 2Sam;2 Samuel;18;22;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h6659;6659;of Zadok
-2Sam;2 Samuel;18;22;DBY90;en;texte_brut;;;;said
+2Sam;2 Samuel;18;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h0559;559;said
 2Sam;2 Samuel;18;22;DBY90;en;reference;Adverb;2/h5750;5750;yet
 2Sam;2 Samuel;18;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3254;3254;again
 2Sam;2 Samuel;18;22;DBY90;en;reference;Preposition;7/h0413;413;to
 2Sam;2 Samuel;18;22;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3097;3097;Joab,
 2Sam;2 Samuel;18;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Jussive 3rd Person Masculine Singular";9/h1961;1961;Come
-2Sam;2 Samuel;18;22;DBY90;en;reference;"Particle ; Particle: Interrogative";10/h4100;4100;what
-2Sam;2 Samuel;18;22;DBY90;en;texte_brut;;;;may,
+2Sam;2 Samuel;18;22;DBY90;en;texte_brut;;;;what may,
 2Sam;2 Samuel;18;22;DBY90;en;texte_brut;;;;let
 2Sam;2 Samuel;18;22;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";14/h0589;589;me,
 2Sam;2 Samuel;18;22;DBY90;en;reference;"Particle ; Particle: Interjection";12/h4994;4994;I pray thee,
@@ -8897,9 +8924,8 @@
 2Sam;2 Samuel;18;22;DBY90;en;texte_brut;;;;suited
 2Sam;2 Samuel;18;22;DBY90;en;mot_ajoute;;;;[to thee]?
 2Sam;2 Samuel;18;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Jussive 3rd Person Masculine Singular";1/h1961;1961;–But,
-2Sam;2 Samuel;18;23;DBY90;en;texte_brut;;;;come
-2Sam;2 Samuel;18;23;DBY90;en;reference;"Particle ; Particle: Interrogative";2/h4100;4100;what
-2Sam;2 Samuel;18;23;DBY90;en;texte_brut;;;;may,
+2Sam;2 Samuel;18;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";10/h5674;5674;come
+2Sam;2 Samuel;18;23;DBY90;en;texte_brut;;;;what may,
 2Sam;2 Samuel;18;23;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";3/h7323;7323;let me run.
 2Sam;2 Samuel;18;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h0559;559;And he said
 2Sam;2 Samuel;18;23;DBY90;en;texte_brut;;;;to him,
@@ -8909,7 +8935,8 @@
 2Sam;2 Samuel;18;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h7323;7323;ran
 2Sam;2 Samuel;18;23;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";8/h1870;1870;by the way
 2Sam;2 Samuel;18;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";9/h3603;3603;of the plain,
-2Sam;2 Samuel;18;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";10/h5674;5674;and outstripped the
+2Sam;2 Samuel;18;23;DBY90;en;texte_brut;;;;and
+2Sam;2 Samuel;18;23;DBY90;en;texte_brut;;;;outstripped the
 2Sam;2 Samuel;18;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";11/h3569;3569;Cushite.
 2Sam;2 Samuel;18;24;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h1732;1732;And David
 2Sam;2 Samuel;18;24;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";2/h3427;3427;sat
@@ -8973,9 +9000,7 @@
 2Sam;2 Samuel;18;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";15/h0559;559;said,
 2Sam;2 Samuel;18;26;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";18/h2088;2088;He
 2Sam;2 Samuel;18;26;DBY90;en;reference;"Particle ; Particle: Affirmation";17/h1571;1571;also
-2Sam;2 Samuel;18;26;DBY90;en;texte_brut;;;;is a bearer
-2Sam;2 Samuel;18;26;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";19/h1319;1319;of
-2Sam;2 Samuel;18;26;DBY90;en;texte_brut;;;;news.
+2Sam;2 Samuel;18;26;DBY90;en;texte_brut;;;;is a bearer of news.
 2Sam;2 Samuel;18;27;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;18;27;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";2/h6822;6822;the watchman
 2Sam;2 Samuel;18;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said,
@@ -9027,8 +9052,10 @@
 2Sam;2 Samuel;18;29;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;18;29;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4428;4428;the king
 2Sam;2 Samuel;18;29;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said,
-2Sam;2 Samuel;18;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h7965;7965;Is
-2Sam;2 Samuel;18;29;DBY90;en;texte_brut;;;;it well with
+2Sam;2 Samuel;18;29;DBY90;en;texte_brut;;;;Is
+2Sam;2 Samuel;18;29;DBY90;en;texte_brut;;;;it
+2Sam;2 Samuel;18;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h7965;7965;well
+2Sam;2 Samuel;18;29;DBY90;en;texte_brut;;;;with
 2Sam;2 Samuel;18;29;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";4/h5288;5288;the young man
 2Sam;2 Samuel;18;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h0053;53;Absalom?
 2Sam;2 Samuel;18;29;DBY90;en;texte_brut;;;;And
@@ -9038,7 +9065,7 @@
 2Sam;2 Samuel;18;29;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";8/h7200;7200;saw
 2Sam;2 Samuel;18;29;DBY90;en;texte_brut;;;;a
 2Sam;2 Samuel;18;29;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";10/h1419;1419;great
-2Sam;2 Samuel;18;29;DBY90;en;texte_brut;;;;tumult
+2Sam;2 Samuel;18;29;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h1995;1995;tumult
 2Sam;2 Samuel;18;29;DBY90;en;texte_brut;;;;when
 2Sam;2 Samuel;18;29;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3097;3097;Joab
 2Sam;2 Samuel;18;29;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";11/h7971;7971;sent
@@ -9088,8 +9115,10 @@
 2Sam;2 Samuel;18;32;DBY90;en;reference;Preposition;3/h0413;413;to
 2Sam;2 Samuel;18;32;DBY90;en;texte_brut;;;;the
 2Sam;2 Samuel;18;32;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";4/h3569;3569;Cushite,
-2Sam;2 Samuel;18;32;DBY90;en;reference;"Noun ; Particle: Interrogative ; Noun: Common Masculine Singular Absolute";5/h7965;7965;Is
-2Sam;2 Samuel;18;32;DBY90;en;texte_brut;;;;it well with
+2Sam;2 Samuel;18;32;DBY90;en;texte_brut;;;;Is
+2Sam;2 Samuel;18;32;DBY90;en;texte_brut;;;;it
+2Sam;2 Samuel;18;32;DBY90;en;reference;"Noun ; Particle: Interrogative ; Noun: Common Masculine Singular Absolute";5/h7965;7965;well
+2Sam;2 Samuel;18;32;DBY90;en;texte_brut;;;;with
 2Sam;2 Samuel;18;32;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";6/h5288;5288;the young man
 2Sam;2 Samuel;18;32;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";7/h0053;53;Absalom?
 2Sam;2 Samuel;18;32;DBY90;en;texte_brut;;;;And
@@ -9172,8 +9201,9 @@
 2Sam;2 Samuel;19;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h5971;5971;people
 2Sam;2 Samuel;19;3;DBY90;en;reference;"Verb ; Verb: Hithpael Imperfect (yiqtol) 3rd Person Masculine Singular";8/h1589;1589;steal away
 2Sam;2 Samuel;19;3;DBY90;en;texte_brut;;;;when
-2Sam;2 Samuel;19;3;DBY90;en;texte_brut;;;;ashamed
-2Sam;2 Samuel;19;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";11/h5127;5127;of fleeing
+2Sam;2 Samuel;19;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Participle Passive Masculine Plural Absolute";10/h3637;3637;ashamed
+2Sam;2 Samuel;19;3;DBY90;en;texte_brut;;;;of
+2Sam;2 Samuel;19;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";11/h5127;5127;fleeing
 2Sam;2 Samuel;19;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";12/h4421;4421;in battle.
 2Sam;2 Samuel;19;4;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;19;4;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";1/h4428;4428;the king
@@ -9215,7 +9245,8 @@
 2Sam;2 Samuel;19;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Singular Construct";21/h5315;5315;and the lives
 2Sam;2 Samuel;19;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";22/h6370;6370;"of thy concubines;"
 2Sam;2 Samuel;19;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";1/h0157;157;in that thou lovest
-2Sam;2 Samuel;19;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h8130;8130;them that hate thee,
+2Sam;2 Samuel;19;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h8130;8130;them that hate
+2Sam;2 Samuel;19;6;DBY90;en;texte_brut;;;;thee,
 2Sam;2 Samuel;19;6;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Infinitive Construct";3/h8130;8130;and hatest
 2Sam;2 Samuel;19;6;DBY90;en;texte_brut;;;;those
 2Sam;2 Samuel;19;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";4/h0157;157;that love
@@ -9290,7 +9321,8 @@
 2Sam;2 Samuel;19;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";8/h0559;559;saying,
 2Sam;2 Samuel;19;8;DBY90;en;reference;"Particle ; Particle: Demonstrative";9/h2009;2009;Behold,
 2Sam;2 Samuel;19;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";10/h4428;4428;the king
-2Sam;2 Samuel;19;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";11/h3427;3427;is sitting
+2Sam;2 Samuel;19;8;DBY90;en;texte_brut;;;;is
+2Sam;2 Samuel;19;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";11/h3427;3427;sitting
 2Sam;2 Samuel;19;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";12/h8179;8179;in the gate.
 2Sam;2 Samuel;19;8;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;19;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3605;3605;all
@@ -9485,7 +9517,7 @@
 2Sam;2 Samuel;19;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";17/h4428;4428;the king.
 2Sam;2 Samuel;19;18;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;19;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";2/h5679;5679;a ferry boat
-2Sam;2 Samuel;19;18;DBY90;en;texte_brut;;;;passed
+2Sam;2 Samuel;19;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";15/h5674;5674;passed
 2Sam;2 Samuel;19;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";3/h5674;5674;to and fro to carry over
 2Sam;2 Samuel;19;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h4428;4428;the king's
 2Sam;2 Samuel;19;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h1004;1004;household,
@@ -9500,7 +9532,8 @@
 2Sam;2 Samuel;19;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h4428;4428;the king
 2Sam;2 Samuel;19;18;DBY90;en;texte_brut;;;;as he was
 2Sam;2 Samuel;19;18;DBY90;en;mot_ajoute;;;;[just]
-2Sam;2 Samuel;19;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";15/h5674;5674;crossing over
+2Sam;2 Samuel;19;18;DBY90;en;texte_brut;;;;crossing
+2Sam;2 Samuel;19;18;DBY90;en;texte_brut;;;;over
 2Sam;2 Samuel;19;18;DBY90;en;texte_brut;;;;the
 2Sam;2 Samuel;19;18;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Proper Name";16/h3383;3383;Jordan.
 2Sam;2 Samuel;19;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And he said
@@ -9727,7 +9760,7 @@
 2Sam;2 Samuel;19;30;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h4428;4428;the king,
 2Sam;2 Samuel;19;30;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";7/h3947;3947;Let him even take
 2Sam;2 Samuel;19;30;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h3605;3605;all,
-2Sam;2 Samuel;19;30;DBY90;en;texte_brut;;;;since
+2Sam;2 Samuel;19;30;DBY90;en;reference;Preposition;8/h0310;310;since
 2Sam;2 Samuel;19;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";11/h0113;113;my lord
 2Sam;2 Samuel;19;30;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";12/h4428;4428;the king
 2Sam;2 Samuel;19;30;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";10/h0935;935;is come again
@@ -9784,8 +9817,8 @@
 2Sam;2 Samuel;19;34;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 2Sam;2 Samuel;19;34;DBY90;en;reference;Preposition;3/h0413;413;to
 2Sam;2 Samuel;19;34;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h4428;4428;the king,
-2Sam;2 Samuel;19;34;DBY90;en;texte_brut;;;;How
-2Sam;2 Samuel;19;34;DBY90;en;texte_brut;;;;many are
+2Sam;2 Samuel;19;34;DBY90;en;texte_brut;;;;How many
+2Sam;2 Samuel;19;34;DBY90;en;texte_brut;;;;are
 2Sam;2 Samuel;19;34;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";5/h4100;4100, 3117;the days
 2Sam;2 Samuel;19;34;DBY90;en;texte_brut;;;;of the years of
 2Sam;2 Samuel;19;34;DBY90;en;texte_brut;;;;my
@@ -10030,8 +10063,7 @@
 2Sam;2 Samuel;20;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";20/h0376;376;every man
 2Sam;2 Samuel;20;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";21/h0168;168;to his tents,
 2Sam;2 Samuel;20;1;DBY90;en;reference;"Noun ; Noun: Proper Name";22/h3478;3478;Israel.
-2Sam;2 Samuel;20;2;DBY90;en;texte_brut;;;;Then
-2Sam;2 Samuel;20;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;all
+2Sam;2 Samuel;20;2;DBY90;en;texte_brut;;;;Then all
 2Sam;2 Samuel;20;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h0376;376;the men
 2Sam;2 Samuel;20;2;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3478;3478;of Israel
 2Sam;2 Samuel;20;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5927;5927;went up
@@ -10070,14 +10102,12 @@
 2Sam;2 Samuel;20;3;DBY90;en;texte_brut;;;;in
 2Sam;2 Samuel;20;3;DBY90;en;texte_brut;;;;a
 2Sam;2 Samuel;20;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h1004;1004;house
-2Sam;2 Samuel;20;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";17/h4931;4931;of
-2Sam;2 Samuel;20;3;DBY90;en;texte_brut;;;;confinement
+2Sam;2 Samuel;20;3;DBY90;en;texte_brut;;;;of confinement
 2Sam;2 Samuel;20;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Pilpel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";18/h3557;3557;and maintained them,
 2Sam;2 Samuel;20;3;DBY90;en;texte_brut;;;;but
 2Sam;2 Samuel;20;3;DBY90;en;texte_brut;;;;did
 2Sam;2 Samuel;20;3;DBY90;en;reference;"Particle ; Particle: Negative";20/h3808;3808;not
-2Sam;2 Samuel;20;3;DBY90;en;texte_brut;;;;go
-2Sam;2 Samuel;20;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";21/h0935;935;in
+2Sam;2 Samuel;20;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";21/h0935;935;go in
 2Sam;2 Samuel;20;3;DBY90;en;reference;"Preposition ; Conjunction ; Suffix: Pronominal 3rd Person Masculine Plural";19/h0413;413;to them.
 2Sam;2 Samuel;20;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Plural";22/h1961;1961;So they were
 2Sam;2 Samuel;20;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Feminine Plural Absolute";23/h6887;6887;shut up
@@ -10086,16 +10116,16 @@
 2Sam;2 Samuel;20;3;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Feminine Plural";26/h4194;4194;of their death,
 2Sam;2 Samuel;20;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";28/h2424;2424;living
 2Sam;2 Samuel;20;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";27/h0491;491;in widowhood.
-2Sam;2 Samuel;20;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And
+2Sam;2 Samuel;20;4;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;20;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4428;4428;the king
-2Sam;2 Samuel;20;4;DBY90;en;texte_brut;;;;said
-2Sam;2 Samuel;20;4;DBY90;en;reference;Preposition;3/h0413;413;to
+2Sam;2 Samuel;20;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
+2Sam;2 Samuel;20;4;DBY90;en;texte_brut;;;;to
 2Sam;2 Samuel;20;4;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h6021;6021;Amasa,
 2Sam;2 Samuel;20;4;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Singular";5/h2199;2199;Call
 2Sam;2 Samuel;20;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";6/h0589;589;me
 2Sam;2 Samuel;20;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h0376;376;the men
 2Sam;2 Samuel;20;4;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3063;3063;of Judah
-2Sam;2 Samuel;20;4;DBY90;en;texte_brut;;;;together
+2Sam;2 Samuel;20;4;DBY90;en;reference;Preposition;3/h0413;413;together
 2Sam;2 Samuel;20;4;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Construct";9/h7969;7969;within three
 2Sam;2 Samuel;20;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h3117;3117;days,
 2Sam;2 Samuel;20;4;DBY90;en;texte_brut;;;;and
@@ -10109,9 +10139,7 @@
 2Sam;2 Samuel;20;5;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";3/h2199;2199;to call together
 2Sam;2 Samuel;20;5;DBY90;en;mot_ajoute;;;;[the men of]
 2Sam;2 Samuel;20;5;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3063;3063;"Judah;"
-2Sam;2 Samuel;20;5;DBY90;en;texte_brut;;;;but he
-2Sam;2 Samuel;20;5;DBY90;en;texte_brut;;;;delayed
-2Sam;2 Samuel;20;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h0309;309;longer
+2Sam;2 Samuel;20;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h0309;309;but he delayed longer
 2Sam;2 Samuel;20;5;DBY90;en;reference;Preposition;6/h4480;4480;than
 2Sam;2 Samuel;20;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h4150;4150;the set time
 2Sam;2 Samuel;20;5;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;which
@@ -10177,10 +10205,10 @@
 2Sam;2 Samuel;20;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";11/h2296;2296;was girded
 2Sam;2 Samuel;20;8;DBY90;en;texte_brut;;;;with his
 2Sam;2 Samuel;20;8;DBY90;en;texte_brut;;;;coat,
-2Sam;2 Samuel;20;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";13/h3830;3830;his dress,
+2Sam;2 Samuel;20;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";13/h3830;3830;his
+2Sam;2 Samuel;20;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h4055;4055;dress,
 2Sam;2 Samuel;20;8;DBY90;en;reference;"Preposition ; Conjunction ; Suffix: Pronominal 3rd Person Masculine Singular";14/h5921;5921;and upon it
-2Sam;2 Samuel;20;8;DBY90;en;texte_brut;;;;was
-2Sam;2 Samuel;20;8;DBY90;en;texte_brut;;;;the
+2Sam;2 Samuel;20;8;DBY90;en;texte_brut;;;;was the
 2Sam;2 Samuel;20;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";15/h2290;2290;girdle
 2Sam;2 Samuel;20;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";16/h2719;2719;of the sword
 2Sam;2 Samuel;20;8;DBY90;en;texte_brut;;;;which was
@@ -10261,7 +10289,7 @@
 2Sam;2 Samuel;20;11;DBY90;en;texte_brut;;;;let him
 2Sam;2 Samuel;20;11;DBY90;en;reference;Preposition;14/h0310;310;follow
 2Sam;2 Samuel;20;11;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3097;3097;Joab.
-2Sam;2 Samuel;20;12;DBY90;en;texte_brut;;;;Now
+2Sam;2 Samuel;20;12;DBY90;en;reference;Conjunction;8/h3588;3588;Now
 2Sam;2 Samuel;20;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h6021;6021;Amasa
 2Sam;2 Samuel;20;12;DBY90;en;reference;"Verb ; Verb: Hithpolel Participle Active Masculine Singular Absolute";2/h1556;1556;wallowed
 2Sam;2 Samuel;20;12;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";3/h1818;1818;in blood
@@ -10270,7 +10298,7 @@
 2Sam;2 Samuel;20;12;DBY90;en;texte_brut;;;;And when
 2Sam;2 Samuel;20;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h0376;376;the man
 2Sam;2 Samuel;20;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h7200;7200;saw
-2Sam;2 Samuel;20;12;DBY90;en;reference;Conjunction;8/h3588;3588;that
+2Sam;2 Samuel;20;12;DBY90;en;texte_brut;;;;that
 2Sam;2 Samuel;20;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h3605;3605;all
 2Sam;2 Samuel;20;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h5971;5971;the people
 2Sam;2 Samuel;20;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";9/h5975;5975;stood still,
@@ -10334,11 +10362,11 @@
 2Sam;2 Samuel;20;15;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Absolute";17/h7843;7843;sapped
 2Sam;2 Samuel;20;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";19/h2346;2346;the wall,
 2Sam;2 Samuel;20;15;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";18/h5307;5307;to throw it down.
-2Sam;2 Samuel;20;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h7121;7121;And
+2Sam;2 Samuel;20;16;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;20;16;DBY90;en;texte_brut;;;;a
 2Sam;2 Samuel;20;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";3/h2450;2450;wise
 2Sam;2 Samuel;20;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";2/h0802;802;woman
-2Sam;2 Samuel;20;16;DBY90;en;texte_brut;;;;cried
+2Sam;2 Samuel;20;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h7121;7121;cried
 2Sam;2 Samuel;20;16;DBY90;en;reference;Preposition;4/h4480;4480;out of
 2Sam;2 Samuel;20;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";5/h5892;5892;the city,
 2Sam;2 Samuel;20;16;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";6/h8085;8085;Hear,
@@ -10351,9 +10379,7 @@
 2Sam;2 Samuel;20;16;DBY90;en;reference;Preposition;13/h5704;5704, 2008;hither,
 2Sam;2 Samuel;20;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Cohortative First Person Common Singular";14/h1696;1696;that I may speak
 2Sam;2 Samuel;20;16;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";15/h0413;413;with thee.
-2Sam;2 Samuel;20;17;DBY90;en;texte_brut;;;;And he
-2Sam;2 Samuel;20;17;DBY90;en;texte_brut;;;;came
-2Sam;2 Samuel;20;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7126;7126;near
+2Sam;2 Samuel;20;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7126;7126;And he came near
 2Sam;2 Samuel;20;17;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";2/h0413;413;"to her;"
 2Sam;2 Samuel;20;17;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;20;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";4/h0802;802;the woman
@@ -10366,8 +10392,7 @@
 2Sam;2 Samuel;20;17;DBY90;en;mot_ajoute;;;;[am he].
 2Sam;2 Samuel;20;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";9/h0559;559;And she said
 2Sam;2 Samuel;20;17;DBY90;en;texte_brut;;;;to him,
-2Sam;2 Samuel;20;17;DBY90;en;texte_brut;;;;Listen
-2Sam;2 Samuel;20;17;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";10/h8085;8085;to
+2Sam;2 Samuel;20;17;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";10/h8085;8085;Listen to
 2Sam;2 Samuel;20;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";11/h1697;1697;the words
 2Sam;2 Samuel;20;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";12/h0519;519;of thy handmaid.
 2Sam;2 Samuel;20;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";13/h0559;559;And he said,
@@ -10595,10 +10620,10 @@
 2Sam;2 Samuel;21;4;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";10/h0369;369;neither
 2Sam;2 Samuel;21;4;DBY90;en;texte_brut;;;;is it
 2Sam;2 Samuel;21;4;DBY90;en;texte_brut;;;;for us
-2Sam;2 Samuel;21;4;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";12/h4191;4191;to
-2Sam;2 Samuel;21;4;DBY90;en;texte_brut;;;;have
+2Sam;2 Samuel;21;4;DBY90;en;texte_brut;;;;to have
 2Sam;2 Samuel;21;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h0376;376;any man
-2Sam;2 Samuel;21;4;DBY90;en;texte_brut;;;;put to death
+2Sam;2 Samuel;21;4;DBY90;en;texte_brut;;;;put to
+2Sam;2 Samuel;21;4;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";12/h4191;4191;death
 2Sam;2 Samuel;21;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";13/h3478;3478;in Israel.
 2Sam;2 Samuel;21;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";14/h0559;559;And he said,
 2Sam;2 Samuel;21;4;DBY90;en;reference;"Particle ; Particle: Interrogative";15/h4100;4100;What
@@ -10632,7 +10657,9 @@
 2Sam;2 Samuel;21;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h3068;3068;to Jehovah
 2Sam;2 Samuel;21;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";7/h1390;1390;in Gibeah
 2Sam;2 Samuel;21;6;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h7586;7586;of Saul,
-2Sam;2 Samuel;21;6;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3068;3068;the chosen of Jehovah.
+2Sam;2 Samuel;21;6;DBY90;en;texte_brut;;;;the
+2Sam;2 Samuel;21;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Construct";9/h0972;972;chosen
+2Sam;2 Samuel;21;6;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3068;3068;of Jehovah.
 2Sam;2 Samuel;21;6;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;21;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";12/h4428;4428;the king
 2Sam;2 Samuel;21;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h0559;559;said,
@@ -10668,7 +10695,9 @@
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";6/h1323;1323;the daughter
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h0345;345;of Aiah,
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;whom
-2Sam;2 Samuel;21;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";9/h3205;3205;she had borne
+2Sam;2 Samuel;21;8;DBY90;en;texte_brut;;;;she
+2Sam;2 Samuel;21;8;DBY90;en;texte_brut;;;;had
+2Sam;2 Samuel;21;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";9/h3205;3205;borne
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";10/h7586;7586;to Saul,
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h0764;764;Armoni
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";12/h0853;853;and
@@ -10682,7 +10711,9 @@
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";18/h1323;1323;the daughter
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h7586;7586;of Saul,
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Particle ; Particle: Relative";20/h0834;834;whom
-2Sam;2 Samuel;21;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";21/h3205;3205;she had borne
+2Sam;2 Samuel;21;8;DBY90;en;texte_brut;;;;she
+2Sam;2 Samuel;21;8;DBY90;en;texte_brut;;;;had
+2Sam;2 Samuel;21;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";21/h3205;3205;borne
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";22/h5741;5741;to Adriel
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";23/h1121;1121;the son
 2Sam;2 Samuel;21;8;DBY90;en;reference;"Noun ; Noun: Proper Name";24/h1271;1271;of Barzillai
@@ -10701,7 +10732,9 @@
 2Sam;2 Samuel;21;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h3162;3162;together,
 2Sam;2 Samuel;21;9;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Plural";11/h1992;1992;and
 2Sam;2 Samuel;21;9;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";12/h4191;4191;were put to death
-2Sam;2 Samuel;21;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";13/h3117;3117;in the first days
+2Sam;2 Samuel;21;9;DBY90;en;texte_brut;;;;in the
+2Sam;2 Samuel;21;9;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Plural Absolute";15/h7223;7223;first
+2Sam;2 Samuel;21;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";13/h3117;3117;days
 2Sam;2 Samuel;21;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h7105;7105;of the harvest,
 2Sam;2 Samuel;21;9;DBY90;en;texte_brut;;;;in the
 2Sam;2 Samuel;21;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";16/h8462;8462;beginning
@@ -10823,7 +10856,7 @@
 2Sam;2 Samuel;21;15;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h5650;5650;and his servants
 2Sam;2 Samuel;21;15;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";10/h5973;5973;with him,
 2Sam;2 Samuel;21;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";11/h3898;3898;and fought
-2Sam;2 Samuel;21;15;DBY90;en;reference;Preposition;12/h0854;854;with
+2Sam;2 Samuel;21;15;DBY90;en;texte_brut;;;;with
 2Sam;2 Samuel;21;15;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Plural Absolute";13/h6430;6430;the Philistines.
 2Sam;2 Samuel;21;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";14/h5774;5774;And
 2Sam;2 Samuel;21;15;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h1732;1732;David
@@ -10890,7 +10923,7 @@
 2Sam;2 Samuel;21;18;DBY90;en;texte_brut;;;;was
 2Sam;2 Samuel;21;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";15/h3211;3211;of the children
 2Sam;2 Samuel;21;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";16/h7497;7497;of Raphah.
-2Sam;2 Samuel;21;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h1961;1961;And there was
+2Sam;2 Samuel;21;19;DBY90;en;texte_brut;;;;And there was
 2Sam;2 Samuel;21;19;DBY90;en;reference;Adverb;2/h5750;5750;again
 2Sam;2 Samuel;21;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h4421;4421;a battle
 2Sam;2 Samuel;21;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h1359;1359;at Gob
@@ -10904,7 +10937,7 @@
 2Sam;2 Samuel;21;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h5221;5221;smote
 2Sam;2 Samuel;21;19;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h1555;1555;Goliath
 2Sam;2 Samuel;21;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";13/h1663;1663;"the Gittite;"
-2Sam;2 Samuel;21;19;DBY90;en;texte_brut;;;;now
+2Sam;2 Samuel;21;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h1961;1961;now
 2Sam;2 Samuel;21;19;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";14/h6086;6086;the shaft
 2Sam;2 Samuel;21;19;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";15/h2595;2595;of his spear
 2Sam;2 Samuel;21;19;DBY90;en;texte_brut;;;;was
@@ -10915,9 +10948,7 @@
 2Sam;2 Samuel;21;20;DBY90;en;reference;Adverb;2/h5750;5750;again
 2Sam;2 Samuel;21;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";3/h4421;4421;a battle,
 2Sam;2 Samuel;21;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h1661;1661;"at Gath;"
-2Sam;2 Samuel;21;20;DBY90;en;texte_brut;;;;and
-2Sam;2 Samuel;21;20;DBY90;en;texte_brut;;;;there
-2Sam;2 Samuel;21;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h1961;1961;was
+2Sam;2 Samuel;21;20;DBY90;en;texte_brut;;;;and there was
 2Sam;2 Samuel;21;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h0376;376;a man
 2Sam;2 Samuel;21;20;DBY90;en;mot_ajoute;;;;[there]
 2Sam;2 Samuel;21;20;DBY90;en;texte_brut;;;;of
@@ -11117,7 +11148,9 @@
 2Sam;2 Samuel;22;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";9/h5397;5397;At the blast
 2Sam;2 Samuel;22;16;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";10/h7307;7307;of the breath
 2Sam;2 Samuel;22;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h0639;639;of his nostrils.
-2Sam;2 Samuel;22;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";1/h7971;7971;He reached forth
+2Sam;2 Samuel;22;17;DBY90;en;texte_brut;;;;He
+2Sam;2 Samuel;22;17;DBY90;en;texte_brut;;;;reached
+2Sam;2 Samuel;22;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";1/h7971;7971;forth
 2Sam;2 Samuel;22;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";2/h4791;4791;from above,
 2Sam;2 Samuel;22;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";3/h3947;3947;he took me,
 2Sam;2 Samuel;22;17;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";4/h4871;4871;He drew me
@@ -11292,7 +11325,8 @@
 2Sam;2 Samuel;22;35;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Singular";7/h2220;2220;And mine arms
 2Sam;2 Samuel;22;35;DBY90;en;texte_brut;;;;bend a
 2Sam;2 Samuel;22;35;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";5/h7198;7198;bow
-2Sam;2 Samuel;22;35;DBY90;en;texte_brut;;;;of brass.
+2Sam;2 Samuel;22;35;DBY90;en;texte_brut;;;;of
+2Sam;2 Samuel;22;35;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";6/h5154;5154;brass.
 2Sam;2 Samuel;22;36;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;22;36;DBY90;en;texte_brut;;;;thou
 2Sam;2 Samuel;22;36;DBY90;en;texte_brut;;;;didst
@@ -11304,9 +11338,9 @@
 2Sam;2 Samuel;22;36;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";6/h7235;7235;hath made me great.
 2Sam;2 Samuel;22;37;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Singular";1/h7337;7337;Thou enlargedst
 2Sam;2 Samuel;22;37;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";2/h6806;6806;my steps
-2Sam;2 Samuel;22;37;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";3/h8478;8478;"under me;"
+2Sam;2 Samuel;22;37;DBY90;en;texte_brut;;;;"under me;"
 2Sam;2 Samuel;22;37;DBY90;en;texte_brut;;;;And
-2Sam;2 Samuel;22;37;DBY90;en;texte_brut;;;;mine
+2Sam;2 Samuel;22;37;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";3/h8478;8478;mine
 2Sam;2 Samuel;22;37;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal First Person Common Singular";6/h7166;7166;ankles
 2Sam;2 Samuel;22;37;DBY90;en;texte_brut;;;;did
 2Sam;2 Samuel;22;37;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";4/h3808;3808;not
@@ -11324,9 +11358,7 @@
 2Sam;2 Samuel;22;38;DBY90;en;texte_brut;;;;were
 2Sam;2 Samuel;22;38;DBY90;en;reference;"Verb ; Verb: Piel Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h3615;3615;consumed.
 2Sam;2 Samuel;22;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";1/h0398;398;And I have consumed them
-2Sam;2 Samuel;22;39;DBY90;en;texte_brut;;;;and
-2Sam;2 Samuel;22;39;DBY90;en;texte_brut;;;;have
-2Sam;2 Samuel;22;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";2/h4272;4272;crushed them,
+2Sam;2 Samuel;22;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";2/h4272;4272;and have crushed them,
 2Sam;2 Samuel;22;39;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;22;39;DBY90;en;texte_brut;;;;they rose
 2Sam;2 Samuel;22;39;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";3/h3808;3808;not
@@ -11339,10 +11371,16 @@
 2Sam;2 Samuel;22;40;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";3/h4421;4421;to battle:
 2Sam;2 Samuel;22;40;DBY90;en;texte_brut;;;;Thou didst subdue under me those
 2Sam;2 Samuel;22;40;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";5/h6965;6965;that rose up against me.
-2Sam;2 Samuel;22;41;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";2/h5414;5414;And
+2Sam;2 Samuel;22;41;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;22;41;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";1/h0341;341;mine enemies
-2Sam;2 Samuel;22;41;DBY90;en;texte_brut;;;;didst thou make to turn their backs unto me, And those
-2Sam;2 Samuel;22;41;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";5/h6789;6789;that hated me I destroyed.
+2Sam;2 Samuel;22;41;DBY90;en;texte_brut;;;;didst thou
+2Sam;2 Samuel;22;41;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";2/h5414;5414;make
+2Sam;2 Samuel;22;41;DBY90;en;texte_brut;;;;to turn their
+2Sam;2 Samuel;22;41;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h6203;6203;backs
+2Sam;2 Samuel;22;41;DBY90;en;texte_brut;;;;unto me, And those
+2Sam;2 Samuel;22;41;DBY90;en;texte_brut;;;;that
+2Sam;2 Samuel;22;41;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";4/h8130;8130;hated
+2Sam;2 Samuel;22;41;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";5/h6789;6789;me I destroyed.
 2Sam;2 Samuel;22;42;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";1/h8159;8159;They looked,
 2Sam;2 Samuel;22;42;DBY90;en;texte_brut;;;;and
 2Sam;2 Samuel;22;42;DBY90;en;texte_brut;;;;there was
@@ -11383,7 +11421,8 @@
 2Sam;2 Samuel;22;45;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";3/h0589;589;unto me:
 2Sam;2 Samuel;22;45;DBY90;en;texte_brut;;;;At
 2Sam;2 Samuel;22;45;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h8085;8085, 241;the hearing
-2Sam;2 Samuel;22;45;DBY90;en;texte_brut;;;;of the ear, they obey
+2Sam;2 Samuel;22;45;DBY90;en;texte_brut;;;;of the ear,
+2Sam;2 Samuel;22;45;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Plural";5/h8085;8085;they obey
 2Sam;2 Samuel;22;45;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";6/h0589;589;me.
 2Sam;2 Samuel;22;46;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";1/h1121;1121, 5236;Strangers
 2Sam;2 Samuel;22;46;DBY90;en;texte_brut;;;;have faded
@@ -11427,8 +11466,7 @@
 2Sam;2 Samuel;22;50;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) First Person Common Singular";6/h2167;2167;will sing psalms
 2Sam;2 Samuel;22;50;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";5/h8034;8034;to thy name.
 2Sam;2 Samuel;22;51;DBY90;en;mot_ajoute;;;;[It is he]
-2Sam;2 Samuel;22;51;DBY90;en;texte_brut;;;;who giveth great deliverances
-2Sam;2 Samuel;22;51;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h4024;4024;to
+2Sam;2 Samuel;22;51;DBY90;en;texte_brut;;;;who giveth great deliverances to
 2Sam;2 Samuel;22;51;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h4428;4428;his king,
 2Sam;2 Samuel;22;51;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";4/h6213;6213;And sheweth
 2Sam;2 Samuel;22;51;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h2617;2617;loving-kindness
@@ -11473,7 +11511,8 @@
 2Sam;2 Samuel;23;3;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3478;3478;of Israel
 2Sam;2 Samuel;23;3;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";5/h1696;1696;spoke
 2Sam;2 Samuel;23;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";4/h0589;589;to me,
-2Sam;2 Samuel;23;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";8/h4910;4910;The ruler
+2Sam;2 Samuel;23;3;DBY90;en;texte_brut;;;;The
+2Sam;2 Samuel;23;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";8/h4910;4910;ruler
 2Sam;2 Samuel;23;3;DBY90;en;texte_brut;;;;among
 2Sam;2 Samuel;23;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";9/h0120;120;men
 2Sam;2 Samuel;23;3;DBY90;en;texte_brut;;;;shall
@@ -11495,9 +11534,7 @@
 2Sam;2 Samuel;23;4;DBY90;en;mot_ajoute;;;;[When]
 2Sam;2 Samuel;23;4;DBY90;en;texte_brut;;;;from the sunshine, after
 2Sam;2 Samuel;23;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";9/h4306;4306;rain,
-2Sam;2 Samuel;23;4;DBY90;en;texte_brut;;;;The
-2Sam;2 Samuel;23;4;DBY90;en;texte_brut;;;;green
-2Sam;2 Samuel;23;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h1877;1877;grass
+2Sam;2 Samuel;23;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h1877;1877;The green grass
 2Sam;2 Samuel;23;4;DBY90;en;texte_brut;;;;springeth
 2Sam;2 Samuel;23;4;DBY90;en;texte_brut;;;;from
 2Sam;2 Samuel;23;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Absolute";11/h0776;776;the earth.
@@ -11567,7 +11604,7 @@
 2Sam;2 Samuel;23;8;DBY90;en;texte_brut;;;;Joseb-Bassebeth, Tachkemonite the
 2Sam;2 Samuel;23;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h7218;7218;chief of
 2Sam;2 Samuel;23;8;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Cardinal Number Both Plural Absolute";10/h7991;7991;the captains:
-2Sam;2 Samuel;23;8;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";11/h1931;1931;he
+2Sam;2 Samuel;23;8;DBY90;en;texte_brut;;;;he
 2Sam;2 Samuel;23;8;DBY90;en;texte_brut;;;;was
 2Sam;2 Samuel;23;8;DBY90;en;reference;"Noun ; Noun: Proper Name ; Suffix: Pronominal 3rd Person Masculine Singular";12/h5722;5722;Adino
 2Sam;2 Samuel;23;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";13/h6112;6112;"the Eznite;"
@@ -11636,7 +11673,7 @@
 2Sam;2 Samuel;23;11;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Plural Absolute";7/h6430;6430;the Philistines
 2Sam;2 Samuel;23;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";6/h0622;622;were gathered
 2Sam;2 Samuel;23;11;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";8/h2416;2416;into a troop,
-2Sam;2 Samuel;23;11;DBY90;en;reference;Adverb;10/h8033;8033;and there
+2Sam;2 Samuel;23;11;DBY90;en;texte_brut;;;;and there
 2Sam;2 Samuel;23;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";9/h1961;1961;was
 2Sam;2 Samuel;23;11;DBY90;en;texte_brut;;;;there
 2Sam;2 Samuel;23;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";11/h2513;2513;a plot
@@ -11684,7 +11721,9 @@
 2Sam;2 Samuel;23;14;DBY90;en;texte_brut;;;;was
 2Sam;2 Samuel;23;14;DBY90;en;reference;Adverb;2/h0227;227;then
 2Sam;2 Samuel;23;14;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";3/h4686;4686;"in the stronghold;"
-2Sam;2 Samuel;23;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";4/h4673;4673;and the Philistines' garrison
+2Sam;2 Samuel;23;14;DBY90;en;texte_brut;;;;and the
+2Sam;2 Samuel;23;14;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Plural Absolute";5/h6430;6430;Philistines'
+2Sam;2 Samuel;23;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";4/h4673;4673;garrison
 2Sam;2 Samuel;23;14;DBY90;en;texte_brut;;;;was
 2Sam;2 Samuel;23;14;DBY90;en;reference;Adverb;6/h0227;227;then
 2Sam;2 Samuel;23;14;DBY90;en;texte_brut;;;;at
@@ -11735,8 +11774,7 @@
 2Sam;2 Samuel;23;17;DBY90;en;texte_brut;;;;from me,
 2Sam;2 Samuel;23;17;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;Jehovah,
 2Sam;2 Samuel;23;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal First Person Common Singular";4/h6213;6213;that I should do
-2Sam;2 Samuel;23;17;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Singular";5/h2063;2063;this
-2Sam;2 Samuel;23;17;DBY90;en;texte_brut;;;;thing!
+2Sam;2 Samuel;23;17;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Singular";5/h2063;2063;this thing!
 2Sam;2 Samuel;23;17;DBY90;en;texte_brut;;;;is it not
 2Sam;2 Samuel;23;17;DBY90;en;reference;"Noun ; Particle: Interrogative ; Noun: Common Masculine Singular Construct";6/h1818;1818;the blood
 2Sam;2 Samuel;23;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";7/h0376;376;of the men
@@ -11782,7 +11820,7 @@
 2Sam;2 Samuel;23;19;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";4/h3513;3513;most honourable
 2Sam;2 Samuel;23;19;DBY90;en;reference;Preposition;1/h4480;4480;of
 2Sam;2 Samuel;23;19;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Cardinal Number Masculine Singular Absolute";2/h7969;7969;three?
-2Sam;2 Samuel;23;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h1961;1961;and he was
+2Sam;2 Samuel;23;19;DBY90;en;texte_brut;;;;and he was
 2Sam;2 Samuel;23;19;DBY90;en;texte_brut;;;;their
 2Sam;2 Samuel;23;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";6/h8269;8269;"captain;"
 2Sam;2 Samuel;23;19;DBY90;en;texte_brut;;;;but
@@ -11813,7 +11851,8 @@
 2Sam;2 Samuel;23;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";18/h8432;8432;in the midst
 2Sam;2 Samuel;23;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";19/h0953;953;of a pit
 2Sam;2 Samuel;23;20;DBY90;en;texte_brut;;;;on
-2Sam;2 Samuel;23;20;DBY90;en;texte_brut;;;;a snowy
+2Sam;2 Samuel;23;20;DBY90;en;texte_brut;;;;a
+2Sam;2 Samuel;23;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";21/h7950;7950;snowy
 2Sam;2 Samuel;23;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";20/h3117;3117;day.
 2Sam;2 Samuel;23;21;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";1/h1931;1931;He
 2Sam;2 Samuel;23;21;DBY90;en;texte_brut;;;;also
@@ -12205,9 +12244,7 @@
 2Sam;2 Samuel;24;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";28/h7200;7200;and consider
 2Sam;2 Samuel;24;13;DBY90;en;reference;"Particle ; Particle: Interrogative";29/h4100;4100;what
 2Sam;2 Samuel;24;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";32/h1697;1697;word
-2Sam;2 Samuel;24;13;DBY90;en;texte_brut;;;;I shall
-2Sam;2 Samuel;24;13;DBY90;en;texte_brut;;;;bring
-2Sam;2 Samuel;24;13;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular";30/h7725;7725;again
+2Sam;2 Samuel;24;13;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular";30/h7725;7725;I shall bring again
 2Sam;2 Samuel;24;13;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";31/h7971;7971;to him that sent me.
 2Sam;2 Samuel;24;14;DBY90;en;texte_brut;;;;And
 2Sam;2 Samuel;24;14;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1732;1732;David
@@ -12263,7 +12300,7 @@
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";10/h0559;559;and said
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";11/h4397;4397;to the angel
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Singular Absolute";12/h7843;7843;that destroyed
-2Sam;2 Samuel;24;16;DBY90;en;texte_brut;;;;among
+2Sam;2 Samuel;24;16;DBY90;en;reference;Preposition;21/h5973;5973;among
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";13/h5971;5971;the people,
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";14/h7227;7227;It is enough:
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Singular";16/h7503;7503;withdraw
@@ -12272,7 +12309,7 @@
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";18/h4397;4397;And the angel
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h3068;3068;of Jehovah
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";20/h1961;1961;was
-2Sam;2 Samuel;24;16;DBY90;en;reference;Preposition;21/h5973;5973;by
+2Sam;2 Samuel;24;16;DBY90;en;texte_brut;;;;by
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";22/h1637;1637;the threshing-floor
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";23/h0728;728;of Araunah
 2Sam;2 Samuel;24;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";24/h2983;2983;the Jebusite.
@@ -12284,7 +12321,7 @@
 2Sam;2 Samuel;24;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h7200;7200;when he saw
 2Sam;2 Samuel;24;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h4397;4397;the angel
 2Sam;2 Samuel;24;17;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Singular Absolute";7/h5221;5221;that smote
-2Sam;2 Samuel;24;17;DBY90;en;texte_brut;;;;among
+2Sam;2 Samuel;24;17;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Common Plural";15/h0428;428;among
 2Sam;2 Samuel;24;17;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";8/h5971;5971;the people,
 2Sam;2 Samuel;24;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h0559;559;and said,
 2Sam;2 Samuel;24;17;DBY90;en;reference;"Particle ; Particle: Demonstrative";10/h2009;2009;Behold,
@@ -12295,7 +12332,7 @@
 2Sam;2 Samuel;24;17;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";13/h0595;595;and it is I
 2Sam;2 Samuel;24;17;DBY90;en;texte_brut;;;;that
 2Sam;2 Samuel;24;17;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular";14/h5753;5753;"have committed iniquity;"
-2Sam;2 Samuel;24;17;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Common Plural";15/h0428;428;but these
+2Sam;2 Samuel;24;17;DBY90;en;texte_brut;;;;but these
 2Sam;2 Samuel;24;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";16/h6629;6629;sheep,
 2Sam;2 Samuel;24;17;DBY90;en;reference;"Particle ; Particle: Interrogative";17/h4100;4100;what
 2Sam;2 Samuel;24;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";18/h6213;6213;have they done?
@@ -12418,10 +12455,12 @@
 2Sam;2 Samuel;24;24;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 2Sam;2 Samuel;24;24;DBY90;en;reference;Preposition;3/h0413;413;to
 2Sam;2 Samuel;24;24;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h0728;728;Araunah,
-2Sam;2 Samuel;24;24;DBY90;en;reference;"Particle ; Particle: Negative";5/h3808;3808;"No;"
-2Sam;2 Samuel;24;24;DBY90;en;reference;Conjunction;6/h3588;3588;but
+2Sam;2 Samuel;24;24;DBY90;en;texte_brut;;;;"No;"
+2Sam;2 Samuel;24;24;DBY90;en;texte_brut;;;;but
 2Sam;2 Samuel;24;24;DBY90;en;texte_brut;;;;I will
-2Sam;2 Samuel;24;24;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";7/h7069;7069;in any case
+2Sam;2 Samuel;24;24;DBY90;en;texte_brut;;;;in
+2Sam;2 Samuel;24;24;DBY90;en;reference;Conjunction;6/h3588;3588;any
+2Sam;2 Samuel;24;24;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";7/h7069;7069;case
 2Sam;2 Samuel;24;24;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";8/h7069;7069;buy
 2Sam;2 Samuel;24;24;DBY90;en;mot_ajoute;;;;[them]
 2Sam;2 Samuel;24;24;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";9/h0854;854;of thee

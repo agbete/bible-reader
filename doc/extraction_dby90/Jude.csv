@@ -7,7 +7,8 @@ Jude;Jude;1;1;DBY90;en;reference;Conjunction;6/g1161;1161;and
 Jude;Jude;1;1;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";5/g0080;80;brother
 Jude;Jude;1;1;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g2385;2385;of James,
 Jude;Jude;1;1;DBY90;en;texte_brut;;;;to the
-Jude;Jude;1;1;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Dative ; Masculine ; Plural";12/g0037;37;called ones beloved
+Jude;Jude;1;1;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Plural";17/g2822;2822;called
+Jude;Jude;1;1;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Dative ; Masculine ; Plural";12/g0037;37;ones beloved
 Jude;Jude;1;1;DBY90;en;reference;Preposition;9/g1722;1722;in
 Jude;Jude;1;1;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";10/g2316;2316;God
 Jude;Jude;1;1;DBY90;en;mot_ajoute;;;;[the]
@@ -40,8 +41,8 @@ Jude;Jude;1;3;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";13/g1125;
 Jude;Jude;1;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";14/g5213;5213;to you
 Jude;Jude;1;3;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";15/g3870;3870;exhorting
 Jude;Jude;1;3;DBY90;en;mot_ajoute;;;;[you]
-Jude;Jude;1;3;DBY90;en;texte_brut;;;;to contend
-Jude;Jude;1;3;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Infinitive";16/g1864;1864;earnestly
+Jude;Jude;1;3;DBY90;en;texte_brut;;;;to
+Jude;Jude;1;3;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Infinitive";16/g1864;1864;contend earnestly
 Jude;Jude;1;3;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";22/g4102;4102;for the faith
 Jude;Jude;1;3;DBY90;en;reference;Adverb;18/g0530;530;once
 Jude;Jude;1;3;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Dative ; Feminine ; Singular";19/g3860;3860;delivered
@@ -79,12 +80,12 @@ Jude;Jude;1;5;DBY90;en;texte_brut;;;;But I would
 Jude;Jude;1;5;DBY90;en;texte_brut;;;;put
 Jude;Jude;1;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";3/g5209;5209;you
 Jude;Jude;1;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";1/g5279;5279;in remembrance,
-Jude;Jude;1;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";6/g5209;5209;you
-Jude;Jude;1;5;DBY90;en;texte_brut;;;;who
+Jude;Jude;1;5;DBY90;en;texte_brut;;;;you who
 Jude;Jude;1;5;DBY90;en;reference;Adverb;7/g0530;530;once
 Jude;Jude;1;5;DBY90;en;reference;"Verb ; Perfect ; Active ; Participle ; Accusative ; Masculine ; Plural";5/g1492;1492;knew
-Jude;Jude;1;5;DBY90;en;texte_brut;;;;all things,
-Jude;Jude;1;5;DBY90;en;reference;Conjunction;9/g3754;3754;that
+Jude;Jude;1;5;DBY90;en;texte_brut;;;;all
+Jude;Jude;1;5;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";8/g5124;5124;things,
+Jude;Jude;1;5;DBY90;en;texte_brut;;;;that
 Jude;Jude;1;5;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";10/g3588;3588;the
 Jude;Jude;1;5;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";11/g2962;2962;Lord,
 Jude;Jude;1;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";16/g4982;4982;having saved
@@ -96,16 +97,16 @@ Jude;Jude;1;5;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";14/g109
 Jude;Jude;1;5;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";15/g0125;125;of Egypt,
 Jude;Jude;1;5;DBY90;en;texte_brut;;;;in
 Jude;Jude;1;5;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";17/g1208;1208;the second
-Jude;Jude;1;5;DBY90;en;texte_brut;;;;place
+Jude;Jude;1;5;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";18/g3588;3588;place
 Jude;Jude;1;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";21/g0622;622;destroyed
-Jude;Jude;1;5;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";18/g3588;3588;those who had not
+Jude;Jude;1;5;DBY90;en;texte_brut;;;;those who had not
 Jude;Jude;1;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Accusative ; Masculine ; Plural";20/g4100;4100;believed.
 Jude;Jude;1;6;DBY90;en;reference;Particle, Disjunctive Particle;2/g5037;5037;And
 Jude;Jude;1;6;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";1/g0032;32;angels
 Jude;Jude;1;6;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";3/g3588;3588;who had not
 Jude;Jude;1;6;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Accusative ; Masculine ; Plural";5/g5083;5083;kept
-Jude;Jude;1;6;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Genitive ; Masculine ; Plural";6/g1438;1438;their
-Jude;Jude;1;6;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g0746;746;own original state,
+Jude;Jude;1;6;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Genitive ; Masculine ; Plural";6/g1438;1438;their own
+Jude;Jude;1;6;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g0746;746;original state,
 Jude;Jude;1;6;DBY90;en;reference;Conjunction;8/g0235;235;but
 Jude;Jude;1;6;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Accusative ; Masculine ; Plural";9/g0620;620;had abandoned
 Jude;Jude;1;6;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";10/g2398;2398;their own
@@ -131,7 +132,8 @@ Jude;Jude;1;7;DBY90;en;reference;Conjunction;5/g2532;2532;and
 Jude;Jude;1;7;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Plural";8/g4172;4172;the cities
 Jude;Jude;1;7;DBY90;en;reference;Preposition;6/g4012;4012;around
 Jude;Jude;1;7;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Feminine ; Plural";7/g0846;846;them,
-Jude;Jude;1;7;DBY90;en;texte_brut;;;;committing greedily fornication,
+Jude;Jude;1;7;DBY90;en;texte_brut;;;;committing greedily
+Jude;Jude;1;7;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Feminine ; Plural";11/g1608;1608;fornication,
 Jude;Jude;1;7;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";9/g3664;3664;in like
 Jude;Jude;1;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";10/g5158;5158;manner
 Jude;Jude;1;7;DBY90;en;texte_brut;;;;with them,
@@ -146,8 +148,9 @@ Jude;Jude;1;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominat
 Jude;Jude;1;7;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";21/g1349;1349;the judgment
 Jude;Jude;1;7;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Singular";20/g0166;166;of eternal
 Jude;Jude;1;7;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";19/g4442;4442;fire.
-Jude;Jude;1;8;DBY90;en;texte_brut;;;;Yet
-Jude;Jude;1;8;DBY90;en;reference;Adverb;1/g3668;3668;in like manner
+Jude;Jude;1;8;DBY90;en;reference;Conjunction;10/g1161;1161;Yet
+Jude;Jude;1;8;DBY90;en;reference;Adverb;1/g3668;3668;in like
+Jude;Jude;1;8;DBY90;en;reference;Conjunction;2/g2532;2532;manner
 Jude;Jude;1;8;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculine ; Plural";3/g3778;3778;these
 Jude;Jude;1;8;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Plural";4/g1797;1797;dreamers
 Jude;Jude;1;8;DBY90;en;texte_brut;;;;also
@@ -157,11 +160,11 @@ Jude;Jude;1;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";5/g45
 Jude;Jude;1;8;DBY90;en;texte_brut;;;;and
 Jude;Jude;1;8;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";8/g0114;114;despise
 Jude;Jude;1;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g2963;2963;lordship,
-Jude;Jude;1;8;DBY90;en;reference;Conjunction;10/g1161;1161;and
+Jude;Jude;1;8;DBY90;en;texte_brut;;;;and
 Jude;Jude;1;8;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";11/g0987;987;speak
 Jude;Jude;1;8;DBY90;en;texte_brut;;;;railingly against
 Jude;Jude;1;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";9/g1391;1391;dignities.
-Jude;Jude;1;9;DBY90;en;reference;Conjunction;1/g1161;1161;But
+Jude;Jude;1;9;DBY90;en;texte_brut;;;;But
 Jude;Jude;1;9;DBY90;en;reference;Indeclinable Proper Noun;2/g3413;3413;Michael
 Jude;Jude;1;9;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";3/g3588;3588;the
 Jude;Jude;1;9;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g0743;743;archangel,
@@ -177,7 +180,10 @@ Jude;Jude;1;9;DBY90;en;texte_brut;;;;did
 Jude;Jude;1;9;DBY90;en;reference;Particle, Disjunctive Particle;13/g3756;3756;not
 Jude;Jude;1;9;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";14/g5111;5111;dare
 Jude;Jude;1;9;DBY90;en;texte_brut;;;;to
-Jude;Jude;1;9;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";16/g2018;2018;bring a railing judgment against
+Jude;Jude;1;9;DBY90;en;texte_brut;;;;bring a
+Jude;Jude;1;9;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";17/g0988;988;railing
+Jude;Jude;1;9;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";15/g2920;2920;judgment
+Jude;Jude;1;9;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";16/g2018;2018;against
 Jude;Jude;1;9;DBY90;en;mot_ajoute;;;;[him],
 Jude;Jude;1;9;DBY90;en;reference;Conjunction;18/g0235;235;but
 Jude;Jude;1;9;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";19/g2036;2036;said,
@@ -190,24 +196,28 @@ Jude;Jude;1;10;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculin
 Jude;Jude;1;10;DBY90;en;reference;"Correlative Pronoun ; Accusative ; Neuter ; Plural";3/g3745;3745;whatever things
 Jude;Jude;1;10;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Plural";5/g1492;1492;they know
 Jude;Jude;1;10;DBY90;en;reference;Particle, Disjunctive Particle;4/g3756;3756;not,
-Jude;Jude;1;10;DBY90;en;texte_brut;;;;"they speak railingly against;"
+Jude;Jude;1;10;DBY90;en;texte_brut;;;;they speak railingly
+Jude;Jude;1;10;DBY90;en;reference;Preposition;14/g1722;1722;"against;"
 Jude;Jude;1;10;DBY90;en;reference;Conjunction;8/g1161;1161;but
 Jude;Jude;1;10;DBY90;en;reference;"Correlative Pronoun ; Accusative ; Neuter ; Plural";7/g3745;3745;what
 Jude;Jude;1;10;DBY90;en;texte_brut;;;;even, as the irrational animals,
-Jude;Jude;1;10;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Plural";13/g1987;1987;they understand by mere
+Jude;Jude;1;10;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Plural";13/g1987;1987;they understand
+Jude;Jude;1;10;DBY90;en;texte_brut;;;;by mere
 Jude;Jude;1;10;DBY90;en;reference;Adverb;9/g5447;5447;nature,
-Jude;Jude;1;10;DBY90;en;reference;Preposition;14/g1722;1722;in
+Jude;Jude;1;10;DBY90;en;texte_brut;;;;in
 Jude;Jude;1;10;DBY90;en;reference;"Demonstrative Pronoun ; Dative ; Neuter ; Plural";15/g5125;5125;these things
 Jude;Jude;1;10;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Plural";16/g5351;5351;they corrupt themselves.
 Jude;Jude;1;11;DBY90;en;reference;Interjection;1/g3759;3759;Woe
-Jude;Jude;1;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Plural";2/g0846;846;to them!
+Jude;Jude;1;11;DBY90;en;texte_brut;;;;to them!
 Jude;Jude;1;11;DBY90;en;reference;Conjunction;3/g3754;3754;because
 Jude;Jude;1;11;DBY90;en;reference;"Verb ; Aorist ; Passive Deponent ; Indicative ; 3rd Person ; Plural";7/g4198;4198;they have gone
 Jude;Jude;1;11;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Singular";4/g3588;3588;in the
 Jude;Jude;1;11;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";5/g3598;3598;way
 Jude;Jude;1;11;DBY90;en;reference;Indeclinable Proper Noun;6/g2535;2535;of Cain,
 Jude;Jude;1;11;DBY90;en;reference;Conjunction;8/g2532;2532;and
-Jude;Jude;1;11;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Plural";13/g1632;1632;given themselves up to
+Jude;Jude;1;11;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Plural";13/g1632;1632;given
+Jude;Jude;1;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Plural";2/g0846;846;themselves
+Jude;Jude;1;11;DBY90;en;texte_brut;;;;up to
 Jude;Jude;1;11;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Singular";9/g3588;3588;the
 Jude;Jude;1;11;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";10/g4106;4106;error
 Jude;Jude;1;11;DBY90;en;reference;Indeclinable Proper Noun;11/g0903;903;of Balaam
@@ -285,7 +295,7 @@ Jude;Jude;1;15;DBY90;en;reference;Conjunction;5/g2532;2532;and
 Jude;Jude;1;15;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";6/g1827;1827;to convict
 Jude;Jude;1;15;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";7/g3956;3956;all
 Jude;Jude;1;15;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";8/g0765;765;the ungodly
-Jude;Jude;1;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";9/g0846;846;of them
+Jude;Jude;1;15;DBY90;en;texte_brut;;;;of them
 Jude;Jude;1;15;DBY90;en;reference;Preposition;10/g4012;4012;of
 Jude;Jude;1;15;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural";11/g3956;3956;all
 Jude;Jude;1;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";14/g0846;846;their
@@ -322,7 +332,9 @@ Jude;Jude;1;16;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";13/
 Jude;Jude;1;16;DBY90;en;texte_brut;;;;words,
 Jude;Jude;1;16;DBY90;en;texte_brut;;;;admiring
 Jude;Jude;1;16;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";15/g4383;4383;persons
-Jude;Jude;1;16;DBY90;en;reference;Adverb;17/g5484;5484;for the sake
+Jude;Jude;1;16;DBY90;en;texte_brut;;;;for
+Jude;Jude;1;16;DBY90;en;texte_brut;;;;the
+Jude;Jude;1;16;DBY90;en;reference;Adverb;17/g5484;5484;sake
 Jude;Jude;1;16;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";16/g5622;5622;of profit.
 Jude;Jude;1;17;DBY90;en;reference;Conjunction;2/g1161;1161;But
 Jude;Jude;1;17;DBY90;en;texte_brut;;;;ye,
@@ -344,7 +356,8 @@ Jude;Jude;1;18;DBY90;en;texte_brut;;;;to
 Jude;Jude;1;18;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";3/g5213;5213;you,
 Jude;Jude;1;18;DBY90;en;texte_brut;;;;that at
 Jude;Jude;1;18;DBY90;en;mot_ajoute;;;;[the]
-Jude;Jude;1;18;DBY90;en;texte_brut;;;;end of the
+Jude;Jude;1;18;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Singular";6/g2078;2078;end
+Jude;Jude;1;18;DBY90;en;texte_brut;;;;of the
 Jude;Jude;1;18;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";7/g5550;5550;time
 Jude;Jude;1;18;DBY90;en;reference;"Verb ; Future ; (No voice stated) ; Indicative ; 3rd Person ; Plural";8/g2071;2071;there should be
 Jude;Jude;1;18;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";9/g1703;1703;mockers,
@@ -352,7 +365,8 @@ Jude;Jude;1;18;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ;
 Jude;Jude;1;18;DBY90;en;reference;Preposition;10/g2596;2596;after
 Jude;Jude;1;18;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Genitive ; Masculine ; Plural";11/g1438;1438;their own
 Jude;Jude;1;18;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";12/g1939;1939;lusts
-Jude;Jude;1;18;DBY90;en;texte_brut;;;;of ungodlinesses.
+Jude;Jude;1;18;DBY90;en;texte_brut;;;;of
+Jude;Jude;1;18;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";14/g0763;763;ungodlinesses.
 Jude;Jude;1;19;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculine ; Plural";1/g3778;3778;These
 Jude;Jude;1;19;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Plural";2/g1526;1526;are
 Jude;Jude;1;19;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Plural";3/g3588;3588;they who
@@ -415,7 +429,7 @@ Jude;Jude;1;23;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Accus
 Jude;Jude;1;23;DBY90;en;reference;Preposition;12/g0575;575;by
 Jude;Jude;1;23;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";13/g3588;3588;the
 Jude;Jude;1;23;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";14/g4561;4561;flesh.
-Jude;Jude;1;24;DBY90;en;reference;Conjunction;2/g1161;1161;But
+Jude;Jude;1;24;DBY90;en;texte_brut;;;;But
 Jude;Jude;1;24;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";1/g3588;3588;to him that
 Jude;Jude;1;24;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Dative ; Masculine ; Singular";3/g1410;1410;is able
 Jude;Jude;1;24;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";4/g5442;5442;to keep
@@ -436,11 +450,9 @@ Jude;Jude;1;25;DBY90;en;texte_brut;;;;through Jesus Christ our Lord,
 Jude;Jude;1;25;DBY90;en;mot_ajoute;;;;[be]
 Jude;Jude;1;25;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";6/g1391;1391;glory,
 Jude;Jude;1;25;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";8/g3172;3172;majesty,
-Jude;Jude;1;25;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";9/g2904;2904;might, and
+Jude;Jude;1;25;DBY90;en;texte_brut;;;;might, and
 Jude;Jude;1;25;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";11/g1849;1849;authority,
-Jude;Jude;1;25;DBY90;en;texte_brut;;;;from before
-Jude;Jude;1;25;DBY90;en;texte_brut;;;;the
-Jude;Jude;1;25;DBY90;en;texte_brut;;;;whole age,
+Jude;Jude;1;25;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";9/g2904;2904;from before the whole age,
 Jude;Jude;1;25;DBY90;en;reference;Conjunction;10/g2532;2532;and
 Jude;Jude;1;25;DBY90;en;reference;Adverb;13/g3568;3568;now,
 Jude;Jude;1;25;DBY90;en;reference;Conjunction;14/g2532;2532;and

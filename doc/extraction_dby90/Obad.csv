@@ -106,7 +106,7 @@ Obad;Abdias;1;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Pers
 Obad;Abdias;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h4204;4204;a snare
 Obad;Abdias;1;7;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";14/h8478;8478;under thee.
 Obad;Abdias;1;7;DBY90;en;texte_brut;;;;There is
-Obad;Abdias;1;7;DBY90;en;reference;"Particle ; Particle: Negative";15/h0369;369;no
+Obad;Abdias;1;7;DBY90;en;texte_brut;;;;no
 Obad;Abdias;1;7;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";16/h8394;8394;understanding
 Obad;Abdias;1;7;DBY90;en;texte_brut;;;;in him.
 Obad;Abdias;1;8;DBY90;en;texte_brut;;;;Shall
@@ -205,8 +205,7 @@ Obad;Abdias;1;13;DBY90;en;mot_ajoute;;;;[hands]
 Obad;Abdias;1;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";16/h2428;2428;on their substance
 Obad;Abdias;1;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";17/h3117;3117;in the day
 Obad;Abdias;1;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";18/h0343;343;"of their calamity;"
-Obad;Abdias;1;14;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";1/h0408;408;and
-Obad;Abdias;1;14;DBY90;en;texte_brut;;;;thou
+Obad;Abdias;1;14;DBY90;en;texte_brut;;;;and thou
 Obad;Abdias;1;14;DBY90;en;texte_brut;;;;shouldest
 Obad;Abdias;1;14;DBY90;en;texte_brut;;;;not
 Obad;Abdias;1;14;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Singular";2/h5975;5975;have stood
@@ -300,11 +299,11 @@ Obad;Abdias;1;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Cons
 Obad;Abdias;1;19;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h6215;6215;"of Esau;"
 Obad;Abdias;1;19;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";5/h8219;8219;and they of the lowland
 Obad;Abdias;1;19;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Plural Absolute";6/h6430;6430;"the Philistines;"
-Obad;Abdias;1;19;DBY90;en;texte_brut;;;;yea,
+Obad;Abdias;1;19;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";10/h0853;853;yea,
 Obad;Abdias;1;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Common Plural";7/h3423;3423;they shall possess
 Obad;Abdias;1;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h7704;7704;the field
 Obad;Abdias;1;19;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h0669;669;of Ephraim
-Obad;Abdias;1;19;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";10/h0853;853;and the
+Obad;Abdias;1;19;DBY90;en;texte_brut;;;;and the
 Obad;Abdias;1;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h7704;7704;field
 Obad;Abdias;1;19;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h8111;8111;"of Samaria;"
 Obad;Abdias;1;19;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";13/h1144;1144;and Benjamin

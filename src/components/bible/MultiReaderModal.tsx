@@ -3,11 +3,40 @@ import { Columns3, Loader2, Plus, X } from 'lucide-react';
 import { BookSearchSelect } from '@/components/bible/BookSearchSelect';
 import { ChapterNavigator } from '@/components/bible/ChapterNavigator';
 import { TITLE_LEVEL_STYLES } from '@/components/bible/titleStyles';
+import { VerseTreasuresModal } from '@/components/bible/VerseTreasuresModal';
+import { ReferencePreview } from '@/components/bible/ReferencePreview';
 import {
-  getDbChapterVerses, getDbVerseTitles, versionDisplayCode,
+  getDbChapterVerses, getDbVerseTitles, getDbBookNameEntries, versionDisplayCode,
   DbBibleVersion, DbBookItem, DbLanguage, DbVerseItem
 } from '@/services/bibleDb';
 import { getStrongLinksForChapter, strongSerieOfBook, StrongSerie, StrongWordLink, hasStrongLinks } from '@/services/strongDb';
+import { buildBookNameIndex, parseReferences, BookNameIndex, ParsedReference } from '@/utils/bibleReference';
+
+const toProperCase = (str: string) =>
+  str.toLocaleLowerCase('fr').replace(/(^|[\s\-'’])(\p{L})/gu, (_, sep: string, letter: string) => sep + letter.toLocaleUpperCase('fr'));
+
+/** Passage à ouvrir dans une colonne (Références & Trésors, aperçu d'un titre de niveau 5) */
+interface ColumnNavigation {
+  bookCode: string;
+  chapter: number;
+  verse?: number;
+  nonce: number;
+}
+
+/** Verset ouvert dans Références & Trésors, et colonne d'où il vient */
+interface TreasuresTarget {
+  columnId: string;
+  side: 'left' | 'right';
+  verse: {
+    id: number;
+    verse_number: number;
+    reference_code: string;
+    text: string;
+    book: DbBookItem;
+    chapter: number;
+    versionCode: string;
+  };
+}
 
 // ─── Lecture multiple : plusieurs passages ouverts côte à côte, chacun dans sa colonne ───────
 // Chaque colonne a son livre, son chapitre et sa version ; la disposition et l'endroit atteint
@@ -97,6 +126,52 @@ export const MultiReaderModal: React.FC<MultiReaderModalProps> = ({
   const scrollPositions = useRef<Record<string, number>>(readScrollPositions());
   const [viewportWidth, setViewportWidth] = useState(() => window.innerWidth);
   const columnsRef = useRef<HTMLDivElement>(null);
+  const [treasures, setTreasures] = useState<TreasuresTarget | null>(null);
+  const [navigations, setNavigations] = useState<Record<string, ColumnNavigation>>({});
+  const [titlesShown, setTitlesShown] = useState(showTitles);
+
+  // Liens des titres de niveau 5 : noms des livres (toutes langues) et nom d'un livre dans chaque langue
+  const [bookNameIndex, setBookNameIndex] = useState<BookNameIndex>([]);
+  const [bookNameByLanguage, setBookNameByLanguage] = useState<Map<string, string>>(new Map());
+  useEffect(() => {
+    getDbBookNameEntries().then(entries => {
+      setBookNameIndex(buildBookNameIndex(entries));
+      const byLanguage = new Map<string, string>();
+      entries.forEach(e => { if (e.language_id) byLanguage.set(`${e.language_id}|${e.code}`, e.name); });
+      setBookNameByLanguage(byLanguage);
+    });
+  }, []);
+
+  /** Ouvre un passage dans une colonne (livre, chapitre, verset à atteindre) */
+  const navigateColumn = (columnId: string, book: DbBookItem, chapter: number, verse?: number) => {
+    setNavigations(prev => ({ ...prev, [columnId]: { bookCode: book.code, chapter, verse, nonce: Date.now() } }));
+  };
+
+  /** Panneau Références & Trésors du côté opposé à la colonne cliquée (colonnes visibles à l'écran) */
+  const panelSideFor = (columnId: string): 'left' | 'right' => {
+    const total = columns.length;
+    const shown = Math.min(visibleColumnsFor(viewportWidth), total);
+    if (shown <= 1) return 'right';
+    const container = columnsRef.current;
+    const step = container ? container.clientWidth / shown : 1;
+    const position = columns.findIndex(c => c.id === columnId) - (container ? Math.round(container.scrollLeft / step) : 0);
+    return position < shown / 2 ? 'right' : 'left';
+  };
+
+  /** Bulle d'aperçu d'un titre de niveau 5 : sur une colonne voisine visible, à la hauteur du lien */
+  const neighbourColumnRect = (columnId: string) => (link: HTMLElement): DOMRect | null => {
+    const sections = Array.from(document.querySelectorAll<HTMLElement>('[data-reader-col]')).filter(el => {
+      const r = el.getBoundingClientRect();
+      return r.width > 0 && r.right > 1 && r.left < window.innerWidth - 1;
+    });
+    const index = sections.findIndex(el => el.dataset.readerCol === columnId);
+    if (index === -1) return null;
+    const target = sections[index + 1] ?? sections[index - 1];
+    if (!target) return null;
+    const column = target.getBoundingClientRect();
+    const anchor = link.getBoundingClientRect();
+    return new DOMRect(column.left, anchor.top, column.width, anchor.height);
+  };
 
   useEffect(() => {
     try { localStorage.setItem(COLUMNS_KEY, JSON.stringify(columns)); } catch { /* stockage indisponible */ }
@@ -197,15 +272,53 @@ export const MultiReaderModal: React.FC<MultiReaderModalProps> = ({
             versions={versions}
             languages={languages}
             readerTextStyle={readerTextStyle}
-            showTitles={showTitles}
+            showTitles={titlesShown}
             renderStrongText={renderStrongText}
             initialScrollTop={scrollPositions.current[column.id] ?? 0}
             onScrollSave={top => saveScroll(column.id, top)}
             onChange={patch => updateColumn(column.id, patch)}
             onRemove={() => removeColumn(column.id)}
+            navigation={navigations[column.id]}
+            bookNameIndex={bookNameIndex}
+            bookNameByLanguage={bookNameByLanguage}
+            getNeighbourRect={columns.length > 1 ? neighbourColumnRect(column.id) : undefined}
+            onGoToPassage={(book, chapter, verse) => navigateColumn(column.id, book, chapter, verse)}
+            onVerseClick={(verse, book) => setTreasures({
+              columnId: column.id,
+              side: panelSideFor(column.id),
+              verse: {
+                id: verse.id || verse.verse_number,
+                verse_number: verse.verse_number,
+                reference_code: verse.reference_code || `${book.code}.${column.chapter}.${verse.verse_number}`,
+                text: verse.text,
+                book,
+                chapter: column.chapter,
+                versionCode: column.versionCode
+              }
+            })}
           />
         ))}
       </div>
+
+      {/* Références & Trésors du verset cliqué, au-dessus de la fenêtre ; « Aller au passage » : dans sa colonne */}
+      <VerseTreasuresModal
+        isOpen={!!treasures}
+        side={treasures?.side ?? 'right'}
+        zIndexClassName="z-[70]"
+        onClose={() => setTreasures(null)}
+        selectedVerse={treasures?.verse ?? null}
+        booksList={booksList}
+        versions={versions}
+        testamentsList={testamentsList}
+        classificationsList={classificationsList}
+        testamentNames={testamentNames}
+        classificationNames={classificationNames}
+        showTitles={titlesShown}
+        onToggleShowTitles={() => setTitlesShown(prev => !prev)}
+        onNavigateToPassage={(book, chapter, verse) => {
+          if (treasures) navigateColumn(treasures.columnId, book, chapter, verse);
+        }}
+      />
     </div>
   );
 };
@@ -229,12 +342,20 @@ interface ReaderColumnProps {
   onScrollSave: (top: number) => void;
   onChange: (patch: (column: ReaderColumnState) => Partial<ReaderColumnState>) => void;
   onRemove: () => void;
+  /** Passage à ouvrir dans la colonne (change à chaque demande) */
+  navigation?: ColumnNavigation;
+  bookNameIndex: BookNameIndex;
+  bookNameByLanguage: Map<string, string>;
+  getNeighbourRect?: (link: HTMLElement) => DOMRect | null;
+  onGoToPassage: (book: DbBookItem, chapter: number, verse?: number) => void;
+  onVerseClick: (verse: DbVerseItem, book: DbBookItem) => void;
 }
 
 const ReaderColumn: React.FC<ReaderColumnProps> = ({
   column, width, dropdownAlign, canRemove, booksList, testamentsList, classificationsList,
   testamentNames, classificationNames, versions, languages, readerTextStyle, showTitles,
-  renderStrongText, initialScrollTop, onScrollSave, onChange, onRemove
+  renderStrongText, initialScrollTop, onScrollSave, onChange, onRemove,
+  navigation, bookNameIndex, bookNameByLanguage, getNeighbourRect, onGoToPassage, onVerseClick
 }) => {
   const book = booksList.find(b => b.code.toUpperCase() === column.bookCode.toUpperCase()) ?? null;
   const version = versions.find(v => v.code === column.versionCode);
@@ -281,18 +402,91 @@ const ReaderColumn: React.FC<ReaderColumnProps> = ({
     if (!body || loading || verses.length === 0 || !target) return;
     if ('top' in target) {
       body.scrollTop = target.top;
-    } else {
-      const el = body.querySelector<HTMLElement>(`[data-title-verse-id="${target.verseId}"]`)
-        ?? body.querySelector<HTMLElement>(`[data-verse-number="${target.verse}"]`);
-      if (!el) return;
-      body.scrollTo({ top: el.offsetTop - 4, behavior: 'smooth' });
+    } else if (!scrollToVerse(target.verseId, target.verse, target.verseId === -1)) {
+      return;
     }
     pendingScroll.current = null;
   }, [loading, verses, titles]);
 
+  /** Défile jusqu'au titre (verseId) ou au verset ; flash : le verset est mis en valeur un instant */
+  const scrollToVerse = (verseId: number, verse: number, flash = false) => {
+    const body = bodyRef.current;
+    const verseEl = body?.querySelector<HTMLElement>(`[data-verse-number="${verse}"]`);
+    const el = body?.querySelector<HTMLElement>(`[data-title-verse-id="${verseId}"]`) ?? verseEl;
+    if (!body || !el) return false;
+    body.scrollTo({ top: el.offsetTop - 4, behavior: 'smooth' });
+    const flashEl = verseEl?.querySelector<HTMLElement>('[data-verse-body]');
+    if (flash && flashEl) {
+      flashEl.classList.remove('verse-flash');
+      void flashEl.offsetWidth;
+      flashEl.classList.add('verse-flash');
+    }
+    return true;
+  };
+
   const goTo = (patch: Partial<ReaderColumnState>, scroll: { top: number } | { verseId: number; verse: number } = { top: 0 }) => {
     pendingScroll.current = scroll;
     onChange(() => patch);
+  };
+
+  // Passage demandé par Références & Trésors ou par l'aperçu d'un titre : ouvert dans cette colonne
+  useEffect(() => {
+    if (!navigation) return;
+    const sameChapter = book?.code === navigation.bookCode && column.chapter === navigation.chapter;
+    if (sameChapter && navigation.verse) {
+      scrollToVerse(-1, navigation.verse, true);
+    } else if (!sameChapter) {
+      goTo({ bookCode: navigation.bookCode, chapter: navigation.chapter },
+        navigation.verse ? { verseId: -1, verse: navigation.verse } : { top: 0 });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [navigation?.nonce]);
+
+  // Titre de niveau 5 = référence(s) biblique(s) : chaque référence devient un lien avec aperçu du passage
+  const renderReferenceTitle = (text: string) => {
+    const refs = parseReferences(text, bookNameIndex);
+    if (refs.length === 0) return text;
+    const parts: React.ReactNode[] = [];
+    let cursor = 0;
+    refs.forEach((ref, i) => {
+      if (ref.start > cursor) parts.push(text.slice(cursor, ref.start));
+      parts.push(renderReferenceLink(ref, text.slice(ref.start, ref.end), i));
+      cursor = ref.end;
+    });
+    if (cursor < text.length) parts.push(text.slice(cursor));
+    return parts;
+  };
+
+  const renderReferenceLink = (ref: ParsedReference, label: string, key: number) => {
+    const target = booksList.find(b => b.code.toUpperCase() === ref.bookCode.toUpperCase());
+    if (!target) return <span key={key}>{label}</span>;
+    // Livre à chapitre unique (« Jude 5-7 ») : versets 5 à 7 du chapitre 1 ; chapitre seul : tout le chapitre
+    const singleChapter = ref.chapterOnly && target.chapters_count === 1;
+    const clamp = (ch: number) => Math.max(1, Math.min(ch, target.chapters_count));
+    const chapter = singleChapter ? 1 : clamp(ref.chapter);
+    const verse = singleChapter ? ref.chapter : ref.verse;
+    const endChapter = singleChapter ? 1 : Math.max(chapter, clamp(ref.endChapter));
+    const endVerse = singleChapter ? ref.endChapter : ref.endVerse;
+    const bookName = toProperCase(bookNameByLanguage.get(`${languageId}|${target.code}`) ?? target.name);
+    return (
+      <ReferencePreview
+        key={key}
+        label={label}
+        book={target}
+        bookName={bookName}
+        startChapter={chapter}
+        startVerse={verse}
+        endChapter={endChapter}
+        endVerse={endVerse}
+        versionCode={column.versionCode}
+        versionLabel={versionDisplayCode(version, column.versionCode)}
+        onGoToVerse={(b, ch, v) => onGoToPassage(b, ch, v)}
+        getAnchorRect={getNeighbourRect}
+        popoverClassName="z-[80]"
+        className="italic underline decoration-dotted underline-offset-2 hover:text-amber-700 dark:hover:text-amber-300 hover:decoration-solid transition-colors cursor-pointer text-left"
+        title={`Aperçu de ${bookName} ${chapter}:${verse}`}
+      />
+    );
   };
 
   const handleChapterChange = (chapter: number) => {
@@ -324,7 +518,7 @@ const ReaderColumn: React.FC<ReaderColumnProps> = ({
           const style = TITLE_LEVEL_STYLES[lvl] ?? TITLE_LEVEL_STYLES[5];
           return (
             <div key={level} className={`font-cambria leading-tight ${style.className}`} style={{ fontSize: style.fontSize }}>
-              {text}
+              {lvl === 5 ? renderReferenceTitle(String(text)) : text}
             </div>
           );
         })}
@@ -339,6 +533,7 @@ const ReaderColumn: React.FC<ReaderColumnProps> = ({
 
   return (
     <section
+      data-reader-col={column.id}
       className="h-full shrink-0 snap-start flex flex-col border-r border-border last:border-r-0 min-w-0"
       style={{ width }}
     >
@@ -440,7 +635,12 @@ const ReaderColumn: React.FC<ReaderColumnProps> = ({
               return (
                 <div key={verse.id} data-verse-number={verse.verse_number}>
                   {renderTitles(verse.id, verseIndex > 0)}
-                  <div className="flex items-start gap-[3px] px-1.5 py-0.5 rounded-xl hover:bg-amber-500/10 dark:hover:bg-amber-500/15 transition-colors">
+                  <div
+                    data-verse-body={verse.verse_number}
+                    onClick={() => !verse.is_missing && onVerseClick(verse, book)}
+                    className="flex items-start gap-[3px] px-1.5 py-0.5 rounded-xl hover:bg-amber-500/10 dark:hover:bg-amber-500/15 cursor-pointer transition-colors"
+                    title="Cliquez pour voir les Références & Trésors"
+                  >
                     <span className="font-mono font-bold text-xs text-amber-600 dark:text-amber-400 select-none pt-px shrink-0 min-w-[0.75rem]">
                       {verse.verse_number}
                     </span>

@@ -11,7 +11,9 @@ Zech;Zacharie;1;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Con
 Zech;Zacharie;1;1;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3068;3068;of Jehovah
 Zech;Zacharie;1;1;DBY90;en;reference;Preposition;9/h0413;413;unto
 Zech;Zacharie;1;1;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h2148;2148;Zechariah
-Zech;Zacharie;1;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h1121;1121;the prophet, the son
+Zech;Zacharie;1;1;DBY90;en;texte_brut;;;;the
+Zech;Zacharie;1;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h5030;5030;prophet,
+Zech;Zacharie;1;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h1121;1121;the son
 Zech;Zacharie;1;1;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h1296;1296;of Berechiah,
 Zech;Zacharie;1;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";13/h1121;1121;the son
 Zech;Zacharie;1;1;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h5714;5714;of Iddo,
@@ -123,7 +125,9 @@ Zech;Zacharie;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Con
 Zech;Zacharie;1;7;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3068;3068;of Jehovah
 Zech;Zacharie;1;7;DBY90;en;reference;Preposition;15/h0413;413;unto
 Zech;Zacharie;1;7;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h2148;2148;Zechariah
-Zech;Zacharie;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";17/h1121;1121;the prophet, the son
+Zech;Zacharie;1;7;DBY90;en;texte_brut;;;;the
+Zech;Zacharie;1;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";21/h5030;5030;prophet,
+Zech;Zacharie;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";17/h1121;1121;the son
 Zech;Zacharie;1;7;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h1296;1296;of Berechiah,
 Zech;Zacharie;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";19/h1121;1121;the son
 Zech;Zacharie;1;7;DBY90;en;reference;"Noun ; Noun: Proper Name";20/h5714;5714;of Iddo,
@@ -290,7 +294,8 @@ Zech;Zacharie;1;17;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute"
 Zech;Zacharie;1;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal First Person Common Singular";10/h5892;5892;My cities
 Zech;Zacharie;1;17;DBY90;en;texte_brut;;;;shall
 Zech;Zacharie;1;17;DBY90;en;reference;Adverb;8/h5750;5750;yet
-Zech;Zacharie;1;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Plural";9/h6327;6327;overflow with prosperity,
+Zech;Zacharie;1;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Plural";9/h6327;6327;overflow with
+Zech;Zacharie;1;17;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Singular Absolute";11/h2896;2896;prosperity,
 Zech;Zacharie;1;17;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;1;17;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3068;3068;Jehovah
 Zech;Zacharie;1;17;DBY90;en;texte_brut;;;;shall
@@ -450,7 +455,7 @@ Zech;Zacharie;2;6;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct"
 Zech;Zacharie;2;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";11/h8064;8064;of the heavens,
 Zech;Zacharie;2;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h5002;5002;saith
 Zech;Zacharie;2;6;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3068;3068;Jehovah.
-Zech;Zacharie;2;7;DBY90;en;texte_brut;;;;Ho!
+Zech;Zacharie;2;7;DBY90;en;reference;"Particle ; Particle: Interjection";1/h1945;1945;Ho!
 Zech;Zacharie;2;7;DBY90;en;reference;"Verb ; Verb: Niphal Imperative 2nd Person Feminine Singular";3/h4422;4422;escape,
 Zech;Zacharie;2;7;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h6726;6726;Zion,
 Zech;Zacharie;2;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Feminine Singular Absolute";4/h3427;3427;that dwellest
@@ -532,7 +537,9 @@ Zech;Zacharie;2;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Zech;Zacharie;2;12;DBY90;en;reference;Preposition;5/h5921;5921;in
 Zech;Zacharie;2;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h6944;6944;the holy
 Zech;Zacharie;2;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";6/h0127;127;land,
-Zech;Zacharie;2;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";8/h0977;977;and shall yet choose
+Zech;Zacharie;2;12;DBY90;en;texte_brut;;;;and shall
+Zech;Zacharie;2;12;DBY90;en;reference;Adverb;9/h5750;5750;yet
+Zech;Zacharie;2;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";8/h0977;977;choose
 Zech;Zacharie;2;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";10/h3389;3389;Jerusalem.
 Zech;Zacharie;2;13;DBY90;en;texte_brut;;;;Let all
 Zech;Zacharie;2;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h1320;1320;flesh
@@ -599,7 +606,9 @@ Zech;Zacharie;3;4;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person 
 Zech;Zacharie;3;4;DBY90;en;texte_brut;;;;the
 Zech;Zacharie;3;4;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";9/h6674;6674;filthy
 Zech;Zacharie;3;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";8/h0899;899;garments
-Zech;Zacharie;3;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";10/h5921;5921;from off him.
+Zech;Zacharie;3;4;DBY90;en;texte_brut;;;;from
+Zech;Zacharie;3;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";15/h5921;5921;off
+Zech;Zacharie;3;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";10/h5921;5921;him.
 Zech;Zacharie;3;4;DBY90;en;texte_brut;;;;And
 Zech;Zacharie;3;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";12/h0413;413;unto him
 Zech;Zacharie;3;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h0559;559;he said,
@@ -607,10 +616,10 @@ Zech;Zacharie;3;4;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Mas
 Zech;Zacharie;3;4;DBY90;en;texte_brut;;;;I have caused
 Zech;Zacharie;3;4;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";16/h5771;5771;thine iniquity
 Zech;Zacharie;3;4;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular";14/h5674;5674;to pass
-Zech;Zacharie;3;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";15/h5921;5921;from thee,
+Zech;Zacharie;3;4;DBY90;en;texte_brut;;;;from thee,
 Zech;Zacharie;3;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Infinitive Absolute";17/h3847;3847;and I clothe
 Zech;Zacharie;3;4;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 2nd Person Masculine Singular";18/h0853;853;thee
-Zech;Zacharie;3;4;DBY90;en;texte_brut;;;;with festival-robes.
+Zech;Zacharie;3;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";19/h4254;4254;with festival-robes.
 Zech;Zacharie;3;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h0559;559;And I said,
 Zech;Zacharie;3;5;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Plural";2/h7760;7760;Let them set
 Zech;Zacharie;3;5;DBY90;en;texte_brut;;;;a
@@ -857,12 +866,12 @@ Zech;Zacharie;4;9;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3068;3068;Je
 Zech;Zacharie;4;9;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";11/h6635;6635;of hosts
 Zech;Zacharie;4;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";12/h7971;7971;hath sent me
 Zech;Zacharie;4;9;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Plural";13/h0413;413;unto you.
-Zech;Zacharie;4;10;DBY90;en;reference;Conjunction;1/h3588;3588;For
+Zech;Zacharie;4;10;DBY90;en;texte_brut;;;;For
 Zech;Zacharie;4;10;DBY90;en;reference;"Particle ; Particle: Interrogative";2/h4310;4310;who
 Zech;Zacharie;4;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h0936;936;hath despised
 Zech;Zacharie;4;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h3117;3117;the day
 Zech;Zacharie;4;10;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Plural Absolute";5/h6996;6996;of small things?
-Zech;Zacharie;4;10;DBY90;en;texte_brut;;;;Yea,
+Zech;Zacharie;4;10;DBY90;en;reference;Conjunction;1/h3588;3588;Yea,
 Zech;Zacharie;4;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Common Plural";6/h8055;8055;they shall rejoice
 Zech;Zacharie;4;10;DBY90;en;mot_ajoute;;;;[even]
 Zech;Zacharie;4;10;DBY90;en;texte_brut;;;;those
@@ -898,13 +907,14 @@ Zech;Zacharie;4;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Zech;Zacharie;4;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h6030;6030;And I answered
 Zech;Zacharie;4;12;DBY90;en;reference;"Adjective ; Adjective: Ordinal Number Feminine Singular Absolute";2/h8145;8145;the second time
 Zech;Zacharie;4;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";3/h0559;559;and said
-Zech;Zacharie;4;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0413;413;unto him,
+Zech;Zacharie;4;12;DBY90;en;texte_brut;;;;unto him,
 Zech;Zacharie;4;12;DBY90;en;reference;"Particle ; Particle: Interrogative";5/h4100;4100;What
 Zech;Zacharie;4;12;DBY90;en;texte_brut;;;;are the
 Zech;Zacharie;4;12;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Dual Construct";6/h8147;8147;two
 Zech;Zacharie;4;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";8/h2132;2132;olive-branches
 Zech;Zacharie;4;12;DBY90;en;reference;"Particle ; Particle: Relative";9/h0834;834;which
-Zech;Zacharie;4;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";10/h3027;3027;are beside
+Zech;Zacharie;4;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";10/h3027;3027;are
+Zech;Zacharie;4;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0413;413;beside
 Zech;Zacharie;4;12;DBY90;en;texte_brut;;;;the
 Zech;Zacharie;4;12;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Dual Construct";11/h8147;8147;two
 Zech;Zacharie;4;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";13/h2091;2091;golden
@@ -912,7 +922,8 @@ Zech;Zacharie;4;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Cons
 Zech;Zacharie;4;12;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hiphil Participle Active Masculine Plural Absolute";14/h7324;7324;empty
 Zech;Zacharie;4;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";16/h2091;2091;the gold
 Zech;Zacharie;4;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";15/h5921;5921;out of themselves?
-Zech;Zacharie;4;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And he spoke to
+Zech;Zacharie;4;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And he spoke
+Zech;Zacharie;4;13;DBY90;en;texte_brut;;;;to
 Zech;Zacharie;4;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";2/h0413;413;me,
 Zech;Zacharie;4;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";3/h0559;559;saying,
 Zech;Zacharie;4;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";5/h3045;3045;Knowest thou
@@ -938,7 +949,7 @@ Zech;Zacharie;4;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun:
 Zech;Zacharie;5;1;DBY90;en;texte_brut;;;;And I
 Zech;Zacharie;5;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";2/h5375;5375;lifted up
 Zech;Zacharie;5;1;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct ; Suffix: Pronominal First Person Common Singular";3/h5869;5869;mine eyes
-Zech;Zacharie;5;1;DBY90;en;texte_brut;;;;again,
+Zech;Zacharie;5;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h7725;7725;again,
 Zech;Zacharie;5;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";4/h7200;7200;and saw,
 Zech;Zacharie;5;1;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";5/h2009;2009;and behold,
 Zech;Zacharie;5;1;DBY90;en;texte_brut;;;;a
@@ -976,12 +987,14 @@ Zech;Zacharie;5;3;DBY90;en;reference;Conjunction;10/h3588;3588;for
 Zech;Zacharie;5;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h3605;3605;every one
 Zech;Zacharie;5;3;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";12/h1589;1589;that stealeth
 Zech;Zacharie;5;3;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";15/h5352;5352;shall be cut off
-Zech;Zacharie;5;3;DBY90;en;texte_brut;;;;according to it
+Zech;Zacharie;5;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";14/h3644;3644;according
+Zech;Zacharie;5;3;DBY90;en;texte_brut;;;;to it
 Zech;Zacharie;5;3;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Demonstrative Masculine Singular";13/h2088;2088;"on this side;"
 Zech;Zacharie;5;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";16/h3605;3605;and every one
 Zech;Zacharie;5;3;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Niphal Participle Active Masculine Singular Absolute";17/h7650;7650;that sweareth
 Zech;Zacharie;5;3;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";20/h5352;5352;shall be cut off
-Zech;Zacharie;5;3;DBY90;en;texte_brut;;;;according to it
+Zech;Zacharie;5;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";19/h3644;3644;according
+Zech;Zacharie;5;3;DBY90;en;texte_brut;;;;to it
 Zech;Zacharie;5;3;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Demonstrative Masculine Singular";18/h2088;2088;on that side.
 Zech;Zacharie;5;4;DBY90;en;texte_brut;;;;I will
 Zech;Zacharie;5;4;DBY90;en;texte_brut;;;;cause
@@ -1113,7 +1126,7 @@ Zech;Zacharie;5;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Con
 Zech;Zacharie;6;1;DBY90;en;texte_brut;;;;And I
 Zech;Zacharie;6;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";2/h5375;5375;lifted up
 Zech;Zacharie;6;1;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct ; Suffix: Pronominal First Person Common Singular";3/h5869;5869;mine eyes
-Zech;Zacharie;6;1;DBY90;en;texte_brut;;;;again,
+Zech;Zacharie;6;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h7725;7725;again,
 Zech;Zacharie;6;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";4/h7200;7200;and saw,
 Zech;Zacharie;6;1;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";5/h2009;2009;and behold,
 Zech;Zacharie;6;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Feminine Plural Absolute";8/h3318;3318;there came
@@ -1149,7 +1162,7 @@ Zech;Zacharie;6;3;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite
 Zech;Zacharie;6;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";8/h1261;1261;grisled,
 Zech;Zacharie;6;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";9/h0554;554;strong
 Zech;Zacharie;6;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";7/h5483;5483;horses.
-Zech;Zacharie;6;4;DBY90;en;texte_brut;;;;And I spoke
+Zech;Zacharie;6;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h6030;6030;And I spoke
 Zech;Zacharie;6;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";2/h0559;559;and said
 Zech;Zacharie;6;4;DBY90;en;reference;Preposition;3/h0413;413;unto
 Zech;Zacharie;6;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h4397;4397;the angel
@@ -1179,8 +1192,7 @@ Zech;Zacharie;6;6;DBY90;en;texte_brut;;;;That in which are
 Zech;Zacharie;6;6;DBY90;en;texte_brut;;;;the
 Zech;Zacharie;6;6;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";3/h7838;7838;black
 Zech;Zacharie;6;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h5483;5483;horses
-Zech;Zacharie;6;6;DBY90;en;reference;"Particle ; Particle: Relative";1/h0834;834;goeth
-Zech;Zacharie;6;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";4/h3318;3318;forth
+Zech;Zacharie;6;6;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";4/h3318;3318;goeth forth
 Zech;Zacharie;6;6;DBY90;en;reference;Preposition;5/h0413;413;into
 Zech;Zacharie;6;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h6828;6828;the north
 Zech;Zacharie;6;6;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";6/h0776;776;"country;"
@@ -1192,8 +1204,8 @@ Zech;Zacharie;6;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Perso
 Zech;Zacharie;6;6;DBY90;en;reference;Preposition;13/h0413;413;towards
 Zech;Zacharie;6;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";15/h8486;8486;the south
 Zech;Zacharie;6;6;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";14/h0776;776;"country;"
-Zech;Zacharie;6;7;DBY90;en;reference;"Adjective ; Conjunction ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";1/h0554;554;and the strong go
-Zech;Zacharie;6;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h3318;3318;forth,
+Zech;Zacharie;6;7;DBY90;en;reference;"Adjective ; Conjunction ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";1/h0554;554;and the strong
+Zech;Zacharie;6;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h3318;3318;go forth,
 Zech;Zacharie;6;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";3/h1245;1245;and seek
 Zech;Zacharie;6;7;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h3212;3212;to go
 Zech;Zacharie;6;7;DBY90;en;texte_brut;;;;that they
@@ -1243,15 +1255,14 @@ Zech;Zacharie;6;10;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3048;3048;Je
 Zech;Zacharie;6;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";9/h0935;935;and come
 Zech;Zacharie;6;10;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";10/h0859;859;thou
 Zech;Zacharie;6;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";11/h3117;3117, 1931;the same day,
-Zech;Zacharie;6;10;DBY90;en;texte_brut;;;;and
-Zech;Zacharie;6;10;DBY90;en;texte_brut;;;;enter
-Zech;Zacharie;6;10;DBY90;en;texte_brut;;;;into
+Zech;Zacharie;6;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";12/h0935;935;and enter into
 Zech;Zacharie;6;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";13/h1004;1004;the house
 Zech;Zacharie;6;10;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h2977;2977;of Josiah
 Zech;Zacharie;6;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";15/h1121;1121;the son
 Zech;Zacharie;6;10;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h6846;6846;of Zephaniah,
-Zech;Zacharie;6;10;DBY90;en;texte_brut;;;;whither they are
-Zech;Zacharie;6;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";12/h0935;935;come
+Zech;Zacharie;6;10;DBY90;en;reference;"Particle ; Particle: Relative";17/h0834;834;whither
+Zech;Zacharie;6;10;DBY90;en;texte_brut;;;;they are
+Zech;Zacharie;6;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";18/h0935;935;come
 Zech;Zacharie;6;10;DBY90;en;texte_brut;;;;from
 Zech;Zacharie;6;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";19/h0894;894;"Babylon;"
 Zech;Zacharie;6;11;DBY90;en;texte_brut;;;;yea,
@@ -1286,7 +1297,9 @@ Zech;Zacharie;6;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Ab
 Zech;Zacharie;6;12;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;6;12;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";14/h6779;6779;he shall grow up
 Zech;Zacharie;6;12;DBY90;en;texte_brut;;;;from
-Zech;Zacharie;6;12;DBY90;en;reference;"Preposition ; Conjunction";13/h8478;8478;his own place,
+Zech;Zacharie;6;12;DBY90;en;texte_brut;;;;his
+Zech;Zacharie;6;12;DBY90;en;texte_brut;;;;own
+Zech;Zacharie;6;12;DBY90;en;reference;"Preposition ; Conjunction";13/h8478;8478;place,
 Zech;Zacharie;6;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";15/h1129;1129;and he shall build
 Zech;Zacharie;6;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h1964;1964;the temple
 Zech;Zacharie;6;12;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h3068;3068;of Jehovah:
@@ -1346,7 +1359,8 @@ Zech;Zacharie;6;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential
 Zech;Zacharie;6;15;DBY90;en;reference;Conjunction;13/h0518;518;if
 Zech;Zacharie;6;15;DBY90;en;texte_brut;;;;ye will
 Zech;Zacharie;6;15;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";14/h8085;8085;diligently
-Zech;Zacharie;6;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural ; Suffix: Paragogic Nun";15/h8085;8085;hearken to
+Zech;Zacharie;6;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural ; Suffix: Paragogic Nun";15/h8085;8085;hearken
+Zech;Zacharie;6;15;DBY90;en;texte_brut;;;;to
 Zech;Zacharie;6;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";16/h6963;6963;the voice
 Zech;Zacharie;6;15;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h3068;3068;of Jehovah
 Zech;Zacharie;6;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";18/h0430;430;your God.
@@ -1402,11 +1416,11 @@ Zech;Zacharie;7;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Per
 Zech;Zacharie;7;3;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";17/h2088;2088;now
 Zech;Zacharie;7;3;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";18/h4100;4100;so many
 Zech;Zacharie;7;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";19/h8141;8141;years?
-Zech;Zacharie;7;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;And
+Zech;Zacharie;7;4;DBY90;en;texte_brut;;;;And
 Zech;Zacharie;7;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h1697;1697;the word
 Zech;Zacharie;7;4;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;of Jehovah
 Zech;Zacharie;7;4;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";4/h6635;6635;of hosts
-Zech;Zacharie;7;4;DBY90;en;texte_brut;;;;came
+Zech;Zacharie;7;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;came
 Zech;Zacharie;7;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";5/h0413;413;unto me,
 Zech;Zacharie;7;4;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";6/h0559;559;saying,
 Zech;Zacharie;7;5;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";1/h0559;559;Speak
@@ -1435,7 +1449,9 @@ Zech;Zacharie;7;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Pe
 Zech;Zacharie;7;6;DBY90;en;reference;Conjunction;3/h3588;3588;and when
 Zech;Zacharie;7;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";4/h8354;8354;ye drank,
 Zech;Zacharie;7;6;DBY90;en;reference;"Particle ; Particle: Interrogative ; Particle: Negative";5/h3808;3808;was it not
-Zech;Zacharie;7;6;DBY90;en;texte_brut;;;;you that were eating
+Zech;Zacharie;7;6;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Plural";6/h0859;859;you
+Zech;Zacharie;7;6;DBY90;en;texte_brut;;;;that were
+Zech;Zacharie;7;6;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";7/h0398;398;eating
 Zech;Zacharie;7;6;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Plural";8/h0859;859;and
 Zech;Zacharie;7;6;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";9/h8354;8354;drinking?
 Zech;Zacharie;7;7;DBY90;en;texte_brut;;;;Are
@@ -1457,10 +1473,11 @@ Zech;Zacharie;7;7;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;7;7;DBY90;en;texte_brut;;;;her
 Zech;Zacharie;7;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";13/h5892;5892;cities
 Zech;Zacharie;7;7;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";14/h5439;5439;round about her,
-Zech;Zacharie;7;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";17/h3427;3427;when
+Zech;Zacharie;7;7;DBY90;en;texte_brut;;;;when
 Zech;Zacharie;7;7;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h5045;5045;the south
 Zech;Zacharie;7;7;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";16/h8219;8219;and the lowland
-Zech;Zacharie;7;7;DBY90;en;texte_brut;;;;were inhabited?
+Zech;Zacharie;7;7;DBY90;en;texte_brut;;;;were
+Zech;Zacharie;7;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";17/h3427;3427;inhabited?
 Zech;Zacharie;7;8;DBY90;en;texte_brut;;;;And
 Zech;Zacharie;7;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h1697;1697;the word
 Zech;Zacharie;7;8;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;of Jehovah
@@ -1482,7 +1499,7 @@ Zech;Zacharie;7;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculin
 Zech;Zacharie;7;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";10/h7356;7356;and mercies
 Zech;Zacharie;7;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h0376;376;one
 Zech;Zacharie;7;9;DBY90;en;reference;Preposition;13/h0854;854;to
-Zech;Zacharie;7;9;DBY90;en;texte_brut;;;;another,
+Zech;Zacharie;7;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h0251;251;another,
 Zech;Zacharie;7;10;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;7;10;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Plural";6/h6231;6231;oppress
 Zech;Zacharie;7;10;DBY90;en;reference;"Particle ; Particle: Negative";5/h0408;408;not
@@ -1536,14 +1553,14 @@ Zech;Zacharie;7;12;DBY90;en;reference;Preposition;19/h0854;854;from
 Zech;Zacharie;7;12;DBY90;en;reference;"Noun ; Noun: Proper Name";20/h3068;3068;Jehovah
 Zech;Zacharie;7;12;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";21/h6635;6635;of hosts.
 Zech;Zacharie;7;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;And it came to pass,
-Zech;Zacharie;7;13;DBY90;en;texte_brut;;;;like
+Zech;Zacharie;7;13;DBY90;en;reference;"Particle ; Particle: Demonstrative";6/h3651;3651;like
 Zech;Zacharie;7;13;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";2/h0834;834;as
 Zech;Zacharie;7;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h7121;7121;he called,
 Zech;Zacharie;7;13;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;7;13;DBY90;en;texte_brut;;;;they would
 Zech;Zacharie;7;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";4/h3808;3808;not
 Zech;Zacharie;7;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";5/h8085;8085;hear,
-Zech;Zacharie;7;13;DBY90;en;reference;"Particle ; Particle: Demonstrative";6/h3651;3651;so
+Zech;Zacharie;7;13;DBY90;en;texte_brut;;;;so
 Zech;Zacharie;7;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";7/h7121;7121;they called,
 Zech;Zacharie;7;13;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;7;13;DBY90;en;texte_brut;;;;I would
@@ -1552,10 +1569,9 @@ Zech;Zacharie;7;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First
 Zech;Zacharie;7;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";10/h0559;559;saith
 Zech;Zacharie;7;13;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3068;3068;Jehovah
 Zech;Zacharie;7;13;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";12/h6635;6635;"of hosts;"
-Zech;Zacharie;7;14;DBY90;en;texte_brut;;;;and
-Zech;Zacharie;7;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Imperfect (yiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";1/h5590;5590;I scattered them with a whirlwind
+Zech;Zacharie;7;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Imperfect (yiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";1/h5590;5590;and I scattered them with a whirlwind
 Zech;Zacharie;7;14;DBY90;en;reference;Preposition;2/h5921;5921;among
-Zech;Zacharie;7;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h3605;3605;all
+Zech;Zacharie;7;14;DBY90;en;texte_brut;;;;all
 Zech;Zacharie;7;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";4/h1471;1471;the nations
 Zech;Zacharie;7;14;DBY90;en;reference;"Particle ; Particle: Relative";5/h0834;834;whom
 Zech;Zacharie;7;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural ; Suffix: Pronominal 3rd Person Masculine Plural";7/h3045;3045;they knew
@@ -1566,7 +1582,7 @@ Zech;Zacharie;7;14;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd P
 Zech;Zacharie;7;14;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";10/h0310;310;after them,
 Zech;Zacharie;7;14;DBY90;en;texte_brut;;;;so
 Zech;Zacharie;7;14;DBY90;en;texte_brut;;;;that no
-Zech;Zacharie;7;14;DBY90;en;texte_brut;;;;one
+Zech;Zacharie;7;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h3605;3605;one
 Zech;Zacharie;7;14;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle Active Masculine Singular Absolute";11/h5674;5674;passed through
 Zech;Zacharie;7;14;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Participle Active Masculine Singular Absolute";12/h7725;7725;"nor returned;"
 Zech;Zacharie;7;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";13/h7760;7760;and they laid
@@ -1729,8 +1745,7 @@ Zech;Zacharie;8;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Zech;Zacharie;8;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h0120;120;for man,
 Zech;Zacharie;8;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";9/h7939;7939;nor any hire
 Zech;Zacharie;8;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";10/h0929;929;"for beast;"
-Zech;Zacharie;8;10;DBY90;en;reference;"Particle ; Particle: Negative ; Suffix: Pronominal 3rd Person Feminine Singular";11/h0369;369;and
-Zech;Zacharie;8;10;DBY90;en;texte_brut;;;;there
+Zech;Zacharie;8;10;DBY90;en;texte_brut;;;;and there
 Zech;Zacharie;8;10;DBY90;en;texte_brut;;;;was
 Zech;Zacharie;8;10;DBY90;en;texte_brut;;;;no
 Zech;Zacharie;8;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h7965;7965;peace
@@ -1784,7 +1799,7 @@ Zech;Zacharie;8;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Zech;Zacharie;8;12;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";18/h0428;428;these
 Zech;Zacharie;8;12;DBY90;en;mot_ajoute;;;;[things].
 Zech;Zacharie;8;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";1/h1961;1961;And it shall come to pass,
-Zech;Zacharie;8;13;DBY90;en;texte_brut;;;;like
+Zech;Zacharie;8;13;DBY90;en;reference;"Particle ; Particle: Demonstrative";10/h3651;3651;like
 Zech;Zacharie;8;13;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";2/h0834;834;as
 Zech;Zacharie;8;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";3/h1961;1961;ye were
 Zech;Zacharie;8;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h7045;7045;a curse
@@ -1793,7 +1808,7 @@ Zech;Zacharie;8;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Zech;Zacharie;8;13;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3063;3063;of Judah
 Zech;Zacharie;8;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";8/h1004;1004;and house
 Zech;Zacharie;8;13;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3478;3478;of Israel,
-Zech;Zacharie;8;13;DBY90;en;reference;"Particle ; Particle: Demonstrative";10/h3651;3651;so
+Zech;Zacharie;8;13;DBY90;en;texte_brut;;;;so
 Zech;Zacharie;8;13;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular";11/h3467;3467;will I save
 Zech;Zacharie;8;13;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 2nd Person Masculine Plural";12/h0853;853;you,
 Zech;Zacharie;8;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";13/h1961;1961;and ye shall be
@@ -1809,12 +1824,11 @@ Zech;Zacharie;8;14;DBY90;en;reference;Adverb;2/h3541;3541;thus
 Zech;Zacharie;8;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h0559;559;saith
 Zech;Zacharie;8;14;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;Jehovah
 Zech;Zacharie;8;14;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";5/h6635;6635;of hosts:
-Zech;Zacharie;8;14;DBY90;en;texte_brut;;;;Like
-Zech;Zacharie;8;14;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";6/h0834;834;as
+Zech;Zacharie;8;14;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";6/h0834;834;Like as
 Zech;Zacharie;8;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";7/h2161;2161;I thought
 Zech;Zacharie;8;14;DBY90;en;texte_brut;;;;to do
 Zech;Zacharie;8;14;DBY90;en;texte_brut;;;;you
-Zech;Zacharie;8;14;DBY90;en;texte_brut;;;;evil
+Zech;Zacharie;8;14;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";8/h7489;7489;evil
 Zech;Zacharie;8;14;DBY90;en;texte_brut;;;;when
 Zech;Zacharie;8;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";10/h0001;1;your fathers
 Zech;Zacharie;8;14;DBY90;en;texte_brut;;;;provoked
@@ -1846,8 +1860,8 @@ Zech;Zacharie;8;16;DBY90;en;reference;"Particle ; Particle: Relative";3/h0834;83
 Zech;Zacharie;8;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";4/h6213;6213;ye shall do:
 Zech;Zacharie;8;16;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Plural";5/h1696;1696;Speak
 Zech;Zacharie;8;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";6/h0571;571;truth
-Zech;Zacharie;8;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h0376;376;every one
-Zech;Zacharie;8;16;DBY90;en;reference;Preposition;8/h0854;854;with
+Zech;Zacharie;8;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h0376;376;every
+Zech;Zacharie;8;16;DBY90;en;reference;Preposition;8/h0854;854;one with
 Zech;Zacharie;8;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h7453;7453;"his neighbour;"
 Zech;Zacharie;8;16;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";13/h8199;8199;execute
 Zech;Zacharie;8;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";10/h0571;571;truth
@@ -2030,9 +2044,7 @@ Zech;Zacharie;9;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculin
 Zech;Zacharie;9;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h2351;2351;of the streets.
 Zech;Zacharie;9;4;DBY90;en;reference;"Particle ; Particle: Demonstrative";1/h2009;2009;Behold,
 Zech;Zacharie;9;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";2/h0136;136;the Lord
-Zech;Zacharie;9;4;DBY90;en;texte_brut;;;;will
-Zech;Zacharie;9;4;DBY90;en;texte_brut;;;;take
-Zech;Zacharie;9;4;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Feminine Singular";3/h3423;3423;possession
+Zech;Zacharie;9;4;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Feminine Singular";3/h3423;3423;will take possession
 Zech;Zacharie;9;4;DBY90;en;texte_brut;;;;of
 Zech;Zacharie;9;4;DBY90;en;texte_brut;;;;her,
 Zech;Zacharie;9;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";4/h5221;5221;and he will smite
@@ -2055,9 +2067,9 @@ Zech;Zacharie;9;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";7/
 Zech;Zacharie;9;5;DBY90;en;texte_brut;;;;also,
 Zech;Zacharie;9;5;DBY90;en;reference;Conjunction;8/h3588;3588;for
 Zech;Zacharie;9;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";10/h4007;4007;her expectation
-Zech;Zacharie;9;5;DBY90;en;texte_brut;;;;shall be
-Zech;Zacharie;9;5;DBY90;en;texte_brut;;;;put
-Zech;Zacharie;9;5;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";9/h0954;954;to shame:
+Zech;Zacharie;9;5;DBY90;en;texte_brut;;;;shall be put
+Zech;Zacharie;9;5;DBY90;en;texte_brut;;;;to
+Zech;Zacharie;9;5;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";9/h0954;954;shame:
 Zech;Zacharie;9;5;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;9;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h4428;4428;the king
 Zech;Zacharie;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";11/h0006;6;shall perish
@@ -2099,9 +2111,7 @@ Zech;Zacharie;9;8;DBY90;en;texte_brut;;;;because of
 Zech;Zacharie;9;8;DBY90;en;texte_brut;;;;those
 Zech;Zacharie;9;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle Active Masculine Singular Absolute";4/h5674;5674;that pass by
 Zech;Zacharie;9;8;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Participle Active Masculine Singular Absolute";5/h7725;7725;"and that return;"
-Zech;Zacharie;9;8;DBY90;en;texte_brut;;;;and
-Zech;Zacharie;9;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";10/h5065;5065;the
-Zech;Zacharie;9;8;DBY90;en;texte_brut;;;;exactor
+Zech;Zacharie;9;8;DBY90;en;texte_brut;;;;and the exactor
 Zech;Zacharie;9;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h5674;5674;shall not pass
 Zech;Zacharie;9;8;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";8/h5921;5921;through them
 Zech;Zacharie;9;8;DBY90;en;reference;Adverb;9/h5750;5750;any more:
@@ -2260,7 +2270,7 @@ Zech;Zacharie;9;17;DBY90;en;texte_brut;;;;shall make
 Zech;Zacharie;9;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";7/h0970;970;the young men
 Zech;Zacharie;9;17;DBY90;en;reference;"Verb ; Verb: Polel Imperfect (yiqtol) 3rd Person Masculine Singular";9/h5107;5107;flourish,
 Zech;Zacharie;9;17;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";8/h8492;8492;and new wine
-Zech;Zacharie;9;17;DBY90;en;texte_brut;;;;the maidens.
+Zech;Zacharie;9;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";10/h1330;1330;the maidens.
 Zech;Zacharie;10;1;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";1/h7592;7592;Ask
 Zech;Zacharie;10;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";2/h3068;3068;of Jehovah
 Zech;Zacharie;10;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h4306;4306;rain
@@ -2293,14 +2303,17 @@ Zech;Zacharie;10;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculi
 Zech;Zacharie;10;2;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural ; Suffix: Paragogic Nun";12/h5162;5162;they comfort
 Zech;Zacharie;10;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h1892;1892;in vain.
 Zech;Zacharie;10;2;DBY90;en;reference;Preposition;13/h5921;5921, 3651;Therefore
-Zech;Zacharie;10;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";14/h5265;5265;they have gone away
+Zech;Zacharie;10;2;DBY90;en;texte_brut;;;;they
+Zech;Zacharie;10;2;DBY90;en;texte_brut;;;;have
+Zech;Zacharie;10;2;DBY90;en;reference;"Particle ; Particle: Negative";19/h0369;369;gone
+Zech;Zacharie;10;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";14/h5265;5265;away
 Zech;Zacharie;10;2;DBY90;en;reference;Preposition;15/h3644;3644;as
 Zech;Zacharie;10;2;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";16/h6629;6629;a flock,
 Zech;Zacharie;10;2;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";17/h6031;6031;they are in distress,
 Zech;Zacharie;10;2;DBY90;en;reference;Conjunction;18/h3588;3588;because
 Zech;Zacharie;10;2;DBY90;en;texte_brut;;;;there
 Zech;Zacharie;10;2;DBY90;en;texte_brut;;;;is
-Zech;Zacharie;10;2;DBY90;en;reference;"Particle ; Particle: Negative";19/h0369;369;no
+Zech;Zacharie;10;2;DBY90;en;texte_brut;;;;no
 Zech;Zacharie;10;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";20/h7462;7462;shepherd.
 Zech;Zacharie;10;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";4/h0639;639;Mine anger
 Zech;Zacharie;10;3;DBY90;en;texte_brut;;;;is
@@ -2324,9 +2337,7 @@ Zech;Zacharie;10;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Zech;Zacharie;10;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";17/h5483;5483;horse
 Zech;Zacharie;10;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";19/h4421;4421;in the battle.
 Zech;Zacharie;10;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";1/h4480;4480;From him
-Zech;Zacharie;10;4;DBY90;en;texte_brut;;;;shall
-Zech;Zacharie;10;4;DBY90;en;texte_brut;;;;come
-Zech;Zacharie;10;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h3318;3318;forth
+Zech;Zacharie;10;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h3318;3318;shall come forth
 Zech;Zacharie;10;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";2/h6438;6438;the corner-stone,
 Zech;Zacharie;10;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";3/h4480;4480;from him
 Zech;Zacharie;10;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";4/h3489;3489;the nail,
@@ -2475,7 +2486,9 @@ Zech;Zacharie;11;2;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person
 Zech;Zacharie;11;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";10/h0437;437;ye oaks
 Zech;Zacharie;11;2;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h1316;1316;"of Bashan;"
 Zech;Zacharie;11;2;DBY90;en;reference;Conjunction;12/h3588;3588;for
-Zech;Zacharie;11;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3293;3293;the strong forest
+Zech;Zacharie;11;2;DBY90;en;texte_brut;;;;the
+Zech;Zacharie;11;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h1219;1219;strong
+Zech;Zacharie;11;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3293;3293;forest
 Zech;Zacharie;11;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";13/h3381;3381;is come down.
 Zech;Zacharie;11;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h6963;6963;A voice
 Zech;Zacharie;11;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";2/h3215;3215;of howling
@@ -2500,7 +2513,8 @@ Zech;Zacharie;11;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun:
 Zech;Zacharie;11;5;DBY90;en;reference;"Particle ; Particle: Relative";1/h0834;834;whose
 Zech;Zacharie;11;5;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Plural";2/h7069;7069;possessors
 Zech;Zacharie;11;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal 3rd Person Feminine Plural";3/h2026;2026;slay them
-Zech;Zacharie;11;5;DBY90;en;texte_brut;;;;without being held
+Zech;Zacharie;11;5;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";4/h3808;3808;without
+Zech;Zacharie;11;5;DBY90;en;texte_brut;;;;being held
 Zech;Zacharie;11;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";5/h0816;816;"guilty;"
 Zech;Zacharie;11;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Plural";6/h4376;4376;and they that sell them
 Zech;Zacharie;11;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h0559;559;say,
@@ -2564,8 +2578,9 @@ Zech;Zacharie;11;8;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Ma
 Zech;Zacharie;11;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";4/h3391;3391;"month;"
 Zech;Zacharie;11;8;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;11;8;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";7/h5315;5315;my soul
-Zech;Zacharie;11;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";6/h7114;7114;was
-Zech;Zacharie;11;8;DBY90;en;texte_brut;;;;vexed with
+Zech;Zacharie;11;8;DBY90;en;texte_brut;;;;was
+Zech;Zacharie;11;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";6/h7114;7114;vexed
+Zech;Zacharie;11;8;DBY90;en;texte_brut;;;;with
 Zech;Zacharie;11;8;DBY90;en;texte_brut;;;;them,
 Zech;Zacharie;11;8;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;11;8;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";9/h5315;5315;their soul
@@ -2661,8 +2676,7 @@ Zech;Zacharie;11;13;DBY90;en;reference;Preposition;19/h0413;413;to
 Zech;Zacharie;11;13;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";20/h3335;3335;the potter
 Zech;Zacharie;11;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";17/h1004;1004;in the house
 Zech;Zacharie;11;13;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h3068;3068;of Jehovah.
-Zech;Zacharie;11;14;DBY90;en;texte_brut;;;;And
-Zech;Zacharie;11;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h1438;1438;I cut asunder
+Zech;Zacharie;11;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h1438;1438;And I cut asunder
 Zech;Zacharie;11;14;DBY90;en;texte_brut;;;;mine
 Zech;Zacharie;11;14;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Ordinal Number Masculine Singular Absolute";3/h8145;8145;other
 Zech;Zacharie;11;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";2/h4731;4731;staff,
@@ -2763,14 +2777,15 @@ Zech;Zacharie;12;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculi
 Zech;Zacharie;12;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";8/h5971;5971;the peoples
 Zech;Zacharie;12;2;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";9/h5439;5439;round about,
 Zech;Zacharie;12;2;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";10/h1571;1571;and also
-Zech;Zacharie;12;2;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";13/h1961;1961;against
+Zech;Zacharie;12;2;DBY90;en;reference;Preposition;15/h5921;5921;against
 Zech;Zacharie;12;2;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h3063;3063;Judah
-Zech;Zacharie;12;2;DBY90;en;texte_brut;;;;shall it be
+Zech;Zacharie;12;2;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";13/h1961;1961;shall it be
 Zech;Zacharie;12;2;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";14/h4692;4692;in the siege
 Zech;Zacharie;12;2;DBY90;en;reference;Preposition;11/h5921;5921;against
 Zech;Zacharie;12;2;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h3389;3389;Jerusalem.
-Zech;Zacharie;12;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h1961;1961;And
-Zech;Zacharie;12;3;DBY90;en;texte_brut;;;;it shall come to pass
+Zech;Zacharie;12;3;DBY90;en;texte_brut;;;;And
+Zech;Zacharie;12;3;DBY90;en;texte_brut;;;;it shall come to
+Zech;Zacharie;12;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h1961;1961;pass
 Zech;Zacharie;12;3;DBY90;en;texte_brut;;;;in
 Zech;Zacharie;12;3;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Masculine Singular";3/h1931;1931;that
 Zech;Zacharie;12;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";2/h3117;3117;day
@@ -2786,15 +2801,12 @@ Zech;Zacharie;12;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun:
 Zech;Zacharie;12;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h3605;3605;all
 Zech;Zacharie;12;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";11/h6006;6006;that burden themselves with it
 Zech;Zacharie;12;3;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Plural";13/h8295;8295;shall certainly be
-Zech;Zacharie;12;3;DBY90;en;texte_brut;;;;wounded,
-Zech;Zacharie;12;3;DBY90;en;texte_brut;;;;and
+Zech;Zacharie;12;3;DBY90;en;texte_brut;;;;wounded, and
 Zech;Zacharie;12;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h3605;3605;all
 Zech;Zacharie;12;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";17/h1471;1471;the nations
 Zech;Zacharie;12;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";18/h0776;776;of the earth
 Zech;Zacharie;12;3;DBY90;en;texte_brut;;;;shall
-Zech;Zacharie;12;3;DBY90;en;texte_brut;;;;be
-Zech;Zacharie;12;3;DBY90;en;texte_brut;;;;assembled
-Zech;Zacharie;12;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential Perfect (weqatal) 3rd Person Common Plural";14/h0622;622;together
+Zech;Zacharie;12;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential Perfect (weqatal) 3rd Person Common Plural";14/h0622;622;be assembled together
 Zech;Zacharie;12;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";15/h5921;5921;against it.
 Zech;Zacharie;12;4;DBY90;en;texte_brut;;;;In
 Zech;Zacharie;12;4;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Masculine Singular";2/h1931;1931;that
@@ -2875,7 +2887,7 @@ Zech;Zacharie;12;7;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3389;3389;o
 Zech;Zacharie;12;7;DBY90;en;texte_brut;;;;be
 Zech;Zacharie;12;7;DBY90;en;reference;"Particle ; Particle: Negative";7/h3808;3808;not
 Zech;Zacharie;12;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";8/h1431;1431;magnified
-Zech;Zacharie;12;7;DBY90;en;reference;Preposition;15/h5921;5921;over
+Zech;Zacharie;12;7;DBY90;en;texte_brut;;;;over
 Zech;Zacharie;12;7;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h3063;3063;Judah.
 Zech;Zacharie;12;8;DBY90;en;texte_brut;;;;In
 Zech;Zacharie;12;8;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Masculine Singular";2/h1931;1931;that
@@ -3023,7 +3035,7 @@ Zech;Zacharie;13;2;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) Fi
 Zech;Zacharie;13;2;DBY90;en;reference;Preposition;21/h4480;4480;out of
 Zech;Zacharie;13;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";22/h0776;776;the land.
 Zech;Zacharie;13;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h1961;1961;And it shall come to pass,
-Zech;Zacharie;13;3;DBY90;en;texte_brut;;;;if
+Zech;Zacharie;13;3;DBY90;en;reference;Conjunction;2/h3588;3588;if
 Zech;Zacharie;13;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h0376;376;any
 Zech;Zacharie;13;3;DBY90;en;texte_brut;;;;shall
 Zech;Zacharie;13;3;DBY90;en;reference;Adverb;5/h5750;5750;yet
@@ -3167,13 +3179,14 @@ Zech;Zacharie;13;9;DBY90;en;texte_brut;;;;is
 Zech;Zacharie;13;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";22/h0430;430;my God.
 Zech;Zacharie;14;1;DBY90;en;reference;"Particle ; Particle: Demonstrative";1/h2009;2009;Behold,
 Zech;Zacharie;14;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h3117;3117;the day
-Zech;Zacharie;14;1;DBY90;en;texte_brut;;;;cometh for
+Zech;Zacharie;14;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";3/h0935;935;cometh
+Zech;Zacharie;14;1;DBY90;en;texte_brut;;;;for
 Zech;Zacharie;14;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h3068;3068;Jehovah,
 Zech;Zacharie;14;1;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;14;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";6/h7998;7998;thy spoil
 Zech;Zacharie;14;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential Perfect (weqatal) 3rd Person Masculine Singular";5/h2505;2505;shall be divided
 Zech;Zacharie;14;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Feminine Singular";7/h7130;7130;in the midst of thee.
-Zech;Zacharie;14;2;DBY90;en;texte_brut;;;;And I will assemble
+Zech;Zacharie;14;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) First Person Common Singular";1/h0622;622;And I will assemble
 Zech;Zacharie;14;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;all
 Zech;Zacharie;14;2;DBY90;en;texte_brut;;;;the
 Zech;Zacharie;14;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";3/h1471;1471;nations
@@ -3223,9 +3236,9 @@ Zech;Zacharie;14;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Co
 Zech;Zacharie;14;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";7/h2132;2132;of Olives,
 Zech;Zacharie;14;4;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;which
 Zech;Zacharie;14;4;DBY90;en;texte_brut;;;;is
-Zech;Zacharie;14;4;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";9/h6440;6440, 5921;before
+Zech;Zacharie;14;4;DBY90;en;texte_brut;;;;before
 Zech;Zacharie;14;4;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3389;3389;Jerusalem
-Zech;Zacharie;14;4;DBY90;en;texte_brut;;;;toward
+Zech;Zacharie;14;4;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";9/h6440;6440, 5921;toward
 Zech;Zacharie;14;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";11/h6924;6924;the east,
 Zech;Zacharie;14;4;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;14;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";13/h2022;2022;the mount
@@ -3299,12 +3312,10 @@ Zech;Zacharie;14;7;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negati
 Zech;Zacharie;14;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h3915;3915;"night;"
 Zech;Zacharie;14;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";11/h1961;1961;and it shall come to pass,
 Zech;Zacharie;14;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";12/h6256;6256;at
-Zech;Zacharie;14;7;DBY90;en;texte_brut;;;;eventide
+Zech;Zacharie;14;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h6153;6153;eventide
 Zech;Zacharie;14;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";14/h1961;1961;it shall be
 Zech;Zacharie;14;7;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";15/h0216;216;light.
-Zech;Zacharie;14;8;DBY90;en;texte_brut;;;;And it shall
-Zech;Zacharie;14;8;DBY90;en;texte_brut;;;;come
-Zech;Zacharie;14;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h1961;1961;to pass
+Zech;Zacharie;14;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h1961;1961;And it shall come to pass
 Zech;Zacharie;14;8;DBY90;en;texte_brut;;;;in
 Zech;Zacharie;14;8;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Masculine Singular";3/h1931;1931;that
 Zech;Zacharie;14;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";2/h3117;3117;day
@@ -3347,13 +3358,14 @@ Zech;Zacharie;14;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";
 Zech;Zacharie;14;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h7417;7417;to Rimmon
 Zech;Zacharie;14;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h5045;5045;south
 Zech;Zacharie;14;10;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3389;3389;of Jerusalem
-Zech;Zacharie;14;10;DBY90;en;texte_brut;;;;"shall be turned as the Arabah;"
+Zech;Zacharie;14;10;DBY90;en;texte_brut;;;;shall be
+Zech;Zacharie;14;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";1/h5437;5437;turned
+Zech;Zacharie;14;10;DBY90;en;texte_brut;;;;as the
+Zech;Zacharie;14;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";4/h6160;6160;"Arabah;"
 Zech;Zacharie;14;10;DBY90;en;texte_brut;;;;and
 Zech;Zacharie;14;10;DBY90;en;mot_ajoute;;;;[Jerusalem]
 Zech;Zacharie;14;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Feminine Singular";9/h7213;7213;shall be lifted up,
-Zech;Zacharie;14;10;DBY90;en;texte_brut;;;;and
-Zech;Zacharie;14;10;DBY90;en;texte_brut;;;;shall
-Zech;Zacharie;14;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Feminine Singular";10/h3427;3427;dwell
+Zech;Zacharie;14;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Feminine Singular";10/h3427;3427;and shall dwell
 Zech;Zacharie;14;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";11/h8478;8478;in her own place,
 Zech;Zacharie;14;10;DBY90;en;texte_brut;;;;from
 Zech;Zacharie;14;10;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h1144;1144;Benjamin's
@@ -3464,7 +3476,7 @@ Zech;Zacharie;14;15;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; P
 Zech;Zacharie;14;15;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";14/h4046;4046;plague.
 Zech;Zacharie;14;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h1961;1961;And it shall come to pass,
 Zech;Zacharie;14;16;DBY90;en;texte_brut;;;;that
-Zech;Zacharie;14;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;all
+Zech;Zacharie;14;16;DBY90;en;texte_brut;;;;all
 Zech;Zacharie;14;16;DBY90;en;texte_brut;;;;that
 Zech;Zacharie;14;16;DBY90;en;texte_brut;;;;are
 Zech;Zacharie;14;16;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Niphal Participle Active Masculine Singular Absolute";3/h3498;3498;left

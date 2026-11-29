@@ -109,7 +109,7 @@ Esth;Esther;1;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Constr
 Esth;Esther;1;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";18/h0923;923;of red
 Esth;Esther;1;6;DBY90;en;texte_brut;;;;and
 Esth;Esther;1;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";20/h1858;1858;white
-Esth;Esther;1;6;DBY90;en;texte_brut;;;;marble,
+Esth;Esther;1;6;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Feminine Singular Absolute";19/h8336;8336;marble,
 Esth;Esther;1;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";21/h5508;5508;and alabaster, and black marble.
 Esth;Esther;1;7;DBY90;en;texte_brut;;;;And they gave
 Esth;Esther;1;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Infinitive Construct";1/h8248;8248;drink
@@ -127,8 +127,7 @@ Esth;Esther;1;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Esth;Esther;1;7;DBY90;en;texte_brut;;;;bounty.
 Esth;Esther;1;8;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";1/h8360;8360;And the drinking
 Esth;Esther;1;8;DBY90;en;texte_brut;;;;was,
-Esth;Esther;1;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";2/h1881;1881;according to
-Esth;Esther;1;8;DBY90;en;texte_brut;;;;commandment,
+Esth;Esther;1;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";2/h1881;1881;according to commandment,
 Esth;Esther;1;8;DBY90;en;reference;"Particle ; Particle: Negative";3/h0369;369;without
 Esth;Esther;1;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";4/h0597;597;"constraint;"
 Esth;Esther;1;8;DBY90;en;reference;Conjunction;5/h3588;3588;for
@@ -160,7 +159,9 @@ Esth;Esther;1;10;DBY90;en;texte_brut;;;;On
 Esth;Esther;1;10;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Ordinal Number Masculine Singular Absolute";2/h7637;7637;the seventh
 Esth;Esther;1;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";1/h3117;3117;day,
 Esth;Esther;1;10;DBY90;en;texte_brut;;;;when
-Esth;Esther;1;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h3820;3820;the king's heart
+Esth;Esther;1;10;DBY90;en;texte_brut;;;;the
+Esth;Esther;1;10;DBY90;en;texte_brut;;;;king's
+Esth;Esther;1;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h3820;3820;heart
 Esth;Esther;1;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";3/h2896;2896;was merry
 Esth;Esther;1;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";6/h3196;3196;with wine,
 Esth;Esther;1;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";7/h0559;559;he commanded
@@ -185,7 +186,9 @@ Esth;Esther;1;11;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h2060;2060;Vash
 Esth;Esther;1;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h4436;4436;the queen
 Esth;Esther;1;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";4/h6440;6440;before
 Esth;Esther;1;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h4428;4428;the king
-Esth;Esther;1;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h3804;3804;with the royal crown
+Esth;Esther;1;11;DBY90;en;texte_brut;;;;with the
+Esth;Esther;1;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h4438;4438;royal
+Esth;Esther;1;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h3804;3804;crown
 Esth;Esther;1;11;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";8/h7200;7200;to shew
 Esth;Esther;1;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";9/h5971;5971;the peoples
 Esth;Esther;1;11;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";10/h8269;8269;and the princes
@@ -200,8 +203,10 @@ Esth;Esther;1;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: C
 Esth;Esther;1;12;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h2060;2060;Vashti
 Esth;Esther;1;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h3985;3985;refused
 Esth;Esther;1;12;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h0935;935;to come
-Esth;Esther;1;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";5/h1697;1697;at
-Esth;Esther;1;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h4428;4428;the word of the king
+Esth;Esther;1;12;DBY90;en;texte_brut;;;;at
+Esth;Esther;1;12;DBY90;en;texte_brut;;;;the
+Esth;Esther;1;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";5/h1697;1697;word
+Esth;Esther;1;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h4428;4428;of the king
 Esth;Esther;1;12;DBY90;en;texte_brut;;;;which was
 Esth;Esther;1;12;DBY90;en;mot_ajoute;;;;[sent]
 Esth;Esther;1;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";7/h3027;3027;by
@@ -228,7 +233,7 @@ Esth;Esther;1;13;DBY90;en;texte_brut;;;;was
 Esth;Esther;1;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h4428;4428;the king's
 Esth;Esther;1;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h1697;1697;business
 Esth;Esther;1;13;DBY90;en;mot_ajoute;;;;[conducted]
-Esth;Esther;1;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";10/h6440;6440;before
+Esth;Esther;1;13;DBY90;en;texte_brut;;;;before
 Esth;Esther;1;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h3605;3605;all
 Esth;Esther;1;13;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";12/h3045;3045;that knew
 Esth;Esther;1;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";13/h1881;1881;law
@@ -301,17 +306,17 @@ Esth;Esther;1;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Constru
 Esth;Esther;1;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";23/h4428;4428;of the king
 Esth;Esther;1;16;DBY90;en;reference;"Noun ; Noun: Proper Name";24/h0325;325;Ahasuerus.
 Esth;Esther;1;17;DBY90;en;reference;Conjunction;1/h3588;3588;For
-Esth;Esther;1;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1697;1697;the
-Esth;Esther;1;17;DBY90;en;texte_brut;;;;act
+Esth;Esther;1;17;DBY90;en;texte_brut;;;;the act
 Esth;Esther;1;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";4/h4436;4436;of the queen
 Esth;Esther;1;17;DBY90;en;texte_brut;;;;will
 Esth;Esther;1;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";2/h3318;3318;come abroad
 Esth;Esther;1;17;DBY90;en;reference;Preposition;5/h5921;5921;to
 Esth;Esther;1;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h3605;3605;all
 Esth;Esther;1;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";7/h0802;802;women,
-Esth;Esther;1;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";8/h0959;959;so as to render
+Esth;Esther;1;17;DBY90;en;texte_brut;;;;so
+Esth;Esther;1;17;DBY90;en;texte_brut;;;;as to render
 Esth;Esther;1;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Plural";9/h1167;1167;their husbands
-Esth;Esther;1;17;DBY90;en;texte_brut;;;;contemptible
+Esth;Esther;1;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";8/h0959;959;contemptible
 Esth;Esther;1;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 3rd Person Feminine Plural";10/h5869;5869;in their eyes,
 Esth;Esther;1;17;DBY90;en;texte_brut;;;;when
 Esth;Esther;1;17;DBY90;en;texte_brut;;;;they
@@ -330,7 +335,9 @@ Esth;Esther;1;18;DBY90;en;texte_brut;;;;And
 Esth;Esther;1;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";4/h8282;8282;the princesses
 Esth;Esther;1;18;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h6539;6539;of Persia
 Esth;Esther;1;18;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";6/h4074;4074;and Media
-Esth;Esther;1;18;DBY90;en;texte_brut;;;;who have heard of the
+Esth;Esther;1;18;DBY90;en;texte_brut;;;;who have
+Esth;Esther;1;18;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";8/h8085;8085;heard
+Esth;Esther;1;18;DBY90;en;texte_brut;;;;of the
 Esth;Esther;1;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";10/h4436;4436;queen's
 Esth;Esther;1;18;DBY90;en;texte_brut;;;;act, will
 Esth;Esther;1;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Plural";3/h0559;559;say
@@ -340,11 +347,12 @@ Esth;Esther;1;18;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Art
 Esth;Esther;1;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";11/h3605;3605;to all
 Esth;Esther;1;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";13/h4428;4428;the king's
 Esth;Esther;1;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";12/h8269;8269;princes,
-Esth;Esther;1;18;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";8/h8085;8085;and
+Esth;Esther;1;18;DBY90;en;texte_brut;;;;and
 Esth;Esther;1;18;DBY90;en;texte_brut;;;;there
 Esth;Esther;1;18;DBY90;en;texte_brut;;;;will be
 Esth;Esther;1;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";15/h0963;963;contempt
-Esth;Esther;1;18;DBY90;en;texte_brut;;;;and anger enough.
+Esth;Esther;1;18;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";16/h7110;7110;and anger
+Esth;Esther;1;18;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";14/h1767;1767;enough.
 Esth;Esther;1;19;DBY90;en;reference;Conjunction;1/h0518;518;If
 Esth;Esther;1;19;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";3/h2895;2895;it please
 Esth;Esther;1;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4428;4428;the king,
@@ -416,9 +424,10 @@ Esth;Esther;1;22;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Constru
 Esth;Esther;1;22;DBY90;en;reference;Preposition;7/h0413;413;into
 Esth;Esther;1;22;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h4082;4082, 4082;every province
 Esth;Esther;1;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";9/h3791;3791;according to the writing thereof,
-Esth;Esther;1;22;DBY90;en;reference;"Preposition ; Conjunction";10/h0413;413;and to
+Esth;Esther;1;22;DBY90;en;texte_brut;;;;and to
 Esth;Esther;1;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h5971;5971, 5971;every people
-Esth;Esther;1;22;DBY90;en;texte_brut;;;;according to
+Esth;Esther;1;22;DBY90;en;reference;"Preposition ; Conjunction";10/h0413;413;according
+Esth;Esther;1;22;DBY90;en;texte_brut;;;;to
 Esth;Esther;1;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h3956;3956;their language,
 Esth;Esther;1;22;DBY90;en;texte_brut;;;;That
 Esth;Esther;1;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3605;3605;every
@@ -453,7 +462,8 @@ Esth;Esther;2;2;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculin
 Esth;Esther;2;2;DBY90;en;texte_brut;;;;Let there be
 Esth;Esther;2;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";7/h5291;5291;maidens,
 Esth;Esther;2;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";8/h1330;1330;virgins
-Esth;Esther;2;2;DBY90;en;texte_brut;;;;of beautiful countenance,
+Esth;Esther;2;2;DBY90;en;texte_brut;;;;of beautiful
+Esth;Esther;2;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Plural Construct";9/h2896;2896, 4758;countenance,
 Esth;Esther;2;2;DBY90;en;reference;"Verb ; Verb: Piel Jussive 3rd Person Masculine Plural";5/h1245;1245;sought
 Esth;Esther;2;2;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";6/h4428;4428;"for the king;"
 Esth;Esther;2;3;DBY90;en;texte_brut;;;;and let
@@ -468,7 +478,8 @@ Esth;Esther;2;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Esth;Esther;2;3;DBY90;en;texte_brut;;;;the
 Esth;Esther;2;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";9/h5291;5291;young
 Esth;Esther;2;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";10/h1330;1330;virgins
-Esth;Esther;2;3;DBY90;en;texte_brut;;;;of beautiful countenance
+Esth;Esther;2;3;DBY90;en;texte_brut;;;;of beautiful
+Esth;Esther;2;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Construct";11/h2896;2896, 4758;countenance
 Esth;Esther;2;3;DBY90;en;reference;Preposition;12/h0413;413;to
 Esth;Esther;2;3;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h7800;7800;Shushan
 Esth;Esther;2;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";14/h1002;1002;the fortress,
@@ -714,7 +725,8 @@ Esth;Esther;2;14;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct
 Esth;Esther;2;14;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h8190;8190;of Shaashgaz,
 Esth;Esther;2;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h4428;4428;the king's
 Esth;Esther;2;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h5631;5631;chamberlain,
-Esth;Esther;2;14;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Construct";16/h8104;8104;keeper of
+Esth;Esther;2;14;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Construct";16/h8104;8104;keeper
+Esth;Esther;2;14;DBY90;en;texte_brut;;;;of
 Esth;Esther;2;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";17/h6370;6370;the concubines.
 Esth;Esther;2;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";19/h0935;935;She came in
 Esth;Esther;2;14;DBY90;en;reference;Preposition;21/h0413;413;to
@@ -766,8 +778,8 @@ Esth;Esther;2;16;DBY90;en;reference;Preposition;3/h0413;413;to
 Esth;Esther;2;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h4428;4428;king
 Esth;Esther;2;16;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h0325;325;Ahasuerus,
 Esth;Esther;2;16;DBY90;en;reference;Preposition;6/h0413;413;into
-Esth;Esther;2;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h4438;4438;his
-Esth;Esther;2;16;DBY90;en;texte_brut;;;;royal
+Esth;Esther;2;16;DBY90;en;texte_brut;;;;his
+Esth;Esther;2;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h4438;4438;royal
 Esth;Esther;2;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h1004;1004;house,
 Esth;Esther;2;16;DBY90;en;texte_brut;;;;in the
 Esth;Esther;2;16;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Ordinal Number Masculine Singular Absolute";10/h6224;6224;tenth
@@ -832,10 +844,12 @@ Esth;Esther;2;20;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0635;635;(Esth
 Esth;Esther;2;20;DBY90;en;texte_brut;;;;as
 Esth;Esther;2;20;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h4782;4782;Mordecai
 Esth;Esther;2;20;DBY90;en;texte_brut;;;;had
-Esth;Esther;2;20;DBY90;en;texte_brut;;;;charged her, had
+Esth;Esther;2;20;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";8/h6680;6680;charged
+Esth;Esther;2;20;DBY90;en;texte_brut;;;;her, had
 Esth;Esther;2;20;DBY90;en;reference;"Particle ; Particle: Negative";1/h0369;369;not
 Esth;Esther;2;20;DBY90;en;texte_brut;;;;yet
-Esth;Esther;2;20;DBY90;en;texte_brut;;;;made known
+Esth;Esther;2;20;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";17/h1961;1961;made
+Esth;Esther;2;20;DBY90;en;texte_brut;;;;known
 Esth;Esther;2;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";4/h4138;4138;her birth
 Esth;Esther;2;20;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";5/h0853;853;nor
 Esth;Esther;2;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";6/h5971;5971;"her people;"
@@ -847,7 +861,7 @@ Esth;Esther;2;20;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h4782;4782;Mor
 Esth;Esther;2;20;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Feminine Singular Absolute";3/h5046;5046;told
 Esth;Esther;2;20;DBY90;en;texte_brut;;;;her,
 Esth;Esther;2;20;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";16/h0834;834;like as when
-Esth;Esther;2;20;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";17/h1961;1961;she was
+Esth;Esther;2;20;DBY90;en;texte_brut;;;;she was
 Esth;Esther;2;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";18/h0545;545;brought up
 Esth;Esther;2;20;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";19/h0854;854;with him.)
 Esth;Esther;2;21;DBY90;en;texte_brut;;;;In
@@ -876,8 +890,7 @@ Esth;Esther;2;22;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: C
 Esth;Esther;2;22;DBY90;en;texte_brut;;;;became
 Esth;Esther;2;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3045;3045;known
 Esth;Esther;2;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h4782;4782;to Mordecai,
-Esth;Esther;2;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h5046;5046;and
-Esth;Esther;2;22;DBY90;en;texte_brut;;;;he related
+Esth;Esther;2;22;DBY90;en;texte_brut;;;;and he related
 Esth;Esther;2;22;DBY90;en;texte_brut;;;;it
 Esth;Esther;2;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h0635;635;to Esther
 Esth;Esther;2;22;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";6/h4436;4436;the queen,
@@ -929,9 +942,10 @@ Esth;Esther;3;2;DBY90;en;texte_brut;;;;in
 Esth;Esther;3;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h4428;4428;the king's
 Esth;Esther;3;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";5/h8179;8179;gate
 Esth;Esther;3;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";7/h3766;3766;bowed
-Esth;Esther;3;2;DBY90;en;texte_brut;;;;and did
+Esth;Esther;3;2;DBY90;en;texte_brut;;;;and
+Esth;Esther;3;2;DBY90;en;texte_brut;;;;did
 Esth;Esther;3;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";9/h2001;2001;Haman
-Esth;Esther;3;2;DBY90;en;texte_brut;;;;reverence,
+Esth;Esther;3;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hishtaphel Participle Active Masculine Plural Absolute";8/h7812;7812;reverence,
 Esth;Esther;3;2;DBY90;en;reference;Conjunction;10/h3588;3588;for
 Esth;Esther;3;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";13/h4428;4428;the king
 Esth;Esther;3;2;DBY90;en;texte_brut;;;;had
@@ -1004,12 +1018,12 @@ Esth;Esther;3;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Co
 Esth;Esther;3;6;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";4/h3027;3027;hands
 Esth;Esther;3;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h4782;4782;on Mordecai
 Esth;Esther;3;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h0905;905;"alone;"
-Esth;Esther;3;6;DBY90;en;reference;Conjunction;7/h3588;3588;for
+Esth;Esther;3;6;DBY90;en;texte_brut;;;;for
 Esth;Esther;3;6;DBY90;en;texte_brut;;;;they had made known to
 Esth;Esther;3;6;DBY90;en;texte_brut;;;;him
 Esth;Esther;3;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h5971;5971;the people
 Esth;Esther;3;6;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h4782;4782;"of Mordecai;"
-Esth;Esther;3;6;DBY90;en;texte_brut;;;;therefore
+Esth;Esther;3;6;DBY90;en;reference;Conjunction;7/h3588;3588;therefore
 Esth;Esther;3;6;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h2001;2001;Haman
 Esth;Esther;3;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h1245;1245;sought
 Esth;Esther;3;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";13/h8045;8045;to destroy
@@ -1075,8 +1089,7 @@ Esth;Esther;3;8;DBY90;en;texte_brut;;;;from
 Esth;Esther;3;8;DBY90;en;mot_ajoute;;;;[those of]
 Esth;Esther;3;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";17/h3605;3605;every
 Esth;Esther;3;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";18/h5971;5971;people,
-Esth;Esther;3;8;DBY90;en;texte_brut;;;;and
-Esth;Esther;3;8;DBY90;en;texte_brut;;;;they
+Esth;Esther;3;8;DBY90;en;texte_brut;;;;and they
 Esth;Esther;3;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";22/h6213;6213;keep
 Esth;Esther;3;8;DBY90;en;reference;"Particle ; Particle: Negative ; Suffix: Pronominal 3rd Person Masculine Plural";21/h0369;369;not
 Esth;Esther;3;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";20/h4428;4428;the king's
@@ -1160,14 +1173,15 @@ Esth;Esther;3;12;DBY90;en;reference;"Preposition ; Conjunction";16/h0413;413;and
 Esth;Esther;3;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";17/h6346;6346;the governors
 Esth;Esther;3;12;DBY90;en;reference;Preposition;19/h5921;5921;over
 Esth;Esther;3;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";20/h4082;4082, 4082;every province,
-Esth;Esther;3;12;DBY90;en;reference;"Preposition ; Conjunction";21/h0413;413;and to
+Esth;Esther;3;12;DBY90;en;texte_brut;;;;and to
 Esth;Esther;3;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";22/h8269;8269;the princes
 Esth;Esther;3;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";23/h5971;5971, 5971;"of every people;"
 Esth;Esther;3;12;DBY90;en;texte_brut;;;;to
 Esth;Esther;3;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";24/h4082;4082, 4082;every province
 Esth;Esther;3;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";25/h3791;3791;according to the writing thereof,
 Esth;Esther;3;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";26/h5971;5971, 5971;and to every people
-Esth;Esther;3;12;DBY90;en;texte_brut;;;;according to
+Esth;Esther;3;12;DBY90;en;reference;"Preposition ; Conjunction";21/h0413;413;according
+Esth;Esther;3;12;DBY90;en;texte_brut;;;;to
 Esth;Esther;3;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";27/h3956;3956;their language:
 Esth;Esther;3;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";28/h8034;8034;in the name
 Esth;Esther;3;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";29/h4428;4428;of king
@@ -1323,7 +1337,9 @@ Esth;Esther;4;4;DBY90;en;texte_brut;;;;but
 Esth;Esther;4;4;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";17/h6901;6901;he received
 Esth;Esther;4;4;DBY90;en;mot_ajoute;;;;[it]
 Esth;Esther;4;4;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";16/h3808;3808;not.
-Esth;Esther;4;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h7121;7121;Then Esther called
+Esth;Esther;4;5;DBY90;en;texte_brut;;;;Then
+Esth;Esther;4;5;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0635;635;Esther
+Esth;Esther;4;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h7121;7121;called
 Esth;Esther;4;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h2047;2047;for Hatach,
 Esth;Esther;4;5;DBY90;en;mot_ajoute;;;;[one]
 Esth;Esther;4;5;DBY90;en;texte_brut;;;;of
@@ -1480,8 +1496,7 @@ Esth;Esther;4;13;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h0635;635;Esthe
 Esth;Esther;4;13;DBY90;en;reference;"Verb ; Verb: Piel Jussive 2nd Person Feminine Singular";6/h1819;1819;Imagine
 Esth;Esther;4;13;DBY90;en;reference;"Particle ; Particle: Negative";5/h0408;408;not
 Esth;Esther;4;13;DBY90;en;texte_brut;;;;in
-Esth;Esther;4;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Feminine Singular";7/h5315;5315;thy
-Esth;Esther;4;13;DBY90;en;texte_brut;;;;heart
+Esth;Esther;4;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Feminine Singular";7/h5315;5315;thy heart
 Esth;Esther;4;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";8/h4422;4422;that thou shalt escape
 Esth;Esther;4;13;DBY90;en;texte_brut;;;;in
 Esth;Esther;4;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";10/h4428;4428;the king's
@@ -1523,7 +1538,8 @@ Esth;Esther;4;14;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Demonstrat
 Esth;Esther;4;15;DBY90;en;texte_brut;;;;And
 Esth;Esther;4;15;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0635;635;Esther
 Esth;Esther;4;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h0559;559;bade
-Esth;Esther;4;15;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";3/h7725;7725;to answer
+Esth;Esther;4;15;DBY90;en;texte_brut;;;;to
+Esth;Esther;4;15;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";3/h7725;7725;answer
 Esth;Esther;4;15;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h4782;4782;Mordecai:
 Esth;Esther;4;16;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";1/h3212;3212;Go,
 Esth;Esther;4;16;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";2/h3664;3664;gather together
@@ -1595,7 +1611,8 @@ Esth;Esther;5;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Esth;Esther;5;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";20/h1004;1004;house,
 Esth;Esther;5;1;DBY90;en;reference;Preposition;22/h5227;5227;over against
 Esth;Esther;5;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";23/h6607;6607;the entrance
-Esth;Esther;5;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";24/h1004;1004;to the house.
+Esth;Esther;5;1;DBY90;en;texte_brut;;;;to
+Esth;Esther;5;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";24/h1004;1004;the house.
 Esth;Esther;5;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;And it was so,
 Esth;Esther;5;2;DBY90;en;texte_brut;;;;when
 Esth;Esther;5;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h4428;4428;the king
@@ -1623,9 +1640,9 @@ Esth;Esther;5;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential im
 Esth;Esther;5;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";20/h5060;5060;and touched
 Esth;Esther;5;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";21/h7218;7218;the top
 Esth;Esther;5;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";22/h8275;8275;of the sceptre.
-Esth;Esther;5;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And
+Esth;Esther;5;3;DBY90;en;texte_brut;;;;And
 Esth;Esther;5;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4428;4428;the king
-Esth;Esther;5;3;DBY90;en;texte_brut;;;;said
+Esth;Esther;5;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 Esth;Esther;5;3;DBY90;en;texte_brut;;;;to her,
 Esth;Esther;5;3;DBY90;en;reference;"Particle ; Particle: Interrogative";3/h4100;4100;What
 Esth;Esther;5;3;DBY90;en;texte_brut;;;;wilt thou,
@@ -1722,13 +1739,13 @@ Esth;Esther;5;8;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";15/h
 Esth;Esther;5;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";13/h0935;935;come
 Esth;Esther;5;8;DBY90;en;reference;Preposition;16/h0413;413;to
 Esth;Esther;5;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";17/h4960;4960;the banquet
-Esth;Esther;5;8;DBY90;en;reference;"Particle ; Particle: Relative";18/h0834;834;that
+Esth;Esther;5;8;DBY90;en;texte_brut;;;;that
 Esth;Esther;5;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";19/h6213;6213;I shall prepare
 Esth;Esther;5;8;DBY90;en;texte_brut;;;;for them,
 Esth;Esther;5;8;DBY90;en;texte_brut;;;;and
 Esth;Esther;5;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";21/h6213;6213;I will do
 Esth;Esther;5;8;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";20/h4279;4279;to-morrow
-Esth;Esther;5;8;DBY90;en;texte_brut;;;;according
+Esth;Esther;5;8;DBY90;en;reference;"Particle ; Particle: Relative";18/h0834;834;according
 Esth;Esther;5;8;DBY90;en;texte_brut;;;;to
 Esth;Esther;5;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";23/h4428;4428;the king's
 Esth;Esther;5;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";22/h1697;1697;word.
@@ -1852,8 +1869,7 @@ Esth;Esther;5;14;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun
 Esth;Esther;5;14;DBY90;en;texte_brut;;;;that
 Esth;Esther;5;14;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h4782;4782;Mordecai
 Esth;Esther;5;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Jussive 3rd Person Masculine Plural";14/h8518;8518;may be hanged
-Esth;Esther;5;14;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";16/h5921;5921;on
-Esth;Esther;5;14;DBY90;en;texte_brut;;;;it:
+Esth;Esther;5;14;DBY90;en;texte_brut;;;;on it:
 Esth;Esther;5;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";17/h0935;935;then go in
 Esth;Esther;5;14;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";22/h8056;8056;merrily
 Esth;Esther;5;14;DBY90;en;reference;Preposition;18/h5973;5973;with
@@ -1914,7 +1930,7 @@ Esth;Esther;6;3;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Pers
 Esth;Esther;6;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";7/h4782;4782;to Mordecai
 Esth;Esther;6;3;DBY90;en;reference;Preposition;8/h5921;5921;for
 Esth;Esther;6;3;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";9/h2088;2088;this?
-Esth;Esther;6;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";10/h0559;559;And
+Esth;Esther;6;3;DBY90;en;texte_brut;;;;And
 Esth;Esther;6;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";12/h4428;4428;the king's
 Esth;Esther;6;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";11/h5288;5288;servants
 Esth;Esther;6;3;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";13/h8334;8334;that attended upon him
@@ -2013,7 +2029,11 @@ Esth;Esther;6;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person 
 Esth;Esther;6;8;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";10/h5921;5921;upon,
 Esth;Esther;6;8;DBY90;en;reference;"Particle ; Conjunction ; Particle: Relative";12/h0834;834;and
 Esth;Esther;6;8;DBY90;en;texte_brut;;;;on
-Esth;Esther;6;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3804;3804;the head of which the royal crown
+Esth;Esther;6;8;DBY90;en;texte_brut;;;;the
+Esth;Esther;6;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";16/h7218;7218;head
+Esth;Esther;6;8;DBY90;en;texte_brut;;;;of which the
+Esth;Esther;6;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";15/h4438;4438;royal
+Esth;Esther;6;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3804;3804;crown
 Esth;Esther;6;8;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";13/h5414;5414;"is set;"
 Esth;Esther;6;9;DBY90;en;texte_brut;;;;and let
 Esth;Esther;6;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h3830;3830;the apparel
@@ -2083,9 +2103,7 @@ Esth;Esther;6;11;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct O
 Esth;Esther;6;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h5483;5483;the horse,
 Esth;Esther;6;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h3847;3847;and arrayed
 Esth;Esther;6;11;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h4782;4782;Mordecai,
-Esth;Esther;6;11;DBY90;en;texte_brut;;;;and
-Esth;Esther;6;11;DBY90;en;texte_brut;;;;caused
-Esth;Esther;6;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";8/h7392;7392;him to ride
+Esth;Esther;6;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";8/h7392;7392;and caused him to ride
 Esth;Esther;6;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";9/h7339;7339;through the street
 Esth;Esther;6;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";10/h5892;5892;of the city,
 Esth;Esther;6;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";11/h7121;7121;and proclaimed
@@ -2118,7 +2136,7 @@ Esth;Esther;6;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h
 Esth;Esther;6;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0802;802;his wife
 Esth;Esther;6;13;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";5/h3605;3605;and to all
 Esth;Esther;6;13;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h0157;157;his friends
-Esth;Esther;6;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h3605;3605;all
+Esth;Esther;6;13;DBY90;en;texte_brut;;;;all
 Esth;Esther;6;13;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;that
 Esth;Esther;6;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";9/h7136;7136;had befallen him.
 Esth;Esther;6;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";10/h0559;559;Then said
@@ -2139,9 +2157,9 @@ Esth;Esther;6;13;DBY90;en;texte_brut;;;;thou shalt
 Esth;Esther;6;13;DBY90;en;reference;"Particle ; Particle: Negative";22/h3808;3808;not
 Esth;Esther;6;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";23/h3201;3201;prevail
 Esth;Esther;6;13;DBY90;en;texte_brut;;;;against him,
-Esth;Esther;6;13;DBY90;en;reference;Conjunction;24/h3588;3588;but
+Esth;Esther;6;13;DBY90;en;texte_brut;;;;but
 Esth;Esther;6;13;DBY90;en;texte_brut;;;;wilt
-Esth;Esther;6;13;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";25/h5307;5307;certainly
+Esth;Esther;6;13;DBY90;en;reference;Conjunction;24/h3588;3588;certainly
 Esth;Esther;6;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";26/h5307;5307;fall
 Esth;Esther;6;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";27/h6440;6440;before him.
 Esth;Esther;6;14;DBY90;en;reference;"Adverb ; Suffix: Pronominal 3rd Person Masculine Plural";1/h5750;5750;While
@@ -2151,7 +2169,7 @@ Esth;Esther;6;14;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculi
 Esth;Esther;6;14;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";3/h5973;5973;with him,
 Esth;Esther;6;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h4428;4428;the king's
 Esth;Esther;6;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";4/h5631;5631;chamberlains
-Esth;Esther;6;14;DBY90;en;texte_brut;;;;came,
+Esth;Esther;6;14;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";6/h5060;5060;came,
 Esth;Esther;6;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";7/h0926;926;and hasted
 Esth;Esther;6;14;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";8/h0935;935;to bring
 Esth;Esther;6;14;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h2001;2001;Haman
@@ -2192,7 +2210,8 @@ Esth;Esther;7;2;DBY90;en;texte_brut;;;;even
 Esth;Esther;7;2;DBY90;en;reference;Preposition;16/h5704;5704;to
 Esth;Esther;7;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";17/h2677;2677;the half
 Esth;Esther;7;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";18/h4438;4438;of the kingdom
-Esth;Esther;7;2;DBY90;en;texte_brut;;;;it shall be done.
+Esth;Esther;7;2;DBY90;en;texte_brut;;;;it shall be
+Esth;Esther;7;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Jussive 3rd Person Feminine Singular";19/h6213;6213;done.
 Esth;Esther;7;3;DBY90;en;texte_brut;;;;And
 Esth;Esther;7;3;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0635;635;Esther
 Esth;Esther;7;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h4436;4436;the queen
@@ -2264,7 +2283,8 @@ Esth;Esther;7;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plura
 Esth;Esther;7;6;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h4428;4428;the king
 Esth;Esther;7;6;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";12/h4436;4436;and the queen.
 Esth;Esther;7;7;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";1/h4428;4428;And the king
-Esth;Esther;7;7;DBY90;en;texte_brut;;;;in his wrath
+Esth;Esther;7;7;DBY90;en;texte_brut;;;;in his
+Esth;Esther;7;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h2534;2534;wrath
 Esth;Esther;7;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h6965;6965;rose up
 Esth;Esther;7;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h4960;4960;from the banquet
 Esth;Esther;7;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h3196;3196;of wine,
@@ -2303,13 +2323,12 @@ Esth;Esther;7;8;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";9/h2
 Esth;Esther;7;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";10/h5307;5307;was fallen
 Esth;Esther;7;8;DBY90;en;reference;Preposition;11/h5921;5921;upon
 Esth;Esther;7;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";12/h4296;4296;the couch
-Esth;Esther;7;8;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";14/h5921;5921;on
-Esth;Esther;7;8;DBY90;en;texte_brut;;;;which
+Esth;Esther;7;8;DBY90;en;texte_brut;;;;on which
 Esth;Esther;7;8;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h0635;635;Esther
 Esth;Esther;7;8;DBY90;en;texte_brut;;;;was.
-Esth;Esther;7;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";15/h0559;559;And
+Esth;Esther;7;8;DBY90;en;texte_brut;;;;And
 Esth;Esther;7;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";16/h4428;4428;the king
-Esth;Esther;7;8;DBY90;en;texte_brut;;;;said,
+Esth;Esther;7;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";15/h0559;559;said,
 Esth;Esther;7;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";18/h3533;3533;Will he even force
 Esth;Esther;7;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";19/h4436;4436;the queen
 Esth;Esther;7;8;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";20/h5973;5973;before me
@@ -2353,8 +2372,7 @@ Esth;Esther;7;9;DBY90;en;texte_brut;;;;And
 Esth;Esther;7;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";27/h4428;4428;the king
 Esth;Esther;7;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";26/h0559;559;said,
 Esth;Esther;7;9;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural ; Suffix: Pronominal 3rd Person Masculine Singular";28/h8518;8518;Hang him
-Esth;Esther;7;9;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";29/h5921;5921;on
-Esth;Esther;7;9;DBY90;en;texte_brut;;;;it!
+Esth;Esther;7;9;DBY90;en;texte_brut;;;;on it!
 Esth;Esther;7;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h8518;8518;So they hanged
 Esth;Esther;7;10;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h2001;2001;Haman
 Esth;Esther;7;10;DBY90;en;reference;Preposition;3/h5921;5921;on
@@ -2447,7 +2465,7 @@ Esth;Esther;8;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Esth;Esther;8;5;DBY90;en;reference;Conjunction;5/h0518;518;and if
 Esth;Esther;8;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";6/h4672;4672;I have found
 Esth;Esther;8;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h2580;2580;grace
-Esth;Esther;8;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h6440;6440;before him,
+Esth;Esther;8;5;DBY90;en;texte_brut;;;;before him,
 Esth;Esther;8;5;DBY90;en;texte_brut;;;;and
 Esth;Esther;8;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";10/h1697;1697;the thing
 Esth;Esther;8;5;DBY90;en;texte_brut;;;;seem
@@ -2495,7 +2513,9 @@ Esth;Esther;8;7;DBY90;en;texte_brut;;;;And
 Esth;Esther;8;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4428;4428;king
 Esth;Esther;8;7;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h0325;325;Ahasuerus
 Esth;Esther;8;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
-Esth;Esther;8;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h0635;635;to queen Esther
+Esth;Esther;8;7;DBY90;en;texte_brut;;;;to
+Esth;Esther;8;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";5/h4436;4436;queen
+Esth;Esther;8;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h0635;635;Esther
 Esth;Esther;8;7;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";6/h4782;4782;and to Mordecai
 Esth;Esther;8;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";7/h3064;3064;the Jew,
 Esth;Esther;8;7;DBY90;en;reference;"Particle ; Particle: Demonstrative";8/h2009;2009;Behold,
@@ -2507,20 +2527,22 @@ Esth;Esther;8;7;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Ob
 Esth;Esther;8;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";14/h8518;8518;they have hanged
 Esth;Esther;8;7;DBY90;en;reference;Preposition;15/h5921;5921;upon
 Esth;Esther;8;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";16/h6086;6086;the gallows,
-Esth;Esther;8;7;DBY90;en;reference;"Particle ; Particle: Relative";17/h0834;834, 5921;because
-Esth;Esther;8;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";18/h7971;7971;he stretched forth
+Esth;Esther;8;7;DBY90;en;texte_brut;;;;because
+Esth;Esther;8;7;DBY90;en;texte_brut;;;;he
+Esth;Esther;8;7;DBY90;en;texte_brut;;;;stretched
+Esth;Esther;8;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";18/h7971;7971;forth
 Esth;Esther;8;7;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";19/h3027;3027;his hand
-Esth;Esther;8;7;DBY90;en;texte_brut;;;;against
+Esth;Esther;8;7;DBY90;en;reference;"Particle ; Particle: Relative";17/h0834;834, 5921;against
 Esth;Esther;8;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Gentilic Masculine Plural Absolute";20/h3064;3064;the Jews.
 Esth;Esther;8;8;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";2/h3789;3789;Write
 Esth;Esther;8;8;DBY90;en;texte_brut;;;;ye then
 Esth;Esther;8;8;DBY90;en;reference;Preposition;3/h5921;5921;for
 Esth;Esther;8;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";4/h3064;3064;the Jews
 Esth;Esther;8;8;DBY90;en;texte_brut;;;;as
-Esth;Esther;8;8;DBY90;en;texte_brut;;;;seems
+Esth;Esther;8;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 2nd Person Masculine Plural";6/h5869;5869;seems
 Esth;Esther;8;8;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Adjective Masculine Singular Absolute";5/h2896;2896;good
 Esth;Esther;8;8;DBY90;en;texte_brut;;;;to
-Esth;Esther;8;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 2nd Person Masculine Plural";6/h5869;5869;you,
+Esth;Esther;8;8;DBY90;en;texte_brut;;;;you,
 Esth;Esther;8;8;DBY90;en;texte_brut;;;;in
 Esth;Esther;8;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h4428;4428;the king's
 Esth;Esther;8;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";7/h8034;8034;name,
@@ -2541,7 +2563,8 @@ Esth;Esther;8;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Infinitive
 Esth;Esther;8;8;DBY90;en;texte_brut;;;;with
 Esth;Esther;8;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";20/h4428;4428;the king's
 Esth;Esther;8;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";19/h2885;2885;ring,
-Esth;Esther;8;8;DBY90;en;texte_brut;;;;cannot be
+Esth;Esther;8;8;DBY90;en;reference;"Particle ; Particle: Negative";21/h0369;369;cannot
+Esth;Esther;8;8;DBY90;en;texte_brut;;;;be
 Esth;Esther;8;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";22/h7725;7725;reversed.
 Esth;Esther;8;9;DBY90;en;texte_brut;;;;Then were
 Esth;Esther;8;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h4428;4428;the king's
@@ -2587,15 +2610,18 @@ Esth;Esther;8;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolu
 Esth;Esther;8;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";33/h4082;4082;to every province
 Esth;Esther;8;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";34/h3791;3791;according to the writing thereof,
 Esth;Esther;8;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";35/h5971;5971, 5971;and to every people
-Esth;Esther;8;9;DBY90;en;texte_brut;;;;according to
+Esth;Esther;8;9;DBY90;en;reference;"Preposition ; Conjunction";37/h0413;413;according
+Esth;Esther;8;9;DBY90;en;texte_brut;;;;to
 Esth;Esther;8;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";36/h3956;3956;their language,
-Esth;Esther;8;9;DBY90;en;reference;"Preposition ; Conjunction";37/h0413;413;and to
+Esth;Esther;8;9;DBY90;en;texte_brut;;;;and to
 Esth;Esther;8;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";38/h3064;3064;the Jews
 Esth;Esther;8;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";39/h3789;3789;according to their writing
 Esth;Esther;8;9;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Both Singular Construct";40/h3956;3956;and according to their language.
 Esth;Esther;8;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3789;3789;And he wrote
-Esth;Esther;8;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h8034;8034;in
-Esth;Esther;8;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h4428;4428;the name of king
+Esth;Esther;8;10;DBY90;en;texte_brut;;;;in
+Esth;Esther;8;10;DBY90;en;texte_brut;;;;the
+Esth;Esther;8;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h8034;8034;name
+Esth;Esther;8;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h4428;4428;of king
 Esth;Esther;8;10;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h0325;325;Ahasuerus,
 Esth;Esther;8;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h2856;2856;and sealed
 Esth;Esther;8;10;DBY90;en;mot_ajoute;;;;[it]
@@ -2610,11 +2636,9 @@ Esth;Esther;8;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun
 Esth;Esther;8;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";13/h7392;7392;riding
 Esth;Esther;8;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h7409;7409;on coursers,
 Esth;Esther;8;10;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";15/h0327;327;horses of blood
-Esth;Esther;8;10;DBY90;en;texte_brut;;;;reared in
-Esth;Esther;8;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";16/h1121;1121;the
-Esth;Esther;8;10;DBY90;en;texte_brut;;;;breeding studs:
+Esth;Esther;8;10;DBY90;en;texte_brut;;;;reared in the breeding studs:
 Esth;Esther;8;11;DBY90;en;mot_ajoute;;;;[stating]
-Esth;Esther;8;11;DBY90;en;reference;"Particle ; Particle: Relative";1/h0834;834;that
+Esth;Esther;8;11;DBY90;en;texte_brut;;;;that
 Esth;Esther;8;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h4428;4428;the king
 Esth;Esther;8;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h5414;5414;granted
 Esth;Esther;8;11;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Gentilic Masculine Plural Absolute";4/h3064;3064;the Jews
@@ -2723,7 +2747,9 @@ Esth;Esther;8;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qat
 Esth;Esther;8;16;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Gentilic Masculine Plural Absolute";1/h3064;3064;The Jews
 Esth;Esther;8;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";2/h1961;1961;had
 Esth;Esther;8;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";3/h0219;219;light,
-Esth;Esther;8;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";4/h8057;8057;and joy, and gladness,
+Esth;Esther;8;16;DBY90;en;texte_brut;;;;and
+Esth;Esther;8;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";5/h8342;8342;joy,
+Esth;Esther;8;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";4/h8057;8057;and gladness,
 Esth;Esther;8;16;DBY90;en;texte_brut;;;;and
 Esth;Esther;8;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";6/h3366;3366;honour.
 Esth;Esther;8;17;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";1/h3605;3605;And in every
@@ -2743,7 +2769,7 @@ Esth;Esther;8;17;DBY90;en;texte_brut;;;;and a
 Esth;Esther;8;17;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";15/h2896;2896;good
 Esth;Esther;8;17;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";14/h3117;3117;day.
 Esth;Esther;8;17;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Absolute";16/h7227;7227;And many
-Esth;Esther;8;17;DBY90;en;texte_brut;;;;among
+Esth;Esther;8;17;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";24/h5921;5921;among
 Esth;Esther;8;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";17/h5971;5971;the peoples
 Esth;Esther;8;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";18/h0776;776;of the land
 Esth;Esther;8;17;DBY90;en;reference;"Verb ; Verb: Hithpael Participle Active Masculine Plural Absolute";19/h3054;3054;"became Jews;"
@@ -2752,7 +2778,7 @@ Esth;Esther;8;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Cons
 Esth;Esther;8;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";23/h3064;3064;of the Jews
 Esth;Esther;8;17;DBY90;en;texte_brut;;;;had
 Esth;Esther;8;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";21/h5307;5307;fallen
-Esth;Esther;8;17;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";24/h5921;5921;upon them.
+Esth;Esther;8;17;DBY90;en;texte_brut;;;;upon them.
 Esth;Esther;9;1;DBY90;en;reference;"Adjective ; Conjunction ; Preposition ; Adjective: Cardinal Number Masculine Dual Absolute";1/h8147;8147, 6240;And in the twelfth
 Esth;Esther;9;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h2320;2320;month,
 Esth;Esther;9;1;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";3/h1931;1931;that
@@ -2761,7 +2787,7 @@ Esth;Esther;9;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Esth;Esther;9;1;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h0143;143;Adar,
 Esth;Esther;9;1;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Masculine Singular Absolute";6/h7969;7969, 6240;on the thirteenth
 Esth;Esther;9;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h3117;3117;day
-Esth;Esther;9;1;DBY90;en;texte_brut;;;;thereof,
+Esth;Esther;9;1;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";25/h1992;1992;thereof,
 Esth;Esther;9;1;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;when
 Esth;Esther;9;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h4428;4428;the king's
 Esth;Esther;9;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h1697;1697;commandment
@@ -2781,7 +2807,7 @@ Esth;Esther;9;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Infinitive
 Esth;Esther;9;1;DBY90;en;reference;"Particle ; Particle: Relative";22/h0834;834;that
 Esth;Esther;9;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";24/h3064;3064;the Jews
 Esth;Esther;9;1;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";23/h7980;7980;had power over
-Esth;Esther;9;1;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";25/h1992;1992;them
+Esth;Esther;9;1;DBY90;en;texte_brut;;;;them
 Esth;Esther;9;1;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";26/h8130;8130;that hated them),
 Esth;Esther;9;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";2/h3064;3064;the Jews
 Esth;Esther;9;2;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Common Plural";1/h6950;6950;gathered themselves together
@@ -2830,15 +2856,14 @@ Esth;Esther;9;4;DBY90;en;texte_brut;;;;in
 Esth;Esther;9;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h4428;4428;the king's
 Esth;Esther;9;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h1004;1004;house,
 Esth;Esther;9;4;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h8089;8089;and his fame
-Esth;Esther;9;4;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";7/h1980;1980;went
-Esth;Esther;9;4;DBY90;en;texte_brut;;;;forth
+Esth;Esther;9;4;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";7/h1980;1980;went forth
 Esth;Esther;9;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";8/h3605;3605;throughout
 Esth;Esther;9;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";9/h4082;4082;"the provinces;"
 Esth;Esther;9;4;DBY90;en;reference;Conjunction;10/h3588;3588;for
 Esth;Esther;9;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h0376;376;the man
 Esth;Esther;9;4;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h4782;4782;Mordecai
-Esth;Esther;9;4;DBY90;en;texte_brut;;;;became continually
-Esth;Esther;9;4;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";13/h1980;1980;greater.
+Esth;Esther;9;4;DBY90;en;texte_brut;;;;became
+Esth;Esther;9;4;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";13/h1980;1980;continually greater.
 Esth;Esther;9;5;DBY90;en;texte_brut;;;;And
 Esth;Esther;9;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";2/h3064;3064;the Jews
 Esth;Esther;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5221;5221;smote
@@ -2926,7 +2951,7 @@ Esth;Esther;9;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine
 Esth;Esther;9;12;DBY90;en;texte_brut;;;;of
 Esth;Esther;9;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";19/h4428;4428;the king's
 Esth;Esther;9;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";18/h4082;4082;provinces?
-Esth;Esther;9;12;DBY90;en;reference;"Particle ; Conjunction ; Particle: Interrogative";22/h4100;4100;And what
+Esth;Esther;9;12;DBY90;en;texte_brut;;;;And what
 Esth;Esther;9;12;DBY90;en;texte_brut;;;;is
 Esth;Esther;9;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Feminine Singular";23/h7596;7596;thy petition?
 Esth;Esther;9;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";24/h5414;5414;and it shall be granted
@@ -3113,8 +3138,7 @@ Esth;Esther;9;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Cons
 Esth;Esther;9;21;DBY90;en;texte_brut;;;;of the same,
 Esth;Esther;9;21;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";12/h8141;8141, 3605, 8141;yearly,
 Esth;Esther;9;22;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";1/h3117;3117;as the days
-Esth;Esther;9;22;DBY90;en;texte_brut;;;;on
-Esth;Esther;9;22;DBY90;en;reference;"Particle ; Particle: Relative";2/h0834;834;which
+Esth;Esther;9;22;DBY90;en;texte_brut;;;;on which
 Esth;Esther;9;22;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";4/h3064;3064;the Jews
 Esth;Esther;9;22;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";3/h5117;5117;rested
 Esth;Esther;9;22;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";5/h0341;341;from their enemies,
@@ -3202,8 +3226,7 @@ Esth;Esther;9;26;DBY90;en;reference;Preposition;6/h5921;5921;after
 Esth;Esther;9;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h8034;8034;the name
 Esth;Esther;9;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h6332;6332;of Pur.
 Esth;Esther;9;26;DBY90;en;reference;Preposition;9/h5921;5921, 3651;Therefore,
-Esth;Esther;9;26;DBY90;en;texte_brut;;;;according
-Esth;Esther;9;26;DBY90;en;reference;Preposition;10/h5921;5921;to
+Esth;Esther;9;26;DBY90;en;reference;Preposition;10/h5921;5921;according to
 Esth;Esther;9;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h3605;3605;all
 Esth;Esther;9;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";12/h1697;1697;the words
 Esth;Esther;9;26;DBY90;en;texte_brut;;;;of
@@ -3254,7 +3277,7 @@ Esth;Esther;9;28;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absol
 Esth;Esther;9;28;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h4082;4082, 4082;every province,
 Esth;Esther;9;28;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";9/h5892;5892, 5892;and every city,
 Esth;Esther;9;28;DBY90;en;texte_brut;;;;and that
-Esth;Esther;9;28;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Common Plural";12/h0428;428;these
+Esth;Esther;9;28;DBY90;en;texte_brut;;;;these
 Esth;Esther;9;28;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";10/h3117;3117;days
 Esth;Esther;9;28;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";11/h6332;6332;of Purim
 Esth;Esther;9;28;DBY90;en;texte_brut;;;;should
@@ -3265,7 +3288,9 @@ Esth;Esther;9;28;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: G
 Esth;Esther;9;28;DBY90;en;reference;"Particle ; Particle: Negative";18/h3808;3808;nor
 Esth;Esther;9;28;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";17/h2143;2143;the memorial of them
 Esth;Esther;9;28;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";19/h5486;5486;cease
-Esth;Esther;9;28;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";20/h2233;2233;from among their seed.
+Esth;Esther;9;28;DBY90;en;texte_brut;;;;from
+Esth;Esther;9;28;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Common Plural";12/h0428;428;among
+Esth;Esther;9;28;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";20/h2233;2233;their seed.
 Esth;Esther;9;29;DBY90;en;texte_brut;;;;And
 Esth;Esther;9;29;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h4436;4436;queen
 Esth;Esther;9;29;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0635;635;Esther
@@ -3306,7 +3331,9 @@ Esth;Esther;9;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine
 Esth;Esther;9;31;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";6/h0834;834;according as
 Esth;Esther;9;31;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h4782;4782;Mordecai
 Esth;Esther;9;31;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";10/h3064;3064;the Jew
-Esth;Esther;9;31;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";11/h0635;635;and queen Esther
+Esth;Esther;9;31;DBY90;en;texte_brut;;;;and
+Esth;Esther;9;31;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";12/h4436;4436;queen
+Esth;Esther;9;31;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";11/h0635;635;Esther
 Esth;Esther;9;31;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";7/h6965;6965;had enjoined
 Esth;Esther;9;31;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";8/h5921;5921;them,
 Esth;Esther;9;31;DBY90;en;reference;"Particle ; Conjunction ; Preposition ; Particle: Relative";13/h0834;834;and as
@@ -3343,8 +3370,7 @@ Esth;Esther;10;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine 
 Esth;Esther;10;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct";5/h6575;6575;and the declaration
 Esth;Esther;10;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";6/h1420;1420;of the greatness
 Esth;Esther;10;2;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h4782;4782;of Mordecai,
-Esth;Esther;10;2;DBY90;en;texte_brut;;;;to
-Esth;Esther;10;2;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;which
+Esth;Esther;10;2;DBY90;en;texte_brut;;;;to which
 Esth;Esther;10;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";10/h4428;4428;the king
 Esth;Esther;10;2;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";9/h1431;1431;advanced him,
 Esth;Esther;10;2;DBY90;en;texte_brut;;;;are

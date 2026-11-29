@@ -11,7 +11,9 @@ Lam;Lamentations;1;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular 
 Lam;Lamentations;1;1;DBY90;en;texte_brut;;;;She
 Lam;Lamentations;1;1;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Construct";9/h7227;7227;that was great
 Lam;Lamentations;1;1;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";10/h1471;1471;among the nations
-Lam;Lamentations;1;1;DBY90;en;texte_brut;;;;is become as a
+Lam;Lamentations;1;1;DBY90;en;texte_brut;;;;is
+Lam;Lamentations;1;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";7/h1961;1961;become
+Lam;Lamentations;1;1;DBY90;en;texte_brut;;;;as a
 Lam;Lamentations;1;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";8/h0490;490;"widow;"
 Lam;Lamentations;1;1;DBY90;en;texte_brut;;;;the
 Lam;Lamentations;1;1;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";11/h8282;8282;princess
@@ -28,7 +30,7 @@ Lam;Lamentations;1;2;DBY90;en;reference;"Noun ; Noun: Common Both Singular Const
 Lam;Lamentations;1;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";9/h3605;3605;among all
 Lam;Lamentations;1;2;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";10/h0157;157;her lovers
 Lam;Lamentations;1;2;DBY90;en;texte_brut;;;;she hath
-Lam;Lamentations;1;2;DBY90;en;reference;"Particle ; Particle: Negative";7/h0369;369;no
+Lam;Lamentations;1;2;DBY90;en;texte_brut;;;;no
 Lam;Lamentations;1;2;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";8/h5162;5162;"comforter;"
 Lam;Lamentations;1;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h3605;3605;all
 Lam;Lamentations;1;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";12/h7453;7453;her friends
@@ -50,7 +52,8 @@ Lam;Lamentations;1;3;DBY90;en;reference;"Particle ; Particle: Negative";9/h3808;
 Lam;Lamentations;1;3;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";11/h4494;4494;rest:
 Lam;Lamentations;1;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h3605;3605;all
 Lam;Lamentations;1;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";13/h7291;7291;her pursuers
-Lam;Lamentations;1;3;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural ; Suffix: Pronominal 3rd Person Feminine Singular";14/h5381;5381;have overtaken her
+Lam;Lamentations;1;3;DBY90;en;texte_brut;;;;have
+Lam;Lamentations;1;3;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural ; Suffix: Pronominal 3rd Person Feminine Singular";14/h5381;5381;overtaken her
 Lam;Lamentations;1;3;DBY90;en;reference;Preposition;15/h0996;996;within
 Lam;Lamentations;1;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";16/h4712;4712;the straits.
 Lam;Lamentations;1;4;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";1/h1870;1870;The ways
@@ -58,20 +61,22 @@ Lam;Lamentations;1;4;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h6726;6726;
 Lam;Lamentations;1;4;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Plural Absolute";3/h0057;57;do mourn,
 Lam;Lamentations;1;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h1097;1097;because none
 Lam;Lamentations;1;4;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";5/h0935;935;come
-Lam;Lamentations;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h4150;4150;to the solemn
-Lam;Lamentations;1;4;DBY90;en;texte_brut;;;;assembly:
+Lam;Lamentations;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h4150;4150;to the solemn assembly:
 Lam;Lamentations;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h3605;3605;all
 Lam;Lamentations;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";8/h8179;8179;her gates
 Lam;Lamentations;1;4;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";9/h8074;8074;"are desolate;"
 Lam;Lamentations;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";10/h3548;3548;her priests
 Lam;Lamentations;1;4;DBY90;en;reference;"Verb ; Verb: Niphal Participle Passive Masculine Plural Absolute";11/h0584;584;sigh,
 Lam;Lamentations;1;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";12/h1330;1330;her virgins
-Lam;Lamentations;1;4;DBY90;en;reference;"Verb ; Verb: Niphal Participle Passive Feminine Plural Absolute";13/h3013;3013;"are in grief;"
+Lam;Lamentations;1;4;DBY90;en;texte_brut;;;;are
+Lam;Lamentations;1;4;DBY90;en;texte_brut;;;;in
+Lam;Lamentations;1;4;DBY90;en;reference;"Verb ; Verb: Niphal Participle Passive Feminine Plural Absolute";13/h3013;3013;"grief;"
 Lam;Lamentations;1;4;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Feminine Singular";14/h1931;1931;and as for her, she
 Lam;Lamentations;1;4;DBY90;en;texte_brut;;;;is
 Lam;Lamentations;1;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";15/h4751;4751;in bitterness.
 Lam;Lamentations;1;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";2/h6862;6862;Her adversaries
-Lam;Lamentations;1;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";1/h1961;1961;have become
+Lam;Lamentations;1;5;DBY90;en;texte_brut;;;;have
+Lam;Lamentations;1;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";1/h1961;1961;become
 Lam;Lamentations;1;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";3/h7218;7218;the head,
 Lam;Lamentations;1;5;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";4/h0341;341;her enemies
 Lam;Lamentations;1;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";5/h7951;7951;"prosper;"
@@ -120,9 +125,17 @@ Lam;Lamentations;1;7;DBY90;en;reference;"Particle ; Conjunction ; Particle: Nega
 Lam;Lamentations;1;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";17/h5826;5826;did help
 Lam;Lamentations;1;7;DBY90;en;texte_brut;;;;her,
 Lam;Lamentations;1;7;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3389;3389;Jerusalem
-Lam;Lamentations;1;7;DBY90;en;texte_brut;;;;remembereth all her precious things which she had in
-Lam;Lamentations;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";19/h6862;6862;the days of old: the adversaries
-Lam;Lamentations;1;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural ; Suffix: Pronominal 3rd Person Feminine Singular";18/h7200;7200;have seen her,
+Lam;Lamentations;1;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";1/h2142;2142;remembereth
+Lam;Lamentations;1;7;DBY90;en;texte_brut;;;;all her precious
+Lam;Lamentations;1;7;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;things
+Lam;Lamentations;1;7;DBY90;en;texte_brut;;;;which she had in
+Lam;Lamentations;1;7;DBY90;en;texte_brut;;;;the
+Lam;Lamentations;1;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";10/h3117;3117;days
+Lam;Lamentations;1;7;DBY90;en;texte_brut;;;;of
+Lam;Lamentations;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h6924;6924;old:
+Lam;Lamentations;1;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";19/h6862;6862;the adversaries
+Lam;Lamentations;1;7;DBY90;en;texte_brut;;;;have
+Lam;Lamentations;1;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural ; Suffix: Pronominal 3rd Person Feminine Singular";18/h7200;7200;seen her,
 Lam;Lamentations;1;7;DBY90;en;texte_brut;;;;they
 Lam;Lamentations;1;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";20/h7832;7832;mock
 Lam;Lamentations;1;7;DBY90;en;reference;Preposition;21/h5921;5921;at
@@ -141,7 +154,7 @@ Lam;Lamentations;1;8;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd
 Lam;Lamentations;1;8;DBY90;en;reference;Conjunction;10/h3588;3588;because
 Lam;Lamentations;1;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";11/h7200;7200;they have seen
 Lam;Lamentations;1;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";12/h6172;6172;"her nakedness;"
-Lam;Lamentations;1;8;DBY90;en;reference;"Particle ; Particle: Affirmation";13/h1571;1571;and
+Lam;Lamentations;1;8;DBY90;en;texte_brut;;;;and
 Lam;Lamentations;1;8;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Feminine Singular";14/h1931;1931;she
 Lam;Lamentations;1;8;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Feminine Singular";15/h0584;584;sigheth,
 Lam;Lamentations;1;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";16/h7725;7725;and turneth
@@ -167,7 +180,7 @@ Lam;Lamentations;1;9;DBY90;en;texte_brut;;;;himself.
 Lam;Lamentations;1;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h6862;6862;The adversary
 Lam;Lamentations;1;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h6566;6566;hath spread out
 Lam;Lamentations;1;10;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";1/h3027;3027;his hand
-Lam;Lamentations;1;10;DBY90;en;reference;Preposition;4/h5921;5921;upon
+Lam;Lamentations;1;10;DBY90;en;texte_brut;;;;upon
 Lam;Lamentations;1;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h3605;3605;all
 Lam;Lamentations;1;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";6/h4261;4261;"her precious things;"
 Lam;Lamentations;1;10;DBY90;en;reference;Conjunction;7/h3588;3588;for
@@ -175,7 +188,7 @@ Lam;Lamentations;1;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd P
 Lam;Lamentations;1;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h1471;1471;the nations
 Lam;Lamentations;1;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";10/h0935;935;enter into
 Lam;Lamentations;1;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";11/h4720;4720;her sanctuary,
-Lam;Lamentations;1;10;DBY90;en;texte_brut;;;;concerning
+Lam;Lamentations;1;10;DBY90;en;reference;Preposition;4/h5921;5921;concerning
 Lam;Lamentations;1;10;DBY90;en;reference;"Particle ; Particle: Relative";12/h0834;834;whom
 Lam;Lamentations;1;10;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 2nd Person Masculine Singular";13/h6680;6680;thou didst command
 Lam;Lamentations;1;10;DBY90;en;texte_brut;;;;that
@@ -217,7 +230,7 @@ Lam;Lamentations;1;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masc
 Lam;Lamentations;1;12;DBY90;en;reference;"Particle ; Particle: Relative";12/h0834;834;which
 Lam;Lamentations;1;12;DBY90;en;reference;"Verb ; Verb: Poel Perfect (qatal) 3rd Person Masculine Singular";13/h5953;5953;is done
 Lam;Lamentations;1;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";14/h0589;589;unto me,
-Lam;Lamentations;1;12;DBY90;en;reference;"Particle ; Particle: Relative";15/h0834;834;whom
+Lam;Lamentations;1;12;DBY90;en;texte_brut;;;;whom
 Lam;Lamentations;1;12;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h3068;3068;Jehovah
 Lam;Lamentations;1;12;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";16/h3013;3013;hath afflicted
 Lam;Lamentations;1;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";18/h3117;3117;in the day
@@ -262,7 +275,9 @@ Lam;Lamentations;1;14;DBY90;en;reference;"Particle ; Particle: Negative";14/h380
 Lam;Lamentations;1;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";15/h3201;3201;able
 Lam;Lamentations;1;14;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";16/h6965;6965;to rise up.
 Lam;Lamentations;1;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";4/h0136;136;The Lord
-Lam;Lamentations;1;15;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";1/h5541;5541;hath cast down
+Lam;Lamentations;1;15;DBY90;en;texte_brut;;;;hath
+Lam;Lamentations;1;15;DBY90;en;texte_brut;;;;cast
+Lam;Lamentations;1;15;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";1/h5541;5541;down
 Lam;Lamentations;1;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;all
 Lam;Lamentations;1;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";3/h0047;47;my mighty
 Lam;Lamentations;1;15;DBY90;en;texte_brut;;;;men
@@ -372,15 +387,15 @@ Lam;Lamentations;1;20;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular 
 Lam;Lamentations;1;20;DBY90;en;texte_brut;;;;hath
 Lam;Lamentations;1;20;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Feminine Singular";15/h7921;7921;bereaved
 Lam;Lamentations;1;20;DBY90;en;mot_ajoute;;;;[me],
-Lam;Lamentations;1;20;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";17/h1004;1004;within, it
+Lam;Lamentations;1;20;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";17/h1004;1004;within,
+Lam;Lamentations;1;20;DBY90;en;texte_brut;;;;it
 Lam;Lamentations;1;20;DBY90;en;texte_brut;;;;is
 Lam;Lamentations;1;20;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";18/h4194;4194;as death.
 Lam;Lamentations;1;21;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";1/h8085;8085;They have heard
 Lam;Lamentations;1;21;DBY90;en;reference;Conjunction;2/h3588;3588;that
 Lam;Lamentations;1;21;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";4/h0589;589;I
 Lam;Lamentations;1;21;DBY90;en;reference;"Verb ; Verb: Niphal Participle Passive Feminine Singular Absolute";3/h0584;584;sigh:
-Lam;Lamentations;1;21;DBY90;en;texte_brut;;;;I have
-Lam;Lamentations;1;21;DBY90;en;reference;"Particle ; Particle: Negative";5/h0369;369;no
+Lam;Lamentations;1;21;DBY90;en;texte_brut;;;;I have no
 Lam;Lamentations;1;21;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";6/h5162;5162;comforter:
 Lam;Lamentations;1;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h3605;3605;all
 Lam;Lamentations;1;21;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";9/h0341;341;mine enemies
@@ -498,7 +513,8 @@ Lam;Lamentations;2;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Pe
 Lam;Lamentations;2;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";16/h2534;2534;his fury
 Lam;Lamentations;2;4;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";15/h0784;784;like fire.
 Lam;Lamentations;2;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";2/h0136;136;The Lord
-Lam;Lamentations;2;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";1/h1961;1961;is become
+Lam;Lamentations;2;5;DBY90;en;texte_brut;;;;is
+Lam;Lamentations;2;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";1/h1961;1961;become
 Lam;Lamentations;2;5;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Participle Active Masculine Singular Absolute";3/h0341;341;as an enemy:
 Lam;Lamentations;2;5;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";4/h1104;1104;he hath swallowed up
 Lam;Lamentations;2;5;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3478;3478;"Israel;"
@@ -766,11 +782,11 @@ Lam;Lamentations;2;18;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Fe
 Lam;Lamentations;2;18;DBY90;en;texte_brut;;;;thyself
 Lam;Lamentations;2;18;DBY90;en;reference;"Particle ; Particle: Negative";13/h0408;408;no
 Lam;Lamentations;2;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";15/h6314;6314;"respite;"
-Lam;Lamentations;2;18;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Feminine Singular";17/h1826;1826;let
+Lam;Lamentations;2;18;DBY90;en;texte_brut;;;;let
 Lam;Lamentations;2;18;DBY90;en;reference;"Particle ; Particle: Negative";16/h0408;408;not
 Lam;Lamentations;2;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";18/h1323;1323;the apple
 Lam;Lamentations;2;18;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Feminine Singular";19/h5869;5869;of thine eye
-Lam;Lamentations;2;18;DBY90;en;texte_brut;;;;rest.
+Lam;Lamentations;2;18;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Feminine Singular";17/h1826;1826;rest.
 Lam;Lamentations;2;19;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Feminine Singular";1/h6965;6965;Arise,
 Lam;Lamentations;2;19;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Feminine Singular";2/h7442;7442;cry out
 Lam;Lamentations;2;19;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";3/h3915;3915;in the night,
@@ -836,7 +852,8 @@ Lam;Lamentations;2;21;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd P
 Lam;Lamentations;2;22;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";1/h7121;7121;Thou hast called
 Lam;Lamentations;2;22;DBY90;en;texte_brut;;;;up, as on the
 Lam;Lamentations;2;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";2/h3117;3117;day
-Lam;Lamentations;2;22;DBY90;en;texte_brut;;;;of a set feast,
+Lam;Lamentations;2;22;DBY90;en;texte_brut;;;;of a set
+Lam;Lamentations;2;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h4150;4150;feast,
 Lam;Lamentations;2;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";4/h4032;4032;my terrors
 Lam;Lamentations;2;22;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Absolute";5/h5439;5439;"on every side;"
 Lam;Lamentations;2;22;DBY90;en;texte_brut;;;;and
@@ -876,9 +893,7 @@ Lam;Lamentations;3;3;DBY90;en;reference;"Particle ; Particle: Affirmation";1/h03
 Lam;Lamentations;3;3;DBY90;en;texte_brut;;;;against me
 Lam;Lamentations;3;3;DBY90;en;texte_brut;;;;hath
 Lam;Lamentations;3;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";2/h7725;7725;he turned
-Lam;Lamentations;3;3;DBY90;en;texte_brut;;;;again
-Lam;Lamentations;3;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h2015;2015;and
-Lam;Lamentations;3;3;DBY90;en;texte_brut;;;;again
+Lam;Lamentations;3;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h2015;2015;again and again
 Lam;Lamentations;3;3;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h3027;3027;his hand
 Lam;Lamentations;3;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h3605;3605;all
 Lam;Lamentations;3;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h3117;3117;the day.
@@ -893,8 +908,11 @@ Lam;Lamentations;3;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Seque
 Lam;Lamentations;3;5;DBY90;en;mot_ajoute;;;;[me]
 Lam;Lamentations;3;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h7219;7219;with gall
 Lam;Lamentations;3;5;DBY90;en;texte_brut;;;;and toil.
-Lam;Lamentations;3;6;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";2/h3427;3427;He hath made me
-Lam;Lamentations;3;6;DBY90;en;texte_brut;;;;to dwell
+Lam;Lamentations;3;6;DBY90;en;texte_brut;;;;He hath
+Lam;Lamentations;3;6;DBY90;en;texte_brut;;;;made
+Lam;Lamentations;3;6;DBY90;en;texte_brut;;;;me
+Lam;Lamentations;3;6;DBY90;en;texte_brut;;;;to
+Lam;Lamentations;3;6;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";2/h3427;3427;dwell
 Lam;Lamentations;3;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";1/h4285;4285;in dark places
 Lam;Lamentations;3;6;DBY90;en;texte_brut;;;;as
 Lam;Lamentations;3;6;DBY90;en;texte_brut;;;;those
@@ -945,7 +963,9 @@ Lam;Lamentations;3;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural C
 Lam;Lamentations;3;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h0827;827;of his quiver
 Lam;Lamentations;3;13;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";1/h0935;935;to enter
 Lam;Lamentations;3;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal First Person Common Singular";2/h3629;3629;into my reins.
-Lam;Lamentations;3;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";1/h1961;1961;I am become
+Lam;Lamentations;3;14;DBY90;en;texte_brut;;;;I
+Lam;Lamentations;3;14;DBY90;en;texte_brut;;;;am
+Lam;Lamentations;3;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";1/h1961;1961;become
 Lam;Lamentations;3;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h7814;7814;a derision
 Lam;Lamentations;3;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h3605;3605;to all
 Lam;Lamentations;3;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";4/h5971;5971;"my people;"
@@ -965,11 +985,14 @@ Lam;Lamentations;3;17;DBY90;en;texte_brut;;;;And thou hast removed
 Lam;Lamentations;3;17;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";3/h5315;5315;my soul
 Lam;Lamentations;3;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h2186;2186;far off
 Lam;Lamentations;3;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";2/h7965;7965;from peace:
-Lam;Lamentations;3;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";4/h5382;5382;I have forgotten
+Lam;Lamentations;3;17;DBY90;en;texte_brut;;;;I
+Lam;Lamentations;3;17;DBY90;en;texte_brut;;;;have
+Lam;Lamentations;3;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";4/h5382;5382;forgotten
 Lam;Lamentations;3;17;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";5/h2896;2896;prosperity.
 Lam;Lamentations;3;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h0559;559;And I said,
 Lam;Lamentations;3;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";3/h5331;5331;My strength
-Lam;Lamentations;3;18;DBY90;en;texte_brut;;;;is perished,
+Lam;Lamentations;3;18;DBY90;en;texte_brut;;;;is
+Lam;Lamentations;3;18;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h0006;6;perished,
 Lam;Lamentations;3;18;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";4/h8431;8431;and my hope
 Lam;Lamentations;3;18;DBY90;en;texte_brut;;;;in
 Lam;Lamentations;3;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h3068;3068;Jehovah.
@@ -1065,12 +1088,12 @@ Lam;Lamentations;3;31;DBY90;en;reference;"Particle ; Particle: Negative";2/h3808
 Lam;Lamentations;3;31;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";3/h2186;2186;cast off
 Lam;Lamentations;3;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";4/h5769;5769;"for ever;"
 Lam;Lamentations;3;32;DBY90;en;reference;Conjunction;1/h3588;3588;but
-Lam;Lamentations;3;32;DBY90;en;reference;Conjunction;2/h0518;518;if
+Lam;Lamentations;3;32;DBY90;en;texte_brut;;;;if
 Lam;Lamentations;3;32;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";3/h3013;3013;he have caused grief,
 Lam;Lamentations;3;32;DBY90;en;texte_brut;;;;he
 Lam;Lamentations;3;32;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential Perfect (weqatal) 3rd Person Masculine Singular";4/h7355;7355;will have compassion
 Lam;Lamentations;3;32;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";5/h7230;7230;according to the multitude
-Lam;Lamentations;3;32;DBY90;en;texte_brut;;;;of his loving-kindnesses:
+Lam;Lamentations;3;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h2617;2617;of his loving-kindnesses:
 Lam;Lamentations;3;33;DBY90;en;reference;Conjunction;1/h3588;3588;for
 Lam;Lamentations;3;33;DBY90;en;texte_brut;;;;he doth
 Lam;Lamentations;3;33;DBY90;en;reference;"Particle ; Particle: Negative";2/h3808;3808;not
@@ -1172,7 +1195,8 @@ Lam;Lamentations;3;46;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd P
 Lam;Lamentations;3;46;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h6310;6310;their mouth
 Lam;Lamentations;3;46;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";2/h5921;5921;against us.
 Lam;Lamentations;3;47;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";1/h6343;6343;Fear
-Lam;Lamentations;3;47;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";2/h6354;6354;and the pit are
+Lam;Lamentations;3;47;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";2/h6354;6354;and the pit
+Lam;Lamentations;3;47;DBY90;en;texte_brut;;;;are
 Lam;Lamentations;3;47;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h1961;1961;come
 Lam;Lamentations;3;47;DBY90;en;texte_brut;;;;upon us,
 Lam;Lamentations;3;47;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";4/h7612;7612;devastation
@@ -1186,8 +1210,7 @@ Lam;Lamentations;3;48;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular
 Lam;Lamentations;3;48;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";7/h1323;1323;of the daughter
 Lam;Lamentations;3;48;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";8/h5971;5971;of my people.
 Lam;Lamentations;3;49;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";1/h5869;5869;Mine eye
-Lam;Lamentations;3;49;DBY90;en;texte_brut;;;;poureth
-Lam;Lamentations;3;49;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Feminine Singular";2/h5064;5064;down,
+Lam;Lamentations;3;49;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Feminine Singular";2/h5064;5064;poureth down,
 Lam;Lamentations;3;49;DBY90;en;texte_brut;;;;and
 Lam;Lamentations;3;49;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";4/h1820;1820;ceaseth
 Lam;Lamentations;3;49;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";3/h3808;3808;not,
@@ -1206,8 +1229,9 @@ Lam;Lamentations;3;51;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Co
 Lam;Lamentations;3;51;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";6/h5892;5892;of my city.
 Lam;Lamentations;3;52;DBY90;en;texte_brut;;;;They that are
 Lam;Lamentations;3;52;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";4/h0341;341;mine enemies
-Lam;Lamentations;3;52;DBY90;en;reference;Adverb;5/h2600;2600;without
-Lam;Lamentations;3;52;DBY90;en;texte_brut;;;;cause have
+Lam;Lamentations;3;52;DBY90;en;texte_brut;;;;without
+Lam;Lamentations;3;52;DBY90;en;reference;Adverb;5/h2600;2600;cause
+Lam;Lamentations;3;52;DBY90;en;texte_brut;;;;have
 Lam;Lamentations;3;52;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural ; Suffix: Pronominal First Person Common Singular";2/h6679;6679;chased me
 Lam;Lamentations;3;52;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";1/h6679;6679;sore
 Lam;Lamentations;3;52;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";3/h6833;6833;like a bird.
@@ -1441,7 +1465,8 @@ Lam;Lamentations;4;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular
 Lam;Lamentations;4;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h3341;3341;and hath kindled
 Lam;Lamentations;4;11;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";8/h0784;784;a fire
 Lam;Lamentations;4;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";9/h6726;6726;in Zion,
-Lam;Lamentations;4;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";10/h0398;398;which hath consumed
+Lam;Lamentations;4;11;DBY90;en;texte_brut;;;;which
+Lam;Lamentations;4;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";10/h0398;398;hath consumed
 Lam;Lamentations;4;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";11/h3247;3247;the foundations thereof.
 Lam;Lamentations;4;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";3/h4428;4428;The kings
 Lam;Lamentations;4;12;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";4/h0776;776;of the earth,
@@ -1512,9 +1537,9 @@ Lam;Lamentations;4;16;DBY90;en;reference;"Noun ; Noun: Common Both Plural Constr
 Lam;Lamentations;4;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";8/h3548;3548;of the priests,
 Lam;Lamentations;4;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";13/h2603;2603;they favoured
 Lam;Lamentations;4;16;DBY90;en;reference;"Particle ; Particle: Negative";12/h3808;3808;not
-Lam;Lamentations;4;16;DBY90;en;texte_brut;;;;the aged.
+Lam;Lamentations;4;16;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Plural Absolute";11/h2205;2205;the aged.
 Lam;Lamentations;4;17;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct ; Suffix: Pronominal First Person Common Plural";3/h5869;5869;Our eyes
-Lam;Lamentations;4;17;DBY90;en;texte_brut;;;;still
+Lam;Lamentations;4;17;DBY90;en;reference;"Adverb ; Suffix: Pronominal First Person Common Plural";1/h5750;5750;still
 Lam;Lamentations;4;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Plural";2/h3615;3615;failed
 Lam;Lamentations;4;17;DBY90;en;reference;Preposition;4/h0413;413;for
 Lam;Lamentations;4;17;DBY90;en;texte_brut;;;;our
@@ -1541,7 +1566,8 @@ Lam;Lamentations;4;18;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd P
 Lam;Lamentations;4;18;DBY90;en;reference;Conjunction;9/h3588;3588;for
 Lam;Lamentations;4;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Plural";11/h7093;7093;our end
 Lam;Lamentations;4;18;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";10/h0935;935;is come.
-Lam;Lamentations;4;19;DBY90;en;texte_brut;;;;Our pursuers were
+Lam;Lamentations;4;19;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";3/h7291;7291;Our pursuers
+Lam;Lamentations;4;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h1961;1961;were
 Lam;Lamentations;4;19;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";1/h7031;7031;swifter
 Lam;Lamentations;4;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";4/h5404;5404;than the eagles
 Lam;Lamentations;4;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";5/h8064;8064;"of the heavens;"
@@ -1614,15 +1640,15 @@ Lam;Lamentations;5;4;DBY90;en;texte_brut;;;;have we to
 Lam;Lamentations;5;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";3/h8354;8354;drink
 Lam;Lamentations;5;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";2/h3701;3701;for money,
 Lam;Lamentations;5;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";4/h6086;6086;our wood
-Lam;Lamentations;5;4;DBY90;en;texte_brut;;;;cometh
+Lam;Lamentations;5;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";5/h0935;935;cometh
 Lam;Lamentations;5;4;DBY90;en;texte_brut;;;;unto us
-Lam;Lamentations;5;4;DBY90;en;texte_brut;;;;for a
-Lam;Lamentations;5;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";5/h0935;935, 4242;price.
-Lam;Lamentations;5;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Plural";1/h6677;6677;Our pursuers are on our necks:
+Lam;Lamentations;5;4;DBY90;en;texte_brut;;;;for a price.
+Lam;Lamentations;5;5;DBY90;en;texte_brut;;;;Our
+Lam;Lamentations;5;5;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) First Person Common Plural";2/h7291;7291;pursuers
+Lam;Lamentations;5;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Plural";1/h6677;6677;are on our necks:
 Lam;Lamentations;5;5;DBY90;en;texte_brut;;;;we
 Lam;Lamentations;5;5;DBY90;en;texte_brut;;;;are
-Lam;Lamentations;5;5;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) First Person Common Plural";2/h7291;7291;weary,
-Lam;Lamentations;5;5;DBY90;en;texte_brut;;;;we
+Lam;Lamentations;5;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";3/h3021;3021;weary, we
 Lam;Lamentations;5;5;DBY90;en;texte_brut;;;;have
 Lam;Lamentations;5;5;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";4/h3808;3808;no
 Lam;Lamentations;5;5;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";5/h5117;5117;rest.
@@ -1647,7 +1673,7 @@ Lam;Lamentations;5;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Ab
 Lam;Lamentations;5;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h4910;4910;rule
 Lam;Lamentations;5;8;DBY90;en;texte_brut;;;;over us:
 Lam;Lamentations;5;8;DBY90;en;texte_brut;;;;there is
-Lam;Lamentations;5;8;DBY90;en;reference;"Particle ; Particle: Negative";4/h0369;369;no
+Lam;Lamentations;5;8;DBY90;en;texte_brut;;;;no
 Lam;Lamentations;5;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";3/h6561;6561;deliverer
 Lam;Lamentations;5;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";5/h3027;3027;out of their hand.
 Lam;Lamentations;5;9;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Plural";2/h0935;935;We have to get
@@ -1681,8 +1707,11 @@ Lam;Lamentations;5;12;DBY90;en;texte_brut;;;;were
 Lam;Lamentations;5;12;DBY90;en;reference;"Particle ; Particle: Negative";6/h3808;3808;not
 Lam;Lamentations;5;12;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Common Plural";7/h1921;1921;honoured.
 Lam;Lamentations;5;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";1/h0970;970;The young men
-Lam;Lamentations;5;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h2911;2911;have borne the mill,
-Lam;Lamentations;5;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";4/h5288;5288;and the youths have
+Lam;Lamentations;5;13;DBY90;en;texte_brut;;;;have
+Lam;Lamentations;5;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";3/h5375;5375;borne
+Lam;Lamentations;5;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h2911;2911;the mill,
+Lam;Lamentations;5;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";4/h5288;5288;and the youths
+Lam;Lamentations;5;13;DBY90;en;texte_brut;;;;have
 Lam;Lamentations;5;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";6/h3782;3782;stumbled
 Lam;Lamentations;5;13;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";5/h6086;6086;under the wood.
 Lam;Lamentations;5;14;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";1/h2205;2205;The elders

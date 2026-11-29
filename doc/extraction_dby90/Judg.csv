@@ -146,12 +146,12 @@ Judg;Juges;1;10;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h0289;289;Ahima
 Judg;Juges;1;10;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";15/h0853;853;and
 Judg;Juges;1;10;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h8526;8526;Talmai.
 Judg;Juges;1;11;DBY90;en;texte_brut;;;;And
-Judg;Juges;1;11;DBY90;en;reference;"Adverb ; Preposition";2/h8033;8033;from there
+Judg;Juges;1;11;DBY90;en;texte_brut;;;;from there
 Judg;Juges;1;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3212;3212;he went
 Judg;Juges;1;11;DBY90;en;reference;Preposition;3/h0413;413;against
 Judg;Juges;1;11;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";4/h3427;3427;the inhabitants
 Judg;Juges;1;11;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h1688;1688;"of Debir;"
-Judg;Juges;1;11;DBY90;en;texte_brut;;;;now
+Judg;Juges;1;11;DBY90;en;reference;"Adverb ; Preposition";2/h8033;8033;now
 Judg;Juges;1;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";6/h8034;8034;the name
 Judg;Juges;1;11;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h1688;1688;of Debir
 Judg;Juges;1;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Absolute";8/h6440;6440;before
@@ -231,7 +231,8 @@ Judg;Juges;1;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine 
 Judg;Juges;1;16;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Singular Absolute";2/h7017;7017;of the Kenite,
 Judg;Juges;1;16;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h4872;4872;Moses'
 Judg;Juges;1;16;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Construct";3/h2859;2859;father-in-law,
-Judg;Juges;1;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";5/h5927;5927;had gone up
+Judg;Juges;1;16;DBY90;en;texte_brut;;;;had
+Judg;Juges;1;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";5/h5927;5927;gone up
 Judg;Juges;1;16;DBY90;en;texte_brut;;;;out of
 Judg;Juges;1;16;DBY90;en;texte_brut;;;;the
 Judg;Juges;1;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";6/h5892;5892;city
@@ -247,7 +248,7 @@ Judg;Juges;1;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine 
 Judg;Juges;1;16;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h6166;6166;"of Arad;"
 Judg;Juges;1;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";16/h3212;3212;and they went
 Judg;Juges;1;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";17/h3427;3427;and dwelt
-Judg;Juges;1;16;DBY90;en;reference;Preposition;18/h0854;854;with
+Judg;Juges;1;16;DBY90;en;texte_brut;;;;with
 Judg;Juges;1;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";19/h5971;5971;the people.
 Judg;Juges;1;17;DBY90;en;texte_brut;;;;And
 Judg;Juges;1;17;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3063;3063;Judah
@@ -271,10 +272,9 @@ Judg;Juges;1;18;DBY90;en;texte_brut;;;;And
 Judg;Juges;1;18;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3063;3063;Judah
 Judg;Juges;1;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3920;3920;took
 Judg;Juges;1;18;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h5804;5804;Gazah
-Judg;Juges;1;18;DBY90;en;texte_brut;;;;and
-Judg;Juges;1;18;DBY90;en;texte_brut;;;;its
-Judg;Juges;1;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";5/h1366;1366;border,
 Judg;Juges;1;18;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";4/h0853;853;and
+Judg;Juges;1;18;DBY90;en;texte_brut;;;;its
+Judg;Juges;1;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";5/h1366;1366;border, and
 Judg;Juges;1;18;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h0831;831;Ashkelon
 Judg;Juges;1;18;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";6/h0853;853;and
 Judg;Juges;1;18;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";8/h0853;853;its
@@ -363,21 +363,23 @@ Judg;Juges;1;24;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qa
 Judg;Juges;1;24;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h7200;7200;saw
 Judg;Juges;1;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h0376;376;a man
 Judg;Juges;1;24;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";4/h3318;3318;come forth
-Judg;Juges;1;24;DBY90;en;reference;Preposition;5/h4480;4480;out of
+Judg;Juges;1;24;DBY90;en;texte_brut;;;;out of
 Judg;Juges;1;24;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";6/h5892;5892;the city,
 Judg;Juges;1;24;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";7/h0559;559;and said
 Judg;Juges;1;24;DBY90;en;texte_brut;;;;unto him,
 Judg;Juges;1;24;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Singular ; Suffix: Pronominal First Person Common Plural";8/h7200;7200;Shew us,
 Judg;Juges;1;24;DBY90;en;reference;"Particle ; Particle: Exhortation";9/h4994;4994;we pray thee,
-Judg;Juges;1;24;DBY90;en;texte_brut;;;;how
+Judg;Juges;1;24;DBY90;en;reference;Preposition;5/h4480;4480;how
 Judg;Juges;1;24;DBY90;en;mot_ajoute;;;;[we]
-Judg;Juges;1;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h3996;3996;may enter into
+Judg;Juges;1;24;DBY90;en;texte_brut;;;;may
+Judg;Juges;1;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h3996;3996;enter into
 Judg;Juges;1;24;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";11/h5892;5892;the city,
 Judg;Juges;1;24;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) First Person Common Plural";12/h6213;6213;and we will shew
 Judg;Juges;1;24;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";13/h5973;5973;thee
 Judg;Juges;1;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h2617;2617;kindness.
 Judg;Juges;1;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";1/h7200;7200;And he shewed them
-Judg;Juges;1;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3996;3996;how to enter into
+Judg;Juges;1;25;DBY90;en;texte_brut;;;;how to
+Judg;Juges;1;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3996;3996;enter into
 Judg;Juges;1;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h5892;5892;the city.
 Judg;Juges;1;25;DBY90;en;texte_brut;;;;And
 Judg;Juges;1;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";4/h5221;5221;they smote
@@ -408,7 +410,7 @@ Judg;Juges;1;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Judg;Juges;1;26;DBY90;en;reference;Preposition;12/h5704;5704;to
 Judg;Juges;1;26;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";14/h2088;2088;this
 Judg;Juges;1;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";13/h3117;3117;day.
-Judg;Juges;1;27;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";1/h3808;3808;And
+Judg;Juges;1;27;DBY90;en;texte_brut;;;;And
 Judg;Juges;1;27;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h4519;4519;Manasseh
 Judg;Juges;1;27;DBY90;en;texte_brut;;;;did not
 Judg;Juges;1;27;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";2/h3423;3423;dispossess
@@ -433,8 +435,8 @@ Judg;Juges;1;27;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Ob
 Judg;Juges;1;27;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";22/h3427;3427;the inhabitants
 Judg;Juges;1;27;DBY90;en;reference;"Noun ; Noun: Proper Name";23/h4023;4023;of Megiddo
 Judg;Juges;1;27;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";24/h0853;853;and
-Judg;Juges;1;27;DBY90;en;texte_brut;;;;"its dependent villages;"
-Judg;Juges;1;27;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";25/h1323;1323;and
+Judg;Juges;1;27;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";25/h1323;1323;"its dependent villages;"
+Judg;Juges;1;27;DBY90;en;texte_brut;;;;and
 Judg;Juges;1;27;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";27/h3669;3669;the Canaanites
 Judg;Juges;1;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";26/h2974;2974;would
 Judg;Juges;1;27;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";28/h3427;3427;dwell
@@ -455,7 +457,7 @@ Judg;Juges;1;28;DBY90;en;texte_brut;;;;did
 Judg;Juges;1;28;DBY90;en;reference;"Particle ; Particle: Negative";9/h3808;3808;not
 Judg;Juges;1;28;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Infinitive Absolute";8/h3423;3423;utterly
 Judg;Juges;1;28;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";10/h3423;3423;dispossess them.
-Judg;Juges;1;29;DBY90;en;reference;"Particle ; Particle: Negative";2/h3808;3808;And
+Judg;Juges;1;29;DBY90;en;texte_brut;;;;And
 Judg;Juges;1;29;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h0669;669;Ephraim
 Judg;Juges;1;29;DBY90;en;texte_brut;;;;did not
 Judg;Juges;1;29;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";3/h3423;3423;dispossess
@@ -465,7 +467,8 @@ Judg;Juges;1;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h1
 Judg;Juges;1;29;DBY90;en;texte_brut;;;;but
 Judg;Juges;1;29;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";8/h3669;3669;the Canaanites
 Judg;Juges;1;29;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h3427;3427;dwelt
-Judg;Juges;1;29;DBY90;en;texte_brut;;;;among them
+Judg;Juges;1;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h7130;7130;among
+Judg;Juges;1;29;DBY90;en;texte_brut;;;;them
 Judg;Juges;1;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";10/h1507;1507;in Gezer.
 Judg;Juges;1;30;DBY90;en;reference;"Noun ; Noun: Proper Name";1/h2074;2074;Zebulun
 Judg;Juges;1;30;DBY90;en;texte_brut;;;;did not
@@ -605,7 +608,8 @@ Judg;Juges;2;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construc
 Judg;Juges;2;2;DBY90;en;texte_brut;;;;but
 Judg;Juges;2;2;DBY90;en;texte_brut;;;;ye have
 Judg;Juges;2;2;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";10/h3808;3808;not
-Judg;Juges;2;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";11/h8085;8085;hearkened unto
+Judg;Juges;2;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";11/h8085;8085;hearkened
+Judg;Juges;2;2;DBY90;en;texte_brut;;;;unto
 Judg;Juges;2;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";12/h6963;6963;my voice.
 Judg;Juges;2;2;DBY90;en;reference;"Particle ; Particle: Interrogative";13/h4100;4100;Why
 Judg;Juges;2;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";15/h6213;6213;have ye done
@@ -956,7 +960,7 @@ Judg;Juges;2;23;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative"
 Judg;Juges;2;23;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";9/h5414;5414;delivered he them
 Judg;Juges;2;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";10/h3027;3027;into the hand
 Judg;Juges;2;23;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3091;3091;of Joshua.
-Judg;Juges;3;1;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Common Plural";1/h0428;428;And these
+Judg;Juges;3;1;DBY90;en;texte_brut;;;;And these
 Judg;Juges;3;1;DBY90;en;texte_brut;;;;are
 Judg;Juges;3;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h1471;1471;the nations
 Judg;Juges;3;1;DBY90;en;reference;"Particle ; Particle: Relative";3/h0834;834;that
@@ -965,7 +969,7 @@ Judg;Juges;3;1;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Perso
 Judg;Juges;3;1;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";6/h5254;5254;to prove
 Judg;Juges;3;1;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3478;3478;Israel
 Judg;Juges;3;1;DBY90;en;texte_brut;;;;by them,
-Judg;Juges;3;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h3605;3605;all
+Judg;Juges;3;1;DBY90;en;texte_brut;;;;all
 Judg;Juges;3;1;DBY90;en;reference;"Particle ; Particle: Relative";9/h0834;834;that
 Judg;Juges;3;1;DBY90;en;texte_brut;;;;had
 Judg;Juges;3;1;DBY90;en;reference;"Particle ; Particle: Negative";10/h3808;3808;not
@@ -980,10 +984,11 @@ Judg;Juges;3;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construc
 Judg;Juges;3;2;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3478;3478;of Israel
 Judg;Juges;3;2;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";3/h1847;1847;might know
 Judg;Juges;3;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h4421;4421;war
-Judg;Juges;3;2;DBY90;en;texte_brut;;;;by learning it,
+Judg;Juges;3;2;DBY90;en;texte_brut;;;;by
+Judg;Juges;3;2;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h3925;3925;learning
+Judg;Juges;3;2;DBY90;en;texte_brut;;;;it,
 Judg;Juges;3;2;DBY90;en;reference;"Particle ; Particle: Affirmation";9/h7535;7535;at the least
-Judg;Juges;3;2;DBY90;en;texte_brut;;;;those
-Judg;Juges;3;2;DBY90;en;reference;"Particle ; Particle: Relative";10/h0834;834;who
+Judg;Juges;3;2;DBY90;en;texte_brut;;;;those who
 Judg;Juges;3;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Absolute";11/h6440;6440;before
 Judg;Juges;3;2;DBY90;en;texte_brut;;;;had
 Judg;Juges;3;2;DBY90;en;texte_brut;;;;known
@@ -1012,8 +1017,7 @@ Judg;Juges;3;4;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Co
 Judg;Juges;3;4;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;Israel
 Judg;Juges;3;4;DBY90;en;texte_brut;;;;by them,
 Judg;Juges;3;4;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h3045;3045;to know
-Judg;Juges;3;4;DBY90;en;reference;"Verb ; Particle: Interrogative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";5/h8085;8085;whether they would
-Judg;Juges;3;4;DBY90;en;texte_brut;;;;obey
+Judg;Juges;3;4;DBY90;en;reference;"Verb ; Particle: Interrogative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";5/h8085;8085;whether they would obey
 Judg;Juges;3;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";6/h4687;4687;the commandments
 Judg;Juges;3;4;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3068;3068;of Jehovah,
 Judg;Juges;3;4;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;which
@@ -1091,10 +1095,10 @@ Judg;Juges;3;9;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h7073;7073;of Ke
 Judg;Juges;3;9;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h3612;3612;Caleb's
 Judg;Juges;3;9;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";17/h6996;6996;younger
 Judg;Juges;3;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";15/h0251;251;brother.
-Judg;Juges;3;10;DBY90;en;texte_brut;;;;And
+Judg;Juges;3;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h1961;1961;And
 Judg;Juges;3;10;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";3/h7307;7307;the Spirit
 Judg;Juges;3;10;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;of Jehovah
-Judg;Juges;3;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h1961;1961;was
+Judg;Juges;3;10;DBY90;en;texte_brut;;;;was
 Judg;Juges;3;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";2/h5921;5921;upon him,
 Judg;Juges;3;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h8199;8199;and he judged
 Judg;Juges;3;10;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3478;3478;"Israel;"
@@ -1122,10 +1126,10 @@ Judg;Juges;3;11;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h6274;6274;Othni
 Judg;Juges;3;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h1121;1121;the son
 Judg;Juges;3;11;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h7073;7073;of Kenaz
 Judg;Juges;3;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h4191;4191;died.
-Judg;Juges;3;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h3254;3254;And
+Judg;Juges;3;12;DBY90;en;texte_brut;;;;And
 Judg;Juges;3;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1121;1121;the children
 Judg;Juges;3;12;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;of Israel
-Judg;Juges;3;12;DBY90;en;texte_brut;;;;again
+Judg;Juges;3;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h3254;3254;again
 Judg;Juges;3;12;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h6213;6213;did
 Judg;Juges;3;12;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";5/h7451;7451;evil
 Judg;Juges;3;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct";6/h5869;5869;in the sight
@@ -1226,16 +1230,21 @@ Judg;Juges;3;17;DBY90;en;reference;Adverb;9/h3966;3966;very
 Judg;Juges;3;17;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";8/h1277;1277;fat
 Judg;Juges;3;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h0376;376;man.
 Judg;Juges;3;18;DBY90;en;texte_brut;;;;And
-Judg;Juges;3;18;DBY90;en;texte_brut;;;;it came to pass
+Judg;Juges;3;18;DBY90;en;texte_brut;;;;it
+Judg;Juges;3;18;DBY90;en;texte_brut;;;;came
+Judg;Juges;3;18;DBY90;en;texte_brut;;;;to
+Judg;Juges;3;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;pass
 Judg;Juges;3;18;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";2/h0834;834;when
-Judg;Juges;3;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;he had
+Judg;Juges;3;18;DBY90;en;texte_brut;;;;he had
 Judg;Juges;3;18;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";3/h3615;3615;ended
 Judg;Juges;3;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";4/h7126;7126;offering
 Judg;Juges;3;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";5/h4503;4503;the gift,
 Judg;Juges;3;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h7971;7971;he sent away
 Judg;Juges;3;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h5971;5971;the people
-Judg;Juges;3;18;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";8/h5375;5375;that had borne
-Judg;Juges;3;18;DBY90;en;texte_brut;;;;the gift.
+Judg;Juges;3;18;DBY90;en;texte_brut;;;;that
+Judg;Juges;3;18;DBY90;en;texte_brut;;;;had
+Judg;Juges;3;18;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";8/h5375;5375;borne
+Judg;Juges;3;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";9/h4503;4503;the gift.
 Judg;Juges;3;19;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";1/h1931;1931;But he
 Judg;Juges;3;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h7725;7725;turned
 Judg;Juges;3;19;DBY90;en;reference;Preposition;3/h4480;4480;from
@@ -1264,9 +1273,8 @@ Judg;Juges;3;20;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person 
 Judg;Juges;3;20;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";3/h0413;413;"to him;"
 Judg;Juges;3;20;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";4/h1931;1931;now he
 Judg;Juges;3;20;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";5/h3427;3427;was sitting
-Judg;Juges;3;20;DBY90;en;texte_brut;;;;in
-Judg;Juges;3;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";7/h4747;4747;the
-Judg;Juges;3;20;DBY90;en;texte_brut;;;;cool
+Judg;Juges;3;20;DBY90;en;texte_brut;;;;in the
+Judg;Juges;3;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";7/h4747;4747;cool
 Judg;Juges;3;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";6/h5944;5944;upper-chamber,
 Judg;Juges;3;20;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;which
 Judg;Juges;3;20;DBY90;en;texte_brut;;;;was
@@ -1319,8 +1327,8 @@ Judg;Juges;3;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential im
 Judg;Juges;3;22;DBY90;en;texte_brut;;;;between the legs.
 Judg;Juges;3;23;DBY90;en;texte_brut;;;;And
 Judg;Juges;3;23;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0164;164;Ehud
-Judg;Juges;3;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3318;3318;went out
-Judg;Juges;3;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute ; Suffix: Directional He";3/h4528;4528;into the portico,
+Judg;Juges;3;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3318;3318;went
+Judg;Juges;3;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute ; Suffix: Directional He";3/h4528;4528;out into the portico,
 Judg;Juges;3;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h5462;5462;and shut
 Judg;Juges;3;23;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";5/h1817;1817;the doors
 Judg;Juges;3;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";6/h5944;5944;of the upper-chamber
@@ -1346,7 +1354,8 @@ Judg;Juges;3;24;DBY90;en;texte_brut;;;;is
 Judg;Juges;3;24;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";12/h5526;5526;covering
 Judg;Juges;3;24;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h7272;7272;his feet
 Judg;Juges;3;24;DBY90;en;texte_brut;;;;in
-Judg;Juges;3;24;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";16/h4747;4747;the summer
+Judg;Juges;3;24;DBY90;en;texte_brut;;;;the
+Judg;Juges;3;24;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";16/h4747;4747;summer
 Judg;Juges;3;24;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";15/h2315;2315;chamber.
 Judg;Juges;3;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h2342;2342;And they waited
 Judg;Juges;3;25;DBY90;en;reference;Preposition;2/h5704;5704;till
@@ -1482,7 +1491,9 @@ Judg;Juges;4;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person M
 Judg;Juges;4;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";9/h2674;2674;"in Hazor;"
 Judg;Juges;4;2;DBY90;en;texte_brut;;;;and
 Judg;Juges;4;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";10/h8269;8269;the captain
-Judg;Juges;4;2;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h6635;6635;of his army
+Judg;Juges;4;2;DBY90;en;texte_brut;;;;of
+Judg;Juges;4;2;DBY90;en;texte_brut;;;;his
+Judg;Juges;4;2;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h6635;6635;army
 Judg;Juges;4;2;DBY90;en;texte_brut;;;;was
 Judg;Juges;4;2;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h5516;5516;Sisera,
 Judg;Juges;4;2;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";13/h1931;1931;who
@@ -1610,7 +1621,8 @@ Judg;Juges;4;9;DBY90;en;reference;Conjunction;6/h3588;3588;to
 Judg;Juges;4;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";9/h8597;8597;thine honour
 Judg;Juges;4;9;DBY90;en;texte_brut;;;;upon the
 Judg;Juges;4;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";10/h1870;1870;way
-Judg;Juges;4;9;DBY90;en;texte_brut;;;;which thou goest,
+Judg;Juges;4;9;DBY90;en;texte_brut;;;;which thou
+Judg;Juges;4;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";13/h1980;1980;goest,
 Judg;Juges;4;9;DBY90;en;reference;Conjunction;14/h3588;3588;for
 Judg;Juges;4;9;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h3068;3068;Jehovah
 Judg;Juges;4;9;DBY90;en;texte_brut;;;;will
@@ -1628,7 +1640,7 @@ Judg;Juges;4;9;DBY90;en;reference;"Noun ; Noun: Proper Name ; Suffix: Directiona
 Judg;Juges;4;10;DBY90;en;texte_brut;;;;And
 Judg;Juges;4;10;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1301;1301;Barak
 Judg;Juges;4;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h2199;2199;called
-Judg;Juges;4;10;DBY90;en;texte_brut;;;;together
+Judg;Juges;4;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";13/h5973;5973;together
 Judg;Juges;4;10;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h2074;2074;Zebulun
 Judg;Juges;4;10;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";4/h0853;853;and
 Judg;Juges;4;10;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h5321;5321;Naphtali
@@ -1644,10 +1656,12 @@ Judg;Juges;4;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absol
 Judg;Juges;4;10;DBY90;en;texte_brut;;;;and
 Judg;Juges;4;10;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h1683;1683;Deborah
 Judg;Juges;4;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";12/h5927;5927;went up
-Judg;Juges;4;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";13/h5973;5973;with him.
+Judg;Juges;4;10;DBY90;en;texte_brut;;;;with him.
 Judg;Juges;4;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";1/h2268;2268;(Now Heber
 Judg;Juges;4;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";2/h7017;7017;the Kenite
-Judg;Juges;4;11;DBY90;en;texte_brut;;;;had severed himself from
+Judg;Juges;4;11;DBY90;en;texte_brut;;;;had severed
+Judg;Juges;4;11;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";3/h6504;6504;himself
+Judg;Juges;4;11;DBY90;en;texte_brut;;;;from
 Judg;Juges;4;11;DBY90;en;texte_brut;;;;the
 Judg;Juges;4;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h7017;7017;Kenites,
 Judg;Juges;4;11;DBY90;en;texte_brut;;;;from
@@ -1655,7 +1669,8 @@ Judg;Juges;4;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine 
 Judg;Juges;4;11;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h2246;2246;of Hobab
 Judg;Juges;4;11;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Construct";7/h2859;2859;the father-in-law
 Judg;Juges;4;11;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h4872;4872;of Moses,
-Judg;Juges;4;11;DBY90;en;texte_brut;;;;and had
+Judg;Juges;4;11;DBY90;en;texte_brut;;;;and
+Judg;Juges;4;11;DBY90;en;texte_brut;;;;had
 Judg;Juges;4;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h5186;5186;pitched
 Judg;Juges;4;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h0168;168;his tent
 Judg;Juges;4;11;DBY90;en;reference;Preposition;11/h5704;5704;as far as
@@ -1735,8 +1750,7 @@ Judg;Juges;4;15;DBY90;en;texte_brut;;;;the
 Judg;Juges;4;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h7393;7393;chariots,
 Judg;Juges;4;15;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";7/h0853;853;and
 Judg;Juges;4;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h3605;3605;all
-Judg;Juges;4;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";9/h4264;4264;the
-Judg;Juges;4;15;DBY90;en;texte_brut;;;;army,
+Judg;Juges;4;15;DBY90;en;texte_brut;;;;the army,
 Judg;Juges;4;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";10/h6310;6310;with the edge
 Judg;Juges;4;15;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";11/h2719;2719;of the sword
 Judg;Juges;4;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";12/h6440;6440;before
@@ -1745,7 +1759,7 @@ Judg;Juges;4;15;DBY90;en;texte_brut;;;;and
 Judg;Juges;4;15;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h5516;5516;Sisera
 Judg;Juges;4;15;DBY90;en;texte_brut;;;;got
 Judg;Juges;4;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";14/h3381;3381;down
-Judg;Juges;4;15;DBY90;en;reference;Preposition;16/h5921;5921;from
+Judg;Juges;4;15;DBY90;en;texte_brut;;;;from
 Judg;Juges;4;15;DBY90;en;mot_ajoute;;;;[his]
 Judg;Juges;4;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";17/h4818;4818;chariot,
 Judg;Juges;4;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";18/h5127;5127;and fled
@@ -1855,13 +1869,14 @@ Judg;Juges;4;21;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person 
 Judg;Juges;4;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";13/h8628;8628;and smote
 Judg;Juges;4;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";14/h3489;3489;the pin
 Judg;Juges;4;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";15/h7541;7541;into his temples,
-Judg;Juges;4;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";16/h6795;6795;and it
-Judg;Juges;4;21;DBY90;en;texte_brut;;;;penetrated
+Judg;Juges;4;21;DBY90;en;texte_brut;;;;and it penetrated
 Judg;Juges;4;21;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";17/h0776;776;"into the ground;"
 Judg;Juges;4;21;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";18/h1931;1931;for he
-Judg;Juges;4;21;DBY90;en;texte_brut;;;;had fallen into a deep sleep and
-Judg;Juges;4;21;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";19/h7290;7290;"was faint;"
+Judg;Juges;4;21;DBY90;en;texte_brut;;;;had fallen into a deep
+Judg;Juges;4;21;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";19/h7290;7290;sleep
 Judg;Juges;4;21;DBY90;en;texte_brut;;;;and
+Judg;Juges;4;21;DBY90;en;texte_brut;;;;was
+Judg;Juges;4;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";20/h5774;5774;"faint; and"
 Judg;Juges;4;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";21/h4191;4191;he died.
 Judg;Juges;4;22;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";1/h2009;2009;And behold,
 Judg;Juges;4;22;DBY90;en;texte_brut;;;;as
@@ -1961,17 +1976,19 @@ Judg;Juges;5;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person F
 Judg;Juges;5;4;DBY90;en;reference;"Particle ; Particle: Affirmation";9/h1571;1571;and
 Judg;Juges;5;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h8064;8064;the heavens
 Judg;Juges;5;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";11/h5197;5197;dropped,
-Judg;Juges;5;4;DBY90;en;texte_brut;;;;Yea,
+Judg;Juges;5;4;DBY90;en;reference;"Particle ; Particle: Affirmation";12/h1571;1571;Yea,
 Judg;Juges;5;4;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";13/h5645;5645;the clouds
 Judg;Juges;5;4;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";14/h5197;5197;dropped
 Judg;Juges;5;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";15/h4325;4325;water.
 Judg;Juges;5;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";1/h2022;2022;The mountains
 Judg;Juges;5;5;DBY90;en;texte_brut;;;;quaked
 Judg;Juges;5;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";3/h6440;6440;before
-Judg;Juges;5;5;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;the face of Jehovah,
+Judg;Juges;5;5;DBY90;en;texte_brut;;;;the
+Judg;Juges;5;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";7/h6440;6440;face
+Judg;Juges;5;5;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;of Jehovah,
 Judg;Juges;5;5;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";5/h2088;2088;That
 Judg;Juges;5;5;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h5514;5514;Sinai,
-Judg;Juges;5;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";7/h6440;6440;from before
+Judg;Juges;5;5;DBY90;en;texte_brut;;;;from before
 Judg;Juges;5;5;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3068;3068;Jehovah
 Judg;Juges;5;5;DBY90;en;texte_brut;;;;the
 Judg;Juges;5;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";9/h0430;430;God
@@ -1993,7 +2010,7 @@ Judg;Juges;5;7;DBY90;en;texte_brut;;;;The
 Judg;Juges;5;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h6520;6520;villages
 Judg;Juges;5;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";1/h2308;2308;ceased
 Judg;Juges;5;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h3478;3478;in Israel,
-Judg;Juges;5;7;DBY90;en;texte_brut;;;;Ceased
+Judg;Juges;5;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h2308;2308;Ceased
 Judg;Juges;5;7;DBY90;en;reference;Preposition;5/h5704;5704;until that
 Judg;Juges;5;7;DBY90;en;texte_brut;;;;I
 Judg;Juges;5;7;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h1683;1683;Deborah
@@ -2024,7 +2041,7 @@ Judg;Juges;5;9;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Hit
 Judg;Juges;5;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";5/h5971;5971;among the people.
 Judg;Juges;5;9;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Plural";6/h1288;1288;Bless
 Judg;Juges;5;9;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3068;3068;Jehovah!
-Judg;Juges;5;10;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";10/h7878;7878;Ye
+Judg;Juges;5;10;DBY90;en;texte_brut;;;;Ye
 Judg;Juges;5;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";1/h7392;7392;that ride
 Judg;Juges;5;10;DBY90;en;texte_brut;;;;on
 Judg;Juges;5;10;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Plural Absolute";3/h6715;6715;white
@@ -2038,10 +2055,13 @@ Judg;Juges;5;10;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";
 Judg;Juges;5;10;DBY90;en;texte_brut;;;;consider.
 Judg;Juges;5;11;DBY90;en;texte_brut;;;;Because of
 Judg;Juges;5;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";1/h6963;6963;the voice
-Judg;Juges;5;11;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Absolute";2/h2686;2686;of those who divide
+Judg;Juges;5;11;DBY90;en;texte_brut;;;;of
+Judg;Juges;5;11;DBY90;en;texte_brut;;;;those who divide
 Judg;Juges;5;11;DBY90;en;mot_ajoute;;;;[the spoil]
 Judg;Juges;5;11;DBY90;en;reference;Preposition;3/h0996;996;in
-Judg;Juges;5;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";4/h4857;4857;"the midst of the places of drawing water;"
+Judg;Juges;5;11;DBY90;en;texte_brut;;;;the
+Judg;Juges;5;11;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Absolute";2/h2686;2686;midst
+Judg;Juges;5;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";4/h4857;4857;"of the places of drawing water;"
 Judg;Juges;5;11;DBY90;en;reference;Adverb;5/h8033;8033;There
 Judg;Juges;5;11;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural";6/h8567;8567;they rehearse
 Judg;Juges;5;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";7/h6666;6666;the righteous acts
@@ -2071,8 +2091,11 @@ Judg;Juges;5;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2n
 Judg;Juges;5;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h1121;1121;thou son
 Judg;Juges;5;12;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h0042;42;of Abinoam!
 Judg;Juges;5;13;DBY90;en;reference;Adverb;1/h0227;227;Then
-Judg;Juges;5;13;DBY90;en;texte_brut;;;;come down, thou,
-Judg;Juges;5;13;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Plural Absolute";4/h0117;117;the remnant of nobles,
+Judg;Juges;5;13;DBY90;en;texte_brut;;;;come
+Judg;Juges;5;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h7287;7287;down, thou,
+Judg;Juges;5;13;DBY90;en;texte_brut;;;;the
+Judg;Juges;5;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h8300;8300;remnant
+Judg;Juges;5;13;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Adjective Masculine Plural Absolute";4/h0117;117;of nobles,
 Judg;Juges;5;13;DBY90;en;mot_ajoute;;;;[as his]
 Judg;Juges;5;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h5971;5971;"people;"
 Judg;Juges;5;13;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;Jehovah!
@@ -2188,11 +2211,13 @@ Judg;Juges;5;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absol
 Judg;Juges;5;20;DBY90;en;reference;Preposition;1/h4480;4480;From
 Judg;Juges;5;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";2/h8064;8064;heaven
 Judg;Juges;5;20;DBY90;en;texte_brut;;;;was
-Judg;Juges;5;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";4/h3556;3556;"the fight; The stars"
+Judg;Juges;5;20;DBY90;en;texte_brut;;;;the
+Judg;Juges;5;20;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Common Plural";3/h3898;3898;"fight;"
+Judg;Juges;5;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";4/h3556;3556;The stars
 Judg;Juges;5;20;DBY90;en;texte_brut;;;;from
 Judg;Juges;5;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";5/h4546;4546;their courses
 Judg;Juges;5;20;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Common Plural";6/h3898;3898;fought
-Judg;Juges;5;20;DBY90;en;reference;Preposition;7/h5973;5973;with
+Judg;Juges;5;20;DBY90;en;texte_brut;;;;with
 Judg;Juges;5;20;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h5516;5516;Sisera.
 Judg;Juges;5;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";1/h5158;5158;The torrent
 Judg;Juges;5;21;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h7028;7028;of Kishon
@@ -2246,7 +2271,7 @@ Judg;Juges;5;25;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person 
 Judg;Juges;5;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h2461;2461;"milk;"
 Judg;Juges;5;25;DBY90;en;texte_brut;;;;In the
 Judg;Juges;5;25;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";6/h0117;117;nobles'
-Judg;Juges;5;25;DBY90;en;texte_brut;;;;bowl
+Judg;Juges;5;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";5/h5602;5602;bowl
 Judg;Juges;5;25;DBY90;en;reference;"Verb ; Verb: Haphel Perfect (qatal) 3rd Person Feminine Singular";7/h7126;7126;she brought forth
 Judg;Juges;5;25;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h2529;2529;cream.
 Judg;Juges;5;26;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Plural";3/h7971;7971;She put
@@ -2262,7 +2287,7 @@ Judg;Juges;5;26;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person 
 Judg;Juges;5;26;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h7218;7218;his head,
 Judg;Juges;5;26;DBY90;en;texte_brut;;;;Shattered
 Judg;Juges;5;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";11/h4272;4272;and pierced
-Judg;Juges;5;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";12/h2498;2498;through
+Judg;Juges;5;26;DBY90;en;texte_brut;;;;through
 Judg;Juges;5;26;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";13/h7541;7541;his temples.
 Judg;Juges;5;27;DBY90;en;reference;Preposition;1/h0996;996;Between
 Judg;Juges;5;27;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 3rd Person Feminine Singular";2/h7272;7272;her feet
@@ -2367,7 +2392,8 @@ Judg;Juges;6;2;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h4080;4080;of the
 Judg;Juges;6;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";9/h1121;1121;the children
 Judg;Juges;6;2;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3478;3478;of Israel
 Judg;Juges;6;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";8/h6213;6213;made
-Judg;Juges;6;2;DBY90;en;texte_brut;;;;for themselves
+Judg;Juges;6;2;DBY90;en;texte_brut;;;;for
+Judg;Juges;6;2;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";16/h0853;853;themselves
 Judg;Juges;6;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";11/h4492;4492;the dens
 Judg;Juges;6;2;DBY90;en;reference;"Particle ; Particle: Relative";12/h0834;834;that
 Judg;Juges;6;2;DBY90;en;texte_brut;;;;are
@@ -2375,7 +2401,7 @@ Judg;Juges;6;2;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: 
 Judg;Juges;6;2;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";14/h0853;853;and
 Judg;Juges;6;2;DBY90;en;texte_brut;;;;the
 Judg;Juges;6;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";15/h4631;4631;caves,
-Judg;Juges;6;2;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";16/h0853;853;and
+Judg;Juges;6;2;DBY90;en;texte_brut;;;;and
 Judg;Juges;6;2;DBY90;en;texte_brut;;;;the
 Judg;Juges;6;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";17/h4679;4679;strongholds.
 Judg;Juges;6;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h1961;1961;And it came to pass
@@ -2504,7 +2530,8 @@ Judg;Juges;6;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine
 Judg;Juges;6;10;DBY90;en;texte_brut;;;;But
 Judg;Juges;6;10;DBY90;en;texte_brut;;;;ye have
 Judg;Juges;6;10;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";13/h3808;3808;not
-Judg;Juges;6;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";14/h8085;8085;hearkened to
+Judg;Juges;6;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";14/h8085;8085;hearkened
+Judg;Juges;6;10;DBY90;en;texte_brut;;;;to
 Judg;Juges;6;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";15/h6963;6963;my voice.
 Judg;Juges;6;11;DBY90;en;texte_brut;;;;And
 Judg;Juges;6;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h4397;4397;an angel
@@ -2619,7 +2646,9 @@ Judg;Juges;6;16;DBY90;en;texte_brut;;;;And
 Judg;Juges;6;16;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;Jehovah
 Judg;Juges;6;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 Judg;Juges;6;16;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";2/h0413;413;to him,
-Judg;Juges;6;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";5/h1961;1961;I will certainly be
+Judg;Juges;6;16;DBY90;en;texte_brut;;;;I will
+Judg;Juges;6;16;DBY90;en;reference;Conjunction;4/h3588;3588;certainly
+Judg;Juges;6;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";5/h1961;1961;be
 Judg;Juges;6;16;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Feminine Singular";6/h5973;5973;"with thee;"
 Judg;Juges;6;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) 2nd Person Masculine Singular";7/h5221;5221;and thou shalt smite
 Judg;Juges;6;16;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h4080;4080;Midian
@@ -2665,9 +2694,8 @@ Judg;Juges;6;19;DBY90;en;texte_brut;;;;of the goats,
 Judg;Juges;6;19;DBY90;en;texte_brut;;;;and
 Judg;Juges;6;19;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct";5/h0374;374;an ephah
 Judg;Juges;6;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h7058;7058;of flour
-Judg;Juges;6;19;DBY90;en;texte_brut;;;;in
-Judg;Juges;6;19;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";7/h4682;4682;unleavened
-Judg;Juges;6;19;DBY90;en;texte_brut;;;;cakes:
+Judg;Juges;6;19;DBY90;en;texte_brut;;;;in unleavened
+Judg;Juges;6;19;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";7/h4682;4682;cakes:
 Judg;Juges;6;19;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h1320;1320;the flesh
 Judg;Juges;6;19;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";9/h7760;7760;he put
 Judg;Juges;6;19;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";10/h5536;5536;in a basket,
@@ -2781,10 +2809,12 @@ Judg;Juges;6;25;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3068;3068;Jehov
 Judg;Juges;6;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h0559;559;said
 Judg;Juges;6;25;DBY90;en;texte_brut;;;;to him,
 Judg;Juges;6;25;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";6/h3947;3947;Take
-Judg;Juges;6;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";9/h0001;1;the
+Judg;Juges;6;25;DBY90;en;texte_brut;;;;the
 Judg;Juges;6;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h6499;6499;young
 Judg;Juges;6;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h7794;7794;bullock,
-Judg;Juges;6;25;DBY90;en;texte_brut;;;;which thy father hath,
+Judg;Juges;6;25;DBY90;en;texte_brut;;;;which thy
+Judg;Juges;6;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";9/h0001;1;father
+Judg;Juges;6;25;DBY90;en;texte_brut;;;;hath,
 Judg;Juges;6;25;DBY90;en;texte_brut;;;;even
 Judg;Juges;6;25;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Ordinal Number Masculine Singular Absolute";11/h8145;8145;the second
 Judg;Juges;6;25;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";10/h6499;6499;bullock
@@ -3156,11 +3186,15 @@ Judg;Juges;7;3;DBY90;en;reference;"Particle ; Particle: Interrogative";7/h4310;4
 Judg;Juges;7;3;DBY90;en;texte_brut;;;;is
 Judg;Juges;7;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";8/h3373;3373;timid
 Judg;Juges;7;3;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjective Masculine Singular Absolute";9/h2730;2730;and afraid,
-Judg;Juges;7;3;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";10/h7725;7725;let him go back
+Judg;Juges;7;3;DBY90;en;texte_brut;;;;let him
+Judg;Juges;7;3;DBY90;en;reference;"Particle ; Particle: Exhortation";3/h4994;4994;go
+Judg;Juges;7;3;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";10/h7725;7725;back
 Judg;Juges;7;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";11/h6852;6852;and turn
 Judg;Juges;7;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";12/h2022;2022;from mount
 Judg;Juges;7;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";13/h1568;1568;Gilead.
-Judg;Juges;7;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";14/h7725;7725;And there went back
+Judg;Juges;7;3;DBY90;en;texte_brut;;;;And there
+Judg;Juges;7;3;DBY90;en;texte_brut;;;;went
+Judg;Juges;7;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";14/h7725;7725;back
 Judg;Juges;7;3;DBY90;en;reference;Preposition;15/h4480;4480;of
 Judg;Juges;7;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";16/h5971;5971;the people
 Judg;Juges;7;3;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";17/h6242;6242;twenty-two
@@ -3174,7 +3208,7 @@ Judg;Juges;7;4;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;Jehova
 Judg;Juges;7;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 Judg;Juges;7;4;DBY90;en;reference;Preposition;3/h0413;413;to
 Judg;Juges;7;4;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h1439;1439;Gideon,
-Judg;Juges;7;4;DBY90;en;texte_brut;;;;Still
+Judg;Juges;7;4;DBY90;en;reference;Adverb;5/h5750;5750;Still
 Judg;Juges;7;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h5971;5971;the people
 Judg;Juges;7;4;DBY90;en;texte_brut;;;;are
 Judg;Juges;7;4;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";7/h7227;7227;"many;"
@@ -3297,9 +3331,8 @@ Judg;Juges;7;8;DBY90;en;texte_brut;;;;the
 Judg;Juges;7;8;DBY90;en;texte_brut;;;;men
 Judg;Juges;7;8;DBY90;en;texte_brut;;;;of
 Judg;Juges;7;8;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3478;3478;Israel
-Judg;Juges;7;8;DBY90;en;texte_brut;;;;he
-Judg;Juges;7;8;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";10/h7971;7971;sent
-Judg;Juges;7;8;DBY90;en;texte_brut;;;;away,
+Judg;Juges;7;8;DBY90;en;texte_brut;;;;he sent
+Judg;Juges;7;8;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";10/h7971;7971;away,
 Judg;Juges;7;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h0376;376;every man
 Judg;Juges;7;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h0168;168;to his tent,
 Judg;Juges;7;8;DBY90;en;texte_brut;;;;but
@@ -3308,16 +3341,15 @@ Judg;Juges;7;8;DBY90;en;texte_brut;;;;the
 Judg;Juges;7;8;DBY90;en;reference;"Adjective ; Conjunction ; Preposition ; Adjective: Cardinal Number Feminine Singular Absolute";13/h7969;7969;three
 Judg;Juges;7;8;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";14/h3967;3967;hundred
 Judg;Juges;7;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h0376;376;men.
-Judg;Juges;7;8;DBY90;en;texte_brut;;;;Now
+Judg;Juges;7;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";19/h1961;1961;Now
 Judg;Juges;7;8;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Both Singular Construct";17/h4264;4264;the camp
 Judg;Juges;7;8;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h4080;4080;of Midian
-Judg;Juges;7;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";19/h1961;1961;was
+Judg;Juges;7;8;DBY90;en;texte_brut;;;;was
 Judg;Juges;7;8;DBY90;en;reference;Preposition;20/h8478;8478;beneath
 Judg;Juges;7;8;DBY90;en;texte_brut;;;;him
 Judg;Juges;7;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";21/h6010;6010;in the valley.
 Judg;Juges;7;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;And it came to pass
-Judg;Juges;7;9;DBY90;en;texte_brut;;;;in
-Judg;Juges;7;9;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Masculine Singular";3/h1931;1931;that
+Judg;Juges;7;9;DBY90;en;texte_brut;;;;in that
 Judg;Juges;7;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";2/h3915;3915;night,
 Judg;Juges;7;9;DBY90;en;texte_brut;;;;that
 Judg;Juges;7;9;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;Jehovah
@@ -3388,7 +3420,8 @@ Judg;Juges;7;13;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1439;1439;Gideo
 Judg;Juges;7;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0935;935;came, and
 Judg;Juges;7;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";3/h2009;2009;behold,
 Judg;Juges;7;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h0376;376;a man
-Judg;Juges;7;13;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";5/h5608;5608;was telling
+Judg;Juges;7;13;DBY90;en;texte_brut;;;;was
+Judg;Juges;7;13;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";5/h5608;5608;telling
 Judg;Juges;7;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h2472;2472;a dream
 Judg;Juges;7;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h7453;7453;"to his fellow;"
 Judg;Juges;7;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h0559;559;and he said,
@@ -3428,7 +3461,8 @@ Judg;Juges;7;14;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3101;3101;of J
 Judg;Juges;7;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h0376;376;the man
 Judg;Juges;7;14;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3478;3478;of Israel:
 Judg;Juges;7;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";15/h0430;430;God
-Judg;Juges;7;14;DBY90;en;texte_brut;;;;hath given
+Judg;Juges;7;14;DBY90;en;texte_brut;;;;hath
+Judg;Juges;7;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";14/h5414;5414;given
 Judg;Juges;7;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";16/h3027;3027;into his hand
 Judg;Juges;7;14;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h4080;4080;Midian
 Judg;Juges;7;14;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";18/h0853;853;and
@@ -3507,7 +3541,9 @@ Judg;Juges;7;18;DBY90;en;texte_brut;;;;also
 Judg;Juges;7;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";7/h8628;8628;shall blow
 Judg;Juges;7;18;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";8/h7782;7782;the trumpets
 Judg;Juges;7;18;DBY90;en;texte_brut;;;;around
-Judg;Juges;7;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";13/h4264;4264;the whole camp,
+Judg;Juges;7;18;DBY90;en;texte_brut;;;;the
+Judg;Juges;7;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";12/h3605;3605;whole
+Judg;Juges;7;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";13/h4264;4264;camp,
 Judg;Juges;7;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";14/h0559;559;and shall say,
 Judg;Juges;7;18;DBY90;en;texte_brut;;;;For
 Judg;Juges;7;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";15/h3068;3068;Jehovah
@@ -3549,8 +3585,9 @@ Judg;Juges;7;20;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Mascu
 Judg;Juges;7;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";3/h7218;7218;companies
 Judg;Juges;7;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h8628;8628;blew
 Judg;Juges;7;20;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";4/h7782;7782;the trumpets,
-Judg;Juges;7;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h7665;7665;and broke
-Judg;Juges;7;20;DBY90;en;texte_brut;;;;in pieces
+Judg;Juges;7;20;DBY90;en;texte_brut;;;;and broke
+Judg;Juges;7;20;DBY90;en;texte_brut;;;;in
+Judg;Juges;7;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h7665;7665;pieces
 Judg;Juges;7;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";6/h3537;3537;the pitchers,
 Judg;Juges;7;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";7/h2388;2388;and held
 Judg;Juges;7;20;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";10/h3940;3940;the torches
@@ -3598,12 +3635,12 @@ Judg;Juges;7;22;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Judg;Juges;7;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";12/h5127;5127;fled
 Judg;Juges;7;22;DBY90;en;reference;Preposition;14/h5704;5704;to
 Judg;Juges;7;22;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h1029;1029, 1029;Beth-shittah
-Judg;Juges;7;22;DBY90;en;texte_brut;;;;towards
+Judg;Juges;7;22;DBY90;en;reference;Preposition;20/h5921;5921;towards
 Judg;Juges;7;22;DBY90;en;reference;"Noun ; Noun: Proper Name ; Suffix: Directional He";16/h6888;6888;Zererah,
 Judg;Juges;7;22;DBY90;en;reference;Preposition;17/h5704;5704;to
 Judg;Juges;7;22;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";18/h8193;8193;the border
 Judg;Juges;7;22;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h0065;65, 65;of Abel-meholah,
-Judg;Juges;7;22;DBY90;en;reference;Preposition;20/h5921;5921;by
+Judg;Juges;7;22;DBY90;en;texte_brut;;;;by
 Judg;Juges;7;22;DBY90;en;reference;"Noun ; Noun: Proper Name";21/h2888;2888;Tabbath.
 Judg;Juges;7;23;DBY90;en;texte_brut;;;;And
 Judg;Juges;7;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h0376;376;the men
@@ -3683,8 +3720,10 @@ Judg;Juges;8;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constr
 Judg;Juges;8;1;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h0669;669;of Ephraim
 Judg;Juges;8;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0559;559;said
 Judg;Juges;8;1;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";2/h0413;413;to him,
-Judg;Juges;8;1;DBY90;en;reference;"Particle ; Particle: Interrogative";5/h4100;4100;What
-Judg;Juges;8;1;DBY90;en;texte_brut;;;;is this thing thou
+Judg;Juges;8;1;DBY90;en;texte_brut;;;;What
+Judg;Juges;8;1;DBY90;en;texte_brut;;;;is this
+Judg;Juges;8;1;DBY90;en;reference;"Particle ; Particle: Interrogative";5/h4100;4100;thing
+Judg;Juges;8;1;DBY90;en;texte_brut;;;;thou
 Judg;Juges;8;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";7/h6213;6213;hast done to
 Judg;Juges;8;1;DBY90;en;texte_brut;;;;us,
 Judg;Juges;8;1;DBY90;en;texte_brut;;;;that
@@ -3713,7 +3752,9 @@ Judg;Juges;8;2;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h0669;669;Ephraim
 Judg;Juges;8;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";7/h2896;2896;better
 Judg;Juges;8;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";10/h1210;1210;than the vintage
 Judg;Juges;8;2;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h0044;44;of Abi-ezer?
-Judg;Juges;8;3;DBY90;en;texte_brut;;;;Into your hands hath
+Judg;Juges;8;3;DBY90;en;texte_brut;;;;Into your
+Judg;Juges;8;3;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";17/h2088;2088;hands
+Judg;Juges;8;3;DBY90;en;texte_brut;;;;hath
 Judg;Juges;8;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h0430;430;God
 Judg;Juges;8;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h5414;5414;delivered
 Judg;Juges;8;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";4/h8269;8269;the princes
@@ -3732,7 +3773,7 @@ Judg;Juges;8;3;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ;
 Judg;Juges;8;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";13/h7503;7503;was appeased
 Judg;Juges;8;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";15/h5921;5921;toward him,
 Judg;Juges;8;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Singular";16/h1696;1696;when he said
-Judg;Juges;8;3;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";17/h2088;2088;that
+Judg;Juges;8;3;DBY90;en;texte_brut;;;;that
 Judg;Juges;8;3;DBY90;en;texte_brut;;;;word.
 Judg;Juges;8;4;DBY90;en;texte_brut;;;;And
 Judg;Juges;8;4;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1439;1439;Gideon
@@ -3814,7 +3855,8 @@ Judg;Juges;8;8;DBY90;en;reference;"Adverb ; Preposition";2/h8033;8033;thence
 Judg;Juges;8;8;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h6439;6439;to Penuel,
 Judg;Juges;8;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h1696;1696;and spoke
 Judg;Juges;8;8;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";5/h0413;413;to them
-Judg;Juges;8;8;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Demonstrative Feminine Singular";6/h2063;2063;in like manner.
+Judg;Juges;8;8;DBY90;en;texte_brut;;;;in
+Judg;Juges;8;8;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Demonstrative Feminine Singular";6/h2063;2063;like manner.
 Judg;Juges;8;8;DBY90;en;texte_brut;;;;And
 Judg;Juges;8;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";9/h0376;376;the men
 Judg;Juges;8;8;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h6439;6439;of Penuel
@@ -3847,7 +3889,7 @@ Judg;Juges;8;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Judg;Juges;8;10;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Niphal Participle Active Masculine Plural Absolute";9/h3498;3498;that were left
 Judg;Juges;8;10;DBY90;en;texte_brut;;;;of
 Judg;Juges;8;10;DBY90;en;texte_brut;;;;the
-Judg;Juges;8;10;DBY90;en;texte_brut;;;;whole
+Judg;Juges;8;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";10/h3605;3605;whole
 Judg;Juges;8;10;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";11/h4264;4264;camp
 Judg;Juges;8;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";12/h1121;1121;of the children
 Judg;Juges;8;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h6924;6924;"of the east;"
@@ -4153,8 +4195,7 @@ Judg;Juges;8;27;DBY90;en;texte_brut;;;;And
 Judg;Juges;8;27;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1439;1439;Gideon
 Judg;Juges;8;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6213;6213;made
 Judg;Juges;8;27;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";4/h0646;646;an ephod
-Judg;Juges;8;27;DBY90;en;texte_brut;;;;of
-Judg;Juges;8;27;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Singular";2/h0853;853;them,
+Judg;Juges;8;27;DBY90;en;texte_brut;;;;of them,
 Judg;Juges;8;27;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h3322;3322;and put
 Judg;Juges;8;27;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Singular";6/h0853;853;it
 Judg;Juges;8;27;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h5892;5892;in his city,
@@ -4196,16 +4237,18 @@ Judg;Juges;8;29;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3101;3101;of Jo
 Judg;Juges;8;29;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3212;3212;went
 Judg;Juges;8;29;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h3427;3427;and dwelt
 Judg;Juges;8;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h1004;1004;in his house.
-Judg;Juges;8;30;DBY90;en;texte_brut;;;;Now
+Judg;Juges;8;30;DBY90;en;reference;Conjunction;7/h3588;3588;Now
 Judg;Juges;8;30;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Proper Name";1/h1439;1439;Gideon
 Judg;Juges;8;30;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h1961;1961;had
 Judg;Juges;8;30;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";3/h7657;7657;seventy
 Judg;Juges;8;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";4/h1121;1121;sons
-Judg;Juges;8;30;DBY90;en;texte_brut;;;;who had come out
+Judg;Juges;8;30;DBY90;en;texte_brut;;;;who had
+Judg;Juges;8;30;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";10/h1961;1961;come
+Judg;Juges;8;30;DBY90;en;texte_brut;;;;out
 Judg;Juges;8;30;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h3409;3409;of his loins,
-Judg;Juges;8;30;DBY90;en;reference;Conjunction;7/h3588;3588;for
+Judg;Juges;8;30;DBY90;en;texte_brut;;;;for
 Judg;Juges;8;30;DBY90;en;texte_brut;;;;he
-Judg;Juges;8;30;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";10/h1961;1961;had
+Judg;Juges;8;30;DBY90;en;texte_brut;;;;had
 Judg;Juges;8;30;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Plural Absolute";9/h7227;7227;many
 Judg;Juges;8;30;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";8/h0802;802;wives.
 Judg;Juges;8;31;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";1/h6370;6370;And his concubine
@@ -4218,7 +4261,9 @@ Judg;Juges;8;31;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person 
 Judg;Juges;8;31;DBY90;en;texte_brut;;;;him
 Judg;Juges;8;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h1121;1121;a son,
 Judg;Juges;8;31;DBY90;en;texte_brut;;;;and
-Judg;Juges;8;31;DBY90;en;texte_brut;;;;he gave him
+Judg;Juges;8;31;DBY90;en;texte_brut;;;;he
+Judg;Juges;8;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h7760;7760;gave
+Judg;Juges;8;31;DBY90;en;texte_brut;;;;him
 Judg;Juges;8;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h8034;8034;the name
 Judg;Juges;8;31;DBY90;en;texte_brut;;;;of
 Judg;Juges;8;31;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h0040;40;Abimelech.
@@ -4266,8 +4311,7 @@ Judg;Juges;8;34;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singu
 Judg;Juges;8;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h3605;3605;of all
 Judg;Juges;8;34;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";11/h0341;341;their enemies
 Judg;Juges;8;34;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Absolute";12/h5439;5439;on every side.
-Judg;Juges;8;35;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";1/h3808;3808;And
-Judg;Juges;8;35;DBY90;en;texte_brut;;;;they
+Judg;Juges;8;35;DBY90;en;texte_brut;;;;And they
 Judg;Juges;8;35;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";2/h6213;6213;shewed
 Judg;Juges;8;35;DBY90;en;texte_brut;;;;no
 Judg;Juges;8;35;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h2617;2617;kindness
@@ -4344,7 +4388,7 @@ Judg;Juges;9;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Com
 Judg;Juges;9;3;DBY90;en;texte_brut;;;;And
 Judg;Juges;9;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";13/h3820;3820;their heart
 Judg;Juges;9;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";12/h5186;5186;inclined
-Judg;Juges;9;3;DBY90;en;reference;Preposition;14/h0310;310;after
+Judg;Juges;9;3;DBY90;en;texte_brut;;;;after
 Judg;Juges;9;3;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h0040;40;"Abimelech;"
 Judg;Juges;9;3;DBY90;en;reference;Conjunction;16/h3588;3588;for
 Judg;Juges;9;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";17/h0559;559;they said,
@@ -4382,7 +4426,8 @@ Judg;Juges;9;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolu
 Judg;Juges;9;5;DBY90;en;reference;Preposition;11/h5921;5921;upon
 Judg;Juges;9;5;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";13/h0259;259;one
 Judg;Juges;9;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";12/h0068;68;"stone;"
-Judg;Juges;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";14/h3498;3498;but there remained
+Judg;Juges;9;5;DBY90;en;texte_brut;;;;but
+Judg;Juges;9;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";14/h3498;3498;there remained
 Judg;Juges;9;5;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3147;3147;Jotham
 Judg;Juges;9;5;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";18/h6996;6996;the youngest
 Judg;Juges;9;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h1121;1121;son
@@ -4641,7 +4686,8 @@ Judg;Juges;9;21;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h0040;40;of Abim
 Judg;Juges;9;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h0251;251;his brother.
 Judg;Juges;9;22;DBY90;en;texte_brut;;;;And
 Judg;Juges;9;22;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0040;40;Abimelech
-Judg;Juges;9;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7786;7786;ruled over Israel
+Judg;Juges;9;22;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7786;7786;ruled over
+Judg;Juges;9;22;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3478;3478;Israel
 Judg;Juges;9;22;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";5/h7969;7969;three
 Judg;Juges;9;22;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";6/h8141;8141;years.
 Judg;Juges;9;23;DBY90;en;texte_brut;;;;And
@@ -4683,8 +4729,8 @@ Judg;Juges;9;24;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h7927;7927;of S
 Judg;Juges;9;24;DBY90;en;reference;"Particle ; Particle: Relative";17/h0834;834;who
 Judg;Juges;9;24;DBY90;en;texte_brut;;;;had
 Judg;Juges;9;24;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Common Plural";18/h2388;2388;strengthened
-Judg;Juges;9;24;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";19/h3027;3027;his hands
-Judg;Juges;9;24;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";20/h2026;2026;to slay
+Judg;Juges;9;24;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";19/h3027;3027;his
+Judg;Juges;9;24;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";20/h2026;2026;hands to slay
 Judg;Juges;9;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";21/h0251;251;his brethren.
 Judg;Juges;9;25;DBY90;en;texte_brut;;;;And
 Judg;Juges;9;25;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1167;1167;the citizens
@@ -4804,8 +4850,7 @@ Judg;Juges;9;31;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Judg;Juges;9;31;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";17/h5921;5921;"against thee;"
 Judg;Juges;9;32;DBY90;en;texte_brut;;;;and
 Judg;Juges;9;32;DBY90;en;reference;"Adverb ; Conjunction";1/h6258;6258;now,
-Judg;Juges;9;32;DBY90;en;texte_brut;;;;rise
-Judg;Juges;9;32;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";2/h6965;6965;up
+Judg;Juges;9;32;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";2/h6965;6965;rise up
 Judg;Juges;9;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h3915;3915;by night,
 Judg;Juges;9;32;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";4/h0859;859;thou
 Judg;Juges;9;32;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h5971;5971;and the people
@@ -4907,12 +4952,13 @@ Judg;Juges;9;37;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Judg;Juges;9;37;DBY90;en;texte_brut;;;;and
 Judg;Juges;9;37;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";12/h0259;259;one
 Judg;Juges;9;37;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";11/h7218;7218;company
-Judg;Juges;9;37;DBY90;en;texte_brut;;;;is coming
-Judg;Juges;9;37;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";13/h0935;935;along
+Judg;Juges;9;37;DBY90;en;texte_brut;;;;is
+Judg;Juges;9;37;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";13/h0935;935;coming along
 Judg;Juges;9;37;DBY90;en;texte_brut;;;;by
 Judg;Juges;9;37;DBY90;en;texte_brut;;;;the
 Judg;Juges;9;37;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";14/h1870;1870;way
-Judg;Juges;9;37;DBY90;en;texte_brut;;;;of the Magician's oak.
+Judg;Juges;9;37;DBY90;en;texte_brut;;;;of the Magician's
+Judg;Juges;9;37;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";15/h0436;436;oak.
 Judg;Juges;9;38;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;Then said
 Judg;Juges;9;38;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h2083;2083;Zebul
 Judg;Juges;9;38;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";2/h0413;413;to him,
@@ -4930,22 +4976,22 @@ Judg;Juges;9;38;DBY90;en;texte_brut;;;;is
 Judg;Juges;9;38;DBY90;en;reference;"Particle ; Particle: Interrogative ; Particle: Negative";13/h3808;3808;not
 Judg;Juges;9;38;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";14/h2088;2088;this
 Judg;Juges;9;38;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";15/h5971;5971;the people
-Judg;Juges;9;38;DBY90;en;reference;"Particle ; Particle: Relative";16/h0834;834;that
+Judg;Juges;9;38;DBY90;en;texte_brut;;;;that
 Judg;Juges;9;38;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";17/h3988;3988;thou hast despised?
 Judg;Juges;9;38;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";18/h3318;3318;go out
 Judg;Juges;9;38;DBY90;en;reference;Adverb;20/h6258;6258;now,
 Judg;Juges;9;38;DBY90;en;reference;"Particle ; Particle: Exhortation";19/h4994;4994;I pray,
 Judg;Juges;9;38;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Imperative 2nd Person Masculine Singular";21/h3898;3898;and fight
-Judg;Juges;9;38;DBY90;en;texte_brut;;;;against
+Judg;Juges;9;38;DBY90;en;reference;"Particle ; Particle: Relative";16/h0834;834;against
 Judg;Juges;9;38;DBY90;en;texte_brut;;;;them.
 Judg;Juges;9;39;DBY90;en;texte_brut;;;;And
 Judg;Juges;9;39;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1603;1603;Gaal
 Judg;Juges;9;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3318;3318;went out
-Judg;Juges;9;39;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";3/h6440;6440;before
+Judg;Juges;9;39;DBY90;en;texte_brut;;;;before
 Judg;Juges;9;39;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";4/h1167;1167;the citizens
 Judg;Juges;9;39;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h7927;7927;of Shechem,
 Judg;Juges;9;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h3898;3898;and fought
-Judg;Juges;9;39;DBY90;en;texte_brut;;;;against
+Judg;Juges;9;39;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";3/h6440;6440;against
 Judg;Juges;9;39;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";7/h0040;40;Abimelech.
 Judg;Juges;9;40;DBY90;en;texte_brut;;;;And
 Judg;Juges;9;40;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0040;40;Abimelech
@@ -5164,7 +5210,9 @@ Judg;Juges;9;52;DBY90;en;reference;Preposition;3/h5704;5704;to
 Judg;Juges;9;52;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";4/h4026;4026;the tower,
 Judg;Juges;9;52;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h3898;3898;and fought
 Judg;Juges;9;52;DBY90;en;texte_brut;;;;against it,
-Judg;Juges;9;52;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h5066;5066;and he drew near
+Judg;Juges;9;52;DBY90;en;texte_brut;;;;and
+Judg;Juges;9;52;DBY90;en;texte_brut;;;;he drew
+Judg;Juges;9;52;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h5066;5066;near
 Judg;Juges;9;52;DBY90;en;reference;Preposition;7/h5704;5704;to
 Judg;Juges;9;52;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h6607;6607;the entrance
 Judg;Juges;9;52;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";9/h4026;4026;of the tower
@@ -5294,8 +5342,7 @@ Judg;Juges;10;4;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardina
 Judg;Juges;10;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h5895;5895;cities,
 Judg;Juges;10;4;DBY90;en;texte_brut;;;;which
 Judg;Juges;10;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";10/h7121;7121;are called
-Judg;Juges;10;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";11/h2334;2334, 2334;the
-Judg;Juges;10;4;DBY90;en;texte_brut;;;;villages of Jair
+Judg;Juges;10;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";11/h2334;2334, 2334;the villages of Jair
 Judg;Juges;10;4;DBY90;en;reference;Preposition;12/h5704;5704;to
 Judg;Juges;10;4;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";14/h2088;2088;this
 Judg;Juges;10;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";13/h3117;3117;day,
@@ -5308,10 +5355,10 @@ Judg;Juges;10;5;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h2971;2971;Jair
 Judg;Juges;10;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h4191;4191;died,
 Judg;Juges;10;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";3/h6912;6912;and was buried
 Judg;Juges;10;5;DBY90;en;texte_brut;;;;in Kamon.
-Judg;Juges;10;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h3254;3254;And
+Judg;Juges;10;6;DBY90;en;texte_brut;;;;And
 Judg;Juges;10;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1121;1121;the children
 Judg;Juges;10;6;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;of Israel
-Judg;Juges;10;6;DBY90;en;texte_brut;;;;again
+Judg;Juges;10;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h3254;3254;again
 Judg;Juges;10;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h6213;6213;did
 Judg;Juges;10;6;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";5/h7451;7451;evil
 Judg;Juges;10;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct";6/h5869;5869;in the sight
@@ -5436,7 +5483,7 @@ Judg;Juges;10;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Pers
 Judg;Juges;10;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Paragogic He";8/h3467;3467;and I saved
 Judg;Juges;10;12;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 2nd Person Masculine Plural";9/h0853;853;you
 Judg;Juges;10;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";10/h3027;3027;out of their hand.
-Judg;Juges;10;13;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Plural";1/h0859;859;But ye
+Judg;Juges;10;13;DBY90;en;texte_brut;;;;But ye
 Judg;Juges;10;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";2/h5800;5800;have forsaken
 Judg;Juges;10;13;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal First Person Common Singular";3/h0853;853;me,
 Judg;Juges;10;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 2nd Person Masculine Plural";4/h5647;5647;and served
@@ -5470,8 +5517,7 @@ Judg;Juges;10;15;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Pers
 Judg;Juges;10;15;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";7/h6213;6213;Do
 Judg;Juges;10;15;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";8/h0859;859;thou
 Judg;Juges;10;15;DBY90;en;texte_brut;;;;unto us
-Judg;Juges;10;15;DBY90;en;texte_brut;;;;according
-Judg;Juges;10;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";9/h3605;3605;to all
+Judg;Juges;10;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";9/h3605;3605;according to all
 Judg;Juges;10;15;DBY90;en;texte_brut;;;;that is
 Judg;Juges;10;15;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";10/h2896;2896;good
 Judg;Juges;10;15;DBY90;en;texte_brut;;;;in
@@ -5540,7 +5586,8 @@ Judg;Juges;11;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Judg;Juges;11;1;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h0802;802, 2181;"of a harlot;"
 Judg;Juges;11;1;DBY90;en;texte_brut;;;;and
 Judg;Juges;11;1;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h1568;1568;Gilead
-Judg;Juges;11;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h3205;3205;had begotten
+Judg;Juges;11;1;DBY90;en;texte_brut;;;;had
+Judg;Juges;11;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h3205;3205;begotten
 Judg;Juges;11;1;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3316;3316;Jephthah.
 Judg;Juges;11;2;DBY90;en;texte_brut;;;;And
 Judg;Juges;11;2;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1568;1568;Gilead's
@@ -5595,7 +5642,7 @@ Judg;Juges;11;4;DBY90;en;texte_brut;;;;that
 Judg;Juges;11;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";4/h1121;1121;the children
 Judg;Juges;11;4;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h5983;5983;of Ammon
 Judg;Juges;11;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";3/h3898;3898;fought
-Judg;Juges;11;4;DBY90;en;reference;Preposition;6/h5973;5973;with
+Judg;Juges;11;4;DBY90;en;texte_brut;;;;with
 Judg;Juges;11;4;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3478;3478;Israel.
 Judg;Juges;11;5;DBY90;en;texte_brut;;;;And
 Judg;Juges;11;5;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";2/h0834;834;when
@@ -5730,7 +5777,7 @@ Judg;Juges;11;12;DBY90;en;texte_brut;;;;And
 Judg;Juges;11;12;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3316;3316;Jephthah
 Judg;Juges;11;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7971;7971;sent
 Judg;Juges;11;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h4397;4397;messengers
-Judg;Juges;11;12;DBY90;en;reference;Preposition;4/h0413;413;to
+Judg;Juges;11;12;DBY90;en;texte_brut;;;;to
 Judg;Juges;11;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h4428;4428;the king
 Judg;Juges;11;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";6/h1121;1121;of the children
 Judg;Juges;11;12;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h5983;5983;of Ammon,
@@ -5742,7 +5789,7 @@ Judg;Juges;11;12;DBY90;en;reference;Conjunction;10/h3588;3588;that
 Judg;Juges;11;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";11/h0935;935;thou art come
 Judg;Juges;11;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";12/h0413;413;against me
 Judg;Juges;11;12;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";13/h3898;3898;to fight
-Judg;Juges;11;12;DBY90;en;texte_brut;;;;against
+Judg;Juges;11;12;DBY90;en;reference;Preposition;4/h0413;413;against
 Judg;Juges;11;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";14/h0776;776;my land?
 Judg;Juges;11;13;DBY90;en;texte_brut;;;;And
 Judg;Juges;11;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h4428;4428;the king
@@ -5839,7 +5886,7 @@ Judg;Juges;11;17;DBY90;en;texte_brut;;;;And
 Judg;Juges;11;17;DBY90;en;reference;"Noun ; Noun: Proper Name";23/h3478;3478;Israel
 Judg;Juges;11;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";22/h3427;3427;abode
 Judg;Juges;11;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";24/h6946;6946;in Kadesh.
-Judg;Juges;11;18;DBY90;en;texte_brut;;;;And they walked
+Judg;Juges;11;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3212;3212;And they walked
 Judg;Juges;11;18;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4057;4057;through the wilderness,
 Judg;Juges;11;18;DBY90;en;texte_brut;;;;and
 Judg;Juges;11;18;DBY90;en;texte_brut;;;;went
@@ -5901,7 +5948,7 @@ Judg;Juges;11;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Cons
 Judg;Juges;11;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";11/h2583;2583;and they encamped
 Judg;Juges;11;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name ; Suffix: Directional He";12/h3096;3096;"in Jahzah;"
 Judg;Juges;11;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";13/h3898;3898;and he fought
-Judg;Juges;11;20;DBY90;en;reference;Preposition;14/h5973;5973;with
+Judg;Juges;11;20;DBY90;en;texte_brut;;;;with
 Judg;Juges;11;20;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3478;3478;Israel.
 Judg;Juges;11;21;DBY90;en;texte_brut;;;;And
 Judg;Juges;11;21;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;Jehovah
@@ -5911,7 +5958,7 @@ Judg;Juges;11;21;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3478;3478;of I
 Judg;Juges;11;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h5414;5414;gave
 Judg;Juges;11;21;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h5511;5511;Sihon
 Judg;Juges;11;21;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";6/h0853;853;and
-Judg;Juges;11;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h3605;3605;all
+Judg;Juges;11;21;DBY90;en;texte_brut;;;;all
 Judg;Juges;11;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h5971;5971;his people
 Judg;Juges;11;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";9/h3027;3027;into the hand
 Judg;Juges;11;21;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3478;3478;of Israel,
@@ -5921,7 +5968,9 @@ Judg;Juges;11;21;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3478;3478;Isr
 Judg;Juges;11;21;DBY90;en;texte_brut;;;;took
 Judg;Juges;11;21;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";12/h3423;3423;possession
 Judg;Juges;11;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3605;3605;of
-Judg;Juges;11;21;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";15/h0776;776;the whole land
+Judg;Juges;11;21;DBY90;en;texte_brut;;;;the
+Judg;Juges;11;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h3605;3605;whole
+Judg;Juges;11;21;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";15/h0776;776;land
 Judg;Juges;11;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";16/h0567;567;of the Amorites,
 Judg;Juges;11;21;DBY90;en;texte_brut;;;;who
 Judg;Juges;11;21;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";17/h3427;3427;dwelt
@@ -5956,8 +6005,7 @@ Judg;Juges;11;23;DBY90;en;texte_brut;;;;shouldest
 Judg;Juges;11;23;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Singular";10/h0859;859;thou
 Judg;Juges;11;23;DBY90;en;texte_brut;;;;take
 Judg;Juges;11;23;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";11/h3423;3423;possession of it?
-Judg;Juges;11;24;DBY90;en;texte_brut;;;;Dost
-Judg;Juges;11;24;DBY90;en;reference;"Particle ; Particle: Interrogative ; Particle: Negative";1/h3808;3808;not
+Judg;Juges;11;24;DBY90;en;texte_brut;;;;Dost not
 Judg;Juges;11;24;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 2nd Person Masculine Singular";3/h3423;3423;thou possess
 Judg;Juges;11;24;DBY90;en;reference;"Particle ; Particle: Relative";2/h0834;834;what
 Judg;Juges;11;24;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3645;3645;Chemosh
@@ -5990,7 +6038,7 @@ Judg;Juges;11;25;DBY90;en;texte_brut;;;;did
 Judg;Juges;11;25;DBY90;en;texte_brut;;;;he
 Judg;Juges;11;25;DBY90;en;reference;"Verb ; Particle: Interrogative ; Verb: Qal Infinitive Absolute";10/h7378;7378;ever
 Judg;Juges;11;25;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";11/h7378;7378;strive
-Judg;Juges;11;25;DBY90;en;reference;Preposition;12/h5973;5973;with
+Judg;Juges;11;25;DBY90;en;texte_brut;;;;with
 Judg;Juges;11;25;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3478;3478;Israel?
 Judg;Juges;11;25;DBY90;en;texte_brut;;;;did he
 Judg;Juges;11;25;DBY90;en;reference;"Verb ; Verb: Niphal Infinitive Absolute";15/h3898;3898;ever
@@ -6021,8 +6069,7 @@ Judg;Juges;11;26;DBY90;en;mot_ajoute;;;;[them]
 Judg;Juges;11;26;DBY90;en;texte_brut;;;;within
 Judg;Juges;11;26;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Feminine Singular";20/h1931;1931;that
 Judg;Juges;11;26;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";19/h6256;6256;time?
-Judg;Juges;11;27;DBY90;en;texte_brut;;;;So
-Judg;Juges;11;27;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";1/h0595;595;I
+Judg;Juges;11;27;DBY90;en;texte_brut;;;;So I
 Judg;Juges;11;27;DBY90;en;texte_brut;;;;have
 Judg;Juges;11;27;DBY90;en;reference;"Particle ; Particle: Negative";2/h3808;3808;not
 Judg;Juges;11;27;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";3/h2398;2398;sinned
@@ -6094,7 +6141,7 @@ Judg;Juges;11;30;DBY90;en;texte_brut;;;;my
 Judg;Juges;11;30;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";11/h3027;3027;hand,
 Judg;Juges;11;31;DBY90;en;texte_brut;;;;then shall
 Judg;Juges;11;31;DBY90;en;texte_brut;;;;that
-Judg;Juges;11;31;DBY90;en;reference;"Particle ; Particle: Relative";3/h0834;834;which
+Judg;Juges;11;31;DBY90;en;texte_brut;;;;which
 Judg;Juges;11;31;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";2/h3318;3318;cometh forth
 Judg;Juges;11;31;DBY90;en;texte_brut;;;;from
 Judg;Juges;11;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Dual Construct";4/h1817;1817;the door
@@ -6104,7 +6151,7 @@ Judg;Juges;11;31;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive C
 Judg;Juges;11;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";8/h7965;7965;in peace
 Judg;Juges;11;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";9/h1121;1121;from the children
 Judg;Juges;11;31;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h5983;5983;of Ammon,
-Judg;Juges;11;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";11/h1961;1961;be
+Judg;Juges;11;31;DBY90;en;texte_brut;;;;be
 Judg;Juges;11;31;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";12/h3068;3068;Jehovah's,
 Judg;Juges;11;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Singular";13/h5927;5927;and I will offer it up
 Judg;Juges;11;31;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";14/h5930;5930;for a burnt-offering.
@@ -6253,8 +6300,8 @@ Judg;Juges;11;39;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolu
 Judg;Juges;11;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";5/h7725;7725;that she returned
 Judg;Juges;11;39;DBY90;en;reference;Preposition;6/h0413;413;to
 Judg;Juges;11;39;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";7/h0001;1;her father,
-Judg;Juges;11;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h6213;6213;and he
-Judg;Juges;11;39;DBY90;en;texte_brut;;;;performed on
+Judg;Juges;11;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h6213;6213;and he performed
+Judg;Juges;11;39;DBY90;en;texte_brut;;;;on
 Judg;Juges;11;39;DBY90;en;texte_brut;;;;her
 Judg;Juges;11;39;DBY90;en;texte_brut;;;;the
 Judg;Juges;11;39;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h5088;5088;vow
@@ -6269,7 +6316,8 @@ Judg;Juges;11;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential i
 Judg;Juges;11;39;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";17/h2706;2706;a fixed custom
 Judg;Juges;11;39;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";18/h3478;3478;in Israel,
 Judg;Juges;11;40;DBY90;en;texte_brut;;;;that
-Judg;Juges;11;40;DBY90;en;texte_brut;;;;from year to year
+Judg;Juges;11;40;DBY90;en;texte_brut;;;;from year to
+Judg;Juges;11;40;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";1/h3117;3117, 3117;year
 Judg;Juges;11;40;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";3/h1323;1323;the daughters
 Judg;Juges;11;40;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3478;3478;of Israel
 Judg;Juges;11;40;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Plural";2/h3212;3212;go
@@ -6371,10 +6419,12 @@ Judg;Juges;12;4;DBY90;en;texte_brut;;;;ye
 Judg;Juges;12;4;DBY90;en;texte_brut;;;;are
 Judg;Juges;12;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";15/h6412;6412;fugitives
 Judg;Juges;12;4;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h0669;669;of Ephraim
-Judg;Juges;12;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";19/h8432;8432;in
-Judg;Juges;12;4;DBY90;en;reference;"Noun ; Noun: Proper Name";20/h0669;669;the midst of Ephraim,
+Judg;Juges;12;4;DBY90;en;texte_brut;;;;in
+Judg;Juges;12;4;DBY90;en;texte_brut;;;;the
+Judg;Juges;12;4;DBY90;en;texte_brut;;;;midst
+Judg;Juges;12;4;DBY90;en;reference;"Noun ; Noun: Proper Name";20/h0669;669;of Ephraim,
 Judg;Juges;12;4;DBY90;en;mot_ajoute;;;;[and]
-Judg;Juges;12;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";21/h8432;8432;in
+Judg;Juges;12;4;DBY90;en;texte_brut;;;;in
 Judg;Juges;12;4;DBY90;en;texte_brut;;;;the
 Judg;Juges;12;4;DBY90;en;texte_brut;;;;midst
 Judg;Juges;12;4;DBY90;en;reference;"Noun ; Noun: Proper Name";22/h4519;4519;of Manasseh.
@@ -6399,7 +6449,7 @@ Judg;Juges;12;5;DBY90;en;texte_brut;;;;Art
 Judg;Juges;12;5;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";16/h0859;859;thou
 Judg;Juges;12;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";15/h0673;673;an Ephraimite?
 Judg;Juges;12;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";17/h0559;559;and he said,
-Judg;Juges;12;5;DBY90;en;reference;"Particle ; Particle: Negative";18/h3808;3808;No.
+Judg;Juges;12;5;DBY90;en;texte_brut;;;;No.
 Judg;Juges;12;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0559;559;Then they said
 Judg;Juges;12;6;DBY90;en;texte_brut;;;;to him,
 Judg;Juges;12;6;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";2/h0559;559;Say
@@ -6433,10 +6483,10 @@ Judg;Juges;12;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential im
 Judg;Juges;12;7;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;Israel
 Judg;Juges;12;7;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";4/h8337;8337;six
 Judg;Juges;12;7;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";5/h8141;8141;years.
-Judg;Juges;12;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h4191;4191;And
+Judg;Juges;12;7;DBY90;en;texte_brut;;;;And
 Judg;Juges;12;7;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3316;3316;Jephthah
 Judg;Juges;12;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";8/h1569;1569;the Gileadite
-Judg;Juges;12;7;DBY90;en;texte_brut;;;;died,
+Judg;Juges;12;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h4191;4191;died,
 Judg;Juges;12;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h6912;6912;and was buried
 Judg;Juges;12;7;DBY90;en;texte_brut;;;;in
 Judg;Juges;12;7;DBY90;en;mot_ajoute;;;;[one of]
@@ -6454,8 +6504,7 @@ Judg;Juges;12;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolut
 Judg;Juges;12;9;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Both Plural Absolute";4/h7970;7970;and thirty
 Judg;Juges;12;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";5/h1323;1323;daughters
 Judg;Juges;12;9;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";6/h7971;7971;he sent
-Judg;Juges;12;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute ; Suffix: Directional He";7/h2351;2351;out of the
-Judg;Juges;12;9;DBY90;en;texte_brut;;;;house,
+Judg;Juges;12;9;DBY90;en;texte_brut;;;;out of the house,
 Judg;Juges;12;9;DBY90;en;texte_brut;;;;and
 Judg;Juges;12;9;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Both Plural Absolute";8/h7970;7970;thirty
 Judg;Juges;12;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";9/h1323;1323;daughters
@@ -6475,8 +6524,7 @@ Judg;Juges;12;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h
 Judg;Juges;12;11;DBY90;en;texte_brut;;;;And
 Judg;Juges;12;11;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";2/h0310;310;after him
 Judg;Juges;12;11;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h0356;356;Elon,
-Judg;Juges;12;11;DBY90;en;texte_brut;;;;the
-Judg;Juges;12;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";5/h2075;2075;Zebulonite,
+Judg;Juges;12;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";5/h2075;2075;the Zebulonite,
 Judg;Juges;12;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h8199;8199;judged
 Judg;Juges;12;11;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;"Israel;"
 Judg;Juges;12;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h8199;8199;and he judged
@@ -6524,10 +6572,10 @@ Judg;Juges;12;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Sing
 Judg;Juges;12;15;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h0669;669;of Ephraim,
 Judg;Juges;12;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";10/h2022;2022;in the hill-country
 Judg;Juges;12;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";11/h6003;6003;of the Amalekites.
-Judg;Juges;13;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h3254;3254;And
+Judg;Juges;13;1;DBY90;en;texte_brut;;;;And
 Judg;Juges;13;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1121;1121;the children
 Judg;Juges;13;1;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;of Israel
-Judg;Juges;13;1;DBY90;en;texte_brut;;;;again
+Judg;Juges;13;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h3254;3254;again
 Judg;Juges;13;1;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h6213;6213;did
 Judg;Juges;13;1;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";5/h7451;7451;evil
 Judg;Juges;13;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct";6/h5869;5869;in the sight
@@ -6555,7 +6603,7 @@ Judg;Juges;13;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Si
 Judg;Juges;13;2;DBY90;en;texte_brut;;;;and
 Judg;Juges;13;2;DBY90;en;texte_brut;;;;did
 Judg;Juges;13;2;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";11/h3808;3808;not
-Judg;Juges;13;2;DBY90;en;texte_brut;;;;bear.
+Judg;Juges;13;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";12/h3205;3205;bear.
 Judg;Juges;13;3;DBY90;en;texte_brut;;;;And
 Judg;Juges;13;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h4397;4397;the Angel
 Judg;Juges;13;3;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;of Jehovah
@@ -6584,9 +6632,9 @@ Judg;Juges;13;4;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Feminine
 Judg;Juges;13;4;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";4/h0408;408;not
 Judg;Juges;13;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h3196;3196;wine
 Judg;Juges;13;4;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";7/h7941;7941;nor strong drink,
-Judg;Juges;13;4;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";8/h0408;408;and
+Judg;Juges;13;4;DBY90;en;texte_brut;;;;and
 Judg;Juges;13;4;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Feminine Singular";9/h0398;398;eat
-Judg;Juges;13;4;DBY90;en;texte_brut;;;;nothing
+Judg;Juges;13;4;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";8/h0408;408;nothing
 Judg;Juges;13;4;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";11/h2931;2931;unclean.
 Judg;Juges;13;5;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Judg;Juges;13;5;DBY90;en;reference;"Particle ; Particle: Demonstrative ; Suffix: Pronominal 2nd Person Feminine Singular";2/h2009;2009;lo, thou
@@ -6638,8 +6686,7 @@ Judg;Juges;13;6;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Mascu
 Judg;Juges;13;6;DBY90;en;texte_brut;;;;was,
 Judg;Juges;13;6;DBY90;en;reference;"Particle ; Particle: Negative";21/h3808;3808;neither
 Judg;Juges;13;6;DBY90;en;texte_brut;;;;did
-Judg;Juges;13;6;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";22/h5046;5046;he
-Judg;Juges;13;6;DBY90;en;texte_brut;;;;tell
+Judg;Juges;13;6;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";22/h5046;5046;he tell
 Judg;Juges;13;6;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";23/h0589;589;me
 Judg;Juges;13;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";20/h8034;8034;his name.
 Judg;Juges;13;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And he said
@@ -6654,7 +6701,7 @@ Judg;Juges;13;7;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Feminine
 Judg;Juges;13;7;DBY90;en;reference;"Particle ; Particle: Negative";8/h0408;408;not
 Judg;Juges;13;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h3196;3196;wine
 Judg;Juges;13;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";11/h7941;7941;nor strong drink,
-Judg;Juges;13;7;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";12/h0408;408;and
+Judg;Juges;13;7;DBY90;en;texte_brut;;;;and
 Judg;Juges;13;7;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Feminine Singular";13/h0398;398;eat
 Judg;Juges;13;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h3605;3605;not anything
 Judg;Juges;13;7;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";15/h2932;2932;"unclean;"
@@ -6670,9 +6717,8 @@ Judg;Juges;13;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Judg;Juges;13;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";25/h4194;4194;of his death.
 Judg;Juges;13;8;DBY90;en;texte_brut;;;;Then
 Judg;Juges;13;8;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h4495;4495;Manoah
-Judg;Juges;13;8;DBY90;en;texte_brut;;;;prayed
-Judg;Juges;13;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6279;6279;to
-Judg;Juges;13;8;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;Jehovah,
+Judg;Juges;13;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6279;6279;prayed
+Judg;Juges;13;8;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;to Jehovah,
 Judg;Juges;13;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h0559;559;and said,
 Judg;Juges;13;8;DBY90;en;reference;"Particle ; Particle: Exhortation";5/h0994;994;Ah
 Judg;Juges;13;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";6/h0136;136;Lord!
@@ -6756,10 +6802,10 @@ Judg;Juges;13;12;DBY90;en;texte_brut;;;;When
 Judg;Juges;13;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";5/h1697;1697;thy words
 Judg;Juges;13;12;DBY90;en;texte_brut;;;;then
 Judg;Juges;13;12;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";4/h0935;935;come to pass,
-Judg;Juges;13;12;DBY90;en;reference;"Particle ; Particle: Interrogative";6/h4100;4100;what
-Judg;Juges;13;12;DBY90;en;texte_brut;;;;shall be
+Judg;Juges;13;12;DBY90;en;texte_brut;;;;what shall be
 Judg;Juges;13;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h5288;5288;the child's
-Judg;Juges;13;12;DBY90;en;texte_brut;;;;manner and his doing?
+Judg;Juges;13;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h4941;4941;manner
+Judg;Juges;13;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h4639;4639;and his doing?
 Judg;Juges;13;13;DBY90;en;texte_brut;;;;And
 Judg;Juges;13;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h4397;4397;the Angel
 Judg;Juges;13;13;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;of Jehovah
@@ -6850,8 +6896,7 @@ Judg;Juges;13;17;DBY90;en;texte_brut;;;;is
 Judg;Juges;13;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";7/h8034;8034;thy name,
 Judg;Juges;13;17;DBY90;en;reference;Conjunction;8/h3588;3588;that when
 Judg;Juges;13;17;DBY90;en;reference;"Pronoun ; Noun: Common Masculine Singular Construct ; Pronoun: Personal 2nd Person Masculine Singular";10/h1697;1697;thy word
-Judg;Juges;13;17;DBY90;en;texte_brut;;;;cometh
-Judg;Juges;13;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h0935;935;to pass
+Judg;Juges;13;17;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h0935;935;cometh to pass
 Judg;Juges;13;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Perfect (qatal) First Person Common Plural ; Suffix: Pronominal 2nd Person Masculine Singular";11/h3513;3513;we may do thee honour?
 Judg;Juges;13;18;DBY90;en;texte_brut;;;;And
 Judg;Juges;13;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h4397;4397;the Angel
@@ -6890,7 +6935,8 @@ Judg;Juges;13;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: C
 Judg;Juges;13;20;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";2/h5927;5927;went up
 Judg;Juges;13;20;DBY90;en;reference;Preposition;4/h5921;5921;from off
 Judg;Juges;13;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h4196;4196;the altar
-Judg;Juges;13;20;DBY90;en;texte_brut;;;;towards the
+Judg;Juges;13;20;DBY90;en;reference;Preposition;16/h5921;5921;towards
+Judg;Juges;13;20;DBY90;en;texte_brut;;;;the
 Judg;Juges;13;20;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute ; Suffix: Directional He";6/h8064;8064;heavens,
 Judg;Juges;13;20;DBY90;en;texte_brut;;;;that
 Judg;Juges;13;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h4397;4397;the Angel
@@ -6902,13 +6948,13 @@ Judg;Juges;13;20;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";12/
 Judg;Juges;13;20;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";13/h0802;802;and his wife
 Judg;Juges;13;20;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";14/h7200;7200;looked on,
 Judg;Juges;13;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";15/h5307;5307;and fell
-Judg;Juges;13;20;DBY90;en;reference;Preposition;16/h5921;5921;on
+Judg;Juges;13;20;DBY90;en;texte_brut;;;;on
 Judg;Juges;13;20;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";17/h6440;6440;their faces
 Judg;Juges;13;20;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute ; Suffix: Directional He";18/h0776;776;to the ground.
 Judg;Juges;13;21;DBY90;en;texte_brut;;;;And
 Judg;Juges;13;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h4397;4397;the Angel
 Judg;Juges;13;21;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;of Jehovah
-Judg;Juges;13;21;DBY90;en;texte_brut;;;;appeared
+Judg;Juges;13;21;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";5/h7200;7200;appeared
 Judg;Juges;13;21;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";1/h3808;3808;no
 Judg;Juges;13;21;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h3254;3254, 5750;more
 Judg;Juges;13;21;DBY90;en;reference;Preposition;6/h0413;413;to
@@ -6946,7 +6992,9 @@ Judg;Juges;13;23;DBY90;en;texte_brut;;;;he would
 Judg;Juges;13;23;DBY90;en;reference;"Particle ; Particle: Negative";7/h3808;3808;not
 Judg;Juges;13;23;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";8/h3947;3947;have received
 Judg;Juges;13;23;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";10/h5930;5930;a burnt-offering
-Judg;Juges;13;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";11/h4503;4503;and an oblation
+Judg;Juges;13;23;DBY90;en;texte_brut;;;;and
+Judg;Juges;13;23;DBY90;en;texte_brut;;;;an
+Judg;Juges;13;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";11/h4503;4503;oblation
 Judg;Juges;13;23;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Plural";9/h3027;3027;at our hands,
 Judg;Juges;13;23;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";12/h3808;3808;neither
 Judg;Juges;13;23;DBY90;en;reference;"Pronoun ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular ; Pronoun: Personal First Person Common Plural";13/h7200;7200;would he have shewed us
@@ -7015,7 +7063,7 @@ Judg;Juges;14;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine S
 Judg;Juges;14;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 Judg;Juges;14;3;DBY90;en;texte_brut;;;;to him,
 Judg;Juges;14;3;DBY90;en;texte_brut;;;;Is there
-Judg;Juges;14;3;DBY90;en;reference;"Particle ; Particle: Interrogative ; Particle: Negative";4/h0369;369;no
+Judg;Juges;14;3;DBY90;en;texte_brut;;;;no
 Judg;Juges;14;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";9/h0802;802;woman
 Judg;Juges;14;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct";5/h1323;1323;among the daughters
 Judg;Juges;14;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";6/h0251;251;of thy brethren,
@@ -7026,8 +7074,10 @@ Judg;Juges;14;3;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Mascu
 Judg;Juges;14;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";12/h1980;1980;goest
 Judg;Juges;14;3;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";13/h3947;3947;to take
 Judg;Juges;14;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";14/h0802;802;a wife
-Judg;Juges;14;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Gentilic Masculine Plural Absolute";15/h6430;6430;of
-Judg;Juges;14;3;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";16/h6189;6189;the Philistines, the uncircumcised?
+Judg;Juges;14;3;DBY90;en;texte_brut;;;;of
+Judg;Juges;14;3;DBY90;en;texte_brut;;;;the
+Judg;Juges;14;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Gentilic Masculine Plural Absolute";15/h6430;6430;Philistines,
+Judg;Juges;14;3;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Plural Absolute";16/h6189;6189;the uncircumcised?
 Judg;Juges;14;3;DBY90;en;texte_brut;;;;And
 Judg;Juges;14;3;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h8123;8123;Samson
 Judg;Juges;14;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";17/h0559;559;said
@@ -7051,14 +7101,17 @@ Judg;Juges;14;4;DBY90;en;texte_brut;;;;was
 Judg;Juges;14;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h3068;3068;of Jehovah,
 Judg;Juges;14;4;DBY90;en;reference;Conjunction;8/h3588;3588;that
 Judg;Juges;14;4;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";10/h1931;1931;he
-Judg;Juges;14;4;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";11/h1245;1245;was seeking
+Judg;Juges;14;4;DBY90;en;texte_brut;;;;was
+Judg;Juges;14;4;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";11/h1245;1245;seeking
 Judg;Juges;14;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";9/h8385;8385;an occasion
 Judg;Juges;14;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Gentilic Masculine Plural Absolute";12/h6430;6430;against the Philistines.
-Judg;Juges;14;4;DBY90;en;texte_brut;;;;Now at
-Judg;Juges;14;4;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Feminine Singular";14/h1931;1931;that
+Judg;Juges;14;4;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Feminine Singular";14/h1931;1931;Now
+Judg;Juges;14;4;DBY90;en;texte_brut;;;;at
+Judg;Juges;14;4;DBY90;en;texte_brut;;;;that
 Judg;Juges;14;4;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";13/h6256;6256;time
 Judg;Juges;14;4;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Plural Absolute";15/h6430;6430;the Philistines
-Judg;Juges;14;4;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";16/h4910;4910;were ruling
+Judg;Juges;14;4;DBY90;en;texte_brut;;;;were
+Judg;Juges;14;4;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";16/h4910;4910;ruling
 Judg;Juges;14;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";17/h3478;3478;over Israel.
 Judg;Juges;14;5;DBY90;en;texte_brut;;;;And
 Judg;Juges;14;5;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h8123;8123;Samson
@@ -7091,9 +7144,10 @@ Judg;Juges;14;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine S
 Judg;Juges;14;6;DBY90;en;texte_brut;;;;was
 Judg;Juges;14;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h3027;3027;in his hand.
 Judg;Juges;14;6;DBY90;en;texte_brut;;;;And
-Judg;Juges;14;6;DBY90;en;texte_brut;;;;he did
+Judg;Juges;14;6;DBY90;en;texte_brut;;;;he
+Judg;Juges;14;6;DBY90;en;texte_brut;;;;did
 Judg;Juges;14;6;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";10/h3808;3808;not
-Judg;Juges;14;6;DBY90;en;texte_brut;;;;tell
+Judg;Juges;14;6;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";11/h5046;5046;tell
 Judg;Juges;14;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h0001;1;his father
 Judg;Juges;14;6;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Construct";13/h0517;517;or his mother
 Judg;Juges;14;6;DBY90;en;reference;"Particle ; Particle: Relative";14/h0834;834;what
@@ -7104,8 +7158,9 @@ Judg;Juges;14;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun:
 Judg;Juges;14;7;DBY90;en;texte_brut;;;;and she pleased
 Judg;Juges;14;7;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h8123;8123;Samson
 Judg;Juges;14;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";4/h3474;3474, 5869;well.
-Judg;Juges;14;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7725;7725;And
-Judg;Juges;14;8;DBY90;en;texte_brut;;;;he returned
+Judg;Juges;14;8;DBY90;en;texte_brut;;;;And
+Judg;Juges;14;8;DBY90;en;texte_brut;;;;he
+Judg;Juges;14;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7725;7725;returned
 Judg;Juges;14;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";2/h3117;3117;after a time
 Judg;Juges;14;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Feminine Singular";3/h3947;3947;to take her,
 Judg;Juges;14;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h5493;5493;and he turned aside
@@ -7125,9 +7180,10 @@ Judg;Juges;14;9;DBY90;en;texte_brut;;;;it out
 Judg;Juges;14;9;DBY90;en;reference;Preposition;2/h0413;413;in
 Judg;Juges;14;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h3709;3709;his hands,
 Judg;Juges;14;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h3212;3212;and went
-Judg;Juges;14;9;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";5/h1980;1980;on,
+Judg;Juges;14;9;DBY90;en;texte_brut;;;;on,
 Judg;Juges;14;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Infinitive Absolute";6/h0398;398;and ate
-Judg;Juges;14;9;DBY90;en;texte_brut;;;;as he went.
+Judg;Juges;14;9;DBY90;en;texte_brut;;;;as he
+Judg;Juges;14;9;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";5/h1980;1980;went.
 Judg;Juges;14;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h3212;3212;And he came
 Judg;Juges;14;9;DBY90;en;reference;Preposition;8/h0413;413;to
 Judg;Juges;14;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h0001;1;his father
@@ -7138,9 +7194,10 @@ Judg;Juges;14;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential im
 Judg;Juges;14;9;DBY90;en;texte_brut;;;;them,
 Judg;Juges;14;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";13/h0398;398;"and they ate;"
 Judg;Juges;14;9;DBY90;en;texte_brut;;;;but
-Judg;Juges;14;9;DBY90;en;texte_brut;;;;he did
+Judg;Juges;14;9;DBY90;en;texte_brut;;;;he
+Judg;Juges;14;9;DBY90;en;texte_brut;;;;did
 Judg;Juges;14;9;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";14/h3808;3808;not
-Judg;Juges;14;9;DBY90;en;texte_brut;;;;tell
+Judg;Juges;14;9;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";15/h5046;5046;tell
 Judg;Juges;14;9;DBY90;en;texte_brut;;;;them
 Judg;Juges;14;9;DBY90;en;reference;Conjunction;16/h3588;3588;that
 Judg;Juges;14;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";19/h7287;7287;he had taken
@@ -7430,11 +7487,11 @@ Judg;Juges;15;2;DBY90;en;texte_brut;;;;her
 Judg;Juges;15;2;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Feminine Singular Absolute";12/h6996;6996;younger
 Judg;Juges;15;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";11/h0269;269;sister
 Judg;Juges;15;2;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";13/h2896;2896;fairer
-Judg;Juges;15;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";14/h4480;4480;than she?
-Judg;Juges;15;2;DBY90;en;texte_brut;;;;Let
-Judg;Juges;15;2;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Feminine Singular";15/h1961;1961;her,
+Judg;Juges;15;2;DBY90;en;texte_brut;;;;than she?
+Judg;Juges;15;2;DBY90;en;texte_brut;;;;Let her,
 Judg;Juges;15;2;DBY90;en;reference;"Particle ; Particle: Exhortation";16/h4994;4994;I pray thee,
-Judg;Juges;15;2;DBY90;en;texte_brut;;;;be thine
+Judg;Juges;15;2;DBY90;en;texte_brut;;;;be
+Judg;Juges;15;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";14/h4480;4480;thine
 Judg;Juges;15;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";17/h8478;8478;instead of her.
 Judg;Juges;15;3;DBY90;en;texte_brut;;;;And
 Judg;Juges;15;3;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h8123;8123;Samson
@@ -7445,13 +7502,13 @@ Judg;Juges;15;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Judg;Juges;15;3;DBY90;en;texte_brut;;;;I
 Judg;Juges;15;3;DBY90;en;texte_brut;;;;am
 Judg;Juges;15;3;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) First Person Common Singular";3/h5352;5352;blameless
-Judg;Juges;15;3;DBY90;en;texte_brut;;;;toward
+Judg;Juges;15;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";9/h5973;5973;toward
 Judg;Juges;15;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Gentilic Masculine Plural Absolute";5/h6430;6430;the Philistines,
 Judg;Juges;15;3;DBY90;en;reference;Conjunction;6/h3588;3588;though
 Judg;Juges;15;3;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";8/h0589;589;I
 Judg;Juges;15;3;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";7/h6213;6213;do
-Judg;Juges;15;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";9/h5973;5973;them
-Judg;Juges;15;3;DBY90;en;texte_brut;;;;harm.
+Judg;Juges;15;3;DBY90;en;texte_brut;;;;them
+Judg;Juges;15;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";10/h7451;7451;harm.
 Judg;Juges;15;4;DBY90;en;texte_brut;;;;And
 Judg;Juges;15;4;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h8123;8123;Samson
 Judg;Juges;15;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3212;3212;went
@@ -7516,11 +7573,10 @@ Judg;Juges;15;7;DBY90;en;texte_brut;;;;And
 Judg;Juges;15;7;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h8123;8123;Samson
 Judg;Juges;15;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 Judg;Juges;15;7;DBY90;en;texte_brut;;;;to them,
-Judg;Juges;15;7;DBY90;en;reference;Conjunction;3/h0518;518;If
+Judg;Juges;15;7;DBY90;en;texte_brut;;;;If
 Judg;Juges;15;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural ; Suffix: Paragogic Nun";4/h6213;6213;ye act
 Judg;Juges;15;7;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Demonstrative Feminine Singular";5/h2063;2063;thus,
-Judg;Juges;15;7;DBY90;en;reference;Conjunction;6/h3588;3588;for
-Judg;Juges;15;7;DBY90;en;texte_brut;;;;a certainty I
+Judg;Juges;15;7;DBY90;en;texte_brut;;;;for a certainty I
 Judg;Juges;15;7;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) First Person Common Singular";7/h5358;5358;will avenge
 Judg;Juges;15;7;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Plural";8/h0859;859;myself on you,
 Judg;Juges;15;7;DBY90;en;texte_brut;;;;and then
@@ -7618,15 +7674,19 @@ Judg;Juges;15;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential i
 Judg;Juges;15;13;DBY90;en;texte_brut;;;;to him,
 Judg;Juges;15;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";2/h0559;559;saying,
 Judg;Juges;15;13;DBY90;en;reference;"Particle ; Particle: Negative";3/h3808;3808;"No;"
-Judg;Juges;15;13;DBY90;en;reference;Conjunction;4/h3588;3588;but
+Judg;Juges;15;13;DBY90;en;texte_brut;;;;but
 Judg;Juges;15;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural ; Suffix: Pronominal 2nd Person Masculine Singular";6/h0631;631;we will bind thee
 Judg;Juges;15;13;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";5/h0631;631;fast,
 Judg;Juges;15;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Perfect (qatal) First Person Common Plural ; Suffix: Pronominal 2nd Person Masculine Singular";7/h5414;5414;and deliver thee
 Judg;Juges;15;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";8/h3027;3027;"into their hand;"
-Judg;Juges;15;13;DBY90;en;texte_brut;;;;but we certainly shall
+Judg;Juges;15;13;DBY90;en;texte_brut;;;;but
+Judg;Juges;15;13;DBY90;en;texte_brut;;;;we
+Judg;Juges;15;13;DBY90;en;reference;Conjunction;4/h3588;3588;certainly
+Judg;Juges;15;13;DBY90;en;texte_brut;;;;shall
 Judg;Juges;15;13;DBY90;en;reference;"Particle ; Particle: Negative";10/h3808;3808;not
 Judg;Juges;15;13;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Plural ; Suffix: Pronominal 2nd Person Masculine Singular";11/h4191;4191;put thee
-Judg;Juges;15;13;DBY90;en;texte_brut;;;;to death.
+Judg;Juges;15;13;DBY90;en;texte_brut;;;;to
+Judg;Juges;15;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Infinitive Absolute";9/h4191;4191;death.
 Judg;Juges;15;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal 3rd Person Masculine Singular";12/h0631;631;And they bound him
 Judg;Juges;15;13;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Masculine Dual Absolute";13/h8147;8147;with two
 Judg;Juges;15;13;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";15/h2319;2319;new
@@ -7731,7 +7791,7 @@ Judg;Juges;15;19;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun
 Judg;Juges;15;19;DBY90;en;texte_brut;;;;and
 Judg;Juges;15;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";8/h4325;4325;water
 Judg;Juges;15;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";6/h3318;3318;came
-Judg;Juges;15;19;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";7/h4480;4480;out of it.
+Judg;Juges;15;19;DBY90;en;texte_brut;;;;out of it.
 Judg;Juges;15;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h8354;8354;And he drank, and
 Judg;Juges;15;19;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h7307;7307;his spirit
 Judg;Juges;15;19;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";10/h7725;7725;came again,
@@ -7837,8 +7897,7 @@ Judg;Juges;16;5;DBY90;en;texte_brut;;;;to her,
 Judg;Juges;16;5;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Feminine Singular";6/h6601;6601;Persuade
 Judg;Juges;16;5;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0853;853;him,
 Judg;Juges;16;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Feminine Singular";8/h7200;7200;and see
-Judg;Juges;16;5;DBY90;en;texte_brut;;;;in
-Judg;Juges;16;5;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";9/h4100;4100;what
+Judg;Juges;16;5;DBY90;en;texte_brut;;;;in what
 Judg;Juges;16;5;DBY90;en;texte_brut;;;;his
 Judg;Juges;16;5;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";11/h1419;1419;great
 Judg;Juges;16;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h3581;3581;strength
@@ -7861,9 +7920,7 @@ Judg;Juges;16;6;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h8123;8123;Samso
 Judg;Juges;16;6;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Singular ; Suffix: Paragogic He";5/h5046;5046;Tell
 Judg;Juges;16;6;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";7/h0589;589;me,
 Judg;Juges;16;6;DBY90;en;reference;"Particle ; Particle: Interjection";6/h4994;4994;I pray thee,
-Judg;Juges;16;6;DBY90;en;texte_brut;;;;in
-Judg;Juges;16;6;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";8/h4100;4100;what
-Judg;Juges;16;6;DBY90;en;texte_brut;;;;is
+Judg;Juges;16;6;DBY90;en;texte_brut;;;;in what is
 Judg;Juges;16;6;DBY90;en;texte_brut;;;;thy
 Judg;Juges;16;6;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";10/h1419;1419;great
 Judg;Juges;16;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";9/h3581;3581;strength,
@@ -7881,8 +7938,7 @@ Judg;Juges;16;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine P
 Judg;Juges;16;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";7/h3499;3499;cords
 Judg;Juges;16;7;DBY90;en;reference;"Particle ; Particle: Relative";9/h0834;834;which
 Judg;Juges;16;7;DBY90;en;texte_brut;;;;have
-Judg;Juges;16;7;DBY90;en;reference;"Particle ; Particle: Negative";10/h3808;3808;not
-Judg;Juges;16;7;DBY90;en;texte_brut;;;;been
+Judg;Juges;16;7;DBY90;en;texte_brut;;;;not been
 Judg;Juges;16;7;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Common Plural";11/h2717;2717;dried,
 Judg;Juges;16;7;DBY90;en;texte_brut;;;;then
 Judg;Juges;16;7;DBY90;en;texte_brut;;;;should
@@ -7943,8 +7999,7 @@ Judg;Juges;16;10;DBY90;en;reference;Adverb;10/h6258;6258;Now
 Judg;Juges;16;10;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Singular ; Suffix: Paragogic He";11/h5046;5046;tell
 Judg;Juges;16;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";13/h0589;589;me,
 Judg;Juges;16;10;DBY90;en;reference;"Particle ; Particle: Interjection";12/h4994;4994;I pray thee,
-Judg;Juges;16;10;DBY90;en;texte_brut;;;;with
-Judg;Juges;16;10;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";14/h4100;4100;what
+Judg;Juges;16;10;DBY90;en;texte_brut;;;;with what
 Judg;Juges;16;10;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 2nd Person Masculine Singular";15/h0631;631;thou mightest be bound.
 Judg;Juges;16;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And he said
 Judg;Juges;16;11;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";2/h0413;413;to her,
@@ -7956,8 +8011,9 @@ Judg;Juges;16;11;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine 
 Judg;Juges;16;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Absolute";6/h5688;5688;ropes,
 Judg;Juges;16;11;DBY90;en;texte_brut;;;;with
 Judg;Juges;16;11;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;which
-Judg;Juges;16;11;DBY90;en;reference;"Particle ; Particle: Negative";9/h3808;3808;no
-Judg;Juges;16;11;DBY90;en;texte_brut;;;;work has been
+Judg;Juges;16;11;DBY90;en;texte_brut;;;;no
+Judg;Juges;16;11;DBY90;en;texte_brut;;;;work
+Judg;Juges;16;11;DBY90;en;texte_brut;;;;has been
 Judg;Juges;16;11;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";10/h6213;6213;done,
 Judg;Juges;16;11;DBY90;en;texte_brut;;;;then
 Judg;Juges;16;11;DBY90;en;texte_brut;;;;should
@@ -7973,12 +8029,12 @@ Judg;Juges;16;12;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";3
 Judg;Juges;16;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";5/h0631;631;and bound him
 Judg;Juges;16;12;DBY90;en;texte_brut;;;;with them,
 Judg;Juges;16;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";6/h0559;559;and said
-Judg;Juges;16;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0413;413;to him,
+Judg;Juges;16;12;DBY90;en;texte_brut;;;;to him,
 Judg;Juges;16;12;DBY90;en;reference;"Noun ; Noun: Gentilic Masculine Plural Absolute";8/h6430;6430;The Philistines
 Judg;Juges;16;12;DBY90;en;texte_brut;;;;are
 Judg;Juges;16;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";9/h5921;5921;upon thee,
 Judg;Juges;16;12;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h8123;8123;Samson!
-Judg;Juges;16;12;DBY90;en;texte_brut;;;;Now
+Judg;Juges;16;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";7/h0413;413;Now
 Judg;Juges;16;12;DBY90;en;reference;"Verb ; Conjunction ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";11/h0693;693;there were liers in wait
 Judg;Juges;16;12;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";12/h3427;3427;abiding
 Judg;Juges;16;12;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";13/h2315;2315;in the chamber.
@@ -7999,8 +8055,7 @@ Judg;Juges;16;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Pers
 Judg;Juges;16;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h3576;3576;lies.
 Judg;Juges;16;13;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Singular ; Suffix: Paragogic He";10/h5046;5046;Tell
 Judg;Juges;16;13;DBY90;en;texte_brut;;;;me
-Judg;Juges;16;13;DBY90;en;texte_brut;;;;with
-Judg;Juges;16;13;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";11/h4100;4100;what
+Judg;Juges;16;13;DBY90;en;texte_brut;;;;with what
 Judg;Juges;16;13;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 2nd Person Masculine Singular";12/h0631;631;thou mightest be bound.
 Judg;Juges;16;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";13/h0559;559;And he said
 Judg;Juges;16;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Feminine Singular";14/h0413;413;to her,
@@ -8050,9 +8105,7 @@ Judg;Juges;16;15;DBY90;en;texte_brut;;;;hast
 Judg;Juges;16;15;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";13/h3808;3808;not
 Judg;Juges;16;15;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 2nd Person Masculine Singular";14/h5046;5046;told
 Judg;Juges;16;15;DBY90;en;texte_brut;;;;me
-Judg;Juges;16;15;DBY90;en;texte_brut;;;;in
-Judg;Juges;16;15;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";15/h4100;4100;what
-Judg;Juges;16;15;DBY90;en;texte_brut;;;;is
+Judg;Juges;16;15;DBY90;en;texte_brut;;;;in what is
 Judg;Juges;16;15;DBY90;en;texte_brut;;;;thy
 Judg;Juges;16;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";17/h1419;1419;great
 Judg;Juges;16;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";16/h3581;3581;strength.
@@ -8240,7 +8293,8 @@ Judg;Juges;16;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential i
 Judg;Juges;16;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";9/h8123;8123;for Samson
 Judg;Juges;16;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";10/h1004;1004;out of
 Judg;Juges;16;25;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Passive Masculine Plural Absolute";11/h0631;631;the prison-house,
-Judg;Juges;16;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";12/h6711;6711;and he played before
+Judg;Juges;16;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";12/h6711;6711;and he played
+Judg;Juges;16;25;DBY90;en;texte_brut;;;;before
 Judg;Juges;16;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";13/h6440;6440;"them;"
 Judg;Juges;16;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";14/h5975;5975;and they set
 Judg;Juges;16;25;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Singular";15/h0853;853;him
@@ -8259,8 +8313,7 @@ Judg;Juges;16;26;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ;
 Judg;Juges;16;26;DBY90;en;texte_brut;;;;to
 Judg;Juges;16;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Imperative 2nd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";9/h4184;4184;feel
 Judg;Juges;16;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";10/h5982;5982;the pillars
-Judg;Juges;16;26;DBY90;en;texte_brut;;;;upon
-Judg;Juges;16;26;DBY90;en;reference;"Particle ; Particle: Relative";11/h0834;834;which
+Judg;Juges;16;26;DBY90;en;texte_brut;;;;upon which
 Judg;Juges;16;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";12/h1004;1004;the house
 Judg;Juges;16;26;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";13/h3559;3559;stands,
 Judg;Juges;16;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Imperfect (yiqtol) First Person Common Singular";14/h8172;8172;that I may lean
@@ -8283,7 +8336,9 @@ Judg;Juges;16;27;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardin
 Judg;Juges;16;27;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";12/h0505;505;thousand
 Judg;Juges;16;27;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h0376;376;men
 Judg;Juges;16;27;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";14/h0802;802;and women,
-Judg;Juges;16;27;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";15/h7200;7200;who looked on
+Judg;Juges;16;27;DBY90;en;texte_brut;;;;who
+Judg;Juges;16;27;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";15/h7200;7200;looked
+Judg;Juges;16;27;DBY90;en;texte_brut;;;;on
 Judg;Juges;16;27;DBY90;en;texte_brut;;;;while
 Judg;Juges;16;27;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h8123;8123;Samson
 Judg;Juges;16;27;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";16/h7832;7832;made sport.
@@ -8303,8 +8358,7 @@ Judg;Juges;16;28;DBY90;en;reference;"Particle ; Particle: Affirmation";12/h0389;
 Judg;Juges;16;28;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";14/h2088;2088;this
 Judg;Juges;16;28;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";13/h6471;6471;once,
 Judg;Juges;16;28;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";15/h0430;430;O God,
-Judg;Juges;16;28;DBY90;en;texte_brut;;;;that I may
-Judg;Juges;16;28;DBY90;en;texte_brut;;;;take
+Judg;Juges;16;28;DBY90;en;texte_brut;;;;that I may take
 Judg;Juges;16;28;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";17/h0259;259;one
 Judg;Juges;16;28;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Imperfect (yiqtol) First Person Common Singular";16/h5358;5358, 5359;vengeance
 Judg;Juges;16;28;DBY90;en;texte_brut;;;;upon
@@ -8325,8 +8379,9 @@ Judg;Juges;16;29;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person
 Judg;Juges;16;29;DBY90;en;reference;"Particle ; Particle: Relative";6/h0834;834;which
 Judg;Juges;16;29;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h1004;1004;the house
 Judg;Juges;16;29;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Masculine Singular Absolute";8/h3559;3559;stood
-Judg;Juges;16;29;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";10/h5564;5564;(and
-Judg;Juges;16;29;DBY90;en;texte_brut;;;;he supported himself
+Judg;Juges;16;29;DBY90;en;texte_brut;;;;(and
+Judg;Juges;16;29;DBY90;en;texte_brut;;;;he supported
+Judg;Juges;16;29;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";10/h5564;5564;himself
 Judg;Juges;16;29;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";11/h5921;5921;upon
 Judg;Juges;16;29;DBY90;en;texte_brut;;;;them),
 Judg;Juges;16;29;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";12/h0259;259;the one
@@ -8362,7 +8417,9 @@ Judg;Juges;16;30;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine
 Judg;Juges;16;30;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";17/h1961;1961;were
 Judg;Juges;16;30;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";22/h7227;7227;more
 Judg;Juges;16;30;DBY90;en;texte_brut;;;;than those whom
-Judg;Juges;16;30;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";24/h4191;4191;he had slain
+Judg;Juges;16;30;DBY90;en;texte_brut;;;;he
+Judg;Juges;16;30;DBY90;en;texte_brut;;;;had
+Judg;Juges;16;30;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";24/h4191;4191;slain
 Judg;Juges;16;30;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";25/h2416;2416;in his life.
 Judg;Juges;16;31;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h3381;3381;And
 Judg;Juges;16;31;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";2/h0251;251;his brethren
@@ -8443,7 +8500,7 @@ Judg;Juges;17;3;DBY90;en;texte_brut;;;;and
 Judg;Juges;17;3;DBY90;en;reference;"Adverb ; Conjunction";16/h6258;6258;now
 Judg;Juges;17;3;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Singular";17/h7725;7725;I will restore it
 Judg;Juges;17;3;DBY90;en;texte_brut;;;;to thee.
-Judg;Juges;17;4;DBY90;en;texte_brut;;;;Now
+Judg;Juges;17;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";13/h1961;1961;Now
 Judg;Juges;17;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h7725;7725;he restored
 Judg;Juges;17;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h3701;3701;the silver
 Judg;Juges;17;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h0517;517;"to his mother;"
@@ -8458,7 +8515,7 @@ Judg;Juges;17;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential im
 Judg;Juges;17;4;DBY90;en;texte_brut;;;;of them
 Judg;Juges;17;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h6459;6459;a graven image
 Judg;Juges;17;4;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";12/h4541;4541;"and a molten image;"
-Judg;Juges;17;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";13/h1961;1961;and they were
+Judg;Juges;17;4;DBY90;en;texte_brut;;;;and they were
 Judg;Juges;17;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";14/h1004;1004;in the house
 Judg;Juges;17;4;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h4319;4319;of Micah.
 Judg;Juges;17;5;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";1/h0376;376;And the man
@@ -8512,7 +8569,9 @@ Judg;Juges;17;8;DBY90;en;texte_brut;;;;he
 Judg;Juges;17;8;DBY90;en;texte_brut;;;;might
 Judg;Juges;17;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";7/h4672;4672;find
 Judg;Juges;17;8;DBY90;en;mot_ajoute;;;;[a place].
-Judg;Juges;17;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h0935;935;And as he journeyed, he came
+Judg;Juges;17;8;DBY90;en;texte_brut;;;;And as he
+Judg;Juges;17;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";14/h6213;6213, 1870;journeyed,
+Judg;Juges;17;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h0935;935;he came
 Judg;Juges;17;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h2022;2022;to mount
 Judg;Juges;17;8;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h0669;669;Ephraim,
 Judg;Juges;17;8;DBY90;en;reference;Preposition;11/h5704;5704;to
@@ -8606,12 +8665,13 @@ Judg;Juges;18;1;DBY90;en;reference;"Particle ; Particle: Negative";3/h0369;369;n
 Judg;Juges;18;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h4428;4428;king
 Judg;Juges;18;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h3478;3478;in Israel,
 Judg;Juges;18;1;DBY90;en;texte_brut;;;;and in
-Judg;Juges;18;1;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Masculine Plural";7/h1992;1992;those
+Judg;Juges;18;1;DBY90;en;texte_brut;;;;those
 Judg;Juges;18;1;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";6/h3117;3117;days
 Judg;Juges;18;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h7626;7626;the tribe
 Judg;Juges;18;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";9/h1839;1839;of the Danites
 Judg;Juges;18;1;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Singular Absolute";10/h1245;1245;sought
-Judg;Juges;18;1;DBY90;en;texte_brut;;;;for themselves
+Judg;Juges;18;1;DBY90;en;texte_brut;;;;for
+Judg;Juges;18;1;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Masculine Plural";7/h1992;1992;themselves
 Judg;Juges;18;1;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";11/h5159;5159;an inheritance
 Judg;Juges;18;1;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";12/h3427;3427;"to dwell in;"
 Judg;Juges;18;1;DBY90;en;reference;Conjunction;13/h3588;3588;for
@@ -8687,10 +8747,10 @@ Judg;Juges;18;4;DBY90;en;reference;"Pronoun ; Preposition ; Pronoun: Demonstrati
 Judg;Juges;18;4;DBY90;en;reference;"Pronoun ; Conjunction ; Preposition ; Pronoun: Demonstrative Masculine Singular";4/h2088;2088;and thus
 Judg;Juges;18;4;DBY90;en;texte_brut;;;;has
 Judg;Juges;18;4;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h4318;4318;Micah
-Judg;Juges;18;4;DBY90;en;texte_brut;;;;done
+Judg;Juges;18;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";9/h1961;1961;done
 Judg;Juges;18;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";6/h0589;589;"to me;"
 Judg;Juges;18;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal First Person Common Singular";8/h7936;7936;and he has hired me,
-Judg;Juges;18;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";9/h1961;1961;and I am
+Judg;Juges;18;4;DBY90;en;texte_brut;;;;and I am
 Judg;Juges;18;4;DBY90;en;texte_brut;;;;his
 Judg;Juges;18;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";10/h3548;3548;priest.
 Judg;Juges;18;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0559;559;And they said
@@ -8716,8 +8776,7 @@ Judg;Juges;18;6;DBY90;en;reference;Preposition;5/h5227;5227;before
 Judg;Juges;18;6;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;Jehovah
 Judg;Juges;18;6;DBY90;en;texte_brut;;;;is
 Judg;Juges;18;6;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Masculine Plural";7/h1870;1870;your way
-Judg;Juges;18;6;DBY90;en;texte_brut;;;;on
-Judg;Juges;18;6;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;which
+Judg;Juges;18;6;DBY90;en;texte_brut;;;;on which
 Judg;Juges;18;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";9/h3212;3212;ye go.
 Judg;Juges;18;7;DBY90;en;texte_brut;;;;And
 Judg;Juges;18;7;DBY90;en;texte_brut;;;;the
@@ -8741,7 +8800,9 @@ Judg;Juges;18;7;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative"
 Judg;Juges;18;7;DBY90;en;texte_brut;;;;no one
 Judg;Juges;18;7;DBY90;en;texte_brut;;;;was
 Judg;Juges;18;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";19/h0776;776;in the land
-Judg;Juges;18;7;DBY90;en;texte_brut;;;;who possessed authority,
+Judg;Juges;18;7;DBY90;en;texte_brut;;;;who
+Judg;Juges;18;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";20/h3423;3423, 6114;possessed
+Judg;Juges;18;7;DBY90;en;texte_brut;;;;authority,
 Judg;Juges;18;7;DBY90;en;texte_brut;;;;that might put
 Judg;Juges;18;7;DBY90;en;mot_ajoute;;;;[them]
 Judg;Juges;18;7;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";17/h3637;3637;to shame
@@ -8753,14 +8814,16 @@ Judg;Juges;18;7;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Adjecti
 Judg;Juges;18;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Gentilic Masculine Plural Absolute";23/h6722;6722;from the Zidonians,
 Judg;Juges;18;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";24/h1697;1697;and
 Judg;Juges;18;7;DBY90;en;texte_brut;;;;had
-Judg;Juges;18;7;DBY90;en;texte_brut;;;;nothing to do
+Judg;Juges;18;7;DBY90;en;reference;"Particle ; Particle: Negative";25/h0369;369;nothing
+Judg;Juges;18;7;DBY90;en;texte_brut;;;;to do
 Judg;Juges;18;7;DBY90;en;reference;Preposition;26/h5973;5973;with
 Judg;Juges;18;7;DBY90;en;mot_ajoute;;;;[any]
 Judg;Juges;18;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";27/h0120;120;man.
 Judg;Juges;18;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0935;935;–And they came
 Judg;Juges;18;8;DBY90;en;reference;Preposition;2/h0413;413;to
 Judg;Juges;18;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h0251;251;their brethren
-Judg;Juges;18;8;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h6881;6881;at Zoreah
+Judg;Juges;18;8;DBY90;en;texte_brut;;;;at
+Judg;Juges;18;8;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h6881;6881;Zoreah
 Judg;Juges;18;8;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";5/h0847;847;and Eshtaol.
 Judg;Juges;18;8;DBY90;en;texte_brut;;;;And
 Judg;Juges;18;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h0251;251;their brethren
@@ -8802,7 +8865,9 @@ Judg;Juges;18;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Abso
 Judg;Juges;18;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";5/h0982;982;secure,
 Judg;Juges;18;10;DBY90;en;texte_brut;;;;and the
 Judg;Juges;18;10;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Both Singular Absolute";6/h0776;776;land
-Judg;Juges;18;10;DBY90;en;texte_brut;;;;"is spacious in every direction;"
+Judg;Juges;18;10;DBY90;en;texte_brut;;;;is spacious in
+Judg;Juges;18;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h3605;3605;every
+Judg;Juges;18;10;DBY90;en;texte_brut;;;;"direction;"
 Judg;Juges;18;10;DBY90;en;reference;Conjunction;8/h3588;3588;for
 Judg;Juges;18;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h0430;430;God
 Judg;Juges;18;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Feminine Singular";9/h5414;5414;has given it
@@ -8813,7 +8878,8 @@ Judg;Juges;18;10;DBY90;en;reference;"Particle ; Particle: Relative";13/h0834;834
 Judg;Juges;18;10;DBY90;en;texte_brut;;;;there is
 Judg;Juges;18;10;DBY90;en;reference;"Particle ; Particle: Negative";14/h0369;369;no
 Judg;Juges;18;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";15/h4270;4270;want
-Judg;Juges;18;10;DBY90;en;texte_brut;;;;of anything
+Judg;Juges;18;10;DBY90;en;texte_brut;;;;of
+Judg;Juges;18;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";17/h1697;1697;anything
 Judg;Juges;18;10;DBY90;en;reference;"Particle ; Particle: Relative";18/h0834;834;that
 Judg;Juges;18;10;DBY90;en;texte_brut;;;;is
 Judg;Juges;18;10;DBY90;en;texte_brut;;;;on
@@ -8858,11 +8924,13 @@ Judg;Juges;18;14;DBY90;en;texte_brut;;;;Then
 Judg;Juges;18;14;DBY90;en;texte_brut;;;;the
 Judg;Juges;18;14;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Construct";2/h2568;2568;five
 Judg;Juges;18;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";3/h0376;376;men
-Judg;Juges;18;14;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";4/h1980;1980;that had gone
+Judg;Juges;18;14;DBY90;en;texte_brut;;;;that
+Judg;Juges;18;14;DBY90;en;texte_brut;;;;had
+Judg;Juges;18;14;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";4/h1980;1980;gone
 Judg;Juges;18;14;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";5/h7270;7270;to spy out
 Judg;Juges;18;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";6/h0776;776;the country
 Judg;Juges;18;14;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3919;3919;of Laish
-Judg;Juges;18;14;DBY90;en;texte_brut;;;;spoke
+Judg;Juges;18;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h6030;6030;spoke
 Judg;Juges;18;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";8/h0559;559;and said
 Judg;Juges;18;14;DBY90;en;reference;Preposition;9/h0413;413;to
 Judg;Juges;18;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";10/h0251;251;their brethren,
@@ -8878,7 +8946,8 @@ Judg;Juges;18;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine
 Judg;Juges;18;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";19/h4541;4541;and a molten image?
 Judg;Juges;18;14;DBY90;en;texte_brut;;;;And
 Judg;Juges;18;14;DBY90;en;reference;"Adverb ; Conjunction";20/h6258;6258;now
-Judg;Juges;18;14;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";21/h3045;3045;ye know
+Judg;Juges;18;14;DBY90;en;texte_brut;;;;ye
+Judg;Juges;18;14;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";21/h3045;3045;know
 Judg;Juges;18;14;DBY90;en;reference;"Particle ; Particle: Interrogative";22/h4100;4100;what
 Judg;Juges;18;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";23/h6213;6213;to do.
 Judg;Juges;18;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5493;5493;And they turned
@@ -8890,7 +8959,9 @@ Judg;Juges;18;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: C
 Judg;Juges;18;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Singular Absolute";7/h3881;3881;the Levite,
 Judg;Juges;18;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h1004;1004;the house
 Judg;Juges;18;15;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h4318;4318;of Micah,
-Judg;Juges;18;15;DBY90;en;texte_brut;;;;and inquired after his welfare.
+Judg;Juges;18;15;DBY90;en;texte_brut;;;;and
+Judg;Juges;18;15;DBY90;en;texte_brut;;;;inquired after his
+Judg;Juges;18;15;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";;7965;welfare.
 Judg;Juges;18;16;DBY90;en;texte_brut;;;;And
 Judg;Juges;18;16;DBY90;en;texte_brut;;;;the
 Judg;Juges;18;16;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Feminine Singular Absolute";1/h8337;8337;six
@@ -8910,7 +8981,9 @@ Judg;Juges;18;17;DBY90;en;texte_brut;;;;And
 Judg;Juges;18;17;DBY90;en;texte_brut;;;;the
 Judg;Juges;18;17;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Construct";2/h2568;2568;five
 Judg;Juges;18;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";3/h0376;376;men
-Judg;Juges;18;17;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";4/h1980;1980;that had gone
+Judg;Juges;18;17;DBY90;en;texte_brut;;;;that
+Judg;Juges;18;17;DBY90;en;texte_brut;;;;had
+Judg;Juges;18;17;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";4/h1980;1980;gone
 Judg;Juges;18;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";5/h7270;7270;to spy out
 Judg;Juges;18;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";6/h0776;776;the land
 Judg;Juges;18;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5927;5927;went up,
@@ -8950,9 +9023,9 @@ Judg;Juges;18;18;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct O
 Judg;Juges;18;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";9/h8655;8655;the teraphim,
 Judg;Juges;18;18;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";10/h0853;853;and
 Judg;Juges;18;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";11/h4541;4541;the molten image.
-Judg;Juges;18;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";12/h0559;559;And
+Judg;Juges;18;18;DBY90;en;texte_brut;;;;And
 Judg;Juges;18;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";14/h3548;3548;the priest
-Judg;Juges;18;18;DBY90;en;texte_brut;;;;said
+Judg;Juges;18;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";12/h0559;559;said
 Judg;Juges;18;18;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";13/h0413;413;to them,
 Judg;Juges;18;18;DBY90;en;reference;"Particle ; Particle: Interrogative";15/h4100;4100;What
 Judg;Juges;18;18;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";17/h6213;6213;do
@@ -9135,7 +9208,8 @@ Judg;Juges;18;28;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine S
 Judg;Juges;18;28;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h6721;6721;from Zidon,
 Judg;Juges;18;28;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";7/h1697;1697;and
 Judg;Juges;18;28;DBY90;en;texte_brut;;;;they had
-Judg;Juges;18;28;DBY90;en;texte_brut;;;;nothing to do
+Judg;Juges;18;28;DBY90;en;reference;"Particle ; Particle: Negative";8/h0369;369;nothing
+Judg;Juges;18;28;DBY90;en;texte_brut;;;;to do
 Judg;Juges;18;28;DBY90;en;reference;Preposition;9/h5973;5973;with
 Judg;Juges;18;28;DBY90;en;mot_ajoute;;;;[any]
 Judg;Juges;18;28;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h0120;120;"man;"
@@ -9232,7 +9306,8 @@ Judg;Juges;19;2;DBY90;en;reference;Preposition;9/h0413;413;to
 Judg;Juges;19;2;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h1035;1035, 1035, 3063;Bethlehem-Judah,
 Judg;Juges;19;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";11/h1961;1961;and was
 Judg;Juges;19;2;DBY90;en;reference;Adverb;12/h8033;8033;there
-Judg;Juges;19;2;DBY90;en;texte_brut;;;;some time,–
+Judg;Juges;19;2;DBY90;en;texte_brut;;;;some
+Judg;Juges;19;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";13/h3117;3117;time,–
 Judg;Juges;19;2;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";14/h0702;702;four
 Judg;Juges;19;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";15/h2320;2320;months.
 Judg;Juges;19;3;DBY90;en;texte_brut;;;;And
@@ -9313,10 +9388,10 @@ Judg;Juges;19;6;DBY90;en;reference;"Particle ; Particle: Exhortation";12/h4994;4
 Judg;Juges;19;6;DBY90;en;texte_brut;;;;and
 Judg;Juges;19;6;DBY90;en;texte_brut;;;;pass the
 Judg;Juges;19;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";13/h3885;3885;night,
-Judg;Juges;19;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";14/h3190;3190;and let
+Judg;Juges;19;6;DBY90;en;texte_brut;;;;and let
 Judg;Juges;19;6;DBY90;en;texte_brut;;;;thy
 Judg;Juges;19;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";15/h3820;3820;heart
-Judg;Juges;19;6;DBY90;en;texte_brut;;;;be glad.
+Judg;Juges;19;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";14/h3190;3190;be glad.
 Judg;Juges;19;7;DBY90;en;texte_brut;;;;And
 Judg;Juges;19;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h0376;376;the man
 Judg;Juges;19;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6965;6965;rose up
@@ -9396,7 +9471,7 @@ Judg;Juges;19;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive C
 Judg;Juges;19;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";5/h6965;6965;and he rose up
 Judg;Juges;19;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h3212;3212;and departed,
 Judg;Juges;19;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h0935;935;and came
-Judg;Juges;19;10;DBY90;en;texte_brut;;;;opposite
+Judg;Juges;19;10;DBY90;en;reference;Preposition;9/h5227;5227;opposite
 Judg;Juges;19;10;DBY90;en;reference;Preposition;8/h5704;5704;to
 Judg;Juges;19;10;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h2982;2982;Jebus,
 Judg;Juges;19;10;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Feminine Singular";11/h1931;1931;that
@@ -9442,7 +9517,7 @@ Judg;Juges;19;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person
 Judg;Juges;19;12;DBY90;en;texte_brut;;;;We will
 Judg;Juges;19;12;DBY90;en;reference;"Particle ; Particle: Negative";4/h3808;3808;not
 Judg;Juges;19;12;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";5/h5493;5493;turn aside
-Judg;Juges;19;12;DBY90;en;reference;Preposition;6/h0413;413;into
+Judg;Juges;19;12;DBY90;en;texte_brut;;;;into
 Judg;Juges;19;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";7/h5892;5892;the city
 Judg;Juges;19;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";8/h5237;5237;of a stranger,
 Judg;Juges;19;12;DBY90;en;reference;"Particle ; Particle: Relative";9/h0834;834;which
@@ -9561,8 +9636,7 @@ Judg;Juges;19;18;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculi
 Judg;Juges;19;18;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal First Person Common Singular";23/h0853;853;me
 Judg;Juges;19;18;DBY90;en;texte_brut;;;;into
 Judg;Juges;19;18;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute ; Suffix: Directional He";24/h1004;1004;his house.
-Judg;Juges;19;19;DBY90;en;texte_brut;;;;And
-Judg;Juges;19;19;DBY90;en;texte_brut;;;;we
+Judg;Juges;19;19;DBY90;en;texte_brut;;;;And we
 Judg;Juges;19;19;DBY90;en;reference;"Particle ; Particle: Demonstrative";5/h3426;3426;have
 Judg;Juges;19;19;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";1/h1571;1571;both
 Judg;Juges;19;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";2/h8401;8401;straw
@@ -9598,7 +9672,7 @@ Judg;Juges;19;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Cons
 Judg;Juges;19;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";7/h4270;4270;thy wants
 Judg;Juges;19;20;DBY90;en;texte_brut;;;;lie
 Judg;Juges;19;20;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";8/h5921;5921;"on me;"
-Judg;Juges;19;20;DBY90;en;reference;"Particle ; Particle: Affirmation";9/h7535;7535;but
+Judg;Juges;19;20;DBY90;en;texte_brut;;;;but
 Judg;Juges;19;20;DBY90;en;reference;"Verb ; Verb: Qal Jussive 2nd Person Masculine Singular";12/h3885;3885;lodge
 Judg;Juges;19;20;DBY90;en;reference;"Particle ; Particle: Negative";11/h0408;408;not
 Judg;Juges;19;20;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";10/h7339;7339;in the street.
@@ -9650,7 +9724,7 @@ Judg;Juges;19;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential i
 Judg;Juges;19;23;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";2/h0413;413;to them,
 Judg;Juges;19;23;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h0559;559;and said
 Judg;Juges;19;23;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";7/h0413;413;to them,
-Judg;Juges;19;23;DBY90;en;reference;"Particle ; Particle: Negative";8/h0408;408;No,
+Judg;Juges;19;23;DBY90;en;texte_brut;;;;No,
 Judg;Juges;19;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";9/h0251;251;my brethren,
 Judg;Juges;19;23;DBY90;en;reference;"Particle ; Particle: Exhortation";12/h4994;4994;I pray you,
 Judg;Juges;19;23;DBY90;en;texte_brut;;;;do
@@ -9718,9 +9792,10 @@ Judg;Juges;19;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: C
 Judg;Juges;19;25;DBY90;en;texte_brut;;;;and
 Judg;Juges;19;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural ; Suffix: Pronominal 3rd Person Feminine Singular";18/h7971;7971;let her go
 Judg;Juges;19;25;DBY90;en;texte_brut;;;;when the morning-dawn arose.
-Judg;Juges;19;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h0935;935;And
+Judg;Juges;19;26;DBY90;en;texte_brut;;;;And
 Judg;Juges;19;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";2/h0802;802;the woman
-Judg;Juges;19;26;DBY90;en;texte_brut;;;;came at
+Judg;Juges;19;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h0935;935;came
+Judg;Juges;19;26;DBY90;en;texte_brut;;;;at
 Judg;Juges;19;26;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";3/h6437;6437;the dawning
 Judg;Juges;19;26;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h1242;1242;of the day,
 Judg;Juges;19;26;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";5/h5307;5307;and fell down
@@ -9776,17 +9851,17 @@ Judg;Juges;19;29;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: C
 Judg;Juges;19;29;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h2388;2388;and laid hold
 Judg;Juges;19;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";7/h6370;6370;on his concubine,
 Judg;Juges;19;29;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Feminine Singular";8/h5408;5408;and divided her,
-Judg;Juges;19;29;DBY90;en;texte_brut;;;;according to
+Judg;Juges;19;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";13/h3605;3605;according
+Judg;Juges;19;29;DBY90;en;texte_brut;;;;to
 Judg;Juges;19;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";9/h6106;6106;her bones,
 Judg;Juges;19;29;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardinal Number Masculine Dual Absolute";10/h8147;8147, 6240;into twelve
 Judg;Juges;19;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";11/h5409;5409;pieces,
 Judg;Juges;19;29;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Feminine Singular";12/h7971;7971;and sent her
-Judg;Juges;19;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";13/h3605;3605;into all
+Judg;Juges;19;29;DBY90;en;texte_brut;;;;into all
 Judg;Juges;19;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h1366;1366;the borders
 Judg;Juges;19;29;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3478;3478;of Israel.
 Judg;Juges;19;30;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";1/h1961;1961;And it came to pass
-Judg;Juges;19;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;that every
-Judg;Juges;19;30;DBY90;en;texte_brut;;;;one
+Judg;Juges;19;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;that every one
 Judg;Juges;19;30;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";3/h7200;7200;that saw it
 Judg;Juges;19;30;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";4/h0559;559;said,
 Judg;Juges;19;30;DBY90;en;texte_brut;;;;There was
@@ -9857,10 +9932,10 @@ Judg;Juges;20;3;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3478;3478;of Is
 Judg;Juges;20;3;DBY90;en;texte_brut;;;;had
 Judg;Juges;20;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";5/h5927;5927;gone up
 Judg;Juges;20;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";8/h4709;4709;to Mizpah.
-Judg;Juges;20;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";9/h0559;559;And
+Judg;Juges;20;3;DBY90;en;texte_brut;;;;And
 Judg;Juges;20;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";10/h1121;1121;the children
 Judg;Juges;20;3;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3478;3478;of Israel
-Judg;Juges;20;3;DBY90;en;texte_brut;;;;said,
+Judg;Juges;20;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";9/h0559;559;said,
 Judg;Juges;20;3;DBY90;en;reference;"Verb ; Verb: Piel Imperative 2nd Person Masculine Plural";12/h1696;1696;Tell
 Judg;Juges;20;3;DBY90;en;mot_ajoute;;;;[us],
 Judg;Juges;20;3;DBY90;en;reference;"Particle ; Particle: Interrogative";13/h0349;349;how
@@ -9926,7 +10001,7 @@ Judg;Juges;20;7;DBY90;en;reference;Adverb;8/h1988;1988;here
 Judg;Juges;20;7;DBY90;en;mot_ajoute;;;;[your]
 Judg;Juges;20;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";7/h6098;6098;counsel.
 Judg;Juges;20;8;DBY90;en;texte_brut;;;;And
-Judg;Juges;20;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;all
+Judg;Juges;20;8;DBY90;en;texte_brut;;;;all
 Judg;Juges;20;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h5971;5971;the people
 Judg;Juges;20;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6965;6965;rose up
 Judg;Juges;20;8;DBY90;en;texte_brut;;;;as
@@ -9942,7 +10017,7 @@ Judg;Juges;20;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine 
 Judg;Juges;20;8;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";11/h3808;3808;neither
 Judg;Juges;20;8;DBY90;en;texte_brut;;;;will we
 Judg;Juges;20;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h0376;376;any
-Judg;Juges;20;8;DBY90;en;texte_brut;;;;one
+Judg;Juges;20;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;one
 Judg;Juges;20;8;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";12/h5493;5493;turn
 Judg;Juges;20;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h1004;1004;into his house.
 Judg;Juges;20;9;DBY90;en;reference;"Adverb ; Conjunction";1/h6258;6258;But now
@@ -10077,8 +10152,7 @@ Judg;Juges;20;16;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both
 Judg;Juges;20;16;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";7/h0977;977;chosen
 Judg;Juges;20;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h0376;376;men
 Judg;Juges;20;16;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";8/h3027;3027, 334, 3225;"left-handed;"
-Judg;Juges;20;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h3605;3605;all
-Judg;Juges;20;16;DBY90;en;texte_brut;;;;these
+Judg;Juges;20;16;DBY90;en;texte_brut;;;;all these
 Judg;Juges;20;16;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";10/h7049;7049;slang
 Judg;Juges;20;16;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";11/h0068;68;stones
 Judg;Juges;20;16;DBY90;en;reference;Preposition;12/h0413;413;at
@@ -10220,7 +10294,9 @@ Judg;Juges;20;25;DBY90;en;reference;Preposition;4/h4480;4480;out
 Judg;Juges;20;25;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";5/h1390;1390;of Gibeah
 Judg;Juges;20;25;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Ordinal Number Masculine Singular Absolute";7/h8145;8145;the second
 Judg;Juges;20;25;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";6/h3117;3117;day,
-Judg;Juges;20;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";8/h7843;7843;and again destroyed
+Judg;Juges;20;25;DBY90;en;texte_brut;;;;and
+Judg;Juges;20;25;DBY90;en;reference;Adverb;11/h5750;5750;again
+Judg;Juges;20;25;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";8/h7843;7843;destroyed
 Judg;Juges;20;25;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute ; Suffix: Directional He";15/h0776;776;to the ground
 Judg;Juges;20;25;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";9/h1121;1121;of the children
 Judg;Juges;20;25;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3478;3478;of Israel
@@ -10385,8 +10461,7 @@ Judg;Juges;20;33;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine
 Judg;Juges;20;33;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";12/h4629;4629;out of the meadows
 Judg;Juges;20;33;DBY90;en;texte_brut;;;;of Geba.
 Judg;Juges;20;34;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0935;935;And there came
-Judg;Juges;20;34;DBY90;en;reference;Preposition;2/h5048;5048;from
-Judg;Juges;20;34;DBY90;en;texte_brut;;;;opposite
+Judg;Juges;20;34;DBY90;en;texte_brut;;;;from opposite
 Judg;Juges;20;34;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Proper Name";3/h1390;1390;Gibeah
 Judg;Juges;20;34;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Construct";4/h6235;6235;ten
 Judg;Juges;20;34;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";5/h0505;505;thousand
@@ -10419,11 +10494,11 @@ Judg;Juges;20;35;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pron
 Judg;Juges;20;35;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";10/h3117;3117;day
 Judg;Juges;20;35;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";12/h6242;6242;twenty-five
 Judg;Juges;20;35;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";14/h0505;505;thousand
-Judg;Juges;20;35;DBY90;en;texte_brut;;;;one
+Judg;Juges;20;35;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";18/h0428;428;one
 Judg;Juges;20;35;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Both Singular Absolute";15/h3967;3967;hundred
 Judg;Juges;20;35;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";16/h0376;376;men:
 Judg;Juges;20;35;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";17/h3605;3605;all
-Judg;Juges;20;35;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Common Plural";18/h0428;428;these
+Judg;Juges;20;35;DBY90;en;texte_brut;;;;these
 Judg;Juges;20;35;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";19/h8025;8025;drew
 Judg;Juges;20;35;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";20/h2719;2719;the sword.
 Judg;Juges;20;36;DBY90;en;texte_brut;;;;And
@@ -10455,7 +10530,9 @@ Judg;Juges;20;37;DBY90;en;texte_brut;;;;and
 Judg;Juges;20;37;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Singular Absolute";7/h0693;693;the ambush
 Judg;Juges;20;37;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";6/h4900;4900;drew along,
 Judg;Juges;20;37;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";8/h5221;5221;and smote
-Judg;Juges;20;37;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";10/h5892;5892;the whole city
+Judg;Juges;20;37;DBY90;en;texte_brut;;;;the
+Judg;Juges;20;37;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h3605;3605;whole
+Judg;Juges;20;37;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";10/h5892;5892;city
 Judg;Juges;20;37;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";11/h6310;6310;with the edge
 Judg;Juges;20;37;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";12/h2719;2719;of the sword.
 Judg;Juges;20;38;DBY90;en;texte_brut;;;;Now
@@ -10476,8 +10553,7 @@ Judg;Juges;20;38;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: C
 Judg;Juges;20;39;DBY90;en;texte_brut;;;;And when
 Judg;Juges;20;39;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h0376;376;the men
 Judg;Juges;20;39;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;of Israel
-Judg;Juges;20;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h2015;2015;turned
-Judg;Juges;20;39;DBY90;en;texte_brut;;;;back
+Judg;Juges;20;39;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h2015;2015;turned back
 Judg;Juges;20;39;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";4/h4421;4421;in the battle,
 Judg;Juges;20;39;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";5/h1144;1144;Benjamin
 Judg;Juges;20;39;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";6/h2490;2490;began
@@ -10498,8 +10574,7 @@ Judg;Juges;20;39;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plur
 Judg;Juges;20;39;DBY90;en;texte_brut;;;;as in
 Judg;Juges;20;39;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Feminine Singular Absolute";20/h7223;7223;the first
 Judg;Juges;20;39;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";19/h4421;4421;battle.
-Judg;Juges;20;40;DBY90;en;texte_brut;;;;And
-Judg;Juges;20;40;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";1/h4864;4864;when the burning
+Judg;Juges;20;40;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";1/h4864;4864;And when the burning
 Judg;Juges;20;40;DBY90;en;reference;"Verb ; Verb: Haphel Perfect (qatal) 3rd Person Feminine Singular";2/h2490;2490;began
 Judg;Juges;20;40;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";3/h5927;5927;to rise up
 Judg;Juges;20;40;DBY90;en;reference;Preposition;4/h4480;4480;out
@@ -10519,9 +10594,7 @@ Judg;Juges;20;40;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: C
 Judg;Juges;20;41;DBY90;en;texte_brut;;;;Then
 Judg;Juges;20;41;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";1/h0376;376;the men
 Judg;Juges;20;41;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3478;3478;of Israel
-Judg;Juges;20;41;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h2015;2015;turned
-Judg;Juges;20;41;DBY90;en;texte_brut;;;;back,
-Judg;Juges;20;41;DBY90;en;texte_brut;;;;and
+Judg;Juges;20;41;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h2015;2015;turned back, and
 Judg;Juges;20;41;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h0376;376;the men
 Judg;Juges;20;41;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h1144;1144;of Benjamin
 Judg;Juges;20;41;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h0926;926;were amazed,
@@ -10723,7 +10796,7 @@ Judg;Juges;21;5;DBY90;en;texte_brut;;;;up
 Judg;Juges;21;5;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";8/h6951;6951;with the congregation
 Judg;Juges;21;5;DBY90;en;reference;Preposition;12/h0413;413;to
 Judg;Juges;21;5;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3068;3068;Jehovah?
-Judg;Juges;21;5;DBY90;en;reference;Conjunction;14/h3588;3588;For
+Judg;Juges;21;5;DBY90;en;texte_brut;;;;For
 Judg;Juges;21;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";17/h1961;1961;they had
 Judg;Juges;21;5;DBY90;en;mot_ajoute;;;;[made]
 Judg;Juges;21;5;DBY90;en;texte_brut;;;;a
@@ -10738,7 +10811,7 @@ Judg;Juges;21;5;DBY90;en;reference;"Noun ; Noun: Proper Name";22/h3068;3068;Jeho
 Judg;Juges;21;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Proper Name";23/h4709;4709;to Mizpah,
 Judg;Juges;21;5;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";24/h0559;559;saying,
 Judg;Juges;21;5;DBY90;en;texte_brut;;;;He shall
-Judg;Juges;21;5;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";25/h4191;4191;certainly
+Judg;Juges;21;5;DBY90;en;reference;Conjunction;14/h3588;3588;certainly
 Judg;Juges;21;5;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";26/h4191;4191;be put to death.
 Judg;Juges;21;6;DBY90;en;texte_brut;;;;And
 Judg;Juges;21;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1121;1121;the children
@@ -10753,7 +10826,7 @@ Judg;Juges;21;6;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Mascu
 Judg;Juges;21;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h7626;7626;tribe
 Judg;Juges;21;6;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";8/h1438;1438;extirpated
 Judg;Juges;21;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";12/h3478;3478;from Israel.
-Judg;Juges;21;7;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h4100;4100;What
+Judg;Juges;21;7;DBY90;en;texte_brut;;;;What
 Judg;Juges;21;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";2/h6213;6213;shall we do
 Judg;Juges;21;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Absolute";4/h0802;802;for wives
 Judg;Juges;21;7;DBY90;en;texte_brut;;;;for them
@@ -10903,11 +10976,11 @@ Judg;Juges;21;16;DBY90;en;texte_brut;;;;And
 Judg;Juges;21;16;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Construct";2/h2205;2205;the elders
 Judg;Juges;21;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h5712;5712;of the assembly
 Judg;Juges;21;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h0559;559;said,
-Judg;Juges;21;16;DBY90;en;reference;"Particle ; Particle: Interrogative";4/h4100;4100;What
+Judg;Juges;21;16;DBY90;en;texte_brut;;;;What
 Judg;Juges;21;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";5/h6213;6213;shall we do
 Judg;Juges;21;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Absolute";7/h0802;802;for wives
 Judg;Juges;21;16;DBY90;en;reference;"Verb ; Preposition: Definite Article ; Verb: Niphal Participle Passive Masculine Plural Absolute";6/h3498;3498;for them that remain?
-Judg;Juges;21;16;DBY90;en;reference;Conjunction;8/h3588;3588;for
+Judg;Juges;21;16;DBY90;en;texte_brut;;;;for
 Judg;Juges;21;16;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";11/h0802;802;the women
 Judg;Juges;21;16;DBY90;en;texte_brut;;;;have been
 Judg;Juges;21;16;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Feminine Singular";9/h8045;8045;destroyed
@@ -10927,8 +11000,8 @@ Judg;Juges;21;17;DBY90;en;texte_brut;;;;be
 Judg;Juges;21;17;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";5/h3808;3808;not
 Judg;Juges;21;17;DBY90;en;reference;"Verb ; Verb: Niphal Imperfect (yiqtol) 3rd Person Masculine Singular";6/h4229;4229;blotted
 Judg;Juges;21;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";8/h3478;3478;out of Israel.
-Judg;Juges;21;18;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Plural";1/h0587;587;But we
-Judg;Juges;21;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";3/h3201;3201;cannot
+Judg;Juges;21;18;DBY90;en;texte_brut;;;;But we
+Judg;Juges;21;18;DBY90;en;reference;"Particle ; Particle: Negative";2/h3808;3808;cannot
 Judg;Juges;21;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h5414;5414;give
 Judg;Juges;21;18;DBY90;en;texte_brut;;;;them
 Judg;Juges;21;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";5/h0802;802;wives
@@ -10948,7 +11021,8 @@ Judg;Juges;21;19;DBY90;en;reference;"Particle ; Particle: Demonstrative";2/h2009
 Judg;Juges;21;19;DBY90;en;texte_brut;;;;there is
 Judg;Juges;21;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h2282;2282;a feast
 Judg;Juges;21;19;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;of Jehovah
-Judg;Juges;21;19;DBY90;en;texte_brut;;;;from year to year
+Judg;Juges;21;19;DBY90;en;texte_brut;;;;from year to
+Judg;Juges;21;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";6/h3117;3117, 3117;year
 Judg;Juges;21;19;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h7887;7887;in Shiloh,
 Judg;Juges;21;19;DBY90;en;reference;"Particle ; Particle: Relative";7/h0834;834;which
 Judg;Juges;21;19;DBY90;en;texte_brut;;;;is
@@ -11010,14 +11084,16 @@ Judg;Juges;21;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Abso
 Judg;Juges;21;22;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";17/h0802;802;his wife
 Judg;Juges;21;22;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";18/h4421;4421;"in the war;"
 Judg;Juges;21;22;DBY90;en;reference;Conjunction;19/h3588;3588;for
-Judg;Juges;21;22;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Plural";21/h0859;859;ye
+Judg;Juges;21;22;DBY90;en;texte_brut;;;;ye
 Judg;Juges;21;22;DBY90;en;texte_brut;;;;did
 Judg;Juges;21;22;DBY90;en;reference;"Particle ; Particle: Negative";20/h3808;3808;not
 Judg;Juges;21;22;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";22/h5414;5414;give
 Judg;Juges;21;22;DBY90;en;texte_brut;;;;them
 Judg;Juges;21;22;DBY90;en;texte_brut;;;;to them,
 Judg;Juges;21;22;DBY90;en;texte_brut;;;;that
-Judg;Juges;21;22;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";24/h0816;816;ye should now be guilty.
+Judg;Juges;21;22;DBY90;en;texte_brut;;;;ye should
+Judg;Juges;21;22;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Plural";21/h0859;859;now
+Judg;Juges;21;22;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";24/h0816;816;be guilty.
 Judg;Juges;21;23;DBY90;en;texte_brut;;;;And
 Judg;Juges;21;23;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";3/h1121;1121;the children
 Judg;Juges;21;23;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h1144;1144;of Benjamin

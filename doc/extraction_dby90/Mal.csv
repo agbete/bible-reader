@@ -33,8 +33,7 @@ Mal;Malachie;1;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absol
 Mal;Malachie;1;3;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";7/h0853;853;and
 Mal;Malachie;1;3;DBY90;en;mot_ajoute;;;;[gave]
 Mal;Malachie;1;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h5159;5159;his inheritance
-Mal;Malachie;1;3;DBY90;en;texte_brut;;;;to
-Mal;Malachie;1;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";9/h8568;8568;the jackals
+Mal;Malachie;1;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";9/h8568;8568;to the jackals
 Mal;Malachie;1;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h4057;4057;of the wilderness.
 Mal;Malachie;1;4;DBY90;en;texte_brut;;;;If
 Mal;Malachie;1;4;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h0123;123;Edom
@@ -42,7 +41,7 @@ Mal;Malachie;1;4;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Per
 Mal;Malachie;1;4;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) First Person Common Plural";4/h7567;7567;We are broken down,
 Mal;Malachie;1;4;DBY90;en;texte_brut;;;;but we will
 Mal;Malachie;1;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";6/h1129;1129;build
-Mal;Malachie;1;4;DBY90;en;texte_brut;;;;again
+Mal;Malachie;1;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";5/h7725;7725;again
 Mal;Malachie;1;4;DBY90;en;texte_brut;;;;the
 Mal;Malachie;1;4;DBY90;en;texte_brut;;;;ruined
 Mal;Malachie;1;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";7/h2723;2723;places,–
@@ -155,8 +154,10 @@ Mal;Malachie;1;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Jussive 3rd 
 Mal;Malachie;1;9;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Singular";8/h2063;2063;This
 Mal;Malachie;1;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";7/h1961;1961;hath been
 Mal;Malachie;1;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Masculine Plural";6/h3027;3027;of your hand:
-Mal;Malachie;1;9;DBY90;en;reference;"Verb ; Particle: Interrogative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h5375;5375;will he accept any of
-Mal;Malachie;1;9;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Plural";10/h4480;4480;your
+Mal;Malachie;1;9;DBY90;en;reference;"Verb ; Particle: Interrogative ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";9/h5375;5375;will he accept
+Mal;Malachie;1;9;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Plural";10/h4480;4480;any
+Mal;Malachie;1;9;DBY90;en;texte_brut;;;;of
+Mal;Malachie;1;9;DBY90;en;texte_brut;;;;your
 Mal;Malachie;1;9;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";11/h6440;6440;persons?
 Mal;Malachie;1;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";12/h0559;559;saith
 Mal;Malachie;1;9;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h3068;3068;Jehovah
@@ -166,7 +167,7 @@ Mal;Malachie;1;10;DBY90;en;texte_brut;;;;is there
 Mal;Malachie;1;10;DBY90;en;texte_brut;;;;among you
 Mal;Malachie;1;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Jussive 3rd Person Masculine Singular";3/h5462;5462;that would even shut
 Mal;Malachie;1;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Dual Absolute";4/h1817;1817;the doors?
-Mal;Malachie;1;10;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";5/h3808;3808;and
+Mal;Malachie;1;10;DBY90;en;texte_brut;;;;and
 Mal;Malachie;1;10;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Plural";6/h0215;215;ye would not kindle
 Mal;Malachie;1;10;DBY90;en;mot_ajoute;;;;[fire]
 Mal;Malachie;1;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";7/h4196;4196;on mine altar
@@ -243,7 +244,7 @@ Mal;Malachie;1;13;DBY90;en;reference;"Particle ; Particle: Direct Object Marker 
 Mal;Malachie;1;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Masculine Plural";19/h3027;3027;of your hand?
 Mal;Malachie;1;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";20/h0559;559;saith
 Mal;Malachie;1;13;DBY90;en;reference;"Noun ; Noun: Proper Name";21/h3068;3068;Jehovah.
-Mal;Malachie;1;14;DBY90;en;texte_brut;;;;Yea,
+Mal;Malachie;1;14;DBY90;en;reference;Conjunction;10/h3588;3588;Yea,
 Mal;Malachie;1;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Passive Masculine Singular Absolute";1/h0779;779;cursed
 Mal;Malachie;1;14;DBY90;en;texte_brut;;;;be
 Mal;Malachie;1;14;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";2/h5230;5230;the deceiver,
@@ -254,7 +255,7 @@ Mal;Malachie;1;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle 
 Mal;Malachie;1;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";7/h2076;2076;and sacrificeth
 Mal;Malachie;1;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Singular";9/h0136;136;unto the Lord
 Mal;Malachie;1;14;DBY90;en;reference;"Verb ; Verb: Haphel Participle Passive Masculine Singular Absolute";8/h7843;7843;"a corrupt thing;"
-Mal;Malachie;1;14;DBY90;en;reference;Conjunction;10/h3588;3588;for
+Mal;Malachie;1;14;DBY90;en;texte_brut;;;;for
 Mal;Malachie;1;14;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";13/h0589;589;I
 Mal;Malachie;1;14;DBY90;en;texte_brut;;;;am
 Mal;Malachie;1;14;DBY90;en;texte_brut;;;;a
@@ -412,7 +413,9 @@ Mal;Malachie;2;9;DBY90;en;texte_brut;;;;have
 Mal;Malachie;2;9;DBY90;en;reference;"Particle ; Particle: Negative ; Suffix: Pronominal 2nd Person Masculine Plural";11/h0369;369;not
 Mal;Malachie;2;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";12/h8104;8104;kept
 Mal;Malachie;2;9;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Singular";13/h1870;1870;my ways,
-Mal;Malachie;2;9;DBY90;en;texte_brut;;;;but have respect of persons
+Mal;Malachie;2;9;DBY90;en;texte_brut;;;;but have
+Mal;Malachie;2;9;DBY90;en;texte_brut;;;;respect of
+Mal;Malachie;2;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Absolute";14/h5375;5375, 6440;persons
 Mal;Malachie;2;9;DBY90;en;texte_brut;;;;in
 Mal;Malachie;2;9;DBY90;en;mot_ajoute;;;;[administering]
 Mal;Malachie;2;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";15/h8451;8451;the law.
@@ -425,16 +428,14 @@ Mal;Malachie;2;10;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Mas
 Mal;Malachie;2;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h0410;410;God
 Mal;Malachie;2;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal First Person Common Plural";8/h1254;1254;created us?
 Mal;Malachie;2;10;DBY90;en;reference;"Particle ; Particle: Interrogative";9/h4069;4069;Why
-Mal;Malachie;2;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";10/h0898;898;do we deal
-Mal;Malachie;2;10;DBY90;en;texte_brut;;;;unfaithfully
+Mal;Malachie;2;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";10/h0898;898;do we deal unfaithfully
 Mal;Malachie;2;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h0376;376;every man
 Mal;Malachie;2;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";12/h0251;251;against his brother,
 Mal;Malachie;2;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";13/h2490;2490;by profaning
 Mal;Malachie;2;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";14/h1285;1285;the covenant
 Mal;Malachie;2;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";15/h0001;1;of our fathers?
 Mal;Malachie;2;11;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3063;3063;Judah
-Mal;Malachie;2;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";1/h0898;898;hath dealt
-Mal;Malachie;2;11;DBY90;en;texte_brut;;;;unfaithfully,
+Mal;Malachie;2;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";1/h0898;898;hath dealt unfaithfully,
 Mal;Malachie;2;11;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";3/h8441;8441;and an abomination
 Mal;Malachie;2;11;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Feminine Singular";4/h6213;6213;is committed
 Mal;Malachie;2;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";5/h3478;3478;in Israel
@@ -453,11 +454,17 @@ Mal;Malachie;2;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Con
 Mal;Malachie;2;12;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;Jehovah
 Mal;Malachie;2;12;DBY90;en;reference;"Verb ; Verb: Hiphil Jussive 3rd Person Masculine Singular";1/h3772;3772;will cut off
 Mal;Malachie;2;12;DBY90;en;texte_brut;;;;from
-Mal;Malachie;2;12;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";3/h0376;376;the tents of Jacob the man
+Mal;Malachie;2;12;DBY90;en;texte_brut;;;;the
+Mal;Malachie;2;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";8/h0168;168;tents
+Mal;Malachie;2;12;DBY90;en;texte_brut;;;;of
+Mal;Malachie;2;12;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3290;3290;Jacob
+Mal;Malachie;2;12;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";3/h0376;376;the man
 Mal;Malachie;2;12;DBY90;en;reference;"Particle ; Particle: Relative";4/h0834;834;that
 Mal;Malachie;2;12;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Paragogic Nun";5/h6213;6213;doeth this,
 Mal;Malachie;2;12;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";6/h5782;5782;him that calleth
-Mal;Malachie;2;12;DBY90;en;texte_brut;;;;"and him that answereth;"
+Mal;Malachie;2;12;DBY90;en;texte_brut;;;;and
+Mal;Malachie;2;12;DBY90;en;texte_brut;;;;him that
+Mal;Malachie;2;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Singular Absolute";7/h6030;6030;"answereth;"
 Mal;Malachie;2;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Participle Active Masculine Singular Absolute";10/h5066;5066;and him that offereth
 Mal;Malachie;2;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";11/h4503;4503;an oblation
 Mal;Malachie;2;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";12/h3068;3068;unto Jehovah
@@ -492,8 +499,7 @@ Mal;Malachie;2;14;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct 
 Mal;Malachie;2;14;DBY90;en;texte_brut;;;;against
 Mal;Malachie;2;14;DBY90;en;reference;"Particle ; Particle: Relative";10/h0834;834;whom
 Mal;Malachie;2;14;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";11/h0859;859;thou
-Mal;Malachie;2;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";12/h0898;898;hast dealt
-Mal;Malachie;2;14;DBY90;en;texte_brut;;;;unfaithfully:
+Mal;Malachie;2;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";12/h0898;898;hast dealt unfaithfully:
 Mal;Malachie;2;14;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Feminine Singular";13/h1931;1931;yet
 Mal;Malachie;2;14;DBY90;en;texte_brut;;;;is
 Mal;Malachie;2;14;DBY90;en;texte_brut;;;;she
@@ -523,18 +529,19 @@ Mal;Malachie;2;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Sin
 Mal;Malachie;2;15;DBY90;en;texte_brut;;;;and
 Mal;Malachie;2;15;DBY90;en;texte_brut;;;;let
 Mal;Malachie;2;15;DBY90;en;reference;"Particle ; Particle: Negative";15/h0408;408;none
-Mal;Malachie;2;15;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";16/h0898;898;deal
-Mal;Malachie;2;15;DBY90;en;texte_brut;;;;unfaithfully
+Mal;Malachie;2;15;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Singular";16/h0898;898;deal unfaithfully
 Mal;Malachie;2;15;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Construct";13/h0802;802;against the wife
 Mal;Malachie;2;15;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";14/h5271;5271;of his youth,
 Mal;Malachie;2;16;DBY90;en;reference;Conjunction;1/h3588;3588;(for
 Mal;Malachie;2;16;DBY90;en;texte_brut;;;;I
 Mal;Malachie;2;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h8130;8130;hate
-Mal;Malachie;2;16;DBY90;en;texte_brut;;;;putting away, saith
+Mal;Malachie;2;16;DBY90;en;texte_brut;;;;putting
+Mal;Malachie;2;16;DBY90;en;reference;"Verb ; Verb: Piel Infinitive Construct";3/h7971;7971;away,
+Mal;Malachie;2;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h0559;559;saith
 Mal;Malachie;2;16;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3068;3068;Jehovah
 Mal;Malachie;2;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";6/h0430;430;the God
 Mal;Malachie;2;16;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3478;3478;"of Israel;)"
-Mal;Malachie;2;16;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h0559;559;and
+Mal;Malachie;2;16;DBY90;en;texte_brut;;;;and
 Mal;Malachie;2;16;DBY90;en;texte_brut;;;;he
 Mal;Malachie;2;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential Perfect (weqatal) 3rd Person Masculine Singular";8/h3680;3680;covereth
 Mal;Malachie;2;16;DBY90;en;texte_brut;;;;with
@@ -547,9 +554,9 @@ Mal;Malachie;2;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequenti
 Mal;Malachie;2;16;DBY90;en;texte_brut;;;;then
 Mal;Malachie;2;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct ; Suffix: Pronominal 2nd Person Masculine Plural";16/h7307;7307;to your spirit,
 Mal;Malachie;2;16;DBY90;en;texte_brut;;;;that
-Mal;Malachie;2;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";18/h0898;898;ye deal
+Mal;Malachie;2;16;DBY90;en;texte_brut;;;;ye deal
 Mal;Malachie;2;16;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";17/h3808;3808;not
-Mal;Malachie;2;16;DBY90;en;texte_brut;;;;unfaithfully.
+Mal;Malachie;2;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";18/h0898;898;unfaithfully.
 Mal;Malachie;2;17;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 2nd Person Masculine Plural";1/h3021;3021;Ye have wearied
 Mal;Malachie;2;17;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;Jehovah
 Mal;Malachie;2;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";3/h1697;1697;with your words,
@@ -680,7 +687,7 @@ Mal;Malachie;3;6;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Co
 Mal;Malachie;3;6;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;Jehovah
 Mal;Malachie;3;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";5/h8138;8138;change
 Mal;Malachie;3;6;DBY90;en;reference;"Particle ; Particle: Negative";4/h3808;3808;not,
-Mal;Malachie;3;6;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Plural";6/h0859;859;and ye,
+Mal;Malachie;3;6;DBY90;en;texte_brut;;;;and ye,
 Mal;Malachie;3;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";7/h1121;1121;sons
 Mal;Malachie;3;6;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3290;3290;of Jacob,
 Mal;Malachie;3;6;DBY90;en;texte_brut;;;;are
@@ -717,7 +724,8 @@ Mal;Malachie;3;8;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculin
 Mal;Malachie;3;8;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal First Person Common Singular";7/h0853;853;me.
 Mal;Malachie;3;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";8/h0559;559;And ye say,
 Mal;Malachie;3;8;DBY90;en;reference;"Particle ; Preposition ; Particle: Interrogative";9/h4100;4100;Wherein
-Mal;Malachie;3;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural ; Suffix: Pronominal 2nd Person Masculine Singular";10/h6906;6906;do we rob thee?
+Mal;Malachie;3;8;DBY90;en;texte_brut;;;;do
+Mal;Malachie;3;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural ; Suffix: Pronominal 2nd Person Masculine Singular";10/h6906;6906;we rob thee?
 Mal;Malachie;3;8;DBY90;en;mot_ajoute;;;;[In]
 Mal;Malachie;3;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h4643;4643;tithes
 Mal;Malachie;3;8;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";12/h8641;8641;and heave-offerings.
@@ -733,7 +741,9 @@ Mal;Malachie;3;9;DBY90;en;texte_brut;;;;this
 Mal;Malachie;3;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h3605;3605;whole
 Mal;Malachie;3;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h1471;1471;nation.
 Mal;Malachie;3;10;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Plural";1/h0935;935;Bring
-Mal;Malachie;3;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h4643;4643;the whole tithe
+Mal;Malachie;3;10;DBY90;en;texte_brut;;;;the
+Mal;Malachie;3;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;whole
+Mal;Malachie;3;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h4643;4643;tithe
 Mal;Malachie;3;10;DBY90;en;reference;Preposition;4/h0413;413;into
 Mal;Malachie;3;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h0214;214, 1004;the treasure-house,
 Mal;Malachie;3;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Jussive 3rd Person Masculine Singular";6/h1961;1961;that there may be
@@ -761,8 +771,7 @@ Mal;Malachie;3;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Abso
 Mal;Malachie;3;10;DBY90;en;reference;Preposition;22/h5704;5704;till
 Mal;Malachie;3;10;DBY90;en;texte_brut;;;;there
 Mal;Malachie;3;10;DBY90;en;texte_brut;;;;be
-Mal;Malachie;3;10;DBY90;en;texte_brut;;;;no place
-Mal;Malachie;3;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";24/h1767;1767;for
+Mal;Malachie;3;10;DBY90;en;texte_brut;;;;no place for
 Mal;Malachie;3;10;DBY90;en;texte_brut;;;;it.
 Mal;Malachie;3;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) First Person Common Singular";1/h1605;1605;And I will rebuke
 Mal;Malachie;3;11;DBY90;en;texte_brut;;;;the devourer
@@ -809,7 +818,9 @@ Mal;Malachie;3;13;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3068;3068;"Je
 Mal;Malachie;3;13;DBY90;en;texte_brut;;;;but
 Mal;Malachie;3;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";6/h0559;559;ye say,
 Mal;Malachie;3;13;DBY90;en;reference;"Particle ; Particle: Interrogative";7/h4100;4100;What
-Mal;Malachie;3;13;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) First Person Common Plural";8/h1696;1696;have we been speaking
+Mal;Malachie;3;13;DBY90;en;texte_brut;;;;have we
+Mal;Malachie;3;13;DBY90;en;texte_brut;;;;been
+Mal;Malachie;3;13;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) First Person Common Plural";8/h1696;1696;speaking
 Mal;Malachie;3;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";9/h5921;5921;against thee?
 Mal;Malachie;3;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Plural";1/h0559;559;Ye say,
 Mal;Malachie;3;14;DBY90;en;texte_brut;;;;It
@@ -870,8 +881,7 @@ Mal;Malachie;3;16;DBY90;en;reference;"Noun ; Noun: Proper Name";16/h3068;3068;Je
 Mal;Malachie;3;16;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Participle Active Masculine Plural Construct";17/h2803;2803;and that thought
 Mal;Malachie;3;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";18/h8034;8034;upon his name.
 Mal;Malachie;3;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Common Plural";1/h1961;1961;And they shall be
-Mal;Malachie;3;17;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";2/h0589;589;unto me
-Mal;Malachie;3;17;DBY90;en;texte_brut;;;;a peculiar
+Mal;Malachie;3;17;DBY90;en;texte_brut;;;;unto me a peculiar
 Mal;Malachie;3;17;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";10/h5459;5459;treasure,
 Mal;Malachie;3;17;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h0559;559;saith
 Mal;Malachie;3;17;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;Jehovah
@@ -910,7 +920,7 @@ Mal;Malachie;4;1;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun
 Mal;Malachie;4;1;DBY90;en;texte_brut;;;;and
 Mal;Malachie;4;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";8/h3605;3605;all
 Mal;Malachie;4;1;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";9/h2086;2086;the proud
-Mal;Malachie;4;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";10/h3605;3605;and all
+Mal;Malachie;4;1;DBY90;en;texte_brut;;;;and all
 Mal;Malachie;4;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Construct";11/h6213;6213;that work
 Mal;Malachie;4;1;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";12/h7564;7564;wickedness
 Mal;Malachie;4;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Common Plural";7/h1961;1961;shall be
@@ -942,7 +952,9 @@ Mal;Malachie;4;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential P
 Mal;Malachie;4;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";6/h4832;4832;with healing
 Mal;Malachie;4;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Dual Construct ; Suffix: Pronominal 3rd Person Feminine Singular";7/h3671;3671;"in his wings;"
 Mal;Malachie;4;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";8/h3318;3318;and ye shall go forth
-Mal;Malachie;4;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";9/h6335;6335;and leap like fatted
+Mal;Malachie;4;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";9/h6335;6335;and leap
+Mal;Malachie;4;2;DBY90;en;texte_brut;;;;like
+Mal;Malachie;4;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h4770;4770;fatted
 Mal;Malachie;4;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";10/h5695;5695;calves.
 Mal;Malachie;4;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Masculine Plural";1/h6072;6072;And ye shall tread down
 Mal;Malachie;4;3;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";2/h7563;7563;"the wicked;"

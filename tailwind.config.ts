@@ -23,6 +23,7 @@ export default {
         serif: ["Arial", "Helvetica", "sans-serif"],
         cambria: ["Cambria", "Caladea", "Georgia", "serif"],
         hebrew: ["Frank Ruhl Libre", "SBL Hebrew", "Ezra SIL", "Times New Roman", "serif"],
+        copperplate: ["Copperplate Gothic Bold", "Copperplate Gothic", "Copperplate", "serif"],
       },
       colors: {
         border: "hsl(var(--border))",

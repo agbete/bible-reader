@@ -39,11 +39,9 @@ Hos;Osée;1;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Pl
 Hos;Osée;1;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";14/h2183;2183;"of whoredoms;"
 Hos;Osée;1;2;DBY90;en;reference;Conjunction;15/h3588;3588;for
 Hos;Osée;1;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";18/h0776;776;the land
-Hos;Osée;1;2;DBY90;en;texte_brut;;;;is entirely given up
-Hos;Osée;1;2;DBY90;en;texte_brut;;;;to
+Hos;Osée;1;2;DBY90;en;texte_brut;;;;is entirely given up to
 Hos;Osée;1;2;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";17/h2181;2181;whoredom,
-Hos;Osée;1;2;DBY90;en;texte_brut;;;;away
-Hos;Osée;1;2;DBY90;en;reference;Preposition;19/h0310;310;from
+Hos;Osée;1;2;DBY90;en;reference;Preposition;19/h0310;310;away from
 Hos;Osée;1;2;DBY90;en;reference;"Noun ; Noun: Proper Name";20/h3068;3068;Jehovah.
 Hos;Osée;1;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h3212;3212;And he went
 Hos;Osée;1;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";2/h3947;3947;and took
@@ -103,7 +101,9 @@ Hos;Osée;1;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constru
 Hos;Osée;1;6;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3478;3478;of Israel,
 Hos;Osée;1;6;DBY90;en;texte_brut;;;;so
 Hos;Osée;1;6;DBY90;en;reference;Conjunction;16/h3588;3588;that
-Hos;Osée;1;6;DBY90;en;texte_brut;;;;I should pardon
+Hos;Osée;1;6;DBY90;en;texte_brut;;;;I
+Hos;Osée;1;6;DBY90;en;texte_brut;;;;should
+Hos;Osée;1;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";18/h5375;5375;pardon
 Hos;Osée;1;6;DBY90;en;texte_brut;;;;them.
 Hos;Osée;1;7;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";1/h0853;853;But
 Hos;Osée;1;7;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) First Person Common Singular";4/h7355;7355;I will have mercy
@@ -433,7 +433,9 @@ Hos;Osée;2;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constr
 Hos;Osée;2;16;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3068;3068;Jehovah,
 Hos;Osée;2;16;DBY90;en;mot_ajoute;;;;[that]
 Hos;Osée;2;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Feminine Singular";6/h7121;7121;thou shalt call
-Hos;Osée;2;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";7/h0376;376;me, My husband,
+Hos;Osée;2;16;DBY90;en;texte_brut;;;;me,
+Hos;Osée;2;16;DBY90;en;texte_brut;;;;My
+Hos;Osée;2;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";7/h0376;376;husband,
 Hos;Osée;2;16;DBY90;en;texte_brut;;;;and
 Hos;Osée;2;16;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Feminine Singular";9/h7121;7121;shalt call
 Hos;Osée;2;16;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";10/h0589;589;me
@@ -556,7 +558,9 @@ Hos;Osée;3;2;DBY90;en;texte_brut;;;;to me
 Hos;Osée;3;2;DBY90;en;reference;"Adjective ; Preposition: Definite Article ; Adjective: Cardinal Number Masculine Singular Absolute";2/h2568;2568, 6240;for fifteen
 Hos;Osée;3;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h3701;3701;silver
 Hos;Osée;3;2;DBY90;en;mot_ajoute;;;;[pieces],
-Hos;Osée;3;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";4/h2563;2563;and for a homer
+Hos;Osée;3;2;DBY90;en;texte_brut;;;;and for
+Hos;Osée;3;2;DBY90;en;texte_brut;;;;a
+Hos;Osée;3;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";4/h2563;2563;homer
 Hos;Osée;3;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";5/h8184;8184;of barley,
 Hos;Osée;3;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";6/h3963;3963;and a half-homer
 Hos;Osée;3;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";7/h8184;8184;of barley.
@@ -606,16 +610,18 @@ Hos;Osée;3;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person
 Hos;Osée;3;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential Perfect (weqatal) 3rd Person Common Plural";5/h1245;1245;and seek
 Hos;Osée;3;5;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;Jehovah
 Hos;Osée;3;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h0430;430;their God,
-Hos;Osée;3;5;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";8/h0853;853;and
+Hos;Osée;3;5;DBY90;en;texte_brut;;;;and
 Hos;Osée;3;5;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h1732;1732;David
 Hos;Osée;3;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";10/h4428;4428;"their king;"
-Hos;Osée;3;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Common Plural";11/h6342;6342;and shall turn with fear
-Hos;Osée;3;5;DBY90;en;texte_brut;;;;toward
+Hos;Osée;3;5;DBY90;en;texte_brut;;;;and shall
+Hos;Osée;3;5;DBY90;en;texte_brut;;;;turn
+Hos;Osée;3;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Common Plural";11/h6342;6342;with fear
+Hos;Osée;3;5;DBY90;en;reference;"Particle ; Conjunction ; Particle: Direct Object Marker";8/h0853;853;toward
 Hos;Osée;3;5;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h3068;3068;Jehovah
-Hos;Osée;3;5;DBY90;en;reference;"Preposition ; Conjunction";13/h0413;413;and
-Hos;Osée;3;5;DBY90;en;texte_brut;;;;toward
+Hos;Osée;3;5;DBY90;en;reference;"Preposition ; Conjunction";13/h0413;413;and toward
 Hos;Osée;3;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";14/h2898;2898;his goodness,
-Hos;Osée;3;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";15/h0319;319;at the end of
+Hos;Osée;3;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";15/h0319;319;at the end
+Hos;Osée;3;5;DBY90;en;texte_brut;;;;of
 Hos;Osée;3;5;DBY90;en;texte_brut;;;;the
 Hos;Osée;3;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";16/h3117;3117;days.
 Hos;Osée;4;1;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";1/h8085;8085;Hear
@@ -648,8 +654,7 @@ Hos;Osée;4;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Co
 Hos;Osée;4;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";7/h1818;1818;and blood
 Hos;Osée;4;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";9/h5060;5060;toucheth
 Hos;Osée;4;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";8/h1818;1818;blood.
-Hos;Osée;4;3;DBY90;en;reference;Preposition;1/h5921;5921, 3651;For
-Hos;Osée;4;3;DBY90;en;texte_brut;;;;this
+Hos;Osée;4;3;DBY90;en;texte_brut;;;;For this
 Hos;Osée;4;3;DBY90;en;texte_brut;;;;shall
 Hos;Osée;4;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";3/h0776;776;the land
 Hos;Osée;4;3;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";2/h0056;56;mourn,
@@ -872,7 +877,9 @@ Hos;Osée;4;18;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person M
 Hos;Osée;4;18;DBY90;en;texte_brut;;;;they
 Hos;Osée;4;18;DBY90;en;texte_brut;;;;give themselves up
 Hos;Osée;4;18;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";4/h2181;2181;"to whoredom;"
-Hos;Osée;4;18;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";8/h4043;4043;her great men passionately
+Hos;Osée;4;18;DBY90;en;texte_brut;;;;her
+Hos;Osée;4;18;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Absolute";3/h2181;2181;great
+Hos;Osée;4;18;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";8/h4043;4043;men passionately
 Hos;Osée;4;18;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";6/h0157;157;love
 Hos;Osée;4;18;DBY90;en;mot_ajoute;;;;[their]
 Hos;Osée;4;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h7036;7036;shame.
@@ -909,9 +916,7 @@ Hos;Osée;5;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Feminine S
 Hos;Osée;5;1;DBY90;en;reference;Preposition;18/h5921;5921;upon
 Hos;Osée;5;1;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h8396;8396;Tabor.
 Hos;Osée;5;2;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";1/h7819;7819;And
-Hos;Osée;5;2;DBY90;en;texte_brut;;;;they have plunged themselves in the corruption of apostasy, but
-Hos;Osée;5;2;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";4/h0589;589;I
-Hos;Osée;5;2;DBY90;en;texte_brut;;;;will be
+Hos;Osée;5;2;DBY90;en;texte_brut;;;;they have plunged themselves in the corruption of apostasy, but I will be
 Hos;Osée;5;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h4148;4148;a chastiser
 Hos;Osée;5;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";6/h3605;3605;of them all.
 Hos;Osée;5;3;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";1/h0589;589;I
@@ -978,8 +983,7 @@ Hos;Osée;5;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plu
 Hos;Osée;5;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";4/h1121;1121;children:
 Hos;Osée;5;7;DBY90;en;reference;Adverb;7/h6258;6258;now
 Hos;Osée;5;7;DBY90;en;texte_brut;;;;shall
-Hos;Osée;5;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h2320;2320;the new
-Hos;Osée;5;7;DBY90;en;texte_brut;;;;moon
+Hos;Osée;5;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h2320;2320;the new moon
 Hos;Osée;5;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";8/h0398;398;devour them,
 Hos;Osée;5;7;DBY90;en;reference;Preposition;10/h0854;854;with
 Hos;Osée;5;7;DBY90;en;texte_brut;;;;their allotted possessions.
@@ -1007,7 +1011,8 @@ Hos;Osée;5;9;DBY90;en;texte_brut;;;;is
 Hos;Osée;5;9;DBY90;en;reference;"Verb ; Verb: Niphal Participle Active Feminine Singular Absolute";9/h0539;539;sure.
 Hos;Osée;5;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h8269;8269;The princes
 Hos;Osée;5;10;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3063;3063;of Judah
-Hos;Osée;5;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";1/h1961;1961;are become
+Hos;Osée;5;10;DBY90;en;texte_brut;;;;are
+Hos;Osée;5;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";1/h1961;1961;become
 Hos;Osée;5;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Participle Active Masculine Plural Construct";4/h5253;5253;like them that remove
 Hos;Osée;5;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h1366;1366;the landmark:
 Hos;Osée;5;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";7/h8210;8210;I will pour out
@@ -1068,7 +1073,8 @@ Hos;Osée;5;14;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Comm
 Hos;Osée;5;14;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";9/h0589;589;I
 Hos;Osée;5;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";10/h2963;2963;will tear
 Hos;Osée;5;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";11/h3212;3212;"and go away;"
-Hos;Osée;5;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";12/h5375;5375;I will carry off,
+Hos;Osée;5;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";12/h5375;5375;I will carry
+Hos;Osée;5;14;DBY90;en;texte_brut;;;;off,
 Hos;Osée;5;14;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";13/h0369;369;and there shall be none
 Hos;Osée;5;14;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";14/h5337;5337;to deliver.
 Hos;Osée;5;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";1/h3212;3212;I will go
@@ -1077,8 +1083,7 @@ Hos;Osée;5;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Per
 Hos;Osée;5;15;DBY90;en;reference;Preposition;3/h0413;413;to
 Hos;Osée;5;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";4/h4725;4725;my place,
 Hos;Osée;5;15;DBY90;en;reference;Preposition;5/h5704;5704;till
-Hos;Osée;5;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";6/h0816;816;they acknowledge their
-Hos;Osée;5;15;DBY90;en;texte_brut;;;;trespass,
+Hos;Osée;5;15;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";6/h0816;816;they acknowledge their trespass,
 Hos;Osée;5;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Perfect (qatal) 3rd Person Common Plural";7/h1245;1245;and seek
 Hos;Osée;5;15;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal First Person Common Singular";8/h6440;6440;my face:
 Hos;Osée;5;15;DBY90;en;texte_brut;;;;in
@@ -1209,7 +1214,7 @@ Hos;Osée;6;11;DBY90;en;texte_brut;;;;for thee,
 Hos;Osée;6;11;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3063;3063;Judah,
 Hos;Osée;6;11;DBY90;en;texte_brut;;;;is a
 Hos;Osée;6;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h7105;7105;harvest
-Hos;Osée;6;11;DBY90;en;texte_brut;;;;appointed,
+Hos;Osée;6;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h7896;7896;appointed,
 Hos;Osée;6;11;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal First Person Common Singular";5/h7725;7725;when I shall turn again
 Hos;Osée;6;11;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";6/h7622;7622;the captivity
 Hos;Osée;6;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";7/h5971;5971;of my people.
@@ -1275,7 +1280,7 @@ Hos;Osée;7;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute"
 Hos;Osée;7;5;DBY90;en;texte_brut;;;;made
 Hos;Osée;7;5;DBY90;en;texte_brut;;;;themselves
 Hos;Osée;7;5;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";3/h2470;2470;sick
-Hos;Osée;7;5;DBY90;en;texte_brut;;;;with the heat
+Hos;Osée;7;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";5/h2534;2534;with the heat
 Hos;Osée;7;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";6/h3196;3196;of wine:
 Hos;Osée;7;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";7/h4900;4900;he stretched out
 Hos;Osée;7;5;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";8/h3027;3027;his hand
@@ -1334,7 +1339,7 @@ Hos;Osée;7;9;DBY90;en;reference;"Particle ; Particle: Affirmation";7/h1571;1571
 Hos;Osée;7;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h7872;7872;gray hairs
 Hos;Osée;7;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";9/h2236;2236;are here and there
 Hos;Osée;7;9;DBY90;en;texte_brut;;;;upon him,
-Hos;Osée;7;9;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Singular";10/h1931;1931;and he
+Hos;Osée;7;9;DBY90;en;texte_brut;;;;and he
 Hos;Osée;7;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";12/h3045;3045;knoweth
 Hos;Osée;7;9;DBY90;en;mot_ajoute;;;;[it]
 Hos;Osée;7;9;DBY90;en;reference;"Particle ; Particle: Negative";11/h3808;3808;not.
@@ -1356,8 +1361,7 @@ Hos;Osée;7;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine S
 Hos;Osée;7;10;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Singular";13/h2063;2063;this.
 Hos;Osée;7;11;DBY90;en;texte_brut;;;;And
 Hos;Osée;7;11;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h0669;669;Ephraim
-Hos;Osée;7;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;is
-Hos;Osée;7;11;DBY90;en;texte_brut;;;;become
+Hos;Osée;7;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;is become
 Hos;Osée;7;11;DBY90;en;texte_brut;;;;like a
 Hos;Osée;7;11;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Feminine Singular Absolute";4/h6601;6601;silly
 Hos;Osée;7;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";3/h3123;3123;dove
@@ -1371,12 +1375,12 @@ Hos;Osée;7;12;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";
 Hos;Osée;7;12;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";2/h3212;3212;they go,
 Hos;Osée;7;12;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";3/h6566;6566;I will spread
 Hos;Osée;7;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";5/h7568;7568;my net
-Hos;Osée;7;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";4/h5921;5921;"upon them;"
+Hos;Osée;7;12;DBY90;en;texte_brut;;;;"upon them;"
 Hos;Osée;7;12;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";8/h3381;3381;I will bring them down
 Hos;Osée;7;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";6/h5775;5775;as the fowl
 Hos;Osée;7;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";7/h8064;8064;"of the heavens;"
 Hos;Osée;7;12;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";9/h3256;3256;I will chastise them,
-Hos;Osée;7;12;DBY90;en;texte_brut;;;;according
+Hos;Osée;7;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";4/h5921;5921;according
 Hos;Osée;7;12;DBY90;en;texte_brut;;;;as
 Hos;Osée;7;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";11/h5712;5712;their assembly
 Hos;Osée;7;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";10/h8088;8088;hath heard.
@@ -1390,11 +1394,9 @@ Hos;Osée;7;13;DBY90;en;texte_brut;;;;unto them!
 Hos;Osée;7;13;DBY90;en;reference;Conjunction;6/h3588;3588;for
 Hos;Osée;7;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";7/h6586;6586;they have transgressed
 Hos;Osée;7;13;DBY90;en;texte_brut;;;;against me.
-Hos;Osée;7;13;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";8/h0595;595;And I
-Hos;Osée;7;13;DBY90;en;texte_brut;;;;would
+Hos;Osée;7;13;DBY90;en;texte_brut;;;;And I would
 Hos;Osée;7;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";9/h6299;6299;"redeem them;"
-Hos;Osée;7;13;DBY90;en;texte_brut;;;;but
-Hos;Osée;7;13;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 3rd Person Masculine Plural";10/h1992;1992;they
+Hos;Osée;7;13;DBY90;en;texte_brut;;;;but they
 Hos;Osée;7;13;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Common Plural";11/h1696;1696;speak
 Hos;Osée;7;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";13/h3577;3577;lies
 Hos;Osée;7;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";12/h5921;5921;against me.
@@ -1417,10 +1419,7 @@ Hos;Osée;7;14;DBY90;en;texte_brut;;;;have
 Hos;Osée;7;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";13/h5493;5493;turned aside
 Hos;Osée;7;14;DBY90;en;texte_brut;;;;from
 Hos;Osée;7;14;DBY90;en;texte_brut;;;;me.
-Hos;Osée;7;15;DBY90;en;texte_brut;;;;I
-Hos;Osée;7;15;DBY90;en;texte_brut;;;;have indeed trained,
-Hos;Osée;7;15;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";1/h0589;589;I
-Hos;Osée;7;15;DBY90;en;texte_brut;;;;have
+Hos;Osée;7;15;DBY90;en;texte_brut;;;;I have indeed trained, I have
 Hos;Osée;7;15;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) First Person Common Singular";3/h2388;2388;strengthened
 Hos;Osée;7;15;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h2220;2220;their arms,
 Hos;Osée;7;15;DBY90;en;texte_brut;;;;but
@@ -1504,9 +1503,7 @@ Hos;Osée;8;5;DBY90;en;reference;Preposition;6/h5704;5704;long
 Hos;Osée;8;5;DBY90;en;texte_brut;;;;will
 Hos;Osée;8;5;DBY90;en;texte_brut;;;;they
 Hos;Osée;8;5;DBY90;en;texte_brut;;;;be
-Hos;Osée;8;5;DBY90;en;texte_brut;;;;incapable
-Hos;Osée;8;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h5356;5356;of
-Hos;Osée;8;5;DBY90;en;texte_brut;;;;purity?
+Hos;Osée;8;5;DBY90;en;texte_brut;;;;incapable of purity?
 Hos;Osée;8;6;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Hos;Osée;8;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";2/h3478;3478;from Israel
 Hos;Osée;8;6;DBY90;en;texte_brut;;;;is
@@ -1545,7 +1542,8 @@ Hos;Osée;8;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person
 Hos;Osée;8;8;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3478;3478;Israel
 Hos;Osée;8;8;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) 3rd Person Masculine Singular";1/h1104;1104;is swallowed up:
 Hos;Osée;8;8;DBY90;en;reference;Adverb;3/h6258;6258;now
-Hos;Osée;8;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h1961;1961;are they become
+Hos;Osée;8;8;DBY90;en;texte_brut;;;;are
+Hos;Osée;8;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";4/h1961;1961;they become
 Hos;Osée;8;8;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";5/h1471;1471;among the nations
 Hos;Osée;8;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";6/h3627;3627;as a vessel
 Hos;Osée;8;8;DBY90;en;texte_brut;;;;wherein
@@ -1564,7 +1562,7 @@ Hos;Osée;8;9;DBY90;en;texte_brut;;;;by himself:
 Hos;Osée;8;9;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h0669;669;Ephraim
 Hos;Osée;8;9;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Common Plural";8/h8566;8566;hath hired
 Hos;Osée;8;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";9/h0158;158;lovers.
-Hos;Osée;8;10;DBY90;en;texte_brut;;;;Although
+Hos;Osée;8;10;DBY90;en;reference;Conjunction;2/h3588;3588;Although
 Hos;Osée;8;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";3/h8566;8566;they hire
 Hos;Osée;8;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";4/h1471;1471;among the nations,
 Hos;Osée;8;10;DBY90;en;reference;Adverb;5/h6258;6258;now
@@ -1602,7 +1600,10 @@ Hos;Osée;8;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construc
 Hos;Osée;8;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h0398;398;and eat
 Hos;Osée;8;13;DBY90;en;texte_brut;;;;"it;"
 Hos;Osée;8;13;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;Jehovah
-Hos;Osée;8;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";8/h7521;7521;hath no delight in them.
+Hos;Osée;8;13;DBY90;en;texte_brut;;;;hath no
+Hos;Osée;8;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";8/h7521;7521;delight
+Hos;Osée;8;13;DBY90;en;texte_brut;;;;in
+Hos;Osée;8;13;DBY90;en;texte_brut;;;;them.
 Hos;Osée;8;13;DBY90;en;reference;Adverb;9/h6258;6258;Now
 Hos;Osée;8;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";10/h2142;2142;will he remember
 Hos;Osée;8;13;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";11/h5771;5771;their iniquity,
@@ -1699,7 +1700,8 @@ Hos;Osée;9;5;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h4100;41
 Hos;Osée;9;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";2/h6213;6213;will ye do
 Hos;Osée;9;5;DBY90;en;texte_brut;;;;in the
 Hos;Osée;9;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h3117;3117;day
-Hos;Osée;9;5;DBY90;en;texte_brut;;;;of assembly,
+Hos;Osée;9;5;DBY90;en;texte_brut;;;;of
+Hos;Osée;9;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h4150;4150;assembly,
 Hos;Osée;9;5;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Construct";5/h3117;3117;and in the day
 Hos;Osée;9;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h2282;2282;of the feast
 Hos;Osée;9;5;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3068;3068;of Jehovah?
@@ -1751,7 +1753,9 @@ Hos;Osée;9;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct
 Hos;Osée;9;8;DBY90;en;mot_ajoute;;;;[nay]
 Hos;Osée;9;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h5030;5030;the prophet
 Hos;Osée;9;8;DBY90;en;texte_brut;;;;is
-Hos;Osée;9;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h6341;6341;a fowler's snare
+Hos;Osée;9;8;DBY90;en;texte_brut;;;;a
+Hos;Osée;9;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h3352;3352;fowler's
+Hos;Osée;9;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";6/h6341;6341;snare
 Hos;Osée;9;8;DBY90;en;reference;Preposition;8/h5921;5921;on
 Hos;Osée;9;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h3605;3605;all
 Hos;Osée;9;8;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h1870;1870;his ways,
@@ -1772,21 +1776,26 @@ Hos;Osée;9;10;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3478;3478;Israel
 Hos;Osée;9;10;DBY90;en;texte_brut;;;;as
 Hos;Osée;9;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";1/h6025;6025;grapes
 Hos;Osée;9;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";2/h4057;4057;"in the wilderness;"
-Hos;Osée;9;10;DBY90;en;texte_brut;;;;as first-ripe fruit on the
+Hos;Osée;9;10;DBY90;en;texte_brut;;;;as first-ripe
+Hos;Osée;9;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";5/h1063;1063;fruit
+Hos;Osée;9;10;DBY90;en;texte_brut;;;;on the
 Hos;Osée;9;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";6/h8384;8384;fig-tree,
 Hos;Osée;9;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";8/h7200;7200;I saw
 Hos;Osée;9;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Plural";9/h0001;1;your fathers
-Hos;Osée;9;10;DBY90;en;texte_brut;;;;at the
+Hos;Osée;9;10;DBY90;en;texte_brut;;;;at
+Hos;Osée;9;10;DBY90;en;texte_brut;;;;the
 Hos;Osée;9;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";7/h7225;7225;beginning:
-Hos;Osée;9;10;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";10/h1992;1992;they
+Hos;Osée;9;10;DBY90;en;texte_brut;;;;they
 Hos;Osée;9;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";11/h0935;935;went
 Hos;Osée;9;10;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h1187;1187, 1187;to Baal-Peor,
 Hos;Osée;9;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";13/h5144;5144;and separated themselves
 Hos;Osée;9;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";14/h1322;1322;unto that shame,
-Hos;Osée;9;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";15/h1961;1961;and
-Hos;Osée;9;10;DBY90;en;texte_brut;;;;became
+Hos;Osée;9;10;DBY90;en;texte_brut;;;;and
+Hos;Osée;9;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";15/h1961;1961;became
 Hos;Osée;9;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";16/h8251;8251;abominations
-Hos;Osée;9;10;DBY90;en;texte_brut;;;;like their lover.
+Hos;Osée;9;10;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Plural";10/h1992;1992;like
+Hos;Osée;9;10;DBY90;en;texte_brut;;;;their
+Hos;Osée;9;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";17/h0157;157;lover.
 Hos;Osée;9;11;DBY90;en;texte_brut;;;;As for
 Hos;Osée;9;11;DBY90;en;reference;"Noun ; Noun: Proper Name";1/h0669;669;Ephraim,
 Hos;Osée;9;11;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h3519;3519;their glory
@@ -1799,15 +1808,14 @@ Hos;Osée;9;11;DBY90;en;texte_brut;;;;no
 Hos;Osée;9;11;DBY90;en;texte_brut;;;;pregnancy,
 Hos;Osée;9;11;DBY90;en;texte_brut;;;;no
 Hos;Osée;9;11;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Masculine Singular Absolute";7/h2032;2032;conception!
-Hos;Osée;9;12;DBY90;en;reference;Conjunction;1/h0518;518, 3588;For
-Hos;Osée;9;12;DBY90;en;texte_brut;;;;even should
+Hos;Osée;9;12;DBY90;en;texte_brut;;;;For even should
 Hos;Osée;9;12;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural";2/h1431;1431;they bring up
 Hos;Osée;9;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h1121;1121;their children,
 Hos;Osée;9;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential Perfect (weqatal) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";4/h7921;7921;yet will I bereave them,
 Hos;Osée;9;12;DBY90;en;mot_ajoute;;;;[that]
 Hos;Osée;9;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";5/h0120;120;not a man
 Hos;Osée;9;12;DBY90;en;mot_ajoute;;;;[remain]:
-Hos;Osée;9;12;DBY90;en;reference;Conjunction;6/h3588;3588;for
+Hos;Osée;9;12;DBY90;en;texte_brut;;;;for
 Hos;Osée;9;12;DBY90;en;reference;"Particle ; Particle: Interjection";8/h0188;188;woe
 Hos;Osée;9;12;DBY90;en;reference;Adverb;7/h1571;1571;also
 Hos;Osée;9;12;DBY90;en;texte_brut;;;;to them
@@ -1827,7 +1835,7 @@ Hos;Osée;9;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";7/h06
 Hos;Osée;9;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";8/h3318;3318;shall bring forth
 Hos;Osée;9;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";11/h1121;1121;his children
 Hos;Osée;9;13;DBY90;en;reference;Preposition;9/h0413;413;to
-Hos;Osée;9;13;DBY90;en;texte_brut;;;;the slayer.
+Hos;Osée;9;13;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";10/h2026;2026;the slayer.
 Hos;Osée;9;14;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";1/h5414;5414;Give
 Hos;Osée;9;14;DBY90;en;texte_brut;;;;them,
 Hos;Osée;9;14;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;Jehovah–
@@ -1910,7 +1918,9 @@ Hos;Osée;10;2;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Mascul
 Hos;Osée;10;2;DBY90;en;texte_brut;;;;will
 Hos;Osée;10;2;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";6/h6202;6202;break down
 Hos;Osée;10;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h4196;4196;their altars,
-Hos;Osée;10;2;DBY90;en;reference;"Verb ; Verb: Poel Imperfect (yiqtol) 3rd Person Masculine Singular";8/h7703;7703;he will destroy
+Hos;Osée;10;2;DBY90;en;texte_brut;;;;he
+Hos;Osée;10;2;DBY90;en;texte_brut;;;;will
+Hos;Osée;10;2;DBY90;en;reference;"Verb ; Verb: Poel Imperfect (yiqtol) 3rd Person Masculine Singular";8/h7703;7703;destroy
 Hos;Osée;10;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";9/h4676;4676;their statues.
 Hos;Osée;10;3;DBY90;en;reference;Conjunction;1/h3588;3588;For
 Hos;Osée;10;3;DBY90;en;reference;Adverb;2/h6258;6258;now
@@ -1937,8 +1947,7 @@ Hos;Osée;10;4;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";3/h0422
 Hos;Osée;10;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h7723;7723;falsely
 Hos;Osée;10;4;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";5/h3772;3772;in making
 Hos;Osée;10;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";6/h1285;1285;"a covenant;"
-Hos;Osée;10;4;DBY90;en;texte_brut;;;;therefore
-Hos;Osée;10;4;DBY90;en;texte_brut;;;;shall
+Hos;Osée;10;4;DBY90;en;texte_brut;;;;therefore shall
 Hos;Osée;10;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h4941;4941;judgment
 Hos;Osée;10;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";7/h6524;6524;spring up
 Hos;Osée;10;4;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";8/h7219;7219;as hemlock
@@ -1955,8 +1964,7 @@ Hos;Osée;10;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constr
 Hos;Osée;10;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";7/h0056;56;shall mourn
 Hos;Osée;10;5;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";8/h5921;5921;over it,
 Hos;Osée;10;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";10/h3649;3649;and the idolatrous priests thereof
-Hos;Osée;10;5;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";12/h1523;1523;shall
-Hos;Osée;10;5;DBY90;en;texte_brut;;;;tremble
+Hos;Osée;10;5;DBY90;en;texte_brut;;;;shall tremble
 Hos;Osée;10;5;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";11/h5921;5921;for it,
 Hos;Osée;10;5;DBY90;en;reference;Preposition;13/h5921;5921;for
 Hos;Osée;10;5;DBY90;en;texte_brut;;;;its
@@ -1964,7 +1972,7 @@ Hos;Osée;10;5;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ;
 Hos;Osée;10;5;DBY90;en;reference;Conjunction;15/h3588;3588;because
 Hos;Osée;10;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";16/h1540;1540;it is departed
 Hos;Osée;10;5;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";17/h4480;4480;from it.
-Hos;Osée;10;6;DBY90;en;texte_brut;;;;Yea,
+Hos;Osée;10;6;DBY90;en;reference;"Particle ; Particle: Affirmation";1/h1571;1571;Yea,
 Hos;Osée;10;6;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 3rd Person Masculine Singular";2/h0853;853;it
 Hos;Osée;10;6;DBY90;en;texte_brut;;;;shall be
 Hos;Osée;10;6;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";4/h2986;2986;carried
@@ -1986,7 +1994,8 @@ Hos;Osée;10;7;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h8111;8111;Samari
 Hos;Osée;10;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";3/h4428;4428;her king
 Hos;Osée;10;7;DBY90;en;reference;"Verb ; Verb: Niphal Participle Passive Masculine Singular Absolute";1/h1820;1820;is cut off
 Hos;Osée;10;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";4/h7110;7110;as chips upon the
-Hos;Osée;10;7;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";5/h6440;6440, 5921;face of
+Hos;Osée;10;7;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct";5/h6440;6440, 5921;face
+Hos;Osée;10;7;DBY90;en;texte_brut;;;;of
 Hos;Osée;10;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";6/h4325;4325;the waters.
 Hos;Osée;10;8;DBY90;en;texte_brut;;;;And
 Hos;Osée;10;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";2/h1116;1116;the high places
@@ -2064,7 +2073,8 @@ Hos;Osée;10;12;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Mascu
 Hos;Osée;10;12;DBY90;en;texte_brut;;;;to yourselves
 Hos;Osée;10;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Absolute";2/h6666;6666;in righteousness,
 Hos;Osée;10;12;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";3/h7114;7114;reap
-Hos;Osée;10;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h6310;6310;according to
+Hos;Osée;10;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h6310;6310;according
+Hos;Osée;10;12;DBY90;en;texte_brut;;;;to
 Hos;Osée;10;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h2617;2617;"mercy;"
 Hos;Osée;10;12;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";6/h5214;5214;break up
 Hos;Osée;10;12;DBY90;en;texte_brut;;;;your
@@ -2113,8 +2123,10 @@ Hos;Osée;10;15;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h1008;1008, 1008
 Hos;Osée;10;15;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";2/h6213;6213;do
 Hos;Osée;10;15;DBY90;en;texte_brut;;;;unto you
 Hos;Osée;10;15;DBY90;en;texte_brut;;;;because
-Hos;Osée;10;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";4/h6440;6440, 7451;of
-Hos;Osée;10;15;DBY90;en;texte_brut;;;;the wickedness of
+Hos;Osée;10;15;DBY90;en;texte_brut;;;;of
+Hos;Osée;10;15;DBY90;en;texte_brut;;;;the
+Hos;Osée;10;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";4/h6440;6440, 7451;wickedness
+Hos;Osée;10;15;DBY90;en;texte_brut;;;;of
 Hos;Osée;10;15;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Plural";5/h7451;7451;your wickedness:
 Hos;Osée;10;15;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";6/h7837;7837;at day-break
 Hos;Osée;10;15;DBY90;en;texte_brut;;;;shall
@@ -2148,8 +2160,8 @@ Hos;Osée;11;3;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal Fir
 Hos;Osée;11;3;DBY90;en;texte_brut;;;;it was that
 Hos;Osée;11;3;DBY90;en;texte_brut;;;;taught
 Hos;Osée;11;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h0669;669;Ephraim
-Hos;Osée;11;3;DBY90;en;reference;"Verb ; Verb: Tiphil Perfect (qatal) First Person Common Singular";2/h8637;8637;to walk,–
-Hos;Osée;11;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";4/h3947;3947;He took them
+Hos;Osée;11;3;DBY90;en;reference;"Verb ; Verb: Tiphil Perfect (qatal) First Person Common Singular";2/h8637;8637;to walk,– He
+Hos;Osée;11;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";4/h3947;3947;took them
 Hos;Osée;11;3;DBY90;en;reference;Preposition;5/h5921;5921;upon
 Hos;Osée;11;3;DBY90;en;reference;"Noun ; Noun: Common Both Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h2220;2220;his arms,–
 Hos;Osée;11;3;DBY90;en;texte_brut;;;;but
@@ -2247,8 +2259,7 @@ Hos;Osée;11;9;DBY90;en;texte_brut;;;;and
 Hos;Osée;11;9;DBY90;en;texte_brut;;;;I will
 Hos;Osée;11;9;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";16/h3808;3808;not
 Hos;Osée;11;9;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";17/h0935;935;come
-Hos;Osée;11;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";18/h5892;5892;in
-Hos;Osée;11;9;DBY90;en;texte_brut;;;;anger.
+Hos;Osée;11;9;DBY90;en;texte_brut;;;;in anger.
 Hos;Osée;11;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";3/h3212;3212;They shall walk
 Hos;Osée;11;10;DBY90;en;reference;Preposition;1/h0310;310;after
 Hos;Osée;11;10;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;"Jehovah;"
@@ -2267,8 +2278,11 @@ Hos;Osée;11;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h4
 Hos;Osée;11;11;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Absolute";4/h3123;3123;and as a dove
 Hos;Osée;11;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";5/h0776;776;out of the land
 Hos;Osée;11;11;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h0804;804;"of Assyria;"
-Hos;Osée;11;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";7/h3427;3427;and I will cause them
-Hos;Osée;11;11;DBY90;en;texte_brut;;;;to dwell
+Hos;Osée;11;11;DBY90;en;texte_brut;;;;and I will
+Hos;Osée;11;11;DBY90;en;texte_brut;;;;cause
+Hos;Osée;11;11;DBY90;en;texte_brut;;;;them
+Hos;Osée;11;11;DBY90;en;texte_brut;;;;to
+Hos;Osée;11;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential Perfect (weqatal) First Person Common Singular ; Suffix: Pronominal 3rd Person Masculine Plural";7/h3427;3427;dwell
 Hos;Osée;11;11;DBY90;en;reference;Preposition;8/h5921;5921;in
 Hos;Osée;11;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";9/h1004;1004;their houses,
 Hos;Osée;11;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h5002;5002;saith
@@ -2288,9 +2302,7 @@ Hos;Osée;11;12;DBY90;en;reference;Preposition;10/h5973;5973;with
 Hos;Osée;11;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h0410;410;God,
 Hos;Osée;11;12;DBY90;en;texte_brut;;;;and
 Hos;Osée;11;12;DBY90;en;reference;"Preposition ; Conjunction";12/h5973;5973;with
-Hos;Osée;11;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";13/h6918;6918;the holy
-Hos;Osée;11;12;DBY90;en;texte_brut;;;;things
-Hos;Osée;11;12;DBY90;en;texte_brut;;;;of
+Hos;Osée;11;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Absolute";13/h6918;6918;the holy things of
 Hos;Osée;11;12;DBY90;en;texte_brut;;;;truth.
 Hos;Osée;12;1;DBY90;en;reference;"Noun ; Noun: Proper Name";1/h0669;669;Ephraim
 Hos;Osée;12;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";2/h7462;7462;feedeth
@@ -2299,7 +2311,7 @@ Hos;Osée;12;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Act
 Hos;Osée;12;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h6921;6921;the east wind:
 Hos;Osée;12;1;DBY90;en;texte_brut;;;;all
 Hos;Osée;12;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h3117;3117, 3605;day
-Hos;Osée;12;1;DBY90;en;texte_brut;;;;long
+Hos;Osée;12;1;DBY90;en;reference;Preposition;11/h5973;5973;long
 Hos;Osée;12;1;DBY90;en;texte_brut;;;;he
 Hos;Osée;12;1;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";9/h7235;7235;multiplieth
 Hos;Osée;12;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h3577;3577;lies
@@ -2307,7 +2319,7 @@ Hos;Osée;12;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine S
 Hos;Osée;12;1;DBY90;en;texte_brut;;;;and
 Hos;Osée;12;1;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";13/h3772;3772;they make
 Hos;Osée;12;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";10/h1285;1285;a covenant
-Hos;Osée;12;1;DBY90;en;reference;Preposition;11/h5973;5973;with
+Hos;Osée;12;1;DBY90;en;texte_brut;;;;with
 Hos;Osée;12;1;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h0804;804;Assyria,
 Hos;Osée;12;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";14/h8081;8081;and oil
 Hos;Osée;12;1;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";16/h2986;2986;is carried
@@ -2352,9 +2364,9 @@ Hos;Osée;12;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Com
 Hos;Osée;12;5;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3068;3068;Jehovah
 Hos;Osée;12;5;DBY90;en;texte_brut;;;;is
 Hos;Osée;12;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";5/h2143;2143;his memorial.
-Hos;Osée;12;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";3/h7725;7725;And
+Hos;Osée;12;6;DBY90;en;texte_brut;;;;And
 Hos;Osée;12;6;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Singular";1/h0859;859;thou,
-Hos;Osée;12;6;DBY90;en;texte_brut;;;;return
+Hos;Osée;12;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Singular";3/h7725;7725;return
 Hos;Osée;12;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h0430;430;unto thy God:
 Hos;Osée;12;6;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";6/h8104;8104;keep
 Hos;Osée;12;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";4/h2617;2617;loving-kindness
@@ -2410,7 +2422,9 @@ Hos;Osée;12;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Hos;Osée;12;10;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal First Person Common Singular";4/h0595;595;and I
 Hos;Osée;12;10;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) First Person Common Singular";6/h7235;7235;have multiplied
 Hos;Osée;12;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h2377;2377;visions,
-Hos;Osée;12;10;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) First Person Common Singular";9/h1819;1819;and by means of the prophets have I used similitudes.
+Hos;Osée;12;10;DBY90;en;texte_brut;;;;and by means of the
+Hos;Osée;12;10;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";8/h5030;5030;prophets
+Hos;Osée;12;10;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) First Person Common Singular";9/h1819;1819;have I used similitudes.
 Hos;Osée;12;11;DBY90;en;texte_brut;;;;If
 Hos;Osée;12;11;DBY90;en;reference;"Noun ; Noun: Proper Name";1/h1568;1568;Gilead
 Hos;Osée;12;11;DBY90;en;texte_brut;;;;is
@@ -2453,8 +2467,7 @@ Hos;Osée;12;14;DBY90;en;texte_brut;;;;provoked
 Hos;Osée;12;14;DBY90;en;mot_ajoute;;;;[him]
 Hos;Osée;12;14;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";1/h3707;3707;to anger
 Hos;Osée;12;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";3/h8563;8563;"most bitterly;"
-Hos;Osée;12;14;DBY90;en;texte_brut;;;;and
-Hos;Osée;12;14;DBY90;en;texte_brut;;;;his
+Hos;Osée;12;14;DBY90;en;texte_brut;;;;and his
 Hos;Osée;12;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";9/h0136;136;Lord
 Hos;Osée;12;14;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";6/h5203;5203;shall leave
 Hos;Osée;12;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";4/h1818;1818;his blood
@@ -2468,7 +2481,8 @@ Hos;Osée;13;1;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolut
 Hos;Osée;13;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";4/h5375;5375;he exalted
 Hos;Osée;13;1;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";5/h1931;1931;himself
 Hos;Osée;13;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h3478;3478;in Israel:
-Hos;Osée;13;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h0816;816;but he trespassed through
+Hos;Osée;13;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";7/h0816;816;but he trespassed
+Hos;Osée;13;1;DBY90;en;texte_brut;;;;through
 Hos;Osée;13;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";8/h1168;1168;Baal,
 Hos;Osée;13;1;DBY90;en;texte_brut;;;;and
 Hos;Osée;13;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";9/h4191;4191;he died.
@@ -2542,7 +2556,7 @@ Hos;Osée;13;6;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constr
 Hos;Osée;13;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h7311;7311;was exalted:
 Hos;Osée;13;6;DBY90;en;reference;Preposition;6/h5921;5921, 3651;therefore
 Hos;Osée;13;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural ; Suffix: Pronominal First Person Common Singular";7/h7911;7911;have they forgotten me.
-Hos;Osée;13;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular";1/h1961;1961;And I will be
+Hos;Osée;13;7;DBY90;en;texte_brut;;;;And I will be
 Hos;Osée;13;7;DBY90;en;texte_brut;;;;unto them
 Hos;Osée;13;7;DBY90;en;reference;Preposition;2/h3644;3644;as
 Hos;Osée;13;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h7826;7826;"a lion;"
@@ -2567,21 +2581,23 @@ Hos;Osée;13;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Constru
 Hos;Osée;13;8;DBY90;en;texte_brut;;;;of the
 Hos;Osée;13;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h7704;7704;field
 Hos;Osée;13;8;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Feminine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";12/h1234;1234;shall tear them.
-Hos;Osée;13;9;DBY90;en;texte_brut;;;;It is thy destruction,
+Hos;Osée;13;9;DBY90;en;texte_brut;;;;It is thy
+Hos;Osée;13;9;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 2nd Person Masculine Singular";1/h7843;7843;destruction,
 Hos;Osée;13;9;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3478;3478;O Israel,
 Hos;Osée;13;9;DBY90;en;texte_brut;;;;that
 Hos;Osée;13;9;DBY90;en;mot_ajoute;;;;[thou art]
-Hos;Osée;13;9;DBY90;en;texte_brut;;;;against
+Hos;Osée;13;9;DBY90;en;reference;Conjunction;3/h3588;3588;against
 Hos;Osée;13;9;DBY90;en;texte_brut;;;;me,
 Hos;Osée;13;9;DBY90;en;texte_brut;;;;against
 Hos;Osée;13;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";4/h5828;5828;thy help.
-Hos;Osée;13;10;DBY90;en;texte_brut;;;;Where then is
+Hos;Osée;13;10;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;Where
+Hos;Osée;13;10;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h0165;165;then is
 Hos;Osée;13;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";2/h4428;4428;thy king,
 Hos;Osée;13;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 2nd Person Masculine Singular";4/h3467;3467;that he may save thee
 Hos;Osée;13;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";5/h3605;3605;in all
 Hos;Osée;13;10;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";6/h5892;5892;thy cities?
 Hos;Osée;13;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Participle Active Masculine Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";7/h8199;8199;and thy judges
-Hos;Osée;13;10;DBY90;en;reference;"Particle ; Particle: Relative";8/h0834;834;of whom
+Hos;Osée;13;10;DBY90;en;texte_brut;;;;of whom
 Hos;Osée;13;10;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Masculine Singular";9/h0559;559;thou saidst,
 Hos;Osée;13;10;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular ; Suffix: Paragogic He";10/h5414;5414;Give
 Hos;Osée;13;10;DBY90;en;texte_brut;;;;me
@@ -2610,13 +2626,14 @@ Hos;Osée;13;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Pers
 Hos;Osée;13;13;DBY90;en;texte_brut;;;;upon him:
 Hos;Osée;13;13;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";4/h1931;1931;he
 Hos;Osée;13;13;DBY90;en;texte_brut;;;;is
-Hos;Osée;13;13;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";6/h2450;2450, 3808;a
+Hos;Osée;13;13;DBY90;en;texte_brut;;;;a
 Hos;Osée;13;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h1121;1121;son
-Hos;Osée;13;13;DBY90;en;texte_brut;;;;"not wise;"
+Hos;Osée;13;13;DBY90;en;texte_brut;;;;not
+Hos;Osée;13;13;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";6/h2450;2450, 3808;"wise;"
 Hos;Osée;13;13;DBY90;en;reference;Conjunction;7/h3588;3588;for
-Hos;Osée;13;13;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";8/h6256;6256;at
+Hos;Osée;13;13;DBY90;en;texte_brut;;;;at
 Hos;Osée;13;13;DBY90;en;texte_brut;;;;the
-Hos;Osée;13;13;DBY90;en;texte_brut;;;;time
+Hos;Osée;13;13;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";8/h6256;6256;time
 Hos;Osée;13;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";11/h4866;4866;of the breaking forth
 Hos;Osée;13;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";12/h1121;1121;of children,
 Hos;Osée;13;13;DBY90;en;texte_brut;;;;he was not there.
@@ -2743,7 +2760,9 @@ Hos;Osée;14;6;DBY90;en;texte_brut;;;;and
 Hos;Osée;14;6;DBY90;en;texte_brut;;;;his
 Hos;Osée;14;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";6/h7381;7381;smell
 Hos;Osée;14;6;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Proper Name";7/h3844;3844;as Lebanon.
-Hos;Osée;14;7;DBY90;en;texte_brut;;;;They shall return and sit
+Hos;Osée;14;7;DBY90;en;texte_brut;;;;They shall
+Hos;Osée;14;7;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";1/h7725;7725;return
+Hos;Osée;14;7;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Construct";2/h3427;3427;and sit
 Hos;Osée;14;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";3/h6738;6738;"under his shadow;"
 Hos;Osée;14;7;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Plural";4/h2421;2421;they shall revive
 Hos;Osée;14;7;DBY90;en;mot_ajoute;;;;[as]

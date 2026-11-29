@@ -60,7 +60,7 @@
 2Tim;2 Timothée;1;4;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";1/g1971;1971;desiring
 2Tim;2 Timothée;1;4;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";3/g3708;3708;to see
 2Tim;2 Timothée;1;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Singular";2/g4571;4571;thee,
-2Tim;2 Timothée;1;4;DBY90;en;texte_brut;;;;remembering
+2Tim;2 Timothée;1;4;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Nominative ; Masculine ; Singular";4/g3415;3415;remembering
 2Tim;2 Timothée;1;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Singular";5/g4675;4675;thy
 2Tim;2 Timothée;1;4;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";6/g1144;1144;tears,
 2Tim;2 Timothée;1;4;DBY90;en;reference;Conjunction;7/g2443;2443;that
@@ -200,7 +200,7 @@
 2Tim;2 Timothée;1;10;DBY90;en;reference;Preposition;19/g1223;1223;by
 2Tim;2 Timothée;1;10;DBY90;en;reference;"Definite article ; Genitive ; Neuter ; Singular";20/g3588;3588;the
 2Tim;2 Timothée;1;10;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";21/g2098;2098;"glad tidings;"
-2Tim;2 Timothée;1;11;DBY90;en;reference;Preposition;1/g1519;1519, 3739;to which
+2Tim;2 Timothée;1;11;DBY90;en;texte_brut;;;;to which
 2Tim;2 Timothée;1;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Singular";3/g1473;1473;I
 2Tim;2 Timothée;1;11;DBY90;en;texte_brut;;;;have
 2Tim;2 Timothée;1;11;DBY90;en;texte_brut;;;;been
@@ -220,7 +220,7 @@
 2Tim;2 Timothée;1;12;DBY90;en;texte_brut;;;;I
 2Tim;2 Timothée;1;12;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";6/g3958;3958;suffer
 2Tim;2 Timothée;1;12;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Plural";5/g5023;5023;"these things;"
-2Tim;2 Timothée;1;12;DBY90;en;reference;Conjunction;7/g0235;235;but
+2Tim;2 Timothée;1;12;DBY90;en;texte_brut;;;;but
 2Tim;2 Timothée;1;12;DBY90;en;texte_brut;;;;I am
 2Tim;2 Timothée;1;12;DBY90;en;reference;Particle, Disjunctive Particle;8/g3756;3756;not
 2Tim;2 Timothée;1;12;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";9/g1870;1870;"ashamed;"
@@ -239,7 +239,7 @@
 2Tim;2 Timothée;1;12;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";24/g2250;2250;day
 2Tim;2 Timothée;1;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";20/g3450;3450;the deposit I
 2Tim;2 Timothée;1;12;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";19/g3866;3866;have entrusted to him.
-2Tim;2 Timothée;1;13;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Singular";2/g2192;2192;Have
+2Tim;2 Timothée;1;13;DBY90;en;texte_brut;;;;Have
 2Tim;2 Timothée;1;13;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";1/g5296;5296;an outline
 2Tim;2 Timothée;1;13;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Plural";3/g5198;5198;of sound
 2Tim;2 Timothée;1;13;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";4/g3056;3056;words,
@@ -293,7 +293,8 @@
 2Tim;2 Timothée;1;16;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";5/g3683;3683;of Onesiphorus,
 2Tim;2 Timothée;1;16;DBY90;en;reference;Conjunction;7/g3754;3754;for
 2Tim;2 Timothée;1;16;DBY90;en;texte_brut;;;;he
-2Tim;2 Timothée;1;16;DBY90;en;reference;Adverb;8/g4178;4178;has often
+2Tim;2 Timothée;1;16;DBY90;en;texte_brut;;;;has
+2Tim;2 Timothée;1;16;DBY90;en;reference;Adverb;8/g4178;4178;often
 2Tim;2 Timothée;1;16;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";10/g0404;404;refreshed
 2Tim;2 Timothée;1;16;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Singular";9/g3165;3165;me,
 2Tim;2 Timothée;1;16;DBY90;en;reference;Conjunction;11/g2532;2532;and
@@ -328,8 +329,8 @@
 2Tim;2 Timothée;1;18;DBY90;en;reference;"Demonstrative Pronoun ; Dative ; Feminine ; Singular";10/g1565;1565;that
 2Tim;2 Timothée;1;18;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";11/g2250;2250;day–
 2Tim;2 Timothée;1;18;DBY90;en;reference;Conjunction;12/g2532;2532;and
-2Tim;2 Timothée;1;18;DBY90;en;reference;"Correlative Pronoun ; Accusative ; Neuter ; Plural";13/g3745;3745;how
-2Tim;2 Timothée;1;18;DBY90;en;texte_brut;;;;much service
+2Tim;2 Timothée;1;18;DBY90;en;reference;"Correlative Pronoun ; Accusative ; Neuter ; Plural";13/g3745;3745;how much
+2Tim;2 Timothée;1;18;DBY90;en;texte_brut;;;;service
 2Tim;2 Timothée;1;18;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";16/g1247;1247;he rendered
 2Tim;2 Timothée;1;18;DBY90;en;reference;Preposition;14/g1722;1722;in
 2Tim;2 Timothée;1;18;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";15/g2181;2181;Ephesus
@@ -354,15 +355,15 @@
 2Tim;2 Timothée;2;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd Person ; Singular";3/g0191;191;thou hast heard
 2Tim;2 Timothée;2;2;DBY90;en;reference;Preposition;4/g3844;3844;of
 2Tim;2 Timothée;2;2;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";5/g1700;1700;me
-2Tim;2 Timothée;2;2;DBY90;en;texte_brut;;;;in the presence
-2Tim;2 Timothée;2;2;DBY90;en;reference;Preposition;6/g1223;1223;of
+2Tim;2 Timothée;2;2;DBY90;en;texte_brut;;;;in the presence of
 2Tim;2 Timothée;2;2;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";7/g4183;4183;many
 2Tim;2 Timothée;2;2;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";8/g3144;3144;witnesses,
-2Tim;2 Timothée;2;2;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Plural";9/g5023;5023;these
+2Tim;2 Timothée;2;2;DBY90;en;texte_brut;;;;these
 2Tim;2 Timothée;2;2;DBY90;en;reference;"Verb ; Second Aorist ; Middle ; Indicative ; 2nd Person ; Singular";10/g3908;3908;entrust
 2Tim;2 Timothée;2;2;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Plural";11/g4103;4103;to faithful
 2Tim;2 Timothée;2;2;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";12/g0444;444;men,
-2Tim;2 Timothée;2;2;DBY90;en;reference;"Relative Pronoun ; Nominative ; Masculine ; Plural";13/g3748;3748;such as
+2Tim;2 Timothée;2;2;DBY90;en;reference;"Relative Pronoun ; Nominative ; Masculine ; Plural";13/g3748;3748;such
+2Tim;2 Timothée;2;2;DBY90;en;texte_brut;;;;as
 2Tim;2 Timothée;2;2;DBY90;en;reference;"Verb ; Future ; (No voice stated) ; Indicative ; 3rd Person ; Plural";15/g2071;2071;shall be
 2Tim;2 Timothée;2;2;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";14/g2425;2425;competent
 2Tim;2 Timothée;2;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";18/g1321;1321;to instruct
@@ -375,7 +376,8 @@
 2Tim;2 Timothée;2;3;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g2424;2424;of Jesus
 2Tim;2 Timothée;2;3;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";8/g5547;5547;Christ.
 2Tim;2 Timothée;2;4;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g3762;3762;No one
-2Tim;2 Timothée;2;4;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Nominative ; Masculine ; Singular";2/g4754;4754;going as a soldier
+2Tim;2 Timothée;2;4;DBY90;en;texte_brut;;;;going as a
+2Tim;2 Timothée;2;4;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Nominative ; Masculine ; Singular";2/g4754;4754;soldier
 2Tim;2 Timothée;2;4;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Singular";3/g1707;1707;entangles himself
 2Tim;2 Timothée;2;4;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Plural";4/g3588;3588;with the
 2Tim;2 Timothée;2;4;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";7/g4230;4230;affairs
@@ -386,12 +388,14 @@
 2Tim;2 Timothée;2;4;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";9/g3588;3588;him who
 2Tim;2 Timothée;2;4;DBY90;en;texte_brut;;;;has
 2Tim;2 Timothée;2;4;DBY90;en;texte_brut;;;;enlisted
-2Tim;2 Timothée;2;4;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Dative ; Masculine ; Singular";10/g4758;4758;him as a soldier.
+2Tim;2 Timothée;2;4;DBY90;en;texte_brut;;;;him
+2Tim;2 Timothée;2;4;DBY90;en;texte_brut;;;;as
+2Tim;2 Timothée;2;4;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Dative ; Masculine ; Singular";10/g4758;4758;a soldier.
 2Tim;2 Timothée;2;5;DBY90;en;reference;Conjunction;2/g1161;1161;And
 2Tim;2 Timothée;2;5;DBY90;en;reference;Conditional Particle or Conjunction;1/g1437;1437;if
 2Tim;2 Timothée;2;5;DBY90;en;reference;Conjunction;3/g2532;2532;also
-2Tim;2 Timothée;2;5;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";5/g5100;5100;any
-2Tim;2 Timothée;2;5;DBY90;en;texte_brut;;;;one
+2Tim;2 Timothée;2;5;DBY90;en;texte_brut;;;;any
+2Tim;2 Timothée;2;5;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";5/g5100;5100;one
 2Tim;2 Timothée;2;5;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 3rd Person ; Singular";4/g0118;118;contend
 2Tim;2 Timothée;2;5;DBY90;en;mot_ajoute;;;;[in the games],
 2Tim;2 Timothée;2;5;DBY90;en;texte_brut;;;;he
@@ -404,9 +408,11 @@
 2Tim;2 Timothée;2;6;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";2/g1092;1092;The husbandman
 2Tim;2 Timothée;2;6;DBY90;en;reference;"Verb ; Present ; Impersonal Active ; Indicative ; 3rd Person ; Singular";3/g1163;1163;must
 2Tim;2 Timothée;2;6;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Masculine ; Singular";1/g2872;2872;labour
-2Tim;2 Timothée;2;6;DBY90;en;texte_brut;;;;before partaking
+2Tim;2 Timothée;2;6;DBY90;en;texte_brut;;;;before
+2Tim;2 Timothée;2;6;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";6/g3335;3335;partaking
 2Tim;2 Timothée;2;6;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";5/g2590;2590;of the fruits.
-2Tim;2 Timothée;2;7;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Singular";1/g3539;3539;Think of
+2Tim;2 Timothée;2;7;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Singular";1/g3539;3539;Think
+2Tim;2 Timothée;2;7;DBY90;en;texte_brut;;;;of
 2Tim;2 Timothée;2;7;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Plural";2/g3739;3739;what
 2Tim;2 Timothée;2;7;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";3/g3004;3004;I say,
 2Tim;2 Timothée;2;7;DBY90;en;reference;Conjunction;5/g1063;1063;for
@@ -422,7 +428,8 @@
 2Tim;2 Timothée;2;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";2/g2424;2424;Jesus
 2Tim;2 Timothée;2;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";3/g5547;5547;Christ
 2Tim;2 Timothée;2;8;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Accusative ; Masculine ; Singular";4/g1453;1453;raised
-2Tim;2 Timothée;2;8;DBY90;en;texte_brut;;;;from among
+2Tim;2 Timothée;2;8;DBY90;en;texte_brut;;;;from
+2Tim;2 Timothée;2;8;DBY90;en;reference;Preposition;7/g1537;1537;among
 2Tim;2 Timothée;2;8;DBY90;en;mot_ajoute;;;;[the]
 2Tim;2 Timothée;2;8;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";6/g3498;3498;dead,
 2Tim;2 Timothée;2;8;DBY90;en;reference;Preposition;5/g1537;1537;of
@@ -432,7 +439,7 @@
 2Tim;2 Timothée;2;8;DBY90;en;reference;Preposition;10/g2596;2596;according to
 2Tim;2 Timothée;2;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";12/g3450;3450;my
 2Tim;2 Timothée;2;8;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";11/g2098;2098;glad tidings,
-2Tim;2 Timothée;2;9;DBY90;en;reference;Preposition;1/g1722;1722, 3739;in which
+2Tim;2 Timothée;2;9;DBY90;en;texte_brut;;;;in which
 2Tim;2 Timothée;2;9;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";2/g2553;2553;I suffer
 2Tim;2 Timothée;2;9;DBY90;en;texte_brut;;;;even
 2Tim;2 Timothée;2;9;DBY90;en;reference;Adverb;3/g3360;3360;unto
@@ -445,13 +452,15 @@
 2Tim;2 Timothée;2;9;DBY90;en;texte_brut;;;;is
 2Tim;2 Timothée;2;9;DBY90;en;reference;Particle, Disjunctive Particle;11/g3756;3756;not
 2Tim;2 Timothée;2;9;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 3rd Person ; Singular";12/g1210;1210;bound.
-2Tim;2 Timothée;2;10;DBY90;en;reference;Preposition;1/g1223;1223;For
-2Tim;2 Timothée;2;10;DBY90;en;texte_brut;;;;this cause
+2Tim;2 Timothée;2;10;DBY90;en;texte_brut;;;;For
+2Tim;2 Timothée;2;10;DBY90;en;texte_brut;;;;this
+2Tim;2 Timothée;2;10;DBY90;en;reference;Preposition;1/g1223;1223;cause
 2Tim;2 Timothée;2;10;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";3/g5278;5278;I endure
 2Tim;2 Timothée;2;10;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";2/g3956;3956;all things
 2Tim;2 Timothée;2;10;DBY90;en;reference;Preposition;4/g1223;1223;for
 2Tim;2 Timothée;2;10;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";5/g3588;3588;the
-2Tim;2 Timothée;2;10;DBY90;en;texte_brut;;;;sake of the
+2Tim;2 Timothée;2;10;DBY90;en;reference;Preposition;13/g1722;1722;sake
+2Tim;2 Timothée;2;10;DBY90;en;texte_brut;;;;of the
 2Tim;2 Timothée;2;10;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";6/g1588;1588;elect,
 2Tim;2 Timothée;2;10;DBY90;en;reference;Conjunction;7/g2443;2443;that
 2Tim;2 Timothée;2;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Plural";9/g0846;846;they
@@ -461,7 +470,7 @@
 2Tim;2 Timothée;2;10;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g4991;4991;the salvation
 2Tim;2 Timothée;2;10;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";12/g3588;3588;which
 2Tim;2 Timothée;2;10;DBY90;en;mot_ajoute;;;;[is]
-2Tim;2 Timothée;2;10;DBY90;en;reference;Preposition;13/g1722;1722;in
+2Tim;2 Timothée;2;10;DBY90;en;texte_brut;;;;in
 2Tim;2 Timothée;2;10;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";14/g5547;5547;Christ
 2Tim;2 Timothée;2;10;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";15/g2424;2424;Jesus
 2Tim;2 Timothée;2;10;DBY90;en;reference;Preposition;16/g3326;3326;with
@@ -531,11 +540,12 @@
 2Tim;2 Timothée;2;16;DBY90;en;reference;Conjunction;1/g1161;1161;But
 2Tim;2 Timothée;2;16;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Plural";2/g0952;952;profane,
 2Tim;2 Timothée;2;16;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";3/g2757;2757;vain babblings
-2Tim;2 Timothée;2;16;DBY90;en;texte_brut;;;;shun,
+2Tim;2 Timothée;2;16;DBY90;en;reference;"Verb ; Present ; Middle ; Imperative ; 2nd Person ; Singular";4/g4026;4026;shun,
 2Tim;2 Timothée;2;16;DBY90;en;reference;Conjunction;7/g1063;1063;for
 2Tim;2 Timothée;2;16;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd Person ; Plural";8/g4298;4298;they will advance
 2Tim;2 Timothée;2;16;DBY90;en;reference;Preposition;5/g1909;1909;to
-2Tim;2 Timothée;2;16;DBY90;en;texte_brut;;;;greater impiety,
+2Tim;2 Timothée;2;16;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular ; Comparative";6/g4119;4119;greater
+2Tim;2 Timothée;2;16;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";9/g0763;763;impiety,
 2Tim;2 Timothée;2;17;DBY90;en;reference;Conjunction;1/g2532;2532;and
 2Tim;2 Timothée;2;17;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";3/g0846;846;their
 2Tim;2 Timothée;2;17;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";2/g3056;3056;word
@@ -556,11 +566,12 @@
 2Tim;2 Timothée;2;18;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";6/g3004;3004;saying
 2Tim;2 Timothée;2;18;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";7/g3588;3588;that the
 2Tim;2 Timothée;2;18;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g0386;386;resurrection
-2Tim;2 Timothée;2;18;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Infinitive";10/g1096;1096;has taken place
+2Tim;2 Timothée;2;18;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Infinitive";10/g1096;1096;has taken
+2Tim;2 Timothée;2;18;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";13/g3588;3588;place
 2Tim;2 Timothée;2;18;DBY90;en;reference;Adverb;9/g2235;2235;"already;"
 2Tim;2 Timothée;2;18;DBY90;en;reference;Conjunction;11/g2532;2532;and
 2Tim;2 Timothée;2;18;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";12/g0396;396;overthrow
-2Tim;2 Timothée;2;18;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";13/g3588;3588;the
+2Tim;2 Timothée;2;18;DBY90;en;texte_brut;;;;the
 2Tim;2 Timothée;2;18;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";15/g4102;4102;faith
 2Tim;2 Timothée;2;18;DBY90;en;reference;"Indefinite Pronoun ; Genitive ; Masculine ; Plural";14/g5100;5100;of some.
 2Tim;2 Timothée;2;19;DBY90;en;reference;Conjunction;2/g3305;3305;Yet
@@ -616,7 +627,8 @@
 2Tim;2 Timothée;2;20;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";24/g0819;819;dishonour.
 2Tim;2 Timothée;2;21;DBY90;en;reference;Conditional Particle or Conjunction;1/g1437;1437;If
 2Tim;2 Timothée;2;21;DBY90;en;reference;Conjunction;2/g3767;3767;therefore
-2Tim;2 Timothée;2;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";4/g1571;1571;one shall have purified
+2Tim;2 Timothée;2;21;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";3/g5100;5100;one
+2Tim;2 Timothée;2;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";4/g1571;1571;shall have purified
 2Tim;2 Timothée;2;21;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Singular";5/g1438;1438;himself
 2Tim;2 Timothée;2;21;DBY90;en;reference;Preposition;6/g0575;575;from
 2Tim;2 Timothée;2;21;DBY90;en;reference;"Demonstrative Pronoun ; Genitive ; Neuter ; Plural";7/g5130;5130;these,
@@ -749,14 +761,13 @@
 2Tim;2 Timothée;3;5;DBY90;en;reference;"Verb ; Perfect ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Plural";8/g0720;720;denying
 2Tim;2 Timothée;3;5;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";4/g3588;3588;the
 2Tim;2 Timothée;3;5;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";6/g1411;1411;power
-2Tim;2 Timothée;3;5;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Feminine ; Singular";7/g0846;846;of
-2Tim;2 Timothée;3;5;DBY90;en;texte_brut;;;;it: and
+2Tim;2 Timothée;3;5;DBY90;en;texte_brut;;;;of it: and
 2Tim;2 Timothée;3;5;DBY90;en;reference;Conjunction;9/g2532;2532;from
-2Tim;2 Timothée;3;5;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Masculine ; Plural";10/g5128;5128;these
+2Tim;2 Timothée;3;5;DBY90;en;texte_brut;;;;these
 2Tim;2 Timothée;3;5;DBY90;en;reference;"Verb ; Present ; Middle ; Imperative ; 2nd Person ; Singular";11/g0665;665;turn away.
 2Tim;2 Timothée;3;6;DBY90;en;reference;Conjunction;3/g1063;1063;For
 2Tim;2 Timothée;3;6;DBY90;en;reference;Preposition;1/g1537;1537;of
-2Tim;2 Timothée;3;6;DBY90;en;reference;"Demonstrative Pronoun ; Genitive ; Masculine ; Plural";2/g5130;5130;these
+2Tim;2 Timothée;3;6;DBY90;en;texte_brut;;;;these
 2Tim;2 Timothée;3;6;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Plural";4/g1526;1526;are they
 2Tim;2 Timothée;3;6;DBY90;en;texte_brut;;;;who are getting
 2Tim;2 Timothée;3;6;DBY90;en;reference;Preposition;7/g1519;1519;into
@@ -782,9 +793,10 @@
 2Tim;2 Timothée;3;7;DBY90;en;mot_ajoute;;;;[the]
 2Tim;2 Timothée;3;7;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";7/g0225;225;truth.
 2Tim;2 Timothée;3;8;DBY90;en;reference;Conjunction;2/g1161;1161;Now
-2Tim;2 Timothée;3;8;DBY90;en;texte_brut;;;;in the
-2Tim;2 Timothée;3;8;DBY90;en;texte_brut;;;;same manner
-2Tim;2 Timothée;3;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";1/g5158;5158;in
+2Tim;2 Timothée;3;8;DBY90;en;texte_brut;;;;in
+2Tim;2 Timothée;3;8;DBY90;en;texte_brut;;;;the
+2Tim;2 Timothée;3;8;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";19/g3588;3588;same
+2Tim;2 Timothée;3;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";1/g5158;5158;manner in
 2Tim;2 Timothée;3;8;DBY90;en;texte_brut;;;;which
 2Tim;2 Timothée;3;8;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3/g2389;2389;Jannes
 2Tim;2 Timothée;3;8;DBY90;en;reference;Conjunction;4/g2532;2532;and
@@ -803,12 +815,13 @@
 2Tim;2 Timothée;3;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";16/g3563;3563;mind,
 2Tim;2 Timothée;3;8;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";17/g0096;96;found worthless
 2Tim;2 Timothée;3;8;DBY90;en;reference;Preposition;18/g4012;4012;as regards
-2Tim;2 Timothée;3;8;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";19/g3588;3588;the
+2Tim;2 Timothée;3;8;DBY90;en;texte_brut;;;;the
 2Tim;2 Timothée;3;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";20/g4102;4102;faith.
 2Tim;2 Timothée;3;9;DBY90;en;reference;Conjunction;1/g0235;235;But
 2Tim;2 Timothée;3;9;DBY90;en;texte_brut;;;;they shall
 2Tim;2 Timothée;3;9;DBY90;en;reference;Particle, Disjunctive Particle;2/g3756;3756;not
-2Tim;2 Timothée;3;9;DBY90;en;reference;Preposition;4/g1909;1909;"advance farther;"
+2Tim;2 Timothée;3;9;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 3rd Person ; Plural";3/g4298;4298;advance
+2Tim;2 Timothée;3;9;DBY90;en;reference;Preposition;4/g1909;1909;"farther;"
 2Tim;2 Timothée;3;9;DBY90;en;reference;Conjunction;5/g1063;1063;for
 2Tim;2 Timothée;3;9;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";7/g0846;846;their
 2Tim;2 Timothée;3;9;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";6/g0454;454;folly
@@ -817,7 +830,7 @@
 2Tim;2 Timothée;3;9;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";8/g1552;1552;manifest
 2Tim;2 Timothée;3;9;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Plural";10/g3956;3956;to all,
 2Tim;2 Timothée;3;9;DBY90;en;reference;Adverb;11/g5613;5613;as
-2Tim;2 Timothée;3;9;DBY90;en;reference;"Demonstrative Pronoun ; Genitive ; Masculine ; Plural";13/g1565;1565;that of those
+2Tim;2 Timothée;3;9;DBY90;en;texte_brut;;;;that of those
 2Tim;2 Timothée;3;9;DBY90;en;reference;Conjunction;12/g2532;2532;also
 2Tim;2 Timothée;3;9;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Singular";14/g1096;1096;became.
 2Tim;2 Timothée;3;10;DBY90;en;reference;Conjunction;2/g1161;1161;But
@@ -853,10 +866,12 @@
 2Tim;2 Timothée;3;11;DBY90;en;reference;"Verb ; Aorist ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";19/g4506;4506;delivered
 2Tim;2 Timothée;3;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Singular";18/g3165;3165;me
 2Tim;2 Timothée;3;11;DBY90;en;texte_brut;;;;out of all.
-2Tim;2 Timothée;3;12;DBY90;en;reference;Conjunction;1/g2532;2532;And
+2Tim;2 Timothée;3;12;DBY90;en;texte_brut;;;;And
 2Tim;2 Timothée;3;12;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";2/g3956;3956;all
-2Tim;2 Timothée;3;12;DBY90;en;texte_brut;;;;indeed who
-2Tim;2 Timothée;3;12;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";4/g2309;2309;desire to
+2Tim;2 Timothée;3;12;DBY90;en;reference;Conjunction;1/g2532;2532;indeed
+2Tim;2 Timothée;3;12;DBY90;en;texte_brut;;;;who
+2Tim;2 Timothée;3;12;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";4/g2309;2309;desire
+2Tim;2 Timothée;3;12;DBY90;en;texte_brut;;;;to
 2Tim;2 Timothée;3;12;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";6/g2198;2198;live
 2Tim;2 Timothée;3;12;DBY90;en;reference;Adverb;5/g2153;2153;piously
 2Tim;2 Timothée;3;12;DBY90;en;reference;Preposition;7/g1722;1722;in
@@ -947,7 +962,8 @@
 2Tim;2 Timothée;4;1;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";10/g5547;5547;Christ
 2Tim;2 Timothée;4;1;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";9/g2424;2424;Jesus,
 2Tim;2 Timothée;4;1;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";11/g3588;3588;who
-2Tim;2 Timothée;4;1;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Singular";12/g3195;3195;is about to
+2Tim;2 Timothée;4;1;DBY90;en;texte_brut;;;;is
+2Tim;2 Timothée;4;1;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Singular";12/g3195;3195;about to
 2Tim;2 Timothée;4;1;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";13/g2919;2919;judge
 2Tim;2 Timothée;4;1;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Masculine ; Plural";14/g2198;2198;living
 2Tim;2 Timothée;4;1;DBY90;en;reference;Conjunction;15/g2532;2532;and
@@ -976,7 +992,7 @@
 2Tim;2 Timothée;4;2;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";14/g1322;1322;doctrine.
 2Tim;2 Timothée;4;3;DBY90;en;reference;Conjunction;2/g1063;1063;For
 2Tim;2 Timothée;4;3;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3/g2540;2540;the time
-2Tim;2 Timothée;4;3;DBY90;en;reference;"Verb ; Future ; (No voice stated) ; Indicative ; 3rd Person ; Singular";1/g2071;2071;shall be
+2Tim;2 Timothée;4;3;DBY90;en;texte_brut;;;;shall be
 2Tim;2 Timothée;4;3;DBY90;en;reference;Adverb;4/g3753;3753;when
 2Tim;2 Timothée;4;3;DBY90;en;texte_brut;;;;they will
 2Tim;2 Timothée;4;3;DBY90;en;reference;Particle, Disjunctive Particle;7/g3756;3756;not
@@ -1004,8 +1020,8 @@
 2Tim;2 Timothée;4;4;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";3/g3588;3588;the
 2Tim;2 Timothée;4;4;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";4/g0225;225;truth,
 2Tim;2 Timothée;4;4;DBY90;en;reference;Conjunction;8/g1161;1161;and
-2Tim;2 Timothée;4;4;DBY90;en;texte_brut;;;;will have
-2Tim;2 Timothée;4;4;DBY90;en;reference;"Verb ; Second Future ; Passive ; Indicative ; 3rd Person ; Plural";10/g1624;1624;turned
+2Tim;2 Timothée;4;4;DBY90;en;texte_brut;;;;will
+2Tim;2 Timothée;4;4;DBY90;en;reference;"Verb ; Second Future ; Passive ; Indicative ; 3rd Person ; Plural";10/g1624;1624;have turned
 2Tim;2 Timothée;4;4;DBY90;en;texte_brut;;;;aside
 2Tim;2 Timothée;4;4;DBY90;en;reference;Preposition;7/g1909;1909;to
 2Tim;2 Timothée;4;4;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";9/g3454;3454;fables.
@@ -1015,8 +1031,9 @@
 2Tim;2 Timothée;4;5;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Singular";3/g3525;3525;sober
 2Tim;2 Timothée;4;5;DBY90;en;reference;Preposition;4/g1722;1722;in
 2Tim;2 Timothée;4;5;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Plural";5/g3956;3956;all things,
-2Tim;2 Timothée;4;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Singular";6/g2553;2553;bear evils,
-2Tim;2 Timothée;4;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Singular";8/g4160;4160;do
+2Tim;2 Timothée;4;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Singular";8/g4160;4160;bear
+2Tim;2 Timothée;4;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Singular";6/g2553;2553;evils,
+2Tim;2 Timothée;4;5;DBY90;en;texte_brut;;;;do
 2Tim;2 Timothée;4;5;DBY90;en;mot_ajoute;;;;[the]
 2Tim;2 Timothée;4;5;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";7/g2041;2041;work
 2Tim;2 Timothée;4;5;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";9/g2099;2099;of an evangelist,
@@ -1035,19 +1052,20 @@
 2Tim;2 Timothée;4;6;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";7/g2540;2540;time
 2Tim;2 Timothée;4;6;DBY90;en;reference;"Possessive Pronoun ; 1st Person ; Genitive ; Feminine ; Singular";8/g1699;1699;of my
 2Tim;2 Timothée;4;6;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";9/g0359;359;release
-2Tim;2 Timothée;4;6;DBY90;en;texte_brut;;;;is come.
+2Tim;2 Timothée;4;6;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";10/g2186;2186;is come.
 2Tim;2 Timothée;4;7;DBY90;en;reference;"Verb ; Perfect ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";4/g0075;75;I have combated
 2Tim;2 Timothée;4;7;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";2/g3588;3588;the
 2Tim;2 Timothée;4;7;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";3/g2570;2570;good
-2Tim;2 Timothée;4;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";1/g0073;73;combat,
+2Tim;2 Timothée;4;7;DBY90;en;texte_brut;;;;combat,
 2Tim;2 Timothée;4;7;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 1st Person ; Singular";6/g5055;5055;I have finished
-2Tim;2 Timothée;4;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";5/g1408;1408;the race,
+2Tim;2 Timothée;4;7;DBY90;en;texte_brut;;;;the
+2Tim;2 Timothée;4;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";1/g0073;73;race,
 2Tim;2 Timothée;4;7;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 1st Person ; Singular";9/g5083;5083;I have kept
 2Tim;2 Timothée;4;7;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";7/g3588;3588;the
 2Tim;2 Timothée;4;7;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g4102;4102;faith.
 2Tim;2 Timothée;4;8;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";1/g3063;3063;Henceforth
 2Tim;2 Timothée;4;8;DBY90;en;texte_brut;;;;the
-2Tim;2 Timothée;4;8;DBY90;en;texte_brut;;;;crown
+2Tim;2 Timothée;4;8;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";5/g4735;4735;crown
 2Tim;2 Timothée;4;8;DBY90;en;texte_brut;;;;of
 2Tim;2 Timothée;4;8;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";4/g1343;1343;righteousness
 2Tim;2 Timothée;4;8;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";2/g0606;606;is laid up
@@ -1072,11 +1090,12 @@
 2Tim;2 Timothée;4;8;DBY90;en;reference;"Verb ; Perfect ; Active ; Participle ; Dative ; Masculine ; Plural";24/g0025;25;love
 2Tim;2 Timothée;4;8;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";26/g0846;846;his
 2Tim;2 Timothée;4;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";25/g2015;2015;appearing.
-2Tim;2 Timothée;4;9;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Singular";1/g4704;4704;Use diligence
+2Tim;2 Timothée;4;9;DBY90;en;texte_brut;;;;Use
+2Tim;2 Timothée;4;9;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Singular";1/g4704;4704;diligence
 2Tim;2 Timothée;4;9;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";2/g2064;2064;to come
 2Tim;2 Timothée;4;9;DBY90;en;reference;Preposition;3/g4314;4314;to
 2Tim;2 Timothée;4;9;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Singular";4/g3165;3165;me
-2Tim;2 Timothée;4;9;DBY90;en;texte_brut;;;;"quickly;"
+2Tim;2 Timothée;4;9;DBY90;en;reference;Adverb;5/g5030;5030;"quickly;"
 2Tim;2 Timothée;4;10;DBY90;en;reference;Conjunction;2/g1063;1063;for
 2Tim;2 Timothée;4;10;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";1/g1214;1214;Demas
 2Tim;2 Timothée;4;10;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";4/g1459;1459;has forsaken
@@ -1142,13 +1161,15 @@
 2Tim;2 Timothée;4;14;DBY90;en;reference;"Verb ; Aorist ; Middle ; Indicative ; 3rd Person ; Singular";7/g1731;1731;did
 2Tim;2 Timothée;4;14;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";4/g4183;4183;many
 2Tim;2 Timothée;4;14;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";6/g2556;2556;evil
-2Tim;2 Timothée;4;14;DBY90;en;texte_brut;;;;things against me.
+2Tim;2 Timothée;4;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";9/g0846;846;things
+2Tim;2 Timothée;4;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";14/g0846;846;against
+2Tim;2 Timothée;4;14;DBY90;en;texte_brut;;;;me.
 2Tim;2 Timothée;4;14;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";10/g3588;3588;The
 2Tim;2 Timothée;4;14;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";11/g2962;2962;Lord
 2Tim;2 Timothée;4;14;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Optative ; 3rd Person ; Singular";8/g0591;591;will render to
-2Tim;2 Timothée;4;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";9/g0846;846;him
+2Tim;2 Timothée;4;14;DBY90;en;texte_brut;;;;him
 2Tim;2 Timothée;4;14;DBY90;en;reference;Preposition;12/g2596;2596;according to
-2Tim;2 Timothée;4;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";14/g0846;846;his
+2Tim;2 Timothée;4;14;DBY90;en;texte_brut;;;;his
 2Tim;2 Timothée;4;14;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";13/g2041;2041;works.
 2Tim;2 Timothée;4;15;DBY90;en;texte_brut;;;;Against
 2Tim;2 Timothée;4;15;DBY90;en;reference;"Relative Pronoun ; Accusative ; Masculine ; Singular";1/g3739;3739;whom
@@ -1178,7 +1199,7 @@
 2Tim;2 Timothée;4;16;DBY90;en;reference;Particle, Disjunctive Particle;12/g3361;3361;not
 2Tim;2 Timothée;4;16;DBY90;en;reference;"Verb ; Aorist ; Passive Deponent ; Optative ; 3rd Person ; Singular";14/g3049;3049;be imputed
 2Tim;2 Timothée;4;16;DBY90;en;texte_brut;;;;to them.
-2Tim;2 Timothée;4;17;DBY90;en;reference;Conjunction;2/g1161;1161;But
+2Tim;2 Timothée;4;17;DBY90;en;texte_brut;;;;But
 2Tim;2 Timothée;4;17;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";1/g3588;3588;the
 2Tim;2 Timothée;4;17;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";3/g2962;2962;Lord
 2Tim;2 Timothée;4;17;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";5/g3936;3936;stood
@@ -1205,7 +1226,9 @@
 2Tim;2 Timothée;4;17;DBY90;en;reference;Conjunction;20/g2532;2532;and
 2Tim;2 Timothée;4;17;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 1st Person ; Singular";21/g4506;4506;I was delivered
 2Tim;2 Timothée;4;17;DBY90;en;reference;Preposition;22/g1537;1537;out of
-2Tim;2 Timothée;4;17;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";23/g4750;4750;the lion's mouth.
+2Tim;2 Timothée;4;17;DBY90;en;texte_brut;;;;the
+2Tim;2 Timothée;4;17;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";24/g3023;3023;lion's
+2Tim;2 Timothée;4;17;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";23/g4750;4750;mouth.
 2Tim;2 Timothée;4;18;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";4/g3588;3588;The
 2Tim;2 Timothée;4;18;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";5/g2962;2962;Lord
 2Tim;2 Timothée;4;18;DBY90;en;reference;"Verb ; Future ; Middle Deponent ; Indicative ; 3rd Person ; Singular";2/g4506;4506;shall deliver
@@ -1225,8 +1248,10 @@
 2Tim;2 Timothée;4;18;DBY90;en;mot_ajoute;;;;[be]
 2Tim;2 Timothée;4;18;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";17/g1391;1391;glory
 2Tim;2 Timothée;4;18;DBY90;en;reference;Preposition;18/g1519;1519;for
-2Tim;2 Timothée;4;18;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";19/g0165;165;the
-2Tim;2 Timothée;4;18;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";20/g0165;165;ages of ages.
+2Tim;2 Timothée;4;18;DBY90;en;texte_brut;;;;the
+2Tim;2 Timothée;4;18;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";19/g0165;165;ages
+2Tim;2 Timothée;4;18;DBY90;en;texte_brut;;;;of
+2Tim;2 Timothée;4;18;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";20/g0165;165;ages.
 2Tim;2 Timothée;4;18;DBY90;en;reference;Hebrew transliterated word (indeclinable);21/g0281;281;Amen.
 2Tim;2 Timothée;4;19;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Imperative ; 2nd Person ; Singular";1/g0782;782;Salute
 2Tim;2 Timothée;4;19;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";2/g4251;4251;Prisca
@@ -1246,7 +1271,8 @@
 2Tim;2 Timothée;4;20;DBY90;en;reference;Preposition;8/g1722;1722;in
 2Tim;2 Timothée;4;20;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";9/g3399;3399;Miletus
 2Tim;2 Timothée;4;20;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Masculine ; Singular";10/g0770;770;sick.
-2Tim;2 Timothée;4;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Singular";1/g4704;4704;Use diligence
+2Tim;2 Timothée;4;21;DBY90;en;texte_brut;;;;Use
+2Tim;2 Timothée;4;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Singular";1/g4704;4704;diligence
 2Tim;2 Timothée;4;21;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";4/g2064;2064;to come
 2Tim;2 Timothée;4;21;DBY90;en;reference;Preposition;2/g4253;4253;before
 2Tim;2 Timothée;4;21;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";3/g5494;5494;winter.

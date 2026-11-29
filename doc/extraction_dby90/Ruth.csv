@@ -53,7 +53,7 @@ Ruth;Ruth;1;3;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal 
 Ruth;Ruth;1;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";8/h1121;1121;sons.
 Ruth;Ruth;1;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h5375;5375;And they took
 Ruth;Ruth;1;4;DBY90;en;texte_brut;;;;them
-Ruth;Ruth;1;4;DBY90;en;texte_brut;;;;Moabitish
+Ruth;Ruth;1;4;DBY90;en;reference;"Noun ; Noun: Gentilic Feminine Plural Absolute";3/h4125;4125;Moabitish
 Ruth;Ruth;1;4;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";2/h0802;802;"wives;"
 Ruth;Ruth;1;4;DBY90;en;texte_brut;;;;the
 Ruth;Ruth;1;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h8034;8034;name
@@ -84,8 +84,8 @@ Ruth;Ruth;1;5;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Commo
 Ruth;Ruth;1;6;DBY90;en;texte_brut;;;;And
 Ruth;Ruth;1;6;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Feminine Singular";2/h1931;1931;she
 Ruth;Ruth;1;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h6965;6965;arose,
-Ruth;Ruth;1;6;DBY90;en;texte_brut;;;;she and
-Ruth;Ruth;1;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";3/h3618;3618;her daughters-in-law,
+Ruth;Ruth;1;6;DBY90;en;texte_brut;;;;she
+Ruth;Ruth;1;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";3/h3618;3618;and her daughters-in-law,
 Ruth;Ruth;1;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";4/h7725;7725;and returned
 Ruth;Ruth;1;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Construct";5/h7704;7704;from the fields
 Ruth;Ruth;1;6;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h4124;4124;"of Moab;"
@@ -154,7 +154,9 @@ Ruth;Ruth;1;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constru
 Ruth;Ruth;1;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Plural";11/h1058;1058;and wept.
 Ruth;Ruth;1;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Plural";1/h0559;559;And they said
 Ruth;Ruth;1;10;DBY90;en;texte_brut;;;;to her,
-Ruth;Ruth;1;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";4/h7725;7725;We will certainly return
+Ruth;Ruth;1;10;DBY90;en;texte_brut;;;;We will
+Ruth;Ruth;1;10;DBY90;en;reference;Conjunction;2/h3588;3588;certainly
+Ruth;Ruth;1;10;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Plural";4/h7725;7725;return
 Ruth;Ruth;1;10;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Feminine Singular";3/h0854;854;with thee
 Ruth;Ruth;1;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Feminine Singular";5/h5971;5971;to thy people.
 Ruth;Ruth;1;11;DBY90;en;texte_brut;;;;And
@@ -205,14 +207,16 @@ Ruth;Ruth;1;13;DBY90;en;reference;"Conjunction ; Particle: Interrogative";5/h386
 Ruth;Ruth;1;13;DBY90;en;reference;"Conjunction ; Preposition";7/h1115;1115;from
 Ruth;Ruth;1;13;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";8/h1961;1961;having
 Ruth;Ruth;1;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";9/h0376;376;husbands?
-Ruth;Ruth;1;13;DBY90;en;reference;"Particle ; Particle: Negative";10/h0408;408;No,
+Ruth;Ruth;1;13;DBY90;en;texte_brut;;;;No,
 Ruth;Ruth;1;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal First Person Common Singular";11/h1323;1323;my daughters,
 Ruth;Ruth;1;13;DBY90;en;reference;Conjunction;12/h3588;3588;for
 Ruth;Ruth;1;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";14/h0589;589;I
 Ruth;Ruth;1;13;DBY90;en;texte_brut;;;;am in
 Ruth;Ruth;1;13;DBY90;en;reference;Adverb;15/h3966;3966;much
-Ruth;Ruth;1;13;DBY90;en;texte_brut;;;;"more bitterness than you;"
-Ruth;Ruth;1;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Plural";16/h4480;4480;for
+Ruth;Ruth;1;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Plural";16/h4480;4480;more
+Ruth;Ruth;1;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";13/h4843;4843;bitterness
+Ruth;Ruth;1;13;DBY90;en;texte_brut;;;;"than you;"
+Ruth;Ruth;1;13;DBY90;en;texte_brut;;;;for
 Ruth;Ruth;1;13;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";19/h3027;3027;the hand
 Ruth;Ruth;1;13;DBY90;en;reference;"Noun ; Noun: Proper Name";20/h3068;3068;of Jehovah
 Ruth;Ruth;1;13;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";18/h3318;3318;is gone out
@@ -376,14 +380,15 @@ Ruth;Ruth;2;2;DBY90;en;texte_brut;;;;And
 Ruth;Ruth;2;2;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h7327;7327;Ruth
 Ruth;Ruth;2;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Feminine Singular Absolute";3/h4125;4125;the Moabitess
 Ruth;Ruth;2;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h0559;559;said
-Ruth;Ruth;2;2;DBY90;en;reference;Preposition;4/h0413;413;to
+Ruth;Ruth;2;2;DBY90;en;texte_brut;;;;to
 Ruth;Ruth;2;2;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h5281;5281;Naomi,
 Ruth;Ruth;2;2;DBY90;en;texte_brut;;;;Let me,
 Ruth;Ruth;2;2;DBY90;en;reference;"Particle ; Particle: Interjection";7/h4994;4994;I pray,
 Ruth;Ruth;2;2;DBY90;en;reference;"Verb ; Verb: Qal Cohortative First Person Common Singular";6/h3212;3212;go
 Ruth;Ruth;2;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h7704;7704;to the field
 Ruth;Ruth;2;2;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Cohortative First Person Common Singular";9/h3950;3950;and glean
-Ruth;Ruth;2;2;DBY90;en;texte_brut;;;;among the
+Ruth;Ruth;2;2;DBY90;en;reference;Preposition;4/h0413;413;among
+Ruth;Ruth;2;2;DBY90;en;texte_brut;;;;the
 Ruth;Ruth;2;2;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Plural Absolute";10/h7641;7641;ears of corn
 Ruth;Ruth;2;2;DBY90;en;reference;Preposition;11/h0310;310;after
 Ruth;Ruth;2;2;DBY90;en;mot_ajoute;;;;[him]
@@ -459,18 +464,21 @@ Ruth;Ruth;2;7;DBY90;en;reference;"Particle ; Particle: Interjection";3/h4994;499
 Ruth;Ruth;2;7;DBY90;en;reference;"Verb ; Verb: Piel Cohortative First Person Common Singular";2/h3950;3950;let me glean
 Ruth;Ruth;2;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) First Person Common Singular";4/h0622;622;and gather
 Ruth;Ruth;2;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Plural Absolute";5/h6016;6016;among the sheaves
-Ruth;Ruth;2;7;DBY90;en;texte_brut;;;;after the reapers.
+Ruth;Ruth;2;7;DBY90;en;texte_brut;;;;after the
+Ruth;Ruth;2;7;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";7/h7114;7114;reapers.
 Ruth;Ruth;2;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";8/h0935;935;And she came,
 Ruth;Ruth;2;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";9/h5975;5975;and has continued
-Ruth;Ruth;2;7;DBY90;en;reference;"Adverb ; Preposition";10/h0227;227;from
+Ruth;Ruth;2;7;DBY90;en;texte_brut;;;;from
 Ruth;Ruth;2;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h1242;1242;the morning
 Ruth;Ruth;2;7;DBY90;en;reference;"Preposition ; Conjunction";12/h5704;5704;until
 Ruth;Ruth;2;7;DBY90;en;reference;Adverb;13/h6258;6258;now:
-Ruth;Ruth;2;7;DBY90;en;texte_brut;;;;her sitting
+Ruth;Ruth;2;7;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Singular";14/h2088;2088;her
+Ruth;Ruth;2;7;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Feminine Singular";15/h3427;3427;sitting
 Ruth;Ruth;2;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";16/h1004;1004;in the house
 Ruth;Ruth;2;7;DBY90;en;texte_brut;;;;has been
 Ruth;Ruth;2;7;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";17/h4592;4592;little
-Ruth;Ruth;2;7;DBY90;en;texte_brut;;;;as yet.
+Ruth;Ruth;2;7;DBY90;en;texte_brut;;;;as
+Ruth;Ruth;2;7;DBY90;en;reference;"Adverb ; Preposition";10/h0227;227;yet.
 Ruth;Ruth;2;8;DBY90;en;texte_brut;;;;And
 Ruth;Ruth;2;8;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1162;1162;Boaz
 Ruth;Ruth;2;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
@@ -563,9 +571,10 @@ Ruth;Ruth;2;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imp
 Ruth;Ruth;2;11;DBY90;en;reference;Preposition;21/h0413;413;to
 Ruth;Ruth;2;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";22/h5971;5971;a people
 Ruth;Ruth;2;11;DBY90;en;reference;"Particle ; Particle: Relative";23/h0834;834;that
-Ruth;Ruth;2;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Feminine Singular";25/h3045;3045;thou hast
+Ruth;Ruth;2;11;DBY90;en;texte_brut;;;;thou
+Ruth;Ruth;2;11;DBY90;en;texte_brut;;;;hast
 Ruth;Ruth;2;11;DBY90;en;reference;"Particle ; Particle: Negative";24/h3808;3808;not
-Ruth;Ruth;2;11;DBY90;en;texte_brut;;;;known
+Ruth;Ruth;2;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 2nd Person Feminine Singular";25/h3045;3045;known
 Ruth;Ruth;2;11;DBY90;en;reference;Adverb;26/h8543;8543, 8032;heretofore.
 Ruth;Ruth;2;12;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h3068;3068;Jehovah
 Ruth;Ruth;2;12;DBY90;en;reference;"Verb ; Verb: Piel Imperfect (yiqtol) 3rd Person Masculine Singular";1/h7999;7999;recompense
@@ -573,7 +582,9 @@ Ruth;Ruth;2;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Constr
 Ruth;Ruth;2;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Jussive 3rd Person Feminine Singular";4/h1961;1961;and
 Ruth;Ruth;2;12;DBY90;en;texte_brut;;;;let thy
 Ruth;Ruth;2;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Feminine Singular";5/h4909;4909;reward
-Ruth;Ruth;2;12;DBY90;en;texte_brut;;;;be full from
+Ruth;Ruth;2;12;DBY90;en;texte_brut;;;;be
+Ruth;Ruth;2;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";6/h8003;8003;full
+Ruth;Ruth;2;12;DBY90;en;texte_brut;;;;from
 Ruth;Ruth;2;12;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3068;3068;Jehovah
 Ruth;Ruth;2;12;DBY90;en;texte_brut;;;;the
 Ruth;Ruth;2;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";9/h0430;430;God
@@ -623,7 +634,7 @@ Ruth;Ruth;2;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolu
 Ruth;Ruth;2;14;DBY90;en;texte_brut;;;;corn,
 Ruth;Ruth;2;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";17/h0398;398;and she ate
 Ruth;Ruth;2;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";18/h7646;7646;and was sufficed,
-Ruth;Ruth;2;14;DBY90;en;texte_brut;;;;and reserved
+Ruth;Ruth;2;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";19/h3498;3498;and reserved
 Ruth;Ruth;2;14;DBY90;en;mot_ajoute;;;;[some].
 Ruth;Ruth;2;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";1/h6965;6965;And when she rose up
 Ruth;Ruth;2;15;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";2/h3950;3950;to glean,
@@ -639,8 +650,7 @@ Ruth;Ruth;2;15;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";
 Ruth;Ruth;2;15;DBY90;en;texte_brut;;;;ye shall not
 Ruth;Ruth;2;15;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 2nd Person Masculine Plural ; Suffix: Pronominal 3rd Person Feminine Singular";12/h3637;3637;reproach her.
 Ruth;Ruth;2;16;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";1/h1571;1571;And
-Ruth;Ruth;2;16;DBY90;en;texte_brut;;;;ye
-Ruth;Ruth;2;16;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";2/h7997;7997;shall
+Ruth;Ruth;2;16;DBY90;en;texte_brut;;;;ye shall
 Ruth;Ruth;2;16;DBY90;en;reference;Preposition;4/h4480;4480;also sometimes draw out for her
 Ruth;Ruth;2;16;DBY90;en;mot_ajoute;;;;[some ears]
 Ruth;Ruth;2;16;DBY90;en;texte_brut;;;;out of
@@ -815,8 +825,7 @@ Ruth;Ruth;3;2;DBY90;en;reference;"Particle ; Particle: Direct Object Marker";11/
 Ruth;Ruth;3;2;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";12/h1637;1637;the threshing-floor
 Ruth;Ruth;3;2;DBY90;en;texte_brut;;;;to-night.
 Ruth;Ruth;3;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Feminine Singular";1/h7364;7364;Wash thyself therefore,
-Ruth;Ruth;3;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Feminine Singular";2/h5480;5480;and anoint
-Ruth;Ruth;3;3;DBY90;en;texte_brut;;;;thyself,
+Ruth;Ruth;3;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Feminine Singular";2/h5480;5480;and anoint thyself,
 Ruth;Ruth;3;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 2nd Person Feminine Singular";3/h7760;7760;and put
 Ruth;Ruth;3;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 2nd Person Feminine Singular";4/h8071;8071;thy raiment
 Ruth;Ruth;3;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Feminine Singular";5/h5921;5921;upon thee,
@@ -864,9 +873,7 @@ Ruth;Ruth;3;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential impe
 Ruth;Ruth;3;6;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";4/h3605;3605;according to all
 Ruth;Ruth;3;6;DBY90;en;reference;"Particle ; Particle: Relative";5/h0834;834;that
 Ruth;Ruth;3;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";7/h2545;2545;her mother-in-law
-Ruth;Ruth;3;6;DBY90;en;texte_brut;;;;had
-Ruth;Ruth;3;6;DBY90;en;texte_brut;;;;bidden
-Ruth;Ruth;3;6;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Feminine Singular ; Suffix: Pronominal 3rd Person Feminine Singular";6/h6680;6680;her.
+Ruth;Ruth;3;6;DBY90;en;texte_brut;;;;had bidden her.
 Ruth;Ruth;3;7;DBY90;en;texte_brut;;;;And
 Ruth;Ruth;3;7;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h1162;1162;Boaz
 Ruth;Ruth;3;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0398;398;ate
@@ -879,7 +886,8 @@ Ruth;Ruth;3;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential impe
 Ruth;Ruth;3;7;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";7/h7901;7901;to lie down
 Ruth;Ruth;3;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";8/h7097;7097;at the end
 Ruth;Ruth;3;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";9/h6194;6194;of the heap of corn.
-Ruth;Ruth;3;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";10/h0935;935;Then she went
+Ruth;Ruth;3;7;DBY90;en;texte_brut;;;;Then
+Ruth;Ruth;3;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";10/h0935;935;she went
 Ruth;Ruth;3;7;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";11/h3909;3909;softly,
 Ruth;Ruth;3;7;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Sequential imperfect (wayyiqtol) 3rd Person Feminine Singular";12/h1540;1540;and uncovered
 Ruth;Ruth;3;7;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Singular";13/h4772;4772;his feet,
@@ -912,11 +920,7 @@ Ruth;Ruth;3;9;DBY90;en;reference;Preposition;10/h5921;5921;over
 Ruth;Ruth;3;9;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";11/h0519;519;"thy handmaid;"
 Ruth;Ruth;3;9;DBY90;en;reference;Conjunction;12/h3588;3588;for
 Ruth;Ruth;3;9;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";14/h0859;859;thou
-Ruth;Ruth;3;9;DBY90;en;texte_brut;;;;hast
-Ruth;Ruth;3;9;DBY90;en;texte_brut;;;;the
-Ruth;Ruth;3;9;DBY90;en;texte_brut;;;;right
-Ruth;Ruth;3;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";13/h1350;1350;of
-Ruth;Ruth;3;9;DBY90;en;texte_brut;;;;redemption.
+Ruth;Ruth;3;9;DBY90;en;texte_brut;;;;hast the right of redemption.
 Ruth;Ruth;3;10;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;And he said,
 Ruth;Ruth;3;10;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Feminine Singular Absolute";2/h1288;1288;Blessed
 Ruth;Ruth;3;10;DBY90;en;texte_brut;;;;be
@@ -961,19 +965,13 @@ Ruth;Ruth;3;12;DBY90;en;reference;Conjunction;2/h3588;3588;now,
 Ruth;Ruth;3;12;DBY90;en;reference;Adverb;3/h0551;551;truly
 Ruth;Ruth;3;12;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";6/h0595;595;I
 Ruth;Ruth;3;12;DBY90;en;texte_brut;;;;am
-Ruth;Ruth;3;12;DBY90;en;texte_brut;;;;one that has
-Ruth;Ruth;3;12;DBY90;en;texte_brut;;;;the
-Ruth;Ruth;3;12;DBY90;en;texte_brut;;;;right
-Ruth;Ruth;3;12;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";5/h1350;1350;of
-Ruth;Ruth;3;12;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";7/h1571;1571;redemption, yet
+Ruth;Ruth;3;12;DBY90;en;texte_brut;;;;one that has the right of redemption,
+Ruth;Ruth;3;12;DBY90;en;reference;"Particle ; Conjunction ; Particle: Affirmation";7/h1571;1571;yet
 Ruth;Ruth;3;12;DBY90;en;reference;"Particle ; Particle: Demonstrative";8/h3426;3426;there is
-Ruth;Ruth;3;12;DBY90;en;texte_brut;;;;one that has
-Ruth;Ruth;3;12;DBY90;en;texte_brut;;;;the
-Ruth;Ruth;3;12;DBY90;en;texte_brut;;;;right
-Ruth;Ruth;3;12;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";9/h1350;1350;of
-Ruth;Ruth;3;12;DBY90;en;texte_brut;;;;redemption who is
+Ruth;Ruth;3;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";11/h4480;4480;one
+Ruth;Ruth;3;12;DBY90;en;texte_brut;;;;that has the right of redemption who is
 Ruth;Ruth;3;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";10/h7138;7138;nearer
-Ruth;Ruth;3;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";11/h4480;4480;than I.
+Ruth;Ruth;3;12;DBY90;en;texte_brut;;;;than I.
 Ruth;Ruth;3;13;DBY90;en;texte_brut;;;;Stay over to-night,
 Ruth;Ruth;3;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Masculine Singular";3/h1961;1961;and it shall be
 Ruth;Ruth;3;13;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";4/h1242;1242;in the morning,
@@ -1115,13 +1113,11 @@ Ruth;Ruth;4;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential impe
 Ruth;Ruth;4;3;DBY90;en;texte_brut;;;;to him that had the right of redemption:
 Ruth;Ruth;4;3;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h5281;5281;Naomi,
 Ruth;Ruth;4;3;DBY90;en;texte_brut;;;;who
-Ruth;Ruth;4;3;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";10/h7725;7725;is come
-Ruth;Ruth;4;3;DBY90;en;texte_brut;;;;back
+Ruth;Ruth;4;3;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";10/h7725;7725;is come back
 Ruth;Ruth;4;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";11/h7704;7704;out of the country
 Ruth;Ruth;4;3;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h4124;4124;of Moab,
 Ruth;Ruth;4;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";8/h4376;4376;sells
-Ruth;Ruth;4;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h7704;7704;the
-Ruth;Ruth;4;3;DBY90;en;texte_brut;;;;allotment
+Ruth;Ruth;4;3;DBY90;en;texte_brut;;;;the allotment
 Ruth;Ruth;4;3;DBY90;en;reference;"Particle ; Particle: Relative";5/h0834;834;that
 Ruth;Ruth;4;3;DBY90;en;texte_brut;;;;was
 Ruth;Ruth;4;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Plural";6/h0251;251;our brother
@@ -1134,10 +1130,11 @@ Ruth;Ruth;4;4;DBY90;en;texte_brut;;;;of it
 Ruth;Ruth;4;4;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";5/h0559;559;and say,
 Ruth;Ruth;4;4;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";6/h7069;7069;Buy
 Ruth;Ruth;4;4;DBY90;en;mot_ajoute;;;;[it]
-Ruth;Ruth;4;4;DBY90;en;reference;Preposition;7/h5048;5048;in the
-Ruth;Ruth;4;4;DBY90;en;texte_brut;;;;presence of
+Ruth;Ruth;4;4;DBY90;en;reference;Preposition;7/h5048;5048;in the presence
+Ruth;Ruth;4;4;DBY90;en;texte_brut;;;;of
 Ruth;Ruth;4;4;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";8/h3427;3427;the inhabitants,
-Ruth;Ruth;4;4;DBY90;en;texte_brut;;;;and in the presence of
+Ruth;Ruth;4;4;DBY90;en;reference;"Preposition ; Conjunction";9/h5048;5048;and in the presence
+Ruth;Ruth;4;4;DBY90;en;texte_brut;;;;of
 Ruth;Ruth;4;4;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Plural Construct";10/h2205;2205;the elders
 Ruth;Ruth;4;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";11/h5971;5971;of my people.
 Ruth;Ruth;4;4;DBY90;en;reference;Conjunction;12/h0518;518;If
@@ -1184,8 +1181,7 @@ Ruth;Ruth;4;5;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal 
 Ruth;Ruth;4;5;DBY90;en;reference;Preposition;17/h5921;5921;upon
 Ruth;Ruth;4;5;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";18/h5159;5159;his inheritance.
 Ruth;Ruth;4;6;DBY90;en;texte_brut;;;;And
-Ruth;Ruth;4;6;DBY90;en;texte_brut;;;;he that had the right of
-Ruth;Ruth;4;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";11/h1353;1353;redemption
+Ruth;Ruth;4;6;DBY90;en;texte_brut;;;;he that had the right of redemption
 Ruth;Ruth;4;6;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said,
 Ruth;Ruth;4;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";3/h3201;3201, 3808;I cannot
 Ruth;Ruth;4;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";4/h1350;1350;redeem
@@ -1198,7 +1194,8 @@ Ruth;Ruth;4;6;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculi
 Ruth;Ruth;4;6;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masculine Singular";10/h0859;859;thou
 Ruth;Ruth;4;6;DBY90;en;texte_brut;;;;for
 Ruth;Ruth;4;6;DBY90;en;texte_brut;;;;thyself
-Ruth;Ruth;4;6;DBY90;en;texte_brut;;;;what I should redeem,
+Ruth;Ruth;4;6;DBY90;en;texte_brut;;;;what I should
+Ruth;Ruth;4;6;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";11/h1353;1353;redeem,
 Ruth;Ruth;4;6;DBY90;en;reference;Conjunction;12/h3588;3588;for
 Ruth;Ruth;4;6;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";13/h3201;3201, 3808;I cannot
 Ruth;Ruth;4;6;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";14/h1350;1350;redeem
@@ -1212,8 +1209,9 @@ Ruth;Ruth;4;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Comm
 Ruth;Ruth;4;7;DBY90;en;reference;"Preposition ; Conjunction";6/h5921;5921;and concerning
 Ruth;Ruth;4;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";7/h8545;8545;exchange,
 Ruth;Ruth;4;7;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";8/h6965;6965;to confirm
-Ruth;Ruth;4;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h1697;1697;the
-Ruth;Ruth;4;7;DBY90;en;texte_brut;;;;whole matter:
+Ruth;Ruth;4;7;DBY90;en;texte_brut;;;;the
+Ruth;Ruth;4;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h3605;3605;whole
+Ruth;Ruth;4;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h1697;1697;matter:
 Ruth;Ruth;4;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";12/h0376;376;a man
 Ruth;Ruth;4;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";11/h8025;8025;drew off
 Ruth;Ruth;4;7;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";13/h5275;5275;his sandal,
@@ -1226,8 +1224,7 @@ Ruth;Ruth;4;7;DBY90;en;texte_brut;;;;the
 Ruth;Ruth;4;7;DBY90;en;mot_ajoute;;;;[mode of]
 Ruth;Ruth;4;7;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";17/h8584;8584;attestation
 Ruth;Ruth;4;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";18/h3478;3478;in Israel.
-Ruth;Ruth;4;8;DBY90;en;texte_brut;;;;And he
-Ruth;Ruth;4;8;DBY90;en;texte_brut;;;;that had the right of redemption
+Ruth;Ruth;4;8;DBY90;en;texte_brut;;;;And he that had the right of redemption
 Ruth;Ruth;4;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h0559;559;said
 Ruth;Ruth;4;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h1162;1162;to Boaz,
 Ruth;Ruth;4;8;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";4/h7069;7069;Buy
@@ -1302,7 +1299,7 @@ Ruth;Ruth;4;11;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3068;3068;Jehova
 Ruth;Ruth;4;11;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";8/h5414;5414;make
 Ruth;Ruth;4;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";10/h0802;802;the woman
 Ruth;Ruth;4;11;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Feminine Singular Absolute";11/h0935;935;that cometh
-Ruth;Ruth;4;11;DBY90;en;reference;Preposition;12/h0413;413;into
+Ruth;Ruth;4;11;DBY90;en;texte_brut;;;;into
 Ruth;Ruth;4;11;DBY90;en;texte_brut;;;;thy
 Ruth;Ruth;4;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";13/h1004;1004;house
 Ruth;Ruth;4;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";14/h7354;7354;like Rachel
@@ -1312,11 +1309,14 @@ Ruth;Ruth;4;11;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Femini
 Ruth;Ruth;4;11;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";17/h1129;1129;did build
 Ruth;Ruth;4;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";19/h1004;1004;the house
 Ruth;Ruth;4;11;DBY90;en;reference;"Noun ; Noun: Proper Name";20/h3478;3478;"of Israel;"
-Ruth;Ruth;4;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";21/h6213;6213;and acquire
+Ruth;Ruth;4;11;DBY90;en;texte_brut;;;;and
+Ruth;Ruth;4;11;DBY90;en;texte_brut;;;;acquire
 Ruth;Ruth;4;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";22/h2428;2428;power
 Ruth;Ruth;4;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";23/h0672;672;in Ephratah,
 Ruth;Ruth;4;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";24/h7121;7121;and
-Ruth;Ruth;4;11;DBY90;en;texte_brut;;;;make thyself a
+Ruth;Ruth;4;11;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";21/h6213;6213;make
+Ruth;Ruth;4;11;DBY90;en;reference;Preposition;12/h0413;413;thyself
+Ruth;Ruth;4;11;DBY90;en;texte_brut;;;;a
 Ruth;Ruth;4;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";25/h8034;8034;name
 Ruth;Ruth;4;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";26/h1035;1035;in
 Ruth;Ruth;4;11;DBY90;en;reference;"Noun ; Noun: Proper Name";27/h1035;1035;"Bethlehem;"

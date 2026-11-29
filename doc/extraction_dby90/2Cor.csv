@@ -24,7 +24,8 @@
 2Cor;2 Corinthiens;1;1;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Plural";22/g3588;3588;who
 2Cor;2 Corinthiens;1;1;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Participle ; Dative ; Masculine ; Plural";23/g5607;5607;are
 2Cor;2 Corinthiens;1;1;DBY90;en;reference;Preposition;24/g1722;1722;in
-2Cor;2 Corinthiens;1;1;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";25/g3650;3650;the whole of
+2Cor;2 Corinthiens;1;1;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";25/g3650;3650;the whole
+2Cor;2 Corinthiens;1;1;DBY90;en;texte_brut;;;;of
 2Cor;2 Corinthiens;1;1;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";26/g0882;882;Achaia.
 2Cor;2 Corinthiens;1;2;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";1/g5485;5485;Grace
 2Cor;2 Corinthiens;1;2;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";2/g5213;5213;to you,
@@ -75,7 +76,7 @@
 2Cor;2 Corinthiens;1;4;DBY90;en;reference;Preposition;16/g1223;1223;through
 2Cor;2 Corinthiens;1;4;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";17/g3588;3588;the
 2Cor;2 Corinthiens;1;4;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";18/g3874;3874;encouragement with
-2Cor;2 Corinthiens;1;4;DBY90;en;reference;"Relative Pronoun ; Genitive ; Feminine ; Singular";19/g3739;3739;which
+2Cor;2 Corinthiens;1;4;DBY90;en;texte_brut;;;;which
 2Cor;2 Corinthiens;1;4;DBY90;en;texte_brut;;;;we
 2Cor;2 Corinthiens;1;4;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Plural";21/g0846;846;ourselves
 2Cor;2 Corinthiens;1;4;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 1st Person ; Plural";20/g3870;3870;are encouraged
@@ -100,7 +101,9 @@
 2Cor;2 Corinthiens;1;5;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";12/g4052;4052;abound.
 2Cor;2 Corinthiens;1;6;DBY90;en;reference;Conjunction;2/g1161;1161;But
 2Cor;2 Corinthiens;1;6;DBY90;en;reference;Conjunction;1/g1535;1535;whether
-2Cor;2 Corinthiens;1;6;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 1st Person ; Plural";3/g2346;2346;we are in tribulation,
+2Cor;2 Corinthiens;1;6;DBY90;en;texte_brut;;;;we are
+2Cor;2 Corinthiens;1;6;DBY90;en;texte_brut;;;;in
+2Cor;2 Corinthiens;1;6;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 1st Person ; Plural";3/g2346;2346;tribulation,
 2Cor;2 Corinthiens;1;6;DBY90;en;mot_ajoute;;;;[it is]
 2Cor;2 Corinthiens;1;6;DBY90;en;reference;Preposition;4/g5228;5228;for
 2Cor;2 Corinthiens;1;6;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";5/g5216;5216;your
@@ -123,9 +126,10 @@
 2Cor;2 Corinthiens;1;7;DBY90;en;reference;Preposition;5/g5228;5228;for
 2Cor;2 Corinthiens;1;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";6/g5216;5216;you
 2Cor;2 Corinthiens;1;7;DBY90;en;mot_ajoute;;;;[is]
-2Cor;2 Corinthiens;1;7;DBY90;en;texte_brut;;;;"sure;) or whether we are encouraged,"
+2Cor;2 Corinthiens;1;7;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";4/g0949;949;"sure;)"
+2Cor;2 Corinthiens;1;7;DBY90;en;texte_brut;;;;or whether we are encouraged,
 2Cor;2 Corinthiens;1;7;DBY90;en;mot_ajoute;;;;[it is]
-2Cor;2 Corinthiens;1;7;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";4/g0949;949;for your encouragement and salvation:
+2Cor;2 Corinthiens;1;7;DBY90;en;texte_brut;;;;for your encouragement and salvation:
 2Cor;2 Corinthiens;1;7;DBY90;en;reference;"Verb ; Perfect ; Active ; Participle ; Nominative ; Masculine ; Plural";7/g1492;1492;knowing
 2Cor;2 Corinthiens;1;7;DBY90;en;reference;Conjunction;8/g3754;3754;that
 2Cor;2 Corinthiens;1;7;DBY90;en;reference;Adverb;9/g5618;5618;as
@@ -155,17 +159,16 @@
 2Cor;2 Corinthiens;1;8;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";14/g0773;773;Asia,
 2Cor;2 Corinthiens;1;8;DBY90;en;reference;Conjunction;15/g3754;3754;that
 2Cor;2 Corinthiens;1;8;DBY90;en;reference;Preposition;16/g2596;2596;we were excessively pressed
-2Cor;2 Corinthiens;1;8;DBY90;en;texte_brut;;;;beyond
+2Cor;2 Corinthiens;1;8;DBY90;en;reference;Preposition;19/g5228;5228;beyond
 2Cor;2 Corinthiens;1;8;DBY90;en;mot_ajoute;;;;[our]
 2Cor;2 Corinthiens;1;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";20/g1411;1411;power,
-2Cor;2 Corinthiens;1;8;DBY90;en;reference;Conjunction;21/g5620;5620;so
-2Cor;2 Corinthiens;1;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Plural";23/g2248;2248;as to
+2Cor;2 Corinthiens;1;8;DBY90;en;texte_brut;;;;so as
+2Cor;2 Corinthiens;1;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Plural";23/g2248;2248;to
 2Cor;2 Corinthiens;1;8;DBY90;en;reference;"Verb ; Aorist ; Passive ; Infinitive";22/g1820;1820;despair
 2Cor;2 Corinthiens;1;8;DBY90;en;reference;Conjunction;24/g2532;2532;even
 2Cor;2 Corinthiens;1;8;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";25/g2198;2198;of living.
 2Cor;2 Corinthiens;1;9;DBY90;en;reference;Conjunction;1/g0235;235;But
-2Cor;2 Corinthiens;1;9;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Plural";2/g0846;846;we
-2Cor;2 Corinthiens;1;9;DBY90;en;texte_brut;;;;ourselves
+2Cor;2 Corinthiens;1;9;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Plural";2/g0846;846;we ourselves
 2Cor;2 Corinthiens;1;9;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 1st Person ; Plural";8/g2192;2192;had
 2Cor;2 Corinthiens;1;9;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";5/g3588;3588;the
 2Cor;2 Corinthiens;1;9;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";6/g0610;610;sentence
@@ -223,8 +226,7 @@
 2Cor;2 Corinthiens;1;11;DBY90;en;texte_brut;;;;the thanksgiving
 2Cor;2 Corinthiens;1;11;DBY90;en;reference;Preposition;14/g1223;1223;of
 2Cor;2 Corinthiens;1;11;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural";15/g4183;4183;many
-2Cor;2 Corinthiens;1;11;DBY90;en;texte_brut;;;;for
-2Cor;2 Corinthiens;1;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";18/g2257;2257;us.
+2Cor;2 Corinthiens;1;11;DBY90;en;texte_brut;;;;for us.
 2Cor;2 Corinthiens;1;12;DBY90;en;reference;Conjunction;1/g1063;1063;For
 2Cor;2 Corinthiens;1;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";3/g2257;2257;our
 2Cor;2 Corinthiens;1;12;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";2/g2746;2746;boasting
@@ -254,7 +256,7 @@
 2Cor;2 Corinthiens;1;12;DBY90;en;reference;Conjunction;27/g1161;1161;and
 2Cor;2 Corinthiens;1;12;DBY90;en;reference;Adverb;26/g4056;4056;more abundantly
 2Cor;2 Corinthiens;1;12;DBY90;en;reference;Preposition;28/g4314;4314;towards
-2Cor;2 Corinthiens;1;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";29/g5209;5209;you.
+2Cor;2 Corinthiens;1;12;DBY90;en;texte_brut;;;;you.
 2Cor;2 Corinthiens;1;13;DBY90;en;reference;Conjunction;2/g1063;1063;For
 2Cor;2 Corinthiens;1;13;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";4/g1125;1125;we do not write
 2Cor;2 Corinthiens;1;13;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";3/g0243;243;other things
@@ -262,8 +264,8 @@
 2Cor;2 Corinthiens;1;13;DBY90;en;reference;Conjunction;6/g0235;235, 2228;but
 2Cor;2 Corinthiens;1;13;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Plural";7/g3739;3739;what
 2Cor;2 Corinthiens;1;13;DBY90;en;texte_brut;;;;ye well
-2Cor;2 Corinthiens;1;13;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";10/g1921;1921;know and
-2Cor;2 Corinthiens;1;13;DBY90;en;texte_brut;;;;"recognise;"
+2Cor;2 Corinthiens;1;13;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";10/g1921;1921;know
+2Cor;2 Corinthiens;1;13;DBY90;en;texte_brut;;;;"and recognise;"
 2Cor;2 Corinthiens;1;13;DBY90;en;reference;Conjunction;12/g1161;1161;and
 2Cor;2 Corinthiens;1;13;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";11/g1679;1679;I hope
 2Cor;2 Corinthiens;1;13;DBY90;en;texte_brut;;;;that ye will recognise
@@ -323,14 +325,14 @@
 2Cor;2 Corinthiens;1;16;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";16/g5216;5216;you
 2Cor;2 Corinthiens;1;16;DBY90;en;texte_brut;;;;to
 2Cor;2 Corinthiens;1;16;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";19/g2449;2449;Judaea.
-2Cor;2 Corinthiens;1;17;DBY90;en;texte_brut;;;;Having
+2Cor;2 Corinthiens;1;17;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";1/g5124;5124;Having
 2Cor;2 Corinthiens;1;17;DBY90;en;reference;Conjunction;2/g3767;3767;therefore
-2Cor;2 Corinthiens;1;17;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";1/g5124;5124;this
+2Cor;2 Corinthiens;1;17;DBY90;en;texte_brut;;;;this
 2Cor;2 Corinthiens;1;17;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Singular";3/g1011;1011;purpose,
 2Cor;2 Corinthiens;1;17;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Indicative ; 1st Person ; Singular";5/g5530;5530;did I then use
 2Cor;2 Corinthiens;1;17;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";4/g1644;1644;lightness?
 2Cor;2 Corinthiens;1;17;DBY90;en;reference;Particle, Disjunctive Particle;6/g2228;2228;Or
-2Cor;2 Corinthiens;1;17;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Plural";7/g3739;3739;what
+2Cor;2 Corinthiens;1;17;DBY90;en;texte_brut;;;;what
 2Cor;2 Corinthiens;1;17;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";8/g1011;1011;I purpose,
 2Cor;2 Corinthiens;1;17;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";11/g1011;1011;do I purpose
 2Cor;2 Corinthiens;1;17;DBY90;en;reference;Preposition;9/g2596;2596;according
@@ -350,7 +352,7 @@
 2Cor;2 Corinthiens;1;18;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;1;18;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";5/g2257;2257;our
 2Cor;2 Corinthiens;1;18;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g3056;3056;word
-2Cor;2 Corinthiens;1;18;DBY90;en;reference;Preposition;6/g4314;4314;to
+2Cor;2 Corinthiens;1;18;DBY90;en;texte_brut;;;;to
 2Cor;2 Corinthiens;1;18;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";7/g5209;5209;you
 2Cor;2 Corinthiens;1;18;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Singular";9/g1096;1096;is
 2Cor;2 Corinthiens;1;18;DBY90;en;reference;Particle, Disjunctive Particle;8/g3756;3756;not
@@ -377,7 +379,7 @@
 2Cor;2 Corinthiens;1;19;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";17/g5095;5095;Timotheus),
 2Cor;2 Corinthiens;1;19;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Singular";19/g1096;1096;did
 2Cor;2 Corinthiens;1;19;DBY90;en;reference;Particle, Disjunctive Particle;18/g3756;3756;not
-2Cor;2 Corinthiens;1;19;DBY90;en;texte_brut;;;;become
+2Cor;2 Corinthiens;1;19;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Singular";27/g1096;1096;become
 2Cor;2 Corinthiens;1;19;DBY90;en;reference;Particle, Disjunctive Particle;20/g3483;3483;yea
 2Cor;2 Corinthiens;1;19;DBY90;en;reference;Conjunction;21/g2532;2532;and
 2Cor;2 Corinthiens;1;19;DBY90;en;reference;Particle, Disjunctive Particle;22/g3756;3756;nay,
@@ -430,7 +432,7 @@
 2Cor;2 Corinthiens;1;22;DBY90;en;reference;Preposition;11/g1722;1722;in
 2Cor;2 Corinthiens;1;22;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";13/g2257;2257;our
 2Cor;2 Corinthiens;1;22;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";12/g2588;2588;hearts.
-2Cor;2 Corinthiens;1;23;DBY90;en;reference;Conjunction;2/g1161;1161;But
+2Cor;2 Corinthiens;1;23;DBY90;en;texte_brut;;;;But
 2Cor;2 Corinthiens;1;23;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Singular";1/g1473;1473;I
 2Cor;2 Corinthiens;1;23;DBY90;en;reference;"Verb ; Present ; Middle ; Indicative ; 1st Person ; Singular";5/g1941;1941;call
 2Cor;2 Corinthiens;1;23;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";4/g2316;2316;God
@@ -493,7 +495,7 @@
 2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";4/g5124;5124;this
 2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Neuter ; Singular";5/g0846;846;very
 2Cor;2 Corinthiens;2;3;DBY90;en;mot_ajoute;;;;[letter] [to you],
-2Cor;2 Corinthiens;2;3;DBY90;en;reference;Particle, Disjunctive Particle;6/g3361;3361, 2443;that
+2Cor;2 Corinthiens;2;3;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";7/g2064;2064;coming I
 2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 1st Person ; Singular";9/g2192;2192;may not have
 2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g3077;3077;grief
@@ -502,7 +504,9 @@
 2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Relative Pronoun ; Genitive ; Masculine ; Plural";11/g3739;3739;whom
 2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Singular";13/g3165;3165;I
 2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Verb ; Imperfect ; Impersonal Active ; Indicative ; 3rd Person ; Singular";12/g1163;1163;ought
-2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";14/g5463;5463;"to have joy;"
+2Cor;2 Corinthiens;2;3;DBY90;en;texte_brut;;;;to
+2Cor;2 Corinthiens;2;3;DBY90;en;texte_brut;;;;have
+2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";14/g5463;5463;"joy;"
 2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Participle ; Nominative ; Masculine ; Singular";15/g3982;3982;trusting
 2Cor;2 Corinthiens;2;3;DBY90;en;reference;Preposition;16/g1909;1909;in
 2Cor;2 Corinthiens;2;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";18/g5209;5209;you
@@ -536,19 +540,20 @@
 2Cor;2 Corinthiens;2;4;DBY90;en;texte_brut;;;;ye
 2Cor;2 Corinthiens;2;4;DBY90;en;texte_brut;;;;may
 2Cor;2 Corinthiens;2;4;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 2nd Person ; Plural";20/g1097;1097;know
-2Cor;2 Corinthiens;2;4;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";17/g3588;3588;the
+2Cor;2 Corinthiens;2;4;DBY90;en;texte_brut;;;;the
 2Cor;2 Corinthiens;2;4;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";18/g0026;26;love
 2Cor;2 Corinthiens;2;4;DBY90;en;reference;"Relative Pronoun ; Accusative ; Feminine ; Singular";21/g3739;3739;which
 2Cor;2 Corinthiens;2;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";22/g2192;2192;I have
-2Cor;2 Corinthiens;2;4;DBY90;en;texte_brut;;;;very
+2Cor;2 Corinthiens;2;4;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";17/g3588;3588;very
 2Cor;2 Corinthiens;2;4;DBY90;en;reference;Adverb;23/g4056;4056;abundantly
 2Cor;2 Corinthiens;2;4;DBY90;en;reference;Preposition;24/g1519;1519;towards
 2Cor;2 Corinthiens;2;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";25/g5209;5209;you.
 2Cor;2 Corinthiens;2;5;DBY90;en;reference;Conjunction;2/g1161;1161;But
 2Cor;2 Corinthiens;2;5;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;if
 2Cor;2 Corinthiens;2;5;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";3/g5100;5100;any
-2Cor;2 Corinthiens;2;5;DBY90;en;texte_brut;;;;one
-2Cor;2 Corinthiens;2;5;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";4/g3076;3076;has grieved,
+2Cor;2 Corinthiens;2;5;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";14/g3956;3956;one
+2Cor;2 Corinthiens;2;5;DBY90;en;texte_brut;;;;has
+2Cor;2 Corinthiens;2;5;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";4/g3076;3076;grieved,
 2Cor;2 Corinthiens;2;5;DBY90;en;texte_brut;;;;he has
 2Cor;2 Corinthiens;2;5;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";7/g3076;3076;grieved,
 2Cor;2 Corinthiens;2;5;DBY90;en;texte_brut;;;;not
@@ -561,7 +566,7 @@
 2Cor;2 Corinthiens;2;5;DBY90;en;reference;Particle, Disjunctive Particle;12/g3361;3361;not
 2Cor;2 Corinthiens;2;5;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 1st Person ; Singular";13/g1912;1912;overcharge
 2Cor;2 Corinthiens;2;5;DBY90;en;mot_ajoute;;;;[you])
-2Cor;2 Corinthiens;2;5;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";14/g3956;3956;all
+2Cor;2 Corinthiens;2;5;DBY90;en;texte_brut;;;;all
 2Cor;2 Corinthiens;2;5;DBY90;en;texte_brut;;;;of you.
 2Cor;2 Corinthiens;2;6;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";1/g2425;2425;Sufficient
 2Cor;2 Corinthiens;2;6;DBY90;en;reference;"Demonstrative Pronoun ; Dative ; Masculine ; Singular";2/g5108;5108;to such a one
@@ -589,8 +594,7 @@
 2Cor;2 Corinthiens;2;8;DBY90;en;reference;Conjunction;1/g1352;1352;Wherefore
 2Cor;2 Corinthiens;2;8;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";2/g3870;3870;I exhort
 2Cor;2 Corinthiens;2;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";3/g5209;5209;you
-2Cor;2 Corinthiens;2;8;DBY90;en;texte_brut;;;;to assure him
-2Cor;2 Corinthiens;2;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";4/g2964;2964;of
+2Cor;2 Corinthiens;2;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";4/g2964;2964;to assure him of
 2Cor;2 Corinthiens;2;8;DBY90;en;mot_ajoute;;;;[your]
 2Cor;2 Corinthiens;2;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g0026;26;love.
 2Cor;2 Corinthiens;2;9;DBY90;en;reference;Conjunction;3/g1063;1063;For
@@ -602,9 +606,7 @@
 2Cor;2 Corinthiens;2;9;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 1st Person ; Singular";7/g1097;1097;I might know,
 2Cor;2 Corinthiens;2;9;DBY90;en;texte_brut;;;;by putting you to
 2Cor;2 Corinthiens;2;9;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";8/g3588;3588;the
-2Cor;2 Corinthiens;2;9;DBY90;en;texte_brut;;;;test,
-2Cor;2 Corinthiens;2;9;DBY90;en;reference;Conditional Particle or Conjunction;11/g1487;1487;if
-2Cor;2 Corinthiens;2;9;DBY90;en;texte_brut;;;;as to everything ye are
+2Cor;2 Corinthiens;2;9;DBY90;en;texte_brut;;;;test, if as to everything ye are
 2Cor;2 Corinthiens;2;9;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";14/g5255;5255;obedient.
 2Cor;2 Corinthiens;2;10;DBY90;en;texte_brut;;;;But
 2Cor;2 Corinthiens;2;10;DBY90;en;reference;"Relative Pronoun ; Dative ; Masculine ; Singular";1/g3739;3739;to whom
@@ -616,7 +618,8 @@
 2Cor;2 Corinthiens;2;10;DBY90;en;texte_brut;;;;forgiven,
 2Cor;2 Corinthiens;2;10;DBY90;en;reference;Conditional Particle or Conjunction;8/g1487;1487;if
 2Cor;2 Corinthiens;2;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Singular";7/g1473;1473;I
-2Cor;2 Corinthiens;2;10;DBY90;en;reference;"Verb ; Perfect ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";10/g5483;5483;have forgiven
+2Cor;2 Corinthiens;2;10;DBY90;en;texte_brut;;;;have
+2Cor;2 Corinthiens;2;10;DBY90;en;reference;"Verb ; Perfect ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";10/g5483;5483;forgiven
 2Cor;2 Corinthiens;2;10;DBY90;en;reference;"Indefinite Pronoun ; Accusative ; Neuter ; Singular";9/g5100;5100;anything,
 2Cor;2 Corinthiens;2;10;DBY90;en;mot_ajoute;;;;[it is]
 2Cor;2 Corinthiens;2;10;DBY90;en;texte_brut;;;;for
@@ -632,12 +635,12 @@
 2Cor;2 Corinthiens;2;11;DBY90;en;texte_brut;;;;have
 2Cor;2 Corinthiens;2;11;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";3/g4567;4567;Satan
 2Cor;2 Corinthiens;2;11;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 1st Person ; Plural";2/g4122;4122;get an advantage
-2Cor;2 Corinthiens;2;11;DBY90;en;texte_brut;;;;against
+2Cor;2 Corinthiens;2;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";6/g0846;846;against
 2Cor;2 Corinthiens;2;11;DBY90;en;texte_brut;;;;us,
 2Cor;2 Corinthiens;2;11;DBY90;en;reference;Conjunction;5/g1063;1063;for
 2Cor;2 Corinthiens;2;11;DBY90;en;reference;Particle, Disjunctive Particle;4/g3756;3756;we are not
 2Cor;2 Corinthiens;2;11;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";8/g0050;50;ignorant
-2Cor;2 Corinthiens;2;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";6/g0846;846;of his
+2Cor;2 Corinthiens;2;11;DBY90;en;texte_brut;;;;of his
 2Cor;2 Corinthiens;2;11;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";7/g3540;3540;thoughts.
 2Cor;2 Corinthiens;2;12;DBY90;en;reference;Conjunction;2/g1161;1161;Now
 2Cor;2 Corinthiens;2;12;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";1/g2064;2064;when I came
@@ -646,9 +649,8 @@
 2Cor;2 Corinthiens;2;12;DBY90;en;reference;Preposition;5/g1519;1519;for
 2Cor;2 Corinthiens;2;12;DBY90;en;texte_brut;;;;the
 2Cor;2 Corinthiens;2;12;DBY90;en;mot_ajoute;;;;[publication of the]
-2Cor;2 Corinthiens;2;12;DBY90;en;texte_brut;;;;glad
-2Cor;2 Corinthiens;2;12;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";6/g2098;2098;tidings
-2Cor;2 Corinthiens;2;12;DBY90;en;texte_brut;;;;of the
+2Cor;2 Corinthiens;2;12;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";6/g2098;2098;glad
+2Cor;2 Corinthiens;2;12;DBY90;en;texte_brut;;;;tidings of the
 2Cor;2 Corinthiens;2;12;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g5547;5547;Christ,
 2Cor;2 Corinthiens;2;12;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";9/g2374;2374;a door
 2Cor;2 Corinthiens;2;12;DBY90;en;texte_brut;;;;also being
@@ -662,21 +664,20 @@
 2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";3/g0425;425;rest
 2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";5/g3450;3450;in my
 2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";4/g4151;4151;spirit
-2Cor;2 Corinthiens;2;13;DBY90;en;texte_brut;;;;at
+2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Singular";8/g3165;3165;at
 2Cor;2 Corinthiens;2;13;DBY90;en;reference;Particle, Disjunctive Particle;6/g3361;3361;not
-2Cor;2 Corinthiens;2;13;DBY90;en;texte_brut;;;;finding
+2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";7/g2147;2147;finding
 2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";9/g5103;5103;Titus
 2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";11/g3450;3450;my
 2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";10/g0080;80;"brother;"
 2Cor;2 Corinthiens;2;13;DBY90;en;reference;Conjunction;12/g0235;235;but
-2Cor;2 Corinthiens;2;13;DBY90;en;texte_brut;;;;bidding
-2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Plural";14/g0846;846;them
+2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Plural";14/g0846;846;bidding them
 2Cor;2 Corinthiens;2;13;DBY90;en;texte_brut;;;;adieu,
 2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 1st Person ; Singular";15/g1831;1831;I came
-2Cor;2 Corinthiens;2;13;DBY90;en;texte_brut;;;;away
+2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Verb ; Aorist ; Middle ; Participle ; Nominative ; Masculine ; Singular";13/g0657;657;away
 2Cor;2 Corinthiens;2;13;DBY90;en;reference;Preposition;16/g1519;1519;to
 2Cor;2 Corinthiens;2;13;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";17/g3109;3109;Macedonia.
-2Cor;2 Corinthiens;2;14;DBY90;en;reference;Conjunction;1/g1161;1161;But
+2Cor;2 Corinthiens;2;14;DBY90;en;texte_brut;;;;But
 2Cor;2 Corinthiens;2;14;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g5485;5485;thanks
 2Cor;2 Corinthiens;2;14;DBY90;en;mot_ajoute;;;;[be]
 2Cor;2 Corinthiens;2;14;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";2/g2316;2316;to God,
@@ -690,8 +691,7 @@
 2Cor;2 Corinthiens;2;14;DBY90;en;texte_brut;;;;the
 2Cor;2 Corinthiens;2;14;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";9/g5547;5547;Christ,
 2Cor;2 Corinthiens;2;14;DBY90;en;reference;Conjunction;10/g2532;2532;and
-2Cor;2 Corinthiens;2;14;DBY90;en;texte_brut;;;;makes
-2Cor;2 Corinthiens;2;14;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Singular";15/g5319;5319;manifest
+2Cor;2 Corinthiens;2;14;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Singular";15/g5319;5319;makes manifest
 2Cor;2 Corinthiens;2;14;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";11/g3588;3588;the
 2Cor;2 Corinthiens;2;14;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g3744;3744;odour
 2Cor;2 Corinthiens;2;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";14/g0846;846;of his
@@ -717,13 +717,15 @@
 2Cor;2 Corinthiens;2;15;DBY90;en;reference;"Verb ; Present ; Either Middle or Passive ; Participle ; Dative ; Masculine ; Plural";12/g0622;622;perish:
 2Cor;2 Corinthiens;2;16;DBY90;en;reference;"Relative Pronoun ; Dative ; Masculine ; Plural";1/g3739;3739;to
 2Cor;2 Corinthiens;2;16;DBY90;en;reference;Particle, Disjunctive Particle;2/g3303;3303;the one
-2Cor;2 Corinthiens;2;16;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g3744;3744;an odour from
+2Cor;2 Corinthiens;2;16;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g3744;3744;an odour
+2Cor;2 Corinthiens;2;16;DBY90;en;texte_brut;;;;from
 2Cor;2 Corinthiens;2;16;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";4/g2288;2288;death
 2Cor;2 Corinthiens;2;16;DBY90;en;reference;Preposition;5/g1519;1519;unto
 2Cor;2 Corinthiens;2;16;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";6/g2288;2288;death,
 2Cor;2 Corinthiens;2;16;DBY90;en;reference;Conjunction;8/g1161;1161;but
 2Cor;2 Corinthiens;2;16;DBY90;en;reference;"Relative Pronoun ; Dative ; Masculine ; Plural";7/g3739;3739;to the others
-2Cor;2 Corinthiens;2;16;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";9/g3744;3744;an odour from
+2Cor;2 Corinthiens;2;16;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";9/g3744;3744;an odour
+2Cor;2 Corinthiens;2;16;DBY90;en;texte_brut;;;;from
 2Cor;2 Corinthiens;2;16;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g2222;2222;life
 2Cor;2 Corinthiens;2;16;DBY90;en;reference;Preposition;11/g1519;1519;unto
 2Cor;2 Corinthiens;2;16;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g2222;2222;"life;"
@@ -752,7 +754,7 @@
 2Cor;2 Corinthiens;2;17;DBY90;en;reference;Adverb;16/g5613;5613;as
 2Cor;2 Corinthiens;2;17;DBY90;en;reference;Preposition;17/g1537;1537;of
 2Cor;2 Corinthiens;2;17;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";18/g2316;2316;God,
-2Cor;2 Corinthiens;2;17;DBY90;en;reference;Preposition;19/g2714;2714;before
+2Cor;2 Corinthiens;2;17;DBY90;en;texte_brut;;;;before
 2Cor;2 Corinthiens;2;17;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";20/g2316;2316;God,
 2Cor;2 Corinthiens;2;17;DBY90;en;texte_brut;;;;we
 2Cor;2 Corinthiens;2;17;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";23/g2980;2980;speak
@@ -767,8 +769,8 @@
 2Cor;2 Corinthiens;3;1;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";6/g5535;5535;need,
 2Cor;2 Corinthiens;3;1;DBY90;en;reference;Adverb;7/g5613;5613;as
 2Cor;2 Corinthiens;3;1;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Plural";8/g5100;5100;some,
-2Cor;2 Corinthiens;3;1;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";10/g1992;1992;commendatory
-2Cor;2 Corinthiens;3;1;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";9/g4956;4956;letters
+2Cor;2 Corinthiens;3;1;DBY90;en;texte_brut;;;;commendatory
+2Cor;2 Corinthiens;3;1;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";10/g1992;1992;letters
 2Cor;2 Corinthiens;3;1;DBY90;en;reference;Preposition;11/g4314;4314;to
 2Cor;2 Corinthiens;3;1;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";12/g5209;5209;you,
 2Cor;2 Corinthiens;3;1;DBY90;en;reference;Particle, Disjunctive Particle;13/g2228;2228;or
@@ -897,7 +899,8 @@
 2Cor;2 Corinthiens;3;7;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";26/g0846;846;of his
 2Cor;2 Corinthiens;3;7;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";25/g4383;4383;face,
 2Cor;2 Corinthiens;3;7;DBY90;en;mot_ajoute;;;;[a glory]
-2Cor;2 Corinthiens;3;7;DBY90;en;texte_brut;;;;"which is annulled;"
+2Cor;2 Corinthiens;3;7;DBY90;en;texte_brut;;;;which
+2Cor;2 Corinthiens;3;7;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Accusative ; Feminine ; Singular";28/g2673;2673;"is annulled;"
 2Cor;2 Corinthiens;3;8;DBY90;en;reference;Adverb;1/g4459;4459;how
 2Cor;2 Corinthiens;3;8;DBY90;en;texte_brut;;;;shall
 2Cor;2 Corinthiens;3;8;DBY90;en;reference;Particle, Disjunctive Particle;2/g3780;3780;not
@@ -935,7 +938,8 @@
 2Cor;2 Corinthiens;3;10;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";12/g1391;1391;of the surpassing glory.
 2Cor;2 Corinthiens;3;11;DBY90;en;reference;Conjunction;2/g1063;1063;For
 2Cor;2 Corinthiens;3;11;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;if
-2Cor;2 Corinthiens;3;11;DBY90;en;texte_brut;;;;that annulled
+2Cor;2 Corinthiens;3;11;DBY90;en;texte_brut;;;;that
+2Cor;2 Corinthiens;3;11;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Neuter ; Singular";4/g2673;2673;annulled
 2Cor;2 Corinthiens;3;11;DBY90;en;mot_ajoute;;;;[was introduced]
 2Cor;2 Corinthiens;3;11;DBY90;en;texte_brut;;;;with
 2Cor;2 Corinthiens;3;11;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g1391;1391;glory,
@@ -955,17 +959,16 @@
 2Cor;2 Corinthiens;3;12;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";6/g3954;3954;boldness:
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;Conjunction;1/g2532;2532;and
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;Particle, Disjunctive Particle;2/g3756;3756;not
-2Cor;2 Corinthiens;3;13;DBY90;en;texte_brut;;;;according
+2Cor;2 Corinthiens;3;13;DBY90;en;reference;Preposition;10/g4314;4314;according
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;Adverb;3/g2509;2509;as
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g3475;3475;Moses
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 3rd Person ; Singular";5/g5087;5087;put
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";6/g2571;2571;a veil
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;Preposition;7/g1909;1909;on
-2Cor;2 Corinthiens;3;13;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Genitive ; Masculine ; Singular";9/g1438;1438;his
-2Cor;2 Corinthiens;3;13;DBY90;en;texte_brut;;;;own
+2Cor;2 Corinthiens;3;13;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Genitive ; Masculine ; Singular";9/g1438;1438;his own
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";8/g4383;4383;face,
 2Cor;2 Corinthiens;3;13;DBY90;en;texte_brut;;;;so
-2Cor;2 Corinthiens;3;13;DBY90;en;reference;Preposition;10/g4314;4314;that
+2Cor;2 Corinthiens;3;13;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";13/g3588;3588;the
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";14/g5207;5207;children
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;Indeclinable Proper Noun;15/g2474;2474;of Israel
@@ -976,18 +979,18 @@
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;Preposition;16/g1519;1519;on
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";17/g3588;3588;the
 2Cor;2 Corinthiens;3;13;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";18/g5056;5056;end
-2Cor;2 Corinthiens;3;13;DBY90;en;texte_brut;;;;of that annulled.
+2Cor;2 Corinthiens;3;13;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Genitive ; Neuter ; Singular";19/g2673;2673;of that annulled.
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;Conjunction;1/g0235;235;But
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";4/g0846;846;their
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Plural";3/g3540;3540;thoughts
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";2/g4456;4456;have been darkened,
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;Conjunction;6/g1063;1063;for
-2Cor;2 Corinthiens;3;14;DBY90;en;reference;Preposition;5/g0891;891;unto
+2Cor;2 Corinthiens;3;14;DBY90;en;texte_brut;;;;unto
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;Adverb;7/g4594;4594;this day
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Singular";8/g3588;3588;the
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Neuter ; Singular";9/g0846;846;same
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";10/g2571;2571;veil
-2Cor;2 Corinthiens;3;14;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Neuter ; Singular";18/g0343;343, 3361;remains
+2Cor;2 Corinthiens;3;14;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";17/g3306;3306;remains
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;Preposition;11/g1909;1909;in
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";13/g0320;320;reading
 2Cor;2 Corinthiens;3;14;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";14/g3588;3588;the
@@ -1007,7 +1010,7 @@
 2Cor;2 Corinthiens;3;15;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";10/g2749;2749, 1909;lies upon
 2Cor;2 Corinthiens;3;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";9/g0846;846;their
 2Cor;2 Corinthiens;3;15;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g2588;2588;heart.
-2Cor;2 Corinthiens;3;16;DBY90;en;reference;Conjunction;2/g1161;1161;But
+2Cor;2 Corinthiens;3;16;DBY90;en;texte_brut;;;;But
 2Cor;2 Corinthiens;3;16;DBY90;en;reference;Adverb;1/g2259;2259;when
 2Cor;2 Corinthiens;3;16;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";3/g1994;1994;it shall turn
 2Cor;2 Corinthiens;3;16;DBY90;en;reference;Preposition;4/g4314;4314;to
@@ -1042,8 +1045,7 @@
 2Cor;2 Corinthiens;3;18;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";5/g4383;4383;face,
 2Cor;2 Corinthiens;3;18;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 1st Person ; Plural";13/g3339;3339;are transformed
 2Cor;2 Corinthiens;3;18;DBY90;en;texte_brut;;;;according
-2Cor;2 Corinthiens;3;18;DBY90;en;texte_brut;;;;to
-2Cor;2 Corinthiens;3;18;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";10/g3588;3588;the
+2Cor;2 Corinthiens;3;18;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";10/g3588;3588;to the
 2Cor;2 Corinthiens;3;18;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Feminine ; Singular";11/g0846;846;same
 2Cor;2 Corinthiens;3;18;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g1504;1504;image
 2Cor;2 Corinthiens;3;18;DBY90;en;reference;Preposition;14/g0575;575;from
@@ -1054,7 +1056,7 @@
 2Cor;2 Corinthiens;3;18;DBY90;en;reference;Adverb;18/g2509;2509;as
 2Cor;2 Corinthiens;3;18;DBY90;en;reference;Preposition;19/g0575;575;by
 2Cor;2 Corinthiens;3;18;DBY90;en;mot_ajoute;;;;[the]
-2Cor;2 Corinthiens;3;18;DBY90;en;texte_brut;;;;Lord
+2Cor;2 Corinthiens;3;18;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";20/g2962;2962;Lord
 2Cor;2 Corinthiens;3;18;DBY90;en;mot_ajoute;;;;[the]
 2Cor;2 Corinthiens;3;18;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";21/g4151;4151;Spirit.
 2Cor;2 Corinthiens;4;1;DBY90;en;reference;Preposition;1/g1223;1223, 5124;Therefore,
@@ -1090,7 +1092,9 @@
 2Cor;2 Corinthiens;4;2;DBY90;en;reference;Preposition;21/g4314;4314;to
 2Cor;2 Corinthiens;4;2;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";22/g3956;3956;every
 2Cor;2 Corinthiens;4;2;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";23/g4893;4893;conscience
-2Cor;2 Corinthiens;4;2;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";26/g2316;2316;of men before God.
+2Cor;2 Corinthiens;4;2;DBY90;en;texte_brut;;;;of
+2Cor;2 Corinthiens;4;2;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";24/g0444;444;men
+2Cor;2 Corinthiens;4;2;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";26/g2316;2316;before God.
 2Cor;2 Corinthiens;4;3;DBY90;en;reference;Conjunction;2/g1161;1161;But
 2Cor;2 Corinthiens;4;3;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;if
 2Cor;2 Corinthiens;4;3;DBY90;en;texte_brut;;;;also
@@ -1111,11 +1115,12 @@
 2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";5/g0165;165;world
 2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";7/g5186;5186;has blinded
 2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";8/g3588;3588;the
-2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";9/g3540;3540;thoughts of the unbelieving, so that the radiancy
-2Cor;2 Corinthiens;4;4;DBY90;en;texte_brut;;;;of
+2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";9/g3540;3540;thoughts
+2Cor;2 Corinthiens;4;4;DBY90;en;texte_brut;;;;of the
+2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";11/g0571;571;unbelieving,
+2Cor;2 Corinthiens;4;4;DBY90;en;texte_brut;;;;so that the radiancy of
 2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";15/g3588;3588;the
-2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";16/g5462;5462;glad
-2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";17/g2098;2098;tidings
+2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";16/g5462;5462;glad tidings
 2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";18/g3588;3588;of the
 2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";19/g1391;1391;glory
 2Cor;2 Corinthiens;4;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";20/g5547;5547;of the Christ,
@@ -1146,7 +1151,8 @@
 2Cor;2 Corinthiens;4;6;DBY90;en;texte_brut;;;;the
 2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";2/g2316;2316;God
 2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Relative Pronoun ; Nominative ; Masculine ; Singular";8/g3739;3739;who
-2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";3/g2036;2036;spoke that out
+2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";3/g2036;2036;spoke
+2Cor;2 Corinthiens;4;6;DBY90;en;texte_brut;;;;that out
 2Cor;2 Corinthiens;4;6;DBY90;en;texte_brut;;;;of
 2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";5/g4655;4655;darkness
 2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";6/g5457;5457;light
@@ -1158,7 +1164,9 @@
 2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";12/g2257;2257;our
 2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";11/g2588;2588;hearts
 2Cor;2 Corinthiens;4;6;DBY90;en;reference;Preposition;13/g4314;4314;for
-2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";14/g5462;5462;the shining forth
+2Cor;2 Corinthiens;4;6;DBY90;en;texte_brut;;;;the
+2Cor;2 Corinthiens;4;6;DBY90;en;texte_brut;;;;shining
+2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";14/g5462;5462;forth
 2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";15/g3588;3588;of the
 2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";16/g1108;1108;knowledge
 2Cor;2 Corinthiens;4;6;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";17/g3588;3588;of the
@@ -1189,13 +1197,15 @@
 2Cor;2 Corinthiens;4;7;DBY90;en;reference;Preposition;17/g1537;1537;from
 2Cor;2 Corinthiens;4;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";18/g2257;2257;us:
 2Cor;2 Corinthiens;4;8;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Singular";2/g3956;3956;every
-2Cor;2 Corinthiens;4;8;DBY90;en;texte_brut;;;;way afflicted,
-2Cor;2 Corinthiens;4;8;DBY90;en;reference;Conjunction;4/g0235;235;but
+2Cor;2 Corinthiens;4;8;DBY90;en;texte_brut;;;;way
+2Cor;2 Corinthiens;4;8;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";3/g2346;2346;afflicted,
+2Cor;2 Corinthiens;4;8;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;4;8;DBY90;en;reference;Particle, Disjunctive Particle;5/g3756;3756;not
 2Cor;2 Corinthiens;4;8;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";6/g4729;4729;"straitened;"
 2Cor;2 Corinthiens;4;8;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Nominative ; Masculine ; Plural";7/g0639;639;seeing no apparent issue,
 2Cor;2 Corinthiens;4;8;DBY90;en;reference;Conjunction;8/g0235;235;but
-2Cor;2 Corinthiens;4;8;DBY90;en;texte_brut;;;;our way
+2Cor;2 Corinthiens;4;8;DBY90;en;texte_brut;;;;our
+2Cor;2 Corinthiens;4;8;DBY90;en;reference;Preposition;1/g1722;1722;way
 2Cor;2 Corinthiens;4;8;DBY90;en;reference;Particle, Disjunctive Particle;9/g3756;3756;not
 2Cor;2 Corinthiens;4;8;DBY90;en;texte_brut;;;;"entirely shut up;"
 2Cor;2 Corinthiens;4;9;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";1/g1377;1377;persecuted,
@@ -1300,10 +1310,11 @@
 2Cor;2 Corinthiens;4;15;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";6/g3588;3588;the
 2Cor;2 Corinthiens;4;15;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";7/g5485;5485;grace
 2Cor;2 Corinthiens;4;15;DBY90;en;texte_brut;;;;abounding
-2Cor;2 Corinthiens;4;15;DBY90;en;reference;Preposition;9/g1223;1223;through
+2Cor;2 Corinthiens;4;15;DBY90;en;texte_brut;;;;through
 2Cor;2 Corinthiens;4;15;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";11/g3588;3588;the
 2Cor;2 Corinthiens;4;15;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Plural ; Comparative";10/g4119;4119;many
-2Cor;2 Corinthiens;4;15;DBY90;en;texte_brut;;;;may cause
+2Cor;2 Corinthiens;4;15;DBY90;en;texte_brut;;;;may
+2Cor;2 Corinthiens;4;15;DBY90;en;reference;Preposition;9/g1223;1223;cause
 2Cor;2 Corinthiens;4;15;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g2169;2169;thanksgiving
 2Cor;2 Corinthiens;4;15;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";13/g4052;4052;to abound
 2Cor;2 Corinthiens;4;15;DBY90;en;reference;Preposition;14/g1519;1519;to
@@ -1314,7 +1325,8 @@
 2Cor;2 Corinthiens;4;16;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";3/g1573;1573;we faint
 2Cor;2 Corinthiens;4;16;DBY90;en;reference;Particle, Disjunctive Particle;2/g3756;3756;"not;"
 2Cor;2 Corinthiens;4;16;DBY90;en;reference;Conjunction;4/g0235;235;but
-2Cor;2 Corinthiens;4;16;DBY90;en;reference;Conjunction;5/g2532;2532;if indeed
+2Cor;2 Corinthiens;4;16;DBY90;en;texte_brut;;;;if
+2Cor;2 Corinthiens;4;16;DBY90;en;reference;Conjunction;5/g2532;2532;indeed
 2Cor;2 Corinthiens;4;16;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";7/g2257;2257;our
 2Cor;2 Corinthiens;4;16;DBY90;en;reference;Adverb;6/g1854;1854;outward
 2Cor;2 Corinthiens;4;16;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";8/g0444;444;man
@@ -1334,9 +1346,9 @@
 2Cor;2 Corinthiens;4;17;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";5/g2347;2347;affliction
 2Cor;2 Corinthiens;4;17;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";12/g2716;2716;works
 2Cor;2 Corinthiens;4;17;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Dative ; Plural";13/g2254;2254;for us
-2Cor;2 Corinthiens;4;17;DBY90;en;reference;Preposition;7/g2596;2596;in
-2Cor;2 Corinthiens;4;17;DBY90;en;texte_brut;;;;surpassing
-2Cor;2 Corinthiens;4;17;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g5236;5236, 5236, 1519;measure an
+2Cor;2 Corinthiens;4;17;DBY90;en;texte_brut;;;;in surpassing
+2Cor;2 Corinthiens;4;17;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g5236;5236, 5236, 1519;measure
+2Cor;2 Corinthiens;4;17;DBY90;en;texte_brut;;;;an
 2Cor;2 Corinthiens;4;17;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";9/g0166;166;eternal
 2Cor;2 Corinthiens;4;17;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";10/g0922;922;weight
 2Cor;2 Corinthiens;4;17;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";11/g1391;1391;"of glory;"
@@ -1360,8 +1372,7 @@
 2Cor;2 Corinthiens;4;18;DBY90;en;mot_ajoute;;;;[are]
 2Cor;2 Corinthiens;4;18;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Plural";13/g4340;4340;for a time,
 2Cor;2 Corinthiens;4;18;DBY90;en;reference;Conjunction;15/g1161;1161;but
-2Cor;2 Corinthiens;4;18;DBY90;en;texte_brut;;;;those
-2Cor;2 Corinthiens;4;18;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Plural";14/g3588;3588;that
+2Cor;2 Corinthiens;4;18;DBY90;en;texte_brut;;;;those that
 2Cor;2 Corinthiens;4;18;DBY90;en;texte_brut;;;;are
 2Cor;2 Corinthiens;4;18;DBY90;en;reference;Particle, Disjunctive Particle;16/g3361;3361;not
 2Cor;2 Corinthiens;4;18;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Neuter ; Plural";17/g0991;991;seen
@@ -1374,8 +1385,7 @@
 2Cor;2 Corinthiens;5;1;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";5/g1919;1919;earthly
 2Cor;2 Corinthiens;5;1;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";8/g4636;4636;tabernacle
 2Cor;2 Corinthiens;5;1;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";7/g3614;3614;house
-2Cor;2 Corinthiens;5;1;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";9/g2647;2647;be
-2Cor;2 Corinthiens;5;1;DBY90;en;texte_brut;;;;destroyed,
+2Cor;2 Corinthiens;5;1;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";9/g2647;2647;be destroyed,
 2Cor;2 Corinthiens;5;1;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";13/g2192;2192;we have
 2Cor;2 Corinthiens;5;1;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";10/g3619;3619;a building
 2Cor;2 Corinthiens;5;1;DBY90;en;reference;Preposition;11/g1537;1537;from
@@ -1387,8 +1397,7 @@
 2Cor;2 Corinthiens;5;1;DBY90;en;reference;Preposition;17/g1722;1722;in
 2Cor;2 Corinthiens;5;1;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Plural";18/g3588;3588;the
 2Cor;2 Corinthiens;5;1;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";19/g3772;3772;heavens.
-2Cor;2 Corinthiens;5;2;DBY90;en;reference;Conjunction;1/g1063;1063;For
-2Cor;2 Corinthiens;5;2;DBY90;en;texte_brut;;;;indeed
+2Cor;2 Corinthiens;5;2;DBY90;en;reference;Conjunction;1/g1063;1063;For indeed
 2Cor;2 Corinthiens;5;2;DBY90;en;reference;Preposition;2/g1722;1722;in
 2Cor;2 Corinthiens;5;2;DBY90;en;reference;"Demonstrative Pronoun ; Dative ; Neuter ; Singular";3/g5129;5129;this
 2Cor;2 Corinthiens;5;2;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";4/g4727;4727;we groan,
@@ -1408,22 +1417,22 @@
 2Cor;2 Corinthiens;5;3;DBY90;en;reference;Particle, Disjunctive Particle;4/g3756;3756;not
 2Cor;2 Corinthiens;5;3;DBY90;en;reference;"Verb ; Future ; Passive ; Indicative ; 1st Person ; Plural";6/g2147;2147;be found
 2Cor;2 Corinthiens;5;3;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";5/g1131;1131;naked.
-2Cor;2 Corinthiens;5;4;DBY90;en;reference;Conjunction;1/g1063;1063;For
-2Cor;2 Corinthiens;5;4;DBY90;en;texte_brut;;;;indeed
+2Cor;2 Corinthiens;5;4;DBY90;en;reference;Conjunction;1/g1063;1063;For indeed
 2Cor;2 Corinthiens;5;4;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Participle ; Nominative ; Masculine ; Plural";2/g5607;5607;we who are
-2Cor;2 Corinthiens;5;4;DBY90;en;reference;Preposition;3/g1722;1722;in
+2Cor;2 Corinthiens;5;4;DBY90;en;texte_brut;;;;in
 2Cor;2 Corinthiens;5;4;DBY90;en;texte_brut;;;;the
 2Cor;2 Corinthiens;5;4;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";4/g4636;4636;tabernacle
 2Cor;2 Corinthiens;5;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";5/g4727;4727;groan,
 2Cor;2 Corinthiens;5;4;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";6/g0916;916;"being burdened;"
-2Cor;2 Corinthiens;5;4;DBY90;en;texte_brut;;;;while yet we do
+2Cor;2 Corinthiens;5;4;DBY90;en;reference;Preposition;3/g1722;1722;while
+2Cor;2 Corinthiens;5;4;DBY90;en;reference;Conjunction;13/g2443;2443;yet
+2Cor;2 Corinthiens;5;4;DBY90;en;texte_brut;;;;we do
 2Cor;2 Corinthiens;5;4;DBY90;en;reference;Particle, Disjunctive Particle;8/g3756;3756;not
-2Cor;2 Corinthiens;5;4;DBY90;en;reference;Conjunction;7/g1894;1894;wish
-2Cor;2 Corinthiens;5;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";9/g2309;2309;to
+2Cor;2 Corinthiens;5;4;DBY90;en;texte_brut;;;;wish to
 2Cor;2 Corinthiens;5;4;DBY90;en;reference;"Verb ; Aorist ; Middle ; Infinitive";10/g1562;1562;be unclothed,
 2Cor;2 Corinthiens;5;4;DBY90;en;reference;Conjunction;11/g0235;235;but
 2Cor;2 Corinthiens;5;4;DBY90;en;reference;"Verb ; Aorist ; Middle ; Infinitive";12/g1902;1902;clothed,
-2Cor;2 Corinthiens;5;4;DBY90;en;reference;Conjunction;13/g2443;2443;that
+2Cor;2 Corinthiens;5;4;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;5;4;DBY90;en;mot_ajoute;;;;[what is]
 2Cor;2 Corinthiens;5;4;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";15/g2349;2349;mortal
 2Cor;2 Corinthiens;5;4;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";14/g2666;2666;may be swallowed up
@@ -1434,7 +1443,8 @@
 2Cor;2 Corinthiens;5;5;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Participle ; Nominative ; Masculine ; Singular";3/g2716;2716;has wrought
 2Cor;2 Corinthiens;5;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Plural";4/g2248;2248;us
 2Cor;2 Corinthiens;5;5;DBY90;en;reference;Preposition;5/g1519;1519;for
-2Cor;2 Corinthiens;5;5;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Neuter ; Singular";6/g0846;846;this very
+2Cor;2 Corinthiens;5;5;DBY90;en;texte_brut;;;;this
+2Cor;2 Corinthiens;5;5;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Neuter ; Singular";6/g0846;846;very
 2Cor;2 Corinthiens;5;5;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";7/g5124;5124;thing
 2Cor;2 Corinthiens;5;5;DBY90;en;mot_ajoute;;;;[is]
 2Cor;2 Corinthiens;5;5;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";8/g2316;2316;God,
@@ -1488,7 +1498,7 @@
 2Cor;2 Corinthiens;5;9;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";5/g1736;1736;present
 2Cor;2 Corinthiens;5;9;DBY90;en;reference;Conjunction;6/g1535;1535;or
 2Cor;2 Corinthiens;5;9;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";7/g1553;1553;absent,
-2Cor;2 Corinthiens;5;9;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";10/g1511;1511;to be
+2Cor;2 Corinthiens;5;9;DBY90;en;texte_brut;;;;to be
 2Cor;2 Corinthiens;5;9;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";8/g2101;2101;agreeable
 2Cor;2 Corinthiens;5;9;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";9/g0846;846;to him.
 2Cor;2 Corinthiens;5;10;DBY90;en;reference;Conjunction;1/g1063;1063;For
@@ -1537,13 +1547,14 @@
 2Cor;2 Corinthiens;5;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";17/g5216;5216;your
 2Cor;2 Corinthiens;5;11;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";16/g4893;4893;consciences.
 2Cor;2 Corinthiens;5;12;DBY90;en;mot_ajoute;;;;[For]
-2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";5/g4921;4921;we do not again commend
+2Cor;2 Corinthiens;5;12;DBY90;en;texte_brut;;;;we do not
+2Cor;2 Corinthiens;5;12;DBY90;en;reference;Adverb;3/g3825;3825;again
+2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";5/g4921;4921;commend
 2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Plural";4/g1438;1438;ourselves
 2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";6/g5213;5213;to you,
 2Cor;2 Corinthiens;5;12;DBY90;en;reference;Conjunction;7/g0235;235;but
 2Cor;2 Corinthiens;5;12;DBY90;en;mot_ajoute;;;;[we are]
-2Cor;2 Corinthiens;5;12;DBY90;en;texte_brut;;;;giving
-2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";9/g1325;1325;to
+2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";9/g1325;1325;giving to
 2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";10/g5213;5213;you
 2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g0874;874;occasion
 2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";11/g2745;2745;of boast
@@ -1553,8 +1564,8 @@
 2Cor;2 Corinthiens;5;12;DBY90;en;reference;Conjunction;14/g2443;2443;that
 2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 2nd Person ; Plural";15/g2192;2192;ye may have
 2Cor;2 Corinthiens;5;12;DBY90;en;mot_ajoute;;;;[such]
-2Cor;2 Corinthiens;5;12;DBY90;en;reference;Preposition;16/g4314;4314;with
-2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Accusative ; Masculine ; Plural";19/g2744;2744;those boasting
+2Cor;2 Corinthiens;5;12;DBY90;en;texte_brut;;;;with those
+2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Accusative ; Masculine ; Plural";19/g2744;2744;boasting
 2Cor;2 Corinthiens;5;12;DBY90;en;reference;Preposition;17/g1722;1722;in
 2Cor;2 Corinthiens;5;12;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";18/g4383;4383;countenance,
 2Cor;2 Corinthiens;5;12;DBY90;en;reference;Conjunction;20/g2532;2532;and
@@ -1587,7 +1598,8 @@
 2Cor;2 Corinthiens;5;14;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";13/g3956;3956;all,
 2Cor;2 Corinthiens;5;14;DBY90;en;reference;Particle, Disjunctive Particle;15/g0686;686;then
 2Cor;2 Corinthiens;5;14;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";16/g3956;3956;all
-2Cor;2 Corinthiens;5;14;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Plural";17/g0599;599;"have died;"
+2Cor;2 Corinthiens;5;14;DBY90;en;texte_brut;;;;have
+2Cor;2 Corinthiens;5;14;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Plural";17/g0599;599;"died;"
 2Cor;2 Corinthiens;5;15;DBY90;en;reference;Conjunction;1/g2532;2532;and
 2Cor;2 Corinthiens;5;15;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";4/g0599;599;he died
 2Cor;2 Corinthiens;5;15;DBY90;en;reference;Preposition;2/g5228;5228;for
@@ -1606,19 +1618,15 @@
 2Cor;2 Corinthiens;5;15;DBY90;en;reference;Preposition;12/g5228;5228;for
 2Cor;2 Corinthiens;5;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";13/g0846;846;them
 2Cor;2 Corinthiens;5;15;DBY90;en;reference;Conjunction;15/g2532;2532;and
-2Cor;2 Corinthiens;5;15;DBY90;en;texte_brut;;;;has
-2Cor;2 Corinthiens;5;15;DBY90;en;texte_brut;;;;been
+2Cor;2 Corinthiens;5;15;DBY90;en;texte_brut;;;;has been
 2Cor;2 Corinthiens;5;15;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Dative ; Masculine ; Singular";16/g1453;1453;raised.
-2Cor;2 Corinthiens;5;16;DBY90;en;reference;Conjunction;1/g5620;5620;So that
-2Cor;2 Corinthiens;5;16;DBY90;en;texte_brut;;;;we
+2Cor;2 Corinthiens;5;16;DBY90;en;texte_brut;;;;So that we
 2Cor;2 Corinthiens;5;16;DBY90;en;reference;Preposition;3/g0575;575, 3568;henceforth
 2Cor;2 Corinthiens;5;16;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 1st Person ; Plural";5/g1492;1492;know
 2Cor;2 Corinthiens;5;16;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";4/g3762;3762;no one
 2Cor;2 Corinthiens;5;16;DBY90;en;reference;Preposition;6/g2596;2596;according to
 2Cor;2 Corinthiens;5;16;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g4561;4561;"flesh;"
-2Cor;2 Corinthiens;5;16;DBY90;en;reference;Conjunction;9/g1161;1161;but
-2Cor;2 Corinthiens;5;16;DBY90;en;reference;Conditional Particle or Conjunction;8/g1487;1487;if
-2Cor;2 Corinthiens;5;16;DBY90;en;texte_brut;;;;even
+2Cor;2 Corinthiens;5;16;DBY90;en;texte_brut;;;;but if even
 2Cor;2 Corinthiens;5;16;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 1st Person ; Plural";10/g1097;1097;we have known
 2Cor;2 Corinthiens;5;16;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";13/g5547;5547;Christ
 2Cor;2 Corinthiens;5;16;DBY90;en;reference;Preposition;11/g2596;2596;according to
@@ -1629,7 +1637,7 @@
 2Cor;2 Corinthiens;5;16;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";17/g1097;1097;know
 2Cor;2 Corinthiens;5;16;DBY90;en;mot_ajoute;;;;[him thus]
 2Cor;2 Corinthiens;5;16;DBY90;en;reference;Adverb;16/g3765;3765;no longer.
-2Cor;2 Corinthiens;5;17;DBY90;en;reference;Conjunction;1/g5620;5620;So
+2Cor;2 Corinthiens;5;17;DBY90;en;texte_brut;;;;So
 2Cor;2 Corinthiens;5;17;DBY90;en;reference;Conditional Particle or Conjunction;2/g1487;1487;if
 2Cor;2 Corinthiens;5;17;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";3/g5100;5100;any one
 2Cor;2 Corinthiens;5;17;DBY90;en;mot_ajoute;;;;[be]
@@ -1675,7 +1683,7 @@
 2Cor;2 Corinthiens;5;19;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";7/g2889;2889;the world
 2Cor;2 Corinthiens;5;19;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Dative ; Masculine ; Singular";9/g1438;1438;to himself,
 2Cor;2 Corinthiens;5;19;DBY90;en;reference;Particle, Disjunctive Particle;10/g3361;3361;not
-2Cor;2 Corinthiens;5;19;DBY90;en;texte_brut;;;;reckoning
+2Cor;2 Corinthiens;5;19;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Singular";11/g3049;3049;reckoning
 2Cor;2 Corinthiens;5;19;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";14/g0846;846;to them
 2Cor;2 Corinthiens;5;19;DBY90;en;texte_brut;;;;their
 2Cor;2 Corinthiens;5;19;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";13/g3900;3900;"offences;"
@@ -1701,7 +1709,9 @@
 2Cor;2 Corinthiens;5;20;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";12/g5547;5547;Christ,
 2Cor;2 Corinthiens;5;20;DBY90;en;reference;"Verb ; Second Aorist ; Passive ; Imperative ; 2nd Person ; Plural";13/g2644;2644;Be reconciled
 2Cor;2 Corinthiens;5;20;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";14/g2316;2316;to God.
-2Cor;2 Corinthiens;5;21;DBY90;en;texte_brut;;;;Him who knew not
+2Cor;2 Corinthiens;5;21;DBY90;en;texte_brut;;;;Him who
+2Cor;2 Corinthiens;5;21;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Accusative ; Masculine ; Singular";4/g1097;1097;knew
+2Cor;2 Corinthiens;5;21;DBY90;en;reference;Conjunction;2/g1063;1063;not
 2Cor;2 Corinthiens;5;21;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";5/g0266;266;sin
 2Cor;2 Corinthiens;5;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";9/g4160;4160;he has made
 2Cor;2 Corinthiens;5;21;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g0266;266;sin
@@ -1733,10 +1743,13 @@
 2Cor;2 Corinthiens;6;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";5/g1873;1873;I have listened to
 2Cor;2 Corinthiens;6;2;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Singular";6/g4675;4675;thee
 2Cor;2 Corinthiens;6;2;DBY90;en;texte_brut;;;;in
-2Cor;2 Corinthiens;6;2;DBY90;en;texte_brut;;;;an accepted
+2Cor;2 Corinthiens;6;2;DBY90;en;texte_brut;;;;an
+2Cor;2 Corinthiens;6;2;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";16/g2144;2144;accepted
 2Cor;2 Corinthiens;6;2;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";3/g2540;2540;time,
 2Cor;2 Corinthiens;6;2;DBY90;en;reference;Conjunction;7/g2532;2532;and
-2Cor;2 Corinthiens;6;2;DBY90;en;texte_brut;;;;I have helped thee
+2Cor;2 Corinthiens;6;2;DBY90;en;texte_brut;;;;I have
+2Cor;2 Corinthiens;6;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";11/g0997;997;helped
+2Cor;2 Corinthiens;6;2;DBY90;en;texte_brut;;;;thee
 2Cor;2 Corinthiens;6;2;DBY90;en;reference;Preposition;8/g1722;1722;in
 2Cor;2 Corinthiens;6;2;DBY90;en;texte_brut;;;;a
 2Cor;2 Corinthiens;6;2;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";9/g2250;2250;day
@@ -1744,7 +1757,7 @@
 2Cor;2 Corinthiens;6;2;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Imperative ; 2nd Person ; Singular";13/g2400;2400;behold,
 2Cor;2 Corinthiens;6;2;DBY90;en;reference;Adverb;14/g3568;3568;now
 2Cor;2 Corinthiens;6;2;DBY90;en;mot_ajoute;;;;[is the]
-2Cor;2 Corinthiens;6;2;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";16/g2144;2144;well-accepted
+2Cor;2 Corinthiens;6;2;DBY90;en;texte_brut;;;;well-accepted
 2Cor;2 Corinthiens;6;2;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";15/g2540;2540;"time;"
 2Cor;2 Corinthiens;6;2;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Imperative ; 2nd Person ; Singular";17/g2400;2400;behold,
 2Cor;2 Corinthiens;6;2;DBY90;en;reference;Adverb;18/g3568;3568;now
@@ -1851,12 +1864,12 @@
 2Cor;2 Corinthiens;6;9;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";14/g2289;2289;"put to death;"
 2Cor;2 Corinthiens;6;10;DBY90;en;reference;Adverb;1/g5613;5613;as
 2Cor;2 Corinthiens;6;10;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";2/g3076;3076;grieved,
-2Cor;2 Corinthiens;6;10;DBY90;en;reference;Conjunction;4/g1161;1161;but
+2Cor;2 Corinthiens;6;10;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;6;10;DBY90;en;reference;Adverb;3/g0104;104;always
 2Cor;2 Corinthiens;6;10;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";5/g5463;5463;"rejoicing;"
 2Cor;2 Corinthiens;6;10;DBY90;en;reference;Adverb;6/g5613;5613;as
 2Cor;2 Corinthiens;6;10;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";7/g4434;4434;poor,
-2Cor;2 Corinthiens;6;10;DBY90;en;reference;Conjunction;9/g1161;1161;but
+2Cor;2 Corinthiens;6;10;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;6;10;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";10/g4148;4148;enriching
 2Cor;2 Corinthiens;6;10;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";8/g4183;4183;"many;"
 2Cor;2 Corinthiens;6;10;DBY90;en;reference;Adverb;11/g5613;5613;as
@@ -1870,7 +1883,7 @@
 2Cor;2 Corinthiens;6;11;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Singular";3/g0455;455;is opened
 2Cor;2 Corinthiens;6;11;DBY90;en;reference;Preposition;4/g4314;4314;to
 2Cor;2 Corinthiens;6;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";5/g5209;5209;you,
-2Cor;2 Corinthiens;6;11;DBY90;en;texte_brut;;;;Corinthians,
+2Cor;2 Corinthiens;6;11;DBY90;en;reference;"Adjective ; Vocative ; Masculine ; Plural";6/g2881;2881;Corinthians,
 2Cor;2 Corinthiens;6;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";8/g2257;2257;our
 2Cor;2 Corinthiens;6;11;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";7/g2588;2588;heart
 2Cor;2 Corinthiens;6;11;DBY90;en;texte_brut;;;;is expanded.
@@ -1884,16 +1897,15 @@
 2Cor;2 Corinthiens;6;12;DBY90;en;reference;Preposition;7/g1722;1722;in
 2Cor;2 Corinthiens;6;12;DBY90;en;texte_brut;;;;your
 2Cor;2 Corinthiens;6;12;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";8/g4698;4698;"affections;"
-2Cor;2 Corinthiens;6;13;DBY90;en;reference;Conjunction;2/g1161;1161;but
-2Cor;2 Corinthiens;6;13;DBY90;en;texte_brut;;;;for
-2Cor;2 Corinthiens;6;13;DBY90;en;texte_brut;;;;an answering
-2Cor;2 Corinthiens;6;13;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g0489;489;recompense,
+2Cor;2 Corinthiens;6;13;DBY90;en;texte_brut;;;;but
+2Cor;2 Corinthiens;6;13;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g0489;489;for an answering recompense,
 2Cor;2 Corinthiens;6;13;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";7/g3004;3004;(I speak
 2Cor;2 Corinthiens;6;13;DBY90;en;reference;Adverb;5/g5613;5613;as
 2Cor;2 Corinthiens;6;13;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";6/g5043;5043;to children,)
 2Cor;2 Corinthiens;6;13;DBY90;en;texte_brut;;;;let your heart
 2Cor;2 Corinthiens;6;13;DBY90;en;reference;Conjunction;9/g2532;2532;also
-2Cor;2 Corinthiens;6;13;DBY90;en;texte_brut;;;;expand itself.
+2Cor;2 Corinthiens;6;13;DBY90;en;reference;"Verb ; Aorist ; Passive ; Imperative ; 2nd Person ; Plural";8/g4115;4115;expand
+2Cor;2 Corinthiens;6;13;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Feminine ; Singular";3/g0846;846;itself.
 2Cor;2 Corinthiens;6;14;DBY90;en;texte_brut;;;;Be
 2Cor;2 Corinthiens;6;14;DBY90;en;reference;Particle, Disjunctive Particle;1/g3361;3361;not
 2Cor;2 Corinthiens;6;14;DBY90;en;texte_brut;;;;diversely
@@ -1901,17 +1913,17 @@
 2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Plural";4/g0571;571;"with unbelievers;"
 2Cor;2 Corinthiens;6;14;DBY90;en;reference;Conjunction;6/g1063;1063;for
 2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Nominative ; Feminine ; Singular";5/g5101;5101;what
-2Cor;2 Corinthiens;6;14;DBY90;en;texte_brut;;;;participation
+2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";7/g3352;3352;participation
 2Cor;2 Corinthiens;6;14;DBY90;en;mot_ajoute;;;;[is there]
-2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";7/g3352;3352;between
+2Cor;2 Corinthiens;6;14;DBY90;en;reference;Preposition;15/g4314;4314;between
 2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";8/g1343;1343;righteousness
 2Cor;2 Corinthiens;6;14;DBY90;en;reference;Conjunction;12/g1161;1161;and
 2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";10/g0458;458;lawlessness?
 2Cor;2 Corinthiens;6;14;DBY90;en;texte_brut;;;;or
 2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Nominative ; Feminine ; Singular";11/g5101;5101;what
-2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";13/g2842;2842;fellowship of
-2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";14/g5457;5457;light
-2Cor;2 Corinthiens;6;14;DBY90;en;reference;Preposition;15/g4314;4314;with
+2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";13/g2842;2842;fellowship
+2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";14/g5457;5457;of light
+2Cor;2 Corinthiens;6;14;DBY90;en;texte_brut;;;;with
 2Cor;2 Corinthiens;6;14;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";16/g4655;4655;darkness?
 2Cor;2 Corinthiens;6;15;DBY90;en;reference;Conjunction;2/g1161;1161;and
 2Cor;2 Corinthiens;6;15;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Nominative ; Feminine ; Singular";1/g5101;5101;what
@@ -1922,11 +1934,11 @@
 2Cor;2 Corinthiens;6;15;DBY90;en;reference;Particle, Disjunctive Particle;7/g2228;2228;or
 2Cor;2 Corinthiens;6;15;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Nominative ; Feminine ; Singular";8/g5101;5101;what
 2Cor;2 Corinthiens;6;15;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";9/g3310;3310;part
-2Cor;2 Corinthiens;6;15;DBY90;en;texte_brut;;;;for
-2Cor;2 Corinthiens;6;15;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Singular";10/g4103;4103;a believer
+2Cor;2 Corinthiens;6;15;DBY90;en;texte_brut;;;;for a
+2Cor;2 Corinthiens;6;15;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Singular";10/g4103;4103;believer
 2Cor;2 Corinthiens;6;15;DBY90;en;texte_brut;;;;along
 2Cor;2 Corinthiens;6;15;DBY90;en;reference;Preposition;11/g3326;3326;with
-2Cor;2 Corinthiens;6;15;DBY90;en;texte_brut;;;;an unbeliever?
+2Cor;2 Corinthiens;6;15;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";12/g0571;571;an unbeliever?
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;Conjunction;2/g1161;1161;and
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Nominative ; Feminine ; Singular";1/g5101;5101;what
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g4783;4783;agreement
@@ -1941,8 +1953,7 @@
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Singular";13/g2198;2198;living
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";11/g2316;2316;God's
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";10/g3485;3485;"temple;"
-2Cor;2 Corinthiens;6;16;DBY90;en;texte_brut;;;;according
-2Cor;2 Corinthiens;6;16;DBY90;en;reference;Adverb;14/g2531;2531;as
+2Cor;2 Corinthiens;6;16;DBY90;en;reference;Adverb;14/g2531;2531;according as
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";16/g2316;2316;God
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";15/g2036;2036;has said,
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 1st Person ; Singular";17/g1774;1774;I will dwell
@@ -1950,14 +1961,14 @@
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Plural";19/g0846;846;them,
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;Conjunction;20/g2532;2532;and
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 1st Person ; Singular";21/g1704;1704;walk
-2Cor;2 Corinthiens;6;16;DBY90;en;texte_brut;;;;among
+2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Plural";27/g0846;846;among
 2Cor;2 Corinthiens;6;16;DBY90;en;mot_ajoute;;;;"[them];"
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;Conjunction;22/g2532;2532;and
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Verb ; Future ; (No voice stated) ; Indicative ; 1st Person ; Singular";23/g2071;2071;I will be
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";24/g0846;846;their
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";25/g2316;2316;God,
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;Conjunction;26/g2532;2532;and
-2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Plural";27/g0846;846;they
+2Cor;2 Corinthiens;6;16;DBY90;en;texte_brut;;;;they
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Verb ; Future ; (No voice stated) ; Indicative ; 3rd Person ; Plural";28/g2071;2071;shall be
 2Cor;2 Corinthiens;6;16;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Dative ; Singular";29/g3427;3427;to me
 2Cor;2 Corinthiens;6;16;DBY90;en;texte_brut;;;;a
@@ -1965,7 +1976,8 @@
 2Cor;2 Corinthiens;6;17;DBY90;en;reference;Conjunction;1/g1352;1352;Wherefore
 2Cor;2 Corinthiens;6;17;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Imperative ; 2nd Person ; Plural";2/g1831;1831;come out
 2Cor;2 Corinthiens;6;17;DBY90;en;reference;Preposition;3/g1537;1537;from
-2Cor;2 Corinthiens;6;17;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Singular";4/g3319;3319;the midst of
+2Cor;2 Corinthiens;6;17;DBY90;en;reference;"Adjective ; Genitive ; Neuter ; Singular";4/g3319;3319;the midst
+2Cor;2 Corinthiens;6;17;DBY90;en;texte_brut;;;;of
 2Cor;2 Corinthiens;6;17;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";5/g0846;846;them,
 2Cor;2 Corinthiens;6;17;DBY90;en;reference;Conjunction;6/g2532;2532;and
 2Cor;2 Corinthiens;6;17;DBY90;en;reference;"Verb ; Aorist ; Passive ; Imperative ; 2nd Person ; Plural";7/g0873;873;be separated,
@@ -2021,7 +2033,10 @@
 2Cor;2 Corinthiens;7;2;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";3/g3762;3762;no one,
 2Cor;2 Corinthiens;7;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Plural";6/g5351;5351;we have ruined
 2Cor;2 Corinthiens;7;2;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";5/g3762;3762;no one,
-2Cor;2 Corinthiens;7;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Plural";8/g4122;4122;we have made gain of
+2Cor;2 Corinthiens;7;2;DBY90;en;texte_brut;;;;we have
+2Cor;2 Corinthiens;7;2;DBY90;en;texte_brut;;;;made
+2Cor;2 Corinthiens;7;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Plural";8/g4122;4122;gain
+2Cor;2 Corinthiens;7;2;DBY90;en;texte_brut;;;;of
 2Cor;2 Corinthiens;7;2;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";7/g3762;3762;no one.
 2Cor;2 Corinthiens;7;3;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";4/g3004;3004;I do not speak
 2Cor;2 Corinthiens;7;3;DBY90;en;reference;Preposition;2/g4314;4314;for
@@ -2059,8 +2074,7 @@
 2Cor;2 Corinthiens;7;4;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";16/g3956;3956;all
 2Cor;2 Corinthiens;7;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";18/g2257;2257;our
 2Cor;2 Corinthiens;7;4;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";17/g2347;2347;affliction.
-2Cor;2 Corinthiens;7;5;DBY90;en;reference;Conjunction;1/g1063;1063;For
-2Cor;2 Corinthiens;7;5;DBY90;en;texte_brut;;;;indeed,
+2Cor;2 Corinthiens;7;5;DBY90;en;reference;Conjunction;1/g1063;1063;For indeed,
 2Cor;2 Corinthiens;7;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";3/g2257;2257;when we
 2Cor;2 Corinthiens;7;5;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Genitive ; Masculine ; Plural";2/g2064;2064;came
 2Cor;2 Corinthiens;7;5;DBY90;en;reference;Preposition;4/g1519;1519;into
@@ -2080,8 +2094,7 @@
 2Cor;2 Corinthiens;7;5;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Plural";16/g3163;3163;combats,
 2Cor;2 Corinthiens;7;5;DBY90;en;reference;Adverb;17/g2081;2081;within
 2Cor;2 Corinthiens;7;5;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";18/g5401;5401;fears.
-2Cor;2 Corinthiens;7;6;DBY90;en;reference;Conjunction;1/g0235;235;But
-2Cor;2 Corinthiens;7;6;DBY90;en;texte_brut;;;;he who encourages those that are
+2Cor;2 Corinthiens;7;6;DBY90;en;texte_brut;;;;But he who encourages those that are
 2Cor;2 Corinthiens;7;6;DBY90;en;mot_ajoute;;;;[brought]
 2Cor;2 Corinthiens;7;6;DBY90;en;texte_brut;;;;low,
 2Cor;2 Corinthiens;7;6;DBY90;en;mot_ajoute;;;;[even]
@@ -2102,12 +2115,11 @@
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;Preposition;8/g1722;1722;also through
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Singular";9/g3588;3588;the
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";10/g3874;3874;encouragement with
-2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Relative Pronoun ; Dative ; Feminine ; Singular";11/g3739;3739;which
+2Cor;2 Corinthiens;7;7;DBY90;en;texte_brut;;;;which
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";12/g3870;3870;he was encouraged as
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;Preposition;13/g1909;1909;to
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";14/g5213;5213;"you;"
-2Cor;2 Corinthiens;7;7;DBY90;en;texte_brut;;;;relating
-2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";15/g0312;312;to
+2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";15/g0312;312;relating to
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Dative ; Plural";16/g2254;2254;us
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";17/g5216;5216;your
 2Cor;2 Corinthiens;7;7;DBY90;en;texte_brut;;;;ardent
@@ -2116,15 +2128,14 @@
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";20/g3602;3602;mourning,
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";21/g5216;5216;your
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";22/g2205;2205;zeal
-2Cor;2 Corinthiens;7;7;DBY90;en;reference;Preposition;23/g5228;5228;for
+2Cor;2 Corinthiens;7;7;DBY90;en;texte_brut;;;;for
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";24/g1700;1700;"me;"
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;Conjunction;25/g5620;5620;so
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Singular";26/g3165;3165;that I
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;Adverb;27/g3123;3123;the more
 2Cor;2 Corinthiens;7;7;DBY90;en;reference;"Verb ; Second Aorist ; Passive Deponent ; Infinitive";28/g5463;5463;rejoiced.
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;Conjunction;1/g3754;3754;For
-2Cor;2 Corinthiens;7;8;DBY90;en;texte_brut;;;;if
-2Cor;2 Corinthiens;7;8;DBY90;en;reference;Conjunction;2/g2532;2532;also
+2Cor;2 Corinthiens;7;8;DBY90;en;texte_brut;;;;if also
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";3/g3076;3076;I grieved
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";4/g5209;5209;you
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;Preposition;5/g1722;1722;in
@@ -2134,14 +2145,14 @@
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;Particle, Disjunctive Particle;8/g3756;3756;not
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";9/g3338;3338;regret
 2Cor;2 Corinthiens;7;8;DBY90;en;mot_ajoute;;;;[it],
-2Cor;2 Corinthiens;7;8;DBY90;en;reference;Conjunction;10/g2532;2532, 1487;if
-2Cor;2 Corinthiens;7;8;DBY90;en;texte_brut;;;;even
+2Cor;2 Corinthiens;7;8;DBY90;en;texte_brut;;;;if even
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;"Verb ; Imperfect ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";11/g3338;3338;"I have regretted it;"
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;Conjunction;13/g1063;1063;for
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";12/g0991;991;I see
 2Cor;2 Corinthiens;7;8;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;Conjunction;14/g3754;3754;that
-2Cor;2 Corinthiens;7;8;DBY90;en;texte_brut;;;;letter, if even
+2Cor;2 Corinthiens;7;8;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";16/g1992;1992;letter,
+2Cor;2 Corinthiens;7;8;DBY90;en;texte_brut;;;;if even
 2Cor;2 Corinthiens;7;8;DBY90;en;mot_ajoute;;;;[it were]
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;Conjunction;18/g2532;2532;only
 2Cor;2 Corinthiens;7;8;DBY90;en;reference;Preposition;19/g4314;4314;for
@@ -2152,14 +2163,20 @@
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";2/g5463;5463;I rejoice,
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;Particle, Disjunctive Particle;3/g3756;3756;not
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;Conjunction;4/g3754;3754;that
-2Cor;2 Corinthiens;7;9;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 2nd Person ; Plural";5/g3076;3076;ye have been grieved,
+2Cor;2 Corinthiens;7;9;DBY90;en;texte_brut;;;;ye
+2Cor;2 Corinthiens;7;9;DBY90;en;texte_brut;;;;have been
+2Cor;2 Corinthiens;7;9;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 2nd Person ; Plural";5/g3076;3076;grieved,
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;Conjunction;6/g0235;235;but
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;Conjunction;7/g3754;3754;that
-2Cor;2 Corinthiens;7;9;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 2nd Person ; Plural";8/g3076;3076;ye have been grieved
+2Cor;2 Corinthiens;7;9;DBY90;en;texte_brut;;;;ye
+2Cor;2 Corinthiens;7;9;DBY90;en;texte_brut;;;;have been
+2Cor;2 Corinthiens;7;9;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 2nd Person ; Plural";8/g3076;3076;grieved
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;Preposition;9/g1519;1519;to
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";10/g3341;3341;"repentance;"
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;Conjunction;12/g1063;1063;for
-2Cor;2 Corinthiens;7;9;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 2nd Person ; Plural";11/g3076;3076;ye have been grieved
+2Cor;2 Corinthiens;7;9;DBY90;en;texte_brut;;;;ye
+2Cor;2 Corinthiens;7;9;DBY90;en;texte_brut;;;;have been
+2Cor;2 Corinthiens;7;9;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 2nd Person ; Plural";11/g3076;3076;grieved
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;Preposition;13/g2596;2596;according to
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";14/g2316;2316;God,
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;Conjunction;15/g2443;2443;that
@@ -2170,7 +2187,7 @@
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;Preposition;19/g1537;1537;by
 2Cor;2 Corinthiens;7;9;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";20/g2257;2257;us.
 2Cor;2 Corinthiens;7;10;DBY90;en;reference;Conjunction;1/g1063;1063;For
-2Cor;2 Corinthiens;7;10;DBY90;en;texte_brut;;;;grief
+2Cor;2 Corinthiens;7;10;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g3077;3077;grief
 2Cor;2 Corinthiens;7;10;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";2/g2316;2316, 2596;according to God
 2Cor;2 Corinthiens;7;10;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";8/g2716;2716;works
 2Cor;2 Corinthiens;7;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g3341;3341;repentance
@@ -2186,8 +2203,7 @@
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;Conjunction;2/g1063;1063;For,
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Imperative ; 2nd Person ; Singular";1/g2400;2400;behold,
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Neuter ; Singular";4/g5124;5124;this
-2Cor;2 Corinthiens;7;11;DBY90;en;texte_brut;;;;same
-2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Neuter ; Singular";3/g0846;846;thing,
+2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Neuter ; Singular";3/g0846;846;same thing,
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";8/g5209;5209;your being
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Verb ; Aorist ; Passive ; Infinitive";7/g3076;3076;grieved
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;Preposition;5/g2596;2596;according to
@@ -2196,70 +2212,75 @@
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g4710;4710;diligence
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Singular";10/g2716;2716;it wrought
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";11/g5213;5213;in you,
-2Cor;2 Corinthiens;7;11;DBY90;en;reference;Conjunction;13/g0235;235;but
+2Cor;2 Corinthiens;7;11;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;7;11;DBY90;en;mot_ajoute;;;;[what]
 2Cor;2 Corinthiens;7;11;DBY90;en;texte_brut;;;;excusing
 2Cor;2 Corinthiens;7;11;DBY90;en;mot_ajoute;;;;[of yourselves],
-2Cor;2 Corinthiens;7;11;DBY90;en;reference;Conjunction;15/g0235;235;but
+2Cor;2 Corinthiens;7;11;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;7;11;DBY90;en;mot_ajoute;;;;[what]
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";16/g0024;24;indignation,
-2Cor;2 Corinthiens;7;11;DBY90;en;reference;Conjunction;17/g0235;235;but
+2Cor;2 Corinthiens;7;11;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;7;11;DBY90;en;mot_ajoute;;;;[what]
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";18/g5401;5401;fear,
-2Cor;2 Corinthiens;7;11;DBY90;en;reference;Conjunction;19/g0235;235;but
+2Cor;2 Corinthiens;7;11;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;7;11;DBY90;en;mot_ajoute;;;;[what]
 2Cor;2 Corinthiens;7;11;DBY90;en;texte_brut;;;;ardent
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";20/g1972;1972;desire,
-2Cor;2 Corinthiens;7;11;DBY90;en;reference;Conjunction;21/g0235;235;but
+2Cor;2 Corinthiens;7;11;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;7;11;DBY90;en;mot_ajoute;;;;[what]
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";22/g2205;2205;zeal,
-2Cor;2 Corinthiens;7;11;DBY90;en;reference;Conjunction;23/g0235;235;but
+2Cor;2 Corinthiens;7;11;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;7;11;DBY90;en;mot_ajoute;;;;[what]
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";24/g1557;1557;vengeance:
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;Preposition;25/g1722;1722;in
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";26/g3956;3956;every
-2Cor;2 Corinthiens;7;11;DBY90;en;texte_brut;;;;way
+2Cor;2 Corinthiens;7;11;DBY90;en;reference;Preposition;31/g1722;1722;way
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd Person ; Plural";27/g4921;4921;ye have proved
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Plural";28/g1438;1438;yourselves
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";30/g1511;1511;to be
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";29/g0053;53;pure
-2Cor;2 Corinthiens;7;11;DBY90;en;reference;Preposition;31/g1722;1722;in
+2Cor;2 Corinthiens;7;11;DBY90;en;texte_brut;;;;in
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Singular";32/g3588;3588;the
 2Cor;2 Corinthiens;7;11;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";33/g4229;4229;matter.
-2Cor;2 Corinthiens;7;12;DBY90;en;reference;Particle, Disjunctive Particle;1/g0686;686;So then,
-2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;if
-2Cor;2 Corinthiens;7;12;DBY90;en;reference;Conjunction;2/g2532;2532;also
+2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;So then, if also
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";3/g1125;1125;I wrote
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";4/g5213;5213;to you,
 2Cor;2 Corinthiens;7;12;DBY90;en;mot_ajoute;;;;[it was]
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;Particle, Disjunctive Particle;5/g3756;3756;not
-2Cor;2 Corinthiens;7;12;DBY90;en;reference;Adverb;6/g1752;1752;for the sake of him
+2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;for
+2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;the
+2Cor;2 Corinthiens;7;12;DBY90;en;reference;Adverb;6/g1752;1752;sake of
+2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;him
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";7/g3588;3588;that
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Genitive ; Masculine ; Singular";8/g0091;91;injured,
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;Adverb;9/g3761;3761;nor
-2Cor;2 Corinthiens;7;12;DBY90;en;reference;Adverb;10/g1752;1752;for the sake of him
+2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;for
+2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;the
+2Cor;2 Corinthiens;7;12;DBY90;en;reference;Adverb;10/g1752;1752;sake of
+2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;him
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";11/g3588;3588;that
 2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;was
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Genitive ; Masculine ; Singular";12/g0091;91;injured,
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;Conjunction;13/g0235;235;but
-2Cor;2 Corinthiens;7;12;DBY90;en;reference;Adverb;14/g1752;1752;for the sake of
+2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;for
+2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;the
+2Cor;2 Corinthiens;7;12;DBY90;en;reference;Adverb;14/g1752;1752;sake of
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";19/g2257;2257;our
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";16/g4710;4710;diligent zeal
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;Preposition;18/g5228;5228;for
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";17/g5216;5216;you
 2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;being
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;"Verb ; Aorist ; Passive ; Infinitive";15/g5319;5319;manifested
-2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;to you
-2Cor;2 Corinthiens;7;12;DBY90;en;reference;Adverb;22/g1799;1799;before
+2Cor;2 Corinthiens;7;12;DBY90;en;texte_brut;;;;to you before
 2Cor;2 Corinthiens;7;12;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";23/g2316;2316;God.
-2Cor;2 Corinthiens;7;13;DBY90;en;reference;Preposition;1/g1223;1223, 5124;For this
-2Cor;2 Corinthiens;7;13;DBY90;en;texte_brut;;;;reason we have been encouraged.
-2Cor;2 Corinthiens;7;13;DBY90;en;reference;Conjunction;7/g1161;1161;And
-2Cor;2 Corinthiens;7;13;DBY90;en;texte_brut;;;;we
-2Cor;2 Corinthiens;7;13;DBY90;en;reference;Adverb;8/g3123;3123;the rather rejoiced in our encouragement more
+2Cor;2 Corinthiens;7;13;DBY90;en;reference;Preposition;1/g1223;1223, 5124;For this reason
+2Cor;2 Corinthiens;7;13;DBY90;en;texte_brut;;;;we have been encouraged. And we
+2Cor;2 Corinthiens;7;13;DBY90;en;texte_brut;;;;the
+2Cor;2 Corinthiens;7;13;DBY90;en;texte_brut;;;;rather
+2Cor;2 Corinthiens;7;13;DBY90;en;reference;"Verb ; Second Aorist ; Passive Deponent ; Indicative ; 1st Person ; Plural";9/g5463;5463;rejoiced
+2Cor;2 Corinthiens;7;13;DBY90;en;reference;Adverb;8/g3123;3123;in our encouragement more
 2Cor;2 Corinthiens;7;13;DBY90;en;reference;Adverb;6/g4056;4056;abundantly
-2Cor;2 Corinthiens;7;13;DBY90;en;reference;"Verb ; Second Aorist ; Passive Deponent ; Indicative ; 1st Person ; Plural";9/g5463;5463;by reason
-2Cor;2 Corinthiens;7;13;DBY90;en;reference;Preposition;10/g1909;1909;of
+2Cor;2 Corinthiens;7;13;DBY90;en;reference;Preposition;10/g1909;1909;by reason of
 2Cor;2 Corinthiens;7;13;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Singular";11/g3588;3588;the
 2Cor;2 Corinthiens;7;13;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";12/g5479;5479;joy
 2Cor;2 Corinthiens;7;13;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";13/g5103;5103;of Titus,
@@ -2275,17 +2296,19 @@
 2Cor;2 Corinthiens;7;14;DBY90;en;reference;Conditional Particle or Conjunction;2/g1487;1487;if
 2Cor;2 Corinthiens;7;14;DBY90;en;reference;"Verb ; Perfect ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";7/g2744;2744;I boasted
 2Cor;2 Corinthiens;7;14;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";4/g0846;846;to him
-2Cor;2 Corinthiens;7;14;DBY90;en;reference;Preposition;5/g5228;5228;anything about
+2Cor;2 Corinthiens;7;14;DBY90;en;reference;Preposition;5/g5228;5228;anything
+2Cor;2 Corinthiens;7;14;DBY90;en;reference;Preposition;13/g1722;1722;about
 2Cor;2 Corinthiens;7;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";6/g5216;5216;you,
 2Cor;2 Corinthiens;7;14;DBY90;en;texte_brut;;;;I have
 2Cor;2 Corinthiens;7;14;DBY90;en;reference;Particle, Disjunctive Particle;8/g3756;3756;not
-2Cor;2 Corinthiens;7;14;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 1st Person ; Singular";9/g2617;2617;"been put to shame;"
+2Cor;2 Corinthiens;7;14;DBY90;en;texte_brut;;;;been put to
+2Cor;2 Corinthiens;7;14;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 1st Person ; Singular";9/g2617;2617;"shame;"
 2Cor;2 Corinthiens;7;14;DBY90;en;reference;Conjunction;10/g0235;235;but
 2Cor;2 Corinthiens;7;14;DBY90;en;reference;Adverb;11/g5613;5613;as
 2Cor;2 Corinthiens;7;14;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Plural";15/g2980;2980;we have spoken
 2Cor;2 Corinthiens;7;14;DBY90;en;texte_brut;;;;to you
 2Cor;2 Corinthiens;7;14;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Plural";12/g3956;3956;all things
-2Cor;2 Corinthiens;7;14;DBY90;en;reference;Preposition;13/g1722;1722;in
+2Cor;2 Corinthiens;7;14;DBY90;en;texte_brut;;;;in
 2Cor;2 Corinthiens;7;14;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";14/g0225;225;truth,
 2Cor;2 Corinthiens;7;14;DBY90;en;reference;Adverb;17/g3779;3779;so
 2Cor;2 Corinthiens;7;14;DBY90;en;texte_brut;;;;also
@@ -2303,7 +2326,8 @@
 2Cor;2 Corinthiens;7;15;DBY90;en;reference;Adverb;4/g4056;4056;more abundantly
 2Cor;2 Corinthiens;7;15;DBY90;en;reference;Preposition;5/g1519;1519;towards
 2Cor;2 Corinthiens;7;15;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";6/g5209;5209;you,
-2Cor;2 Corinthiens;7;15;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Genitive ; Masculine ; Singular";8/g0363;363;calling to mind
+2Cor;2 Corinthiens;7;15;DBY90;en;texte_brut;;;;calling
+2Cor;2 Corinthiens;7;15;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Genitive ; Masculine ; Singular";8/g0363;363;to mind
 2Cor;2 Corinthiens;7;15;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";11/g5218;5218;the obedience
 2Cor;2 Corinthiens;7;15;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";10/g5216;5216;of you
 2Cor;2 Corinthiens;7;15;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";9/g3956;3956;all,
@@ -2315,13 +2339,12 @@
 2Cor;2 Corinthiens;7;15;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Indicative ; 2nd Person ; Plural";17/g1209;1209;ye received
 2Cor;2 Corinthiens;7;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Singular";18/g0846;846;him.
 2Cor;2 Corinthiens;7;16;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";1/g5463;5463;I rejoice
-2Cor;2 Corinthiens;7;16;DBY90;en;reference;Conjunction;2/g3754;3754;that
-2Cor;2 Corinthiens;7;16;DBY90;en;texte_brut;;;;in everything
+2Cor;2 Corinthiens;7;16;DBY90;en;texte_brut;;;;that in everything
 2Cor;2 Corinthiens;7;16;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular ; Comparative";5/g2292;2292;I am confident
 2Cor;2 Corinthiens;7;16;DBY90;en;reference;Preposition;6/g1722;1722;as to
 2Cor;2 Corinthiens;7;16;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";7/g5213;5213;you.
-2Cor;2 Corinthiens;8;1;DBY90;en;reference;Conjunction;2/g1161;1161;But
-2Cor;2 Corinthiens;8;1;DBY90;en;texte_brut;;;;we make
+2Cor;2 Corinthiens;8;1;DBY90;en;texte_brut;;;;But we
+2Cor;2 Corinthiens;8;1;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Plural";10/g3588;3588;make
 2Cor;2 Corinthiens;8;1;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";1/g1107;1107;known
 2Cor;2 Corinthiens;8;1;DBY90;en;texte_brut;;;;to you,
 2Cor;2 Corinthiens;8;1;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";4/g0080;80;brethren,
@@ -2330,10 +2353,10 @@
 2Cor;2 Corinthiens;8;1;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g2316;2316;of God
 2Cor;2 Corinthiens;8;1;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Accusative ; Feminine ; Singular";8/g1325;1325;bestowed
 2Cor;2 Corinthiens;8;1;DBY90;en;reference;Preposition;9/g1722;1722;in
-2Cor;2 Corinthiens;8;1;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Plural";10/g3588;3588;the
+2Cor;2 Corinthiens;8;1;DBY90;en;texte_brut;;;;the
 2Cor;2 Corinthiens;8;1;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";11/g1577;1577;assemblies
 2Cor;2 Corinthiens;8;1;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";12/g3109;3109;"of Macedonia;"
-2Cor;2 Corinthiens;8;2;DBY90;en;reference;Conjunction;1/g3754;3754;that
+2Cor;2 Corinthiens;8;2;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;8;2;DBY90;en;reference;Preposition;2/g1722;1722;in
 2Cor;2 Corinthiens;8;2;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";3/g4183;4183;a great
 2Cor;2 Corinthiens;8;2;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";4/g1382;1382;trial
@@ -2359,7 +2382,7 @@
 2Cor;2 Corinthiens;8;3;DBY90;en;mot_ajoute;;;;[their]
 2Cor;2 Corinthiens;8;3;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";3/g1411;1411;power,
 2Cor;2 Corinthiens;8;3;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";4/g3140;3140;I bear witness,
-2Cor;2 Corinthiens;8;3;DBY90;en;reference;Conjunction;5/g2532;2532;and
+2Cor;2 Corinthiens;8;3;DBY90;en;texte_brut;;;;and
 2Cor;2 Corinthiens;8;3;DBY90;en;reference;Preposition;6/g5228;5228;beyond
 2Cor;2 Corinthiens;8;3;DBY90;en;mot_ajoute;;;;[their]
 2Cor;2 Corinthiens;8;3;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g1411;1411;power,
@@ -2386,11 +2409,11 @@
 2Cor;2 Corinthiens;8;4;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";15/g0040;40;saints.
 2Cor;2 Corinthiens;8;5;DBY90;en;reference;Conjunction;1/g2532;2532;And
 2Cor;2 Corinthiens;8;5;DBY90;en;reference;Particle, Disjunctive Particle;2/g3756;3756;not
-2Cor;2 Corinthiens;8;5;DBY90;en;texte_brut;;;;according
-2Cor;2 Corinthiens;8;5;DBY90;en;reference;Adverb;3/g2531;2531;as
+2Cor;2 Corinthiens;8;5;DBY90;en;reference;Adverb;3/g2531;2531;according as
 2Cor;2 Corinthiens;8;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Plural";4/g1679;1679;we hoped,
 2Cor;2 Corinthiens;8;5;DBY90;en;reference;Conjunction;5/g0235;235;but
-2Cor;2 Corinthiens;8;5;DBY90;en;texte_brut;;;;they gave
+2Cor;2 Corinthiens;8;5;DBY90;en;texte_brut;;;;they
+2Cor;2 Corinthiens;8;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Plural";7/g1325;1325;gave
 2Cor;2 Corinthiens;8;5;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Plural";6/g1438;1438;themselves
 2Cor;2 Corinthiens;8;5;DBY90;en;reference;Adverb;8/g4412;4412;first
 2Cor;2 Corinthiens;8;5;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";9/g3588;3588;to the
@@ -2405,25 +2428,24 @@
 2Cor;2 Corinthiens;8;6;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";2/g3870;3870;begged
 2Cor;2 Corinthiens;8;6;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";4/g5103;5103;Titus
 2Cor;2 Corinthiens;8;6;DBY90;en;reference;Conjunction;5/g2443;2443;that,
-2Cor;2 Corinthiens;8;6;DBY90;en;texte_brut;;;;according
-2Cor;2 Corinthiens;8;6;DBY90;en;reference;Adverb;6/g2531;2531;as
+2Cor;2 Corinthiens;8;6;DBY90;en;reference;Adverb;6/g2531;2531;according as
 2Cor;2 Corinthiens;8;6;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Indicative ; 3rd Person ; Singular";7/g4278;4278;he had before begun,
 2Cor;2 Corinthiens;8;6;DBY90;en;reference;Adverb;8/g3779;3779;so
 2Cor;2 Corinthiens;8;6;DBY90;en;texte_brut;;;;he would
 2Cor;2 Corinthiens;8;6;DBY90;en;reference;Conjunction;9/g2532;2532;also
-2Cor;2 Corinthiens;8;6;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";10/g2005;2005;complete as
+2Cor;2 Corinthiens;8;6;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";10/g2005;2005;complete
+2Cor;2 Corinthiens;8;6;DBY90;en;texte_brut;;;;as
 2Cor;2 Corinthiens;8;6;DBY90;en;reference;Preposition;11/g1519;1519;to
 2Cor;2 Corinthiens;8;6;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";12/g5209;5209;you
-2Cor;2 Corinthiens;8;6;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Feminine ; Singular";16/g3778;3778;this
+2Cor;2 Corinthiens;8;6;DBY90;en;texte_brut;;;;this
 2Cor;2 Corinthiens;8;6;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";15/g5485;5485;grace
 2Cor;2 Corinthiens;8;6;DBY90;en;reference;Conjunction;13/g2532;2532;"also;"
-2Cor;2 Corinthiens;8;7;DBY90;en;reference;Conjunction;1/g0235;235;but
-2Cor;2 Corinthiens;8;7;DBY90;en;texte_brut;;;;even
+2Cor;2 Corinthiens;8;7;DBY90;en;texte_brut;;;;but even
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;Adverb;2/g5618;5618;as
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";5/g4052;4052;ye abound
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;Preposition;3/g1722;1722;in
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";4/g3956;3956;every
-2Cor;2 Corinthiens;8;7;DBY90;en;texte_brut;;;;way,
+2Cor;2 Corinthiens;8;7;DBY90;en;reference;Preposition;21/g1722;1722;way,
 2Cor;2 Corinthiens;8;7;DBY90;en;texte_brut;;;;in
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";6/g4102;4102;faith,
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;Conjunction;7/g2532;2532;and
@@ -2441,7 +2463,7 @@
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Dative ; Plural";17/g2254;2254;us,
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;Conjunction;19/g2443;2443;that
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 2nd Person ; Plural";24/g4052;4052;ye may abound
-2Cor;2 Corinthiens;8;7;DBY90;en;reference;Preposition;21/g1722;1722;in
+2Cor;2 Corinthiens;8;7;DBY90;en;texte_brut;;;;in
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;"Demonstrative Pronoun ; Dative ; Feminine ; Singular";22/g3778;3778;this
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";23/g5485;5485;grace
 2Cor;2 Corinthiens;8;7;DBY90;en;reference;Conjunction;20/g2532;2532;also.
@@ -2449,7 +2471,7 @@
 2Cor;2 Corinthiens;8;8;DBY90;en;texte_brut;;;;as commanding
 2Cor;2 Corinthiens;8;8;DBY90;en;mot_ajoute;;;;[it],
 2Cor;2 Corinthiens;8;8;DBY90;en;reference;Conjunction;5/g0235;235;but
-2Cor;2 Corinthiens;8;8;DBY90;en;reference;Preposition;6/g1223;1223;through
+2Cor;2 Corinthiens;8;8;DBY90;en;texte_brut;;;;through
 2Cor;2 Corinthiens;8;8;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";7/g3588;3588;the
 2Cor;2 Corinthiens;8;8;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";9/g4710;4710;zeal
 2Cor;2 Corinthiens;8;8;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";8/g2087;2087;of others,
@@ -2471,7 +2493,9 @@
 2Cor;2 Corinthiens;8;9;DBY90;en;texte_brut;;;;for
 2Cor;2 Corinthiens;8;9;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";11/g5209;5209;your
 2Cor;2 Corinthiens;8;9;DBY90;en;reference;Preposition;10/g1223;1223;sakes
-2Cor;2 Corinthiens;8;9;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";12/g4433;4433;he, being rich, became poor,
+2Cor;2 Corinthiens;8;9;DBY90;en;texte_brut;;;;he, being
+2Cor;2 Corinthiens;8;9;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";13/g4145;4145;rich,
+2Cor;2 Corinthiens;8;9;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";12/g4433;4433;became poor,
 2Cor;2 Corinthiens;8;9;DBY90;en;texte_brut;;;;in order
 2Cor;2 Corinthiens;8;9;DBY90;en;reference;Conjunction;15/g2443;2443;that
 2Cor;2 Corinthiens;8;9;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Nominative ; Plural";16/g5210;5210;ye
@@ -2481,8 +2505,7 @@
 2Cor;2 Corinthiens;8;10;DBY90;en;reference;Conjunction;1/g2532;2532;And
 2Cor;2 Corinthiens;8;10;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";4/g1325;1325;I give
 2Cor;2 Corinthiens;8;10;DBY90;en;mot_ajoute;;;;[my]
-2Cor;2 Corinthiens;8;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";2/g1106;1106;opinion
-2Cor;2 Corinthiens;8;10;DBY90;en;texte_brut;;;;in this,
+2Cor;2 Corinthiens;8;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";2/g1106;1106;opinion in this,
 2Cor;2 Corinthiens;8;10;DBY90;en;reference;Conjunction;6/g1063;1063;for
 2Cor;2 Corinthiens;8;10;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Neuter ; Singular";5/g5124;5124;this
 2Cor;2 Corinthiens;8;10;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";8/g4851;4851;is profitable
@@ -2499,7 +2522,7 @@
 2Cor;2 Corinthiens;8;10;DBY90;en;reference;Preposition;17/g0575;575;ago.
 2Cor;2 Corinthiens;8;11;DBY90;en;texte_brut;;;;But
 2Cor;2 Corinthiens;8;11;DBY90;en;reference;Adverb;1/g3570;3570;now
-2Cor;2 Corinthiens;8;11;DBY90;en;reference;Conjunction;2/g2532;2532;also
+2Cor;2 Corinthiens;8;11;DBY90;en;texte_brut;;;;also
 2Cor;2 Corinthiens;8;11;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Plural";5/g2005;2005;complete
 2Cor;2 Corinthiens;8;11;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";3/g3588;3588;the
 2Cor;2 Corinthiens;8;11;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";4/g4160;4160;doing
@@ -2518,7 +2541,9 @@
 2Cor;2 Corinthiens;8;11;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";16/g3588;3588;what
 2Cor;2 Corinthiens;8;11;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";17/g2192;2192;ye have.
 2Cor;2 Corinthiens;8;12;DBY90;en;reference;Conjunction;2/g1063;1063;For
-2Cor;2 Corinthiens;8;12;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;if the readiness be there,
+2Cor;2 Corinthiens;8;12;DBY90;en;texte_brut;;;;if the
+2Cor;2 Corinthiens;8;12;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";4/g4288;4288;readiness
+2Cor;2 Corinthiens;8;12;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;be there,
 2Cor;2 Corinthiens;8;12;DBY90;en;mot_ajoute;;;;[a man is]
 2Cor;2 Corinthiens;8;12;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";10/g2144;2144;accepted
 2Cor;2 Corinthiens;8;12;DBY90;en;reference;Adverb;6/g2526;2526;according to
@@ -2548,7 +2573,7 @@
 2Cor;2 Corinthiens;8;14;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";3/g2471;2471;"equality;"
 2Cor;2 Corinthiens;8;14;DBY90;en;reference;Preposition;4/g1722;1722;in
 2Cor;2 Corinthiens;8;14;DBY90;en;texte_brut;;;;the
-2Cor;2 Corinthiens;8;14;DBY90;en;texte_brut;;;;present
+2Cor;2 Corinthiens;8;14;DBY90;en;reference;Adverb;5/g3568;3568;present
 2Cor;2 Corinthiens;8;14;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";6/g2540;2540;time
 2Cor;2 Corinthiens;8;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";7/g5216;5216;your
 2Cor;2 Corinthiens;8;14;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";8/g4051;4051;abundance
@@ -2561,31 +2586,32 @@
 2Cor;2 Corinthiens;8;14;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Subjunctive ; 3rd Person ; Singular";16/g1096;1096;may be
 2Cor;2 Corinthiens;8;14;DBY90;en;reference;Preposition;17/g1519;1519;for
 2Cor;2 Corinthiens;8;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";18/g5216;5216;your
-2Cor;2 Corinthiens;8;14;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";19/g5303;5303;lack, so
+2Cor;2 Corinthiens;8;14;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";19/g5303;5303;lack,
+2Cor;2 Corinthiens;8;14;DBY90;en;texte_brut;;;;so
 2Cor;2 Corinthiens;8;14;DBY90;en;reference;Adverb;20/g3704;3704;that
-2Cor;2 Corinthiens;8;14;DBY90;en;texte_brut;;;;there
-2Cor;2 Corinthiens;8;14;DBY90;en;texte_brut;;;;should
-2Cor;2 Corinthiens;8;14;DBY90;en;reference;"Verb ; Second Aorist ; Middle Deponent ; Subjunctive ; 3rd Person ; Singular";21/g1096;1096;be
+2Cor;2 Corinthiens;8;14;DBY90;en;texte_brut;;;;there should be
 2Cor;2 Corinthiens;8;14;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";22/g2471;2471;equality.
-2Cor;2 Corinthiens;8;15;DBY90;en;texte_brut;;;;According
-2Cor;2 Corinthiens;8;15;DBY90;en;reference;Adverb;1/g2531;2531;as
+2Cor;2 Corinthiens;8;15;DBY90;en;reference;Adverb;1/g2531;2531;According as
 2Cor;2 Corinthiens;8;15;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 3rd Person ; Singular";2/g1125;1125;it is written,
 2Cor;2 Corinthiens;8;15;DBY90;en;texte_brut;;;;He who
 2Cor;2 Corinthiens;8;15;DBY90;en;mot_ajoute;;;;[gathered]
 2Cor;2 Corinthiens;8;15;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";4/g4183;4183;much
 2Cor;2 Corinthiens;8;15;DBY90;en;texte_brut;;;;had
-2Cor;2 Corinthiens;8;15;DBY90;en;reference;Particle, Disjunctive Particle;5/g3756;3756;no
+2Cor;2 Corinthiens;8;15;DBY90;en;texte_brut;;;;no
 2Cor;2 Corinthiens;8;15;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";6/g4121;4121;excess,
 2Cor;2 Corinthiens;8;15;DBY90;en;reference;Conjunction;7/g2532;2532;and
 2Cor;2 Corinthiens;8;15;DBY90;en;texte_brut;;;;he who
 2Cor;2 Corinthiens;8;15;DBY90;en;mot_ajoute;;;;[gathered]
 2Cor;2 Corinthiens;8;15;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";9/g3641;3641;little
-2Cor;2 Corinthiens;8;15;DBY90;en;texte_brut;;;;was nothing short.
+2Cor;2 Corinthiens;8;15;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";11/g1641;1641;was
+2Cor;2 Corinthiens;8;15;DBY90;en;reference;Particle, Disjunctive Particle;10/g3756;3756;nothing
+2Cor;2 Corinthiens;8;15;DBY90;en;texte_brut;;;;short.
 2Cor;2 Corinthiens;8;16;DBY90;en;reference;Conjunction;2/g1161;1161;But
 2Cor;2 Corinthiens;8;16;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";1/g5485;5485;thanks
 2Cor;2 Corinthiens;8;16;DBY90;en;mot_ajoute;;;;[be]
 2Cor;2 Corinthiens;8;16;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";3/g2316;2316;to God,
-2Cor;2 Corinthiens;8;16;DBY90;en;texte_brut;;;;who gives
+2Cor;2 Corinthiens;8;16;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";4/g3588;3588;who
+2Cor;2 Corinthiens;8;16;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Singular";5/g1325;1325;gives
 2Cor;2 Corinthiens;8;16;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";6/g3588;3588;the
 2Cor;2 Corinthiens;8;16;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Feminine ; Singular";7/g0846;846;same
 2Cor;2 Corinthiens;8;16;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g4710;4710;diligent zeal
@@ -2602,7 +2628,8 @@
 2Cor;2 Corinthiens;8;17;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g3874;3874;entreaty,
 2Cor;2 Corinthiens;8;17;DBY90;en;reference;Conjunction;7/g1161;1161;but,
 2Cor;2 Corinthiens;8;17;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";8/g5225;5225;being
-2Cor;2 Corinthiens;8;17;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular ; Comparative";6/g4705;4705;full of zeal, he went
+2Cor;2 Corinthiens;8;17;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular ; Comparative";6/g4705;4705;full of zeal, he
+2Cor;2 Corinthiens;8;17;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";10/g1831;1831;went
 2Cor;2 Corinthiens;8;17;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";9/g0830;830;of his own accord
 2Cor;2 Corinthiens;8;17;DBY90;en;reference;Preposition;11/g4314;4314;to
 2Cor;2 Corinthiens;8;17;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";12/g5209;5209;"you;"
@@ -2644,15 +2671,15 @@
 2Cor;2 Corinthiens;8;19;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";23/g1391;1391;the glory
 2Cor;2 Corinthiens;8;19;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";20/g3588;3588;of the
 2Cor;2 Corinthiens;8;19;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";22/g2962;2962;Lord
-2Cor;2 Corinthiens;8;19;DBY90;en;texte_brut;;;;himself,
+2Cor;2 Corinthiens;8;19;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";21/g0846;846;himself,
 2Cor;2 Corinthiens;8;19;DBY90;en;reference;Conjunction;24/g2532;2532;and
 2Cor;2 Corinthiens;8;19;DBY90;en;mot_ajoute;;;;[a witness of]
 2Cor;2 Corinthiens;8;19;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";26/g5216;5216;our
 2Cor;2 Corinthiens;8;19;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";25/g4288;4288;"readiness;"
 2Cor;2 Corinthiens;8;20;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Nominative ; Masculine ; Plural";1/g4724;4724;avoiding
 2Cor;2 Corinthiens;8;20;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";2/g5124;5124;this,
-2Cor;2 Corinthiens;8;20;DBY90;en;texte_brut;;;;that
-2Cor;2 Corinthiens;8;20;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";4/g5100;5100;any one
+2Cor;2 Corinthiens;8;20;DBY90;en;reference;Particle, Disjunctive Particle;3/g3361;3361;that any
+2Cor;2 Corinthiens;8;20;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";4/g5100;5100;one
 2Cor;2 Corinthiens;8;20;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Subjunctive ; 3rd Person ; Singular";6/g3469;3469;should blame
 2Cor;2 Corinthiens;8;20;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Plural";5/g2248;2248;us
 2Cor;2 Corinthiens;8;20;DBY90;en;reference;Preposition;7/g1722;1722;in
@@ -2672,7 +2699,7 @@
 2Cor;2 Corinthiens;8;21;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";6/g2962;2962;Lord,
 2Cor;2 Corinthiens;8;21;DBY90;en;reference;Conjunction;7/g0235;235;but
 2Cor;2 Corinthiens;8;21;DBY90;en;reference;Conjunction;8/g2532;2532;also
-2Cor;2 Corinthiens;8;21;DBY90;en;reference;Adverb;9/g1799;1799;before
+2Cor;2 Corinthiens;8;21;DBY90;en;texte_brut;;;;before
 2Cor;2 Corinthiens;8;21;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";10/g0444;444;men.
 2Cor;2 Corinthiens;8;22;DBY90;en;reference;Conjunction;2/g1161;1161;And
 2Cor;2 Corinthiens;8;22;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Plural";1/g4842;4842;we have sent
@@ -2706,10 +2733,11 @@
 2Cor;2 Corinthiens;8;23;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g2844;2844;companion
 2Cor;2 Corinthiens;8;23;DBY90;en;reference;Conjunction;6/g2532;2532;and
 2Cor;2 Corinthiens;8;23;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";9/g4904;4904;fellow-labourer
-2Cor;2 Corinthiens;8;23;DBY90;en;reference;Preposition;7/g1519;1519;in
-2Cor;2 Corinthiens;8;23;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";8/g5209;5209;"your behalf;"
+2Cor;2 Corinthiens;8;23;DBY90;en;texte_brut;;;;in
+2Cor;2 Corinthiens;8;23;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";8/g5209;5209;your
+2Cor;2 Corinthiens;8;23;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";12/g2257;2257;"behalf;"
 2Cor;2 Corinthiens;8;23;DBY90;en;reference;Conjunction;10/g1535;1535;or
-2Cor;2 Corinthiens;8;23;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";12/g2257;2257;our
+2Cor;2 Corinthiens;8;23;DBY90;en;texte_brut;;;;our
 2Cor;2 Corinthiens;8;23;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";11/g0080;80;brethren,
 2Cor;2 Corinthiens;8;23;DBY90;en;mot_ajoute;;;;[they are]
 2Cor;2 Corinthiens;8;23;DBY90;en;texte_brut;;;;deputed
@@ -2768,20 +2796,20 @@
 2Cor;2 Corinthiens;9;2;DBY90;en;mot_ajoute;;;;[reported]
 2Cor;2 Corinthiens;9;2;DBY90;en;texte_brut;;;;of you has stimulated the mass
 2Cor;2 Corinthiens;9;2;DBY90;en;mot_ajoute;;;;[of the brethren].
-2Cor;2 Corinthiens;9;3;DBY90;en;reference;Conjunction;2/g1161;1161;But
-2Cor;2 Corinthiens;9;3;DBY90;en;texte_brut;;;;I
+2Cor;2 Corinthiens;9;3;DBY90;en;texte_brut;;;;But I
 2Cor;2 Corinthiens;9;3;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";1/g3992;3992;have sent
 2Cor;2 Corinthiens;9;3;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";3/g3588;3588;the
 2Cor;2 Corinthiens;9;3;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";4/g0080;80;brethren,
-2Cor;2 Corinthiens;9;3;DBY90;en;texte_brut;;;;in order
-2Cor;2 Corinthiens;9;3;DBY90;en;reference;Particle, Disjunctive Particle;5/g3361;3361, 2443;that
+2Cor;2 Corinthiens;9;3;DBY90;en;texte_brut;;;;in order that
 2Cor;2 Corinthiens;9;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";7/g2257;2257;our
 2Cor;2 Corinthiens;9;3;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";6/g2745;2745;boasting
-2Cor;2 Corinthiens;9;3;DBY90;en;reference;Preposition;8/g5228;5228;about
+2Cor;2 Corinthiens;9;3;DBY90;en;reference;Preposition;11/g1722;1722;about
 2Cor;2 Corinthiens;9;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";9/g5216;5216;you
-2Cor;2 Corinthiens;9;3;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";10/g2758;2758;may not be made void in this respect,
-2Cor;2 Corinthiens;9;3;DBY90;en;reference;Preposition;11/g1722;1722;in
-2Cor;2 Corinthiens;9;3;DBY90;en;texte_brut;;;;order
+2Cor;2 Corinthiens;9;3;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";10/g2758;2758;may not be made void in
+2Cor;2 Corinthiens;9;3;DBY90;en;texte_brut;;;;this
+2Cor;2 Corinthiens;9;3;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";12/g3313;3313;respect,
+2Cor;2 Corinthiens;9;3;DBY90;en;texte_brut;;;;in
+2Cor;2 Corinthiens;9;3;DBY90;en;reference;"Demonstrative Pronoun ; Dative ; Neuter ; Singular";13/g5129;5129;order
 2Cor;2 Corinthiens;9;3;DBY90;en;reference;Conjunction;14/g2443;2443;that,
 2Cor;2 Corinthiens;9;3;DBY90;en;reference;Adverb;15/g2531;2531;as
 2Cor;2 Corinthiens;9;3;DBY90;en;reference;"Verb ; Imperfect ; Active ; Indicative ; 1st Person ; Singular";16/g3004;3004;I have said,
@@ -2802,7 +2830,9 @@
 2Cor;2 Corinthiens;9;4;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 1st Person ; Plural";15/g3004;3004;we say
 2Cor;2 Corinthiens;9;4;DBY90;en;reference;Particle, Disjunctive Particle;14/g3361;3361;not
 2Cor;2 Corinthiens;9;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Nominative ; Plural";16/g5210;5210;ye,
-2Cor;2 Corinthiens;9;4;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 1st Person ; Plural";11/g2617;2617;may be put to shame
+2Cor;2 Corinthiens;9;4;DBY90;en;texte_brut;;;;may be
+2Cor;2 Corinthiens;9;4;DBY90;en;texte_brut;;;;put to
+2Cor;2 Corinthiens;9;4;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 1st Person ; Plural";11/g2617;2617;shame
 2Cor;2 Corinthiens;9;4;DBY90;en;reference;Preposition;17/g1722;1722;in
 2Cor;2 Corinthiens;9;4;DBY90;en;texte_brut;;;;this
 2Cor;2 Corinthiens;9;4;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";18/g5287;5287;confidence.
@@ -2813,21 +2843,23 @@
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Plural";5/g3588;3588;the
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";6/g0080;80;brethren
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;Conjunction;7/g2443;2443;that
-2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Subjunctive ; 3rd Person ; Plural";8/g4281;4281;they would come
+2Cor;2 Corinthiens;9;5;DBY90;en;texte_brut;;;;they would
+2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";18/g1511;1511;come
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;Preposition;9/g1519;1519;to
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";10/g5209;5209;you,
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;Conjunction;11/g2532;2532;and
 2Cor;2 Corinthiens;9;5;DBY90;en;texte_brut;;;;complete
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Plural";12/g4294;4294;beforehand
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";15/g5216;5216;your
-2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";14/g2129;2129;fore-announced blessing,
-2Cor;2 Corinthiens;9;5;DBY90;en;texte_brut;;;;that this
-2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";18/g1511;1511;may be
+2Cor;2 Corinthiens;9;5;DBY90;en;texte_brut;;;;fore-announced
+2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";14/g2129;2129;blessing,
+2Cor;2 Corinthiens;9;5;DBY90;en;texte_brut;;;;that this may
+2Cor;2 Corinthiens;9;5;DBY90;en;texte_brut;;;;be
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";17/g2092;2092;ready
-2Cor;2 Corinthiens;9;5;DBY90;en;texte_brut;;;;thus
+2Cor;2 Corinthiens;9;5;DBY90;en;reference;Conjunction;21/g2532;2532;thus
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;Adverb;19/g5613;5613;as
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";20/g2129;2129;blessing,
-2Cor;2 Corinthiens;9;5;DBY90;en;reference;Conjunction;21/g2532;2532;and
+2Cor;2 Corinthiens;9;5;DBY90;en;texte_brut;;;;and
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;Particle, Disjunctive Particle;22/g3361;3361;not
 2Cor;2 Corinthiens;9;5;DBY90;en;reference;Adverb;23/g5618;5618;as
 2Cor;2 Corinthiens;9;5;DBY90;en;texte_brut;;;;got out
@@ -2869,15 +2901,16 @@
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g1415;1415;able
 2Cor;2 Corinthiens;9;8;DBY90;en;texte_brut;;;;to make
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";4/g3956;3956;every
-2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";5/g5485;5485;gracious gift
+2Cor;2 Corinthiens;9;8;DBY90;en;texte_brut;;;;gracious
+2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";5/g5485;5485;gift
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";6/g4052;4052;abound
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;Preposition;7/g1519;1519;towards
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";8/g5209;5209;you,
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;Conjunction;9/g2443;2443;that,
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";15/g2192;2192;having
-2Cor;2 Corinthiens;9;8;DBY90;en;reference;Preposition;10/g1722;1722;in
+2Cor;2 Corinthiens;9;8;DBY90;en;texte_brut;;;;in
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";11/g3956;3956;every
-2Cor;2 Corinthiens;9;8;DBY90;en;texte_brut;;;;way
+2Cor;2 Corinthiens;9;8;DBY90;en;reference;Preposition;10/g1722;1722;way
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;Adverb;12/g3842;3842;always
 2Cor;2 Corinthiens;9;8;DBY90;en;texte_brut;;;;all-sufficiency, ye
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 2nd Person ; Plural";16/g4052;4052;may abound
@@ -2885,8 +2918,7 @@
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";18/g3956;3956;every
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";20/g0018;18;good
 2Cor;2 Corinthiens;9;8;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";19/g2041;2041;work:
-2Cor;2 Corinthiens;9;9;DBY90;en;texte_brut;;;;according
-2Cor;2 Corinthiens;9;9;DBY90;en;reference;Adverb;1/g2531;2531;as
+2Cor;2 Corinthiens;9;9;DBY90;en;reference;Adverb;1/g2531;2531;according as
 2Cor;2 Corinthiens;9;9;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 3rd Person ; Singular";2/g1125;1125;it is written,
 2Cor;2 Corinthiens;9;9;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";3/g4650;4650;He has scattered abroad,
 2Cor;2 Corinthiens;9;9;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";4/g1325;1325;he has given
@@ -2903,24 +2935,26 @@
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";4/g4690;4690;seed
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";5/g3588;3588;to the
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Singular";6/g4687;4687;sower
-2Cor;2 Corinthiens;9;10;DBY90;en;reference;Conjunction;7/g2532;2532;and
+2Cor;2 Corinthiens;9;10;DBY90;en;texte_brut;;;;and
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";8/g0740;740;bread
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;Preposition;9/g1519;1519;for
-2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";10/g1035;1035;eating shall supply
+2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";10/g1035;1035;eating
+2Cor;2 Corinthiens;9;10;DBY90;en;texte_brut;;;;shall supply
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;Conjunction;12/g2532;2532;and
-2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Optative ; 3rd Person ; Singular";13/g4129;4129;make abundant
+2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";18/g3588;3588;make
+2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Optative ; 3rd Person ; Singular";13/g4129;4129;abundant
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";15/g5216;5216;your
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";14/g4703;4703;sowing,
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;Conjunction;16/g2532;2532;and
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Optative ; 3rd Person ; Singular";17/g0837;837;increase
-2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";18/g3588;3588;the
+2Cor;2 Corinthiens;9;10;DBY90;en;texte_brut;;;;the
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";19/g1081;1081;fruits
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";21/g5216;5216;of your
 2Cor;2 Corinthiens;9;10;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";20/g1343;1343;righteousness:
 2Cor;2 Corinthiens;9;11;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";3/g4148;4148;enriched
-2Cor;2 Corinthiens;9;11;DBY90;en;reference;Preposition;1/g1722;1722;in
+2Cor;2 Corinthiens;9;11;DBY90;en;texte_brut;;;;in
 2Cor;2 Corinthiens;9;11;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";2/g3956;3956;every
-2Cor;2 Corinthiens;9;11;DBY90;en;texte_brut;;;;way
+2Cor;2 Corinthiens;9;11;DBY90;en;reference;Preposition;1/g1722;1722;way
 2Cor;2 Corinthiens;9;11;DBY90;en;reference;Preposition;4/g1519;1519;unto
 2Cor;2 Corinthiens;9;11;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";5/g3956;3956;all
 2Cor;2 Corinthiens;9;11;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";6/g0572;572;free-hearted liberality,
@@ -2940,27 +2974,33 @@
 2Cor;2 Corinthiens;9;12;DBY90;en;reference;Adverb;7/g3440;3440;only
 2Cor;2 Corinthiens;9;12;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Feminine ; Singular";8/g4322;4322;filling up
 2Cor;2 Corinthiens;9;12;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";9/g3588;3588;the
-2Cor;2 Corinthiens;9;12;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";10/g5303;5303;measure
-2Cor;2 Corinthiens;9;12;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";11/g3588;3588;of what is lacking to the
+2Cor;2 Corinthiens;9;12;DBY90;en;texte_brut;;;;measure
+2Cor;2 Corinthiens;9;12;DBY90;en;texte_brut;;;;of what is
+2Cor;2 Corinthiens;9;12;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";10/g5303;5303;lacking
+2Cor;2 Corinthiens;9;12;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";11/g3588;3588;to the
 2Cor;2 Corinthiens;9;12;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";12/g0040;40;saints,
 2Cor;2 Corinthiens;9;12;DBY90;en;reference;Conjunction;13/g0235;235;but
 2Cor;2 Corinthiens;9;12;DBY90;en;reference;Conjunction;14/g2532;2532;also
-2Cor;2 Corinthiens;9;12;DBY90;en;texte_brut;;;;abounding
+2Cor;2 Corinthiens;9;12;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Feminine ; Singular";15/g4052;4052;abounding
 2Cor;2 Corinthiens;9;12;DBY90;en;reference;Preposition;16/g1223;1223;by
 2Cor;2 Corinthiens;9;12;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Plural";17/g4183;4183;many
 2Cor;2 Corinthiens;9;12;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";18/g2169;2169;thanksgivings
 2Cor;2 Corinthiens;9;12;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";19/g2316;2316;"to God;"
-2Cor;2 Corinthiens;9;13;DBY90;en;texte_brut;;;;they glorifying God
-2Cor;2 Corinthiens;9;13;DBY90;en;reference;Preposition;1/g1223;1223;through
+2Cor;2 Corinthiens;9;13;DBY90;en;texte_brut;;;;they
+2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";6/g1392;1392;glorifying
+2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";7/g2316;2316;God
+2Cor;2 Corinthiens;9;13;DBY90;en;texte_brut;;;;through
 2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";2/g3588;3588;the
 2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";3/g1382;1382;proof
 2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Demonstrative Pronoun ; Genitive ; Feminine ; Singular";5/g3778;3778;of this
 2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";4/g1248;1248;ministration,
-2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";6/g1392;1392;by reason
-2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";7/g2316;2316;of
+2Cor;2 Corinthiens;9;13;DBY90;en;texte_brut;;;;by
+2Cor;2 Corinthiens;9;13;DBY90;en;reference;Preposition;1/g1223;1223;reason
+2Cor;2 Corinthiens;9;13;DBY90;en;texte_brut;;;;of
 2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";11/g5216;5216;your
 2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";9/g5292;5292;subjection,
-2Cor;2 Corinthiens;9;13;DBY90;en;texte_brut;;;;by profession,
+2Cor;2 Corinthiens;9;13;DBY90;en;texte_brut;;;;by
+2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";10/g3671;3671;profession,
 2Cor;2 Corinthiens;9;13;DBY90;en;reference;Preposition;12/g1519;1519;to
 2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";13/g3588;3588;the
 2Cor;2 Corinthiens;9;13;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";14/g2098;2098;glad tidings
@@ -2978,7 +3018,9 @@
 2Cor;2 Corinthiens;9;14;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";3/g1162;1162;supplication
 2Cor;2 Corinthiens;9;14;DBY90;en;reference;Preposition;4/g5228;5228;for
 2Cor;2 Corinthiens;9;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";5/g5216;5216;you,
-2Cor;2 Corinthiens;9;14;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Plural";6/g1971;1971;full of ardent desire for
+2Cor;2 Corinthiens;9;14;DBY90;en;texte_brut;;;;full of ardent
+2Cor;2 Corinthiens;9;14;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Plural";6/g1971;1971;desire
+2Cor;2 Corinthiens;9;14;DBY90;en;texte_brut;;;;for
 2Cor;2 Corinthiens;9;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";7/g5209;5209;you,
 2Cor;2 Corinthiens;9;14;DBY90;en;reference;Preposition;8/g1223;1223;on account of
 2Cor;2 Corinthiens;9;14;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";9/g3588;3588;the
@@ -2996,11 +3038,11 @@
 2Cor;2 Corinthiens;9;15;DBY90;en;reference;"Adjective ; Dative ; Feminine ; Singular";4/g0411;411;unspeakable
 2Cor;2 Corinthiens;9;15;DBY90;en;texte_brut;;;;free
 2Cor;2 Corinthiens;9;15;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";6/g1431;1431;gift.
-2Cor;2 Corinthiens;10;1;DBY90;en;reference;Conjunction;2/g1161;1161;But
+2Cor;2 Corinthiens;10;1;DBY90;en;texte_brut;;;;But
 2Cor;2 Corinthiens;10;1;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Singular";3/g1473;1473;I
-2Cor;2 Corinthiens;10;1;DBY90;en;texte_brut;;;;myself,
+2Cor;2 Corinthiens;10;1;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Singular";1/g0846;846;myself,
 2Cor;2 Corinthiens;10;1;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g3972;3972;Paul,
-2Cor;2 Corinthiens;10;1;DBY90;en;texte_brut;;;;entreat
+2Cor;2 Corinthiens;10;1;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";5/g3870;3870;entreat
 2Cor;2 Corinthiens;10;1;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";6/g5209;5209;you
 2Cor;2 Corinthiens;10;1;DBY90;en;reference;Preposition;7/g1223;1223;by
 2Cor;2 Corinthiens;10;1;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";8/g3588;3588;the
@@ -3030,8 +3072,7 @@
 2Cor;2 Corinthiens;10;2;DBY90;en;texte_brut;;;;with
 2Cor;2 Corinthiens;10;2;DBY90;en;texte_brut;;;;the
 2Cor;2 Corinthiens;10;2;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";7/g4006;4006;confidence
-2Cor;2 Corinthiens;10;2;DBY90;en;texte_brut;;;;with
-2Cor;2 Corinthiens;10;2;DBY90;en;reference;"Relative Pronoun ; Dative ; Feminine ; Singular";8/g3739;3739;which
+2Cor;2 Corinthiens;10;2;DBY90;en;texte_brut;;;;with which
 2Cor;2 Corinthiens;10;2;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";9/g3049;3049;I think
 2Cor;2 Corinthiens;10;2;DBY90;en;reference;"Verb ; Aorist ; Active ; Infinitive";10/g5111;5111;to be daring
 2Cor;2 Corinthiens;10;2;DBY90;en;reference;Preposition;11/g1909;1909;towards
@@ -3062,10 +3103,9 @@
 2Cor;2 Corinthiens;10;4;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Plural";7/g4559;4559;fleshly,
 2Cor;2 Corinthiens;10;4;DBY90;en;reference;Conjunction;8/g0235;235;but
 2Cor;2 Corinthiens;10;4;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Plural";9/g1415;1415;powerful
-2Cor;2 Corinthiens;10;4;DBY90;en;texte_brut;;;;according
+2Cor;2 Corinthiens;10;4;DBY90;en;reference;Preposition;11/g4314;4314;according
+2Cor;2 Corinthiens;10;4;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";10/g2316;2316;to God
 2Cor;2 Corinthiens;10;4;DBY90;en;texte_brut;;;;to
-2Cor;2 Corinthiens;10;4;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";10/g2316;2316;God
-2Cor;2 Corinthiens;10;4;DBY90;en;reference;Preposition;11/g4314;4314;to
 2Cor;2 Corinthiens;10;4;DBY90;en;mot_ajoute;;;;[the]
 2Cor;2 Corinthiens;10;4;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";12/g2506;2506;overthrow
 2Cor;2 Corinthiens;10;4;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Plural";13/g3794;3794;"of strongholds;"
@@ -3073,9 +3113,7 @@
 2Cor;2 Corinthiens;10;5;DBY90;en;reference;Conjunction;3/g2532;2532;and
 2Cor;2 Corinthiens;10;5;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";4/g3956;3956;every
 2Cor;2 Corinthiens;10;5;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";5/g5313;5313;high thing
-2Cor;2 Corinthiens;10;5;DBY90;en;texte_brut;;;;that
-2Cor;2 Corinthiens;10;5;DBY90;en;texte_brut;;;;lifts
-2Cor;2 Corinthiens;10;5;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Accusative ; Neuter ; Singular";6/g1869;1869;itself
+2Cor;2 Corinthiens;10;5;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Accusative ; Neuter ; Singular";6/g1869;1869;that lifts itself
 2Cor;2 Corinthiens;10;5;DBY90;en;texte_brut;;;;up
 2Cor;2 Corinthiens;10;5;DBY90;en;reference;Preposition;7/g2596;2596;against
 2Cor;2 Corinthiens;10;5;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";8/g3588;3588;the
@@ -3103,7 +3141,8 @@
 2Cor;2 Corinthiens;10;6;DBY90;en;texte_brut;;;;shall have been
 2Cor;2 Corinthiens;10;6;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";9/g4137;4137;fulfilled.
 2Cor;2 Corinthiens;10;7;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";4/g0991;991;Do ye look
-2Cor;2 Corinthiens;10;7;DBY90;en;texte_brut;;;;at what concerns
+2Cor;2 Corinthiens;10;7;DBY90;en;texte_brut;;;;at what
+2Cor;2 Corinthiens;10;7;DBY90;en;reference;Preposition;2/g2596;2596;concerns
 2Cor;2 Corinthiens;10;7;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";3/g4383;4383;appearance?
 2Cor;2 Corinthiens;10;7;DBY90;en;reference;Conditional Particle or Conjunction;5/g1487;1487;If
 2Cor;2 Corinthiens;10;7;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";6/g5100;5100;any one
@@ -3119,11 +3158,11 @@
 2Cor;2 Corinthiens;10;7;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";11/g5124;5124;this
 2Cor;2 Corinthiens;10;7;DBY90;en;reference;Adverb;13/g3825;3825;again
 2Cor;2 Corinthiens;10;7;DBY90;en;texte_brut;;;;in
-2Cor;2 Corinthiens;10;7;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Genitive ; Masculine ; Singular";15/g1438;1438;himself,
+2Cor;2 Corinthiens;10;7;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Singular";18/g0846;846;himself,
 2Cor;2 Corinthiens;10;7;DBY90;en;reference;Conjunction;16/g3754;3754;that
 2Cor;2 Corinthiens;10;7;DBY90;en;texte_brut;;;;even
 2Cor;2 Corinthiens;10;7;DBY90;en;reference;Adverb;17/g2531;2531;as
-2Cor;2 Corinthiens;10;7;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Singular";18/g0846;846;he
+2Cor;2 Corinthiens;10;7;DBY90;en;texte_brut;;;;he
 2Cor;2 Corinthiens;10;7;DBY90;en;mot_ajoute;;;;[is]
 2Cor;2 Corinthiens;10;7;DBY90;en;texte_brut;;;;of
 2Cor;2 Corinthiens;10;7;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";19/g5547;5547;Christ,
@@ -3132,8 +3171,7 @@
 2Cor;2 Corinthiens;10;7;DBY90;en;mot_ajoute;;;;[are]
 2Cor;2 Corinthiens;10;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Plural";22/g2249;2249;we.
 2Cor;2 Corinthiens;10;8;DBY90;en;reference;Conjunction;2/g1063;1063;For
-2Cor;2 Corinthiens;10;8;DBY90;en;texte_brut;;;;and
-2Cor;2 Corinthiens;10;8;DBY90;en;reference;Conditional Particle or Conjunction;1/g1437;1437;if
+2Cor;2 Corinthiens;10;8;DBY90;en;texte_brut;;;;and if
 2Cor;2 Corinthiens;10;8;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Subjunctive ; 1st Person ; Singular";5/g2744;2744;I should boast
 2Cor;2 Corinthiens;10;8;DBY90;en;texte_brut;;;;even
 2Cor;2 Corinthiens;10;8;DBY90;en;reference;"Indefinite Pronoun ; Accusative ; Neuter ; Singular";4/g5100;5100;somewhat
@@ -3261,7 +3299,8 @@
 2Cor;2 Corinthiens;10;14;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Plural";5/g2185;2185;reaching
 2Cor;2 Corinthiens;10;14;DBY90;en;reference;Preposition;6/g1519;1519;to
 2Cor;2 Corinthiens;10;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";7/g5209;5209;you,
-2Cor;2 Corinthiens;10;14;DBY90;en;texte_brut;;;;overstretch ourselves,
+2Cor;2 Corinthiens;10;14;DBY90;en;texte_brut;;;;overstretch
+2Cor;2 Corinthiens;10;14;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Plural";9/g1438;1438;ourselves,
 2Cor;2 Corinthiens;10;14;DBY90;en;reference;Conjunction;11/g1063;1063;(for
 2Cor;2 Corinthiens;10;14;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Plural";14/g5348;5348;we have come
 2Cor;2 Corinthiens;10;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";13/g5216;5216;to you
@@ -3278,7 +3317,7 @@
 2Cor;2 Corinthiens;10;15;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Plural";6/g0245;245;other
 2Cor;2 Corinthiens;10;15;DBY90;en;texte_brut;;;;people's
 2Cor;2 Corinthiens;10;15;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";7/g2873;2873;labours,
-2Cor;2 Corinthiens;10;15;DBY90;en;reference;Conjunction;9/g1161;1161;but
+2Cor;2 Corinthiens;10;15;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;10;15;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";10/g2192;2192;having
 2Cor;2 Corinthiens;10;15;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g1680;1680;hope,
 2Cor;2 Corinthiens;10;15;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";13/g5216;5216;your
@@ -3291,9 +3330,12 @@
 2Cor;2 Corinthiens;10;15;DBY90;en;reference;Preposition;17/g2596;2596;according
 2Cor;2 Corinthiens;10;15;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";19/g2257;2257;to our
 2Cor;2 Corinthiens;10;15;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";18/g2583;2583;rule,
-2Cor;2 Corinthiens;10;15;DBY90;en;texte_brut;;;;yet more
+2Cor;2 Corinthiens;10;15;DBY90;en;reference;Conjunction;9/g1161;1161;yet
+2Cor;2 Corinthiens;10;15;DBY90;en;texte_brut;;;;more
 2Cor;2 Corinthiens;10;15;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";20/g4050;4050, 1519;abundantly
-2Cor;2 Corinthiens;10;16;DBY90;en;reference;"Verb ; Aorist ; Middle ; Infinitive";4/g2097;2097;to announce the glad tidings
+2Cor;2 Corinthiens;10;16;DBY90;en;texte_brut;;;;to
+2Cor;2 Corinthiens;10;16;DBY90;en;texte_brut;;;;announce
+2Cor;2 Corinthiens;10;16;DBY90;en;reference;"Verb ; Aorist ; Middle ; Infinitive";4/g2097;2097;the glad tidings
 2Cor;2 Corinthiens;10;16;DBY90;en;reference;Preposition;1/g1519;1519;to
 2Cor;2 Corinthiens;10;16;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;10;16;DBY90;en;mot_ajoute;;;;[which is]
@@ -3377,9 +3419,9 @@
 2Cor;2 Corinthiens;11;3;DBY90;en;reference;Preposition;19/g1519;1519;to
 2Cor;2 Corinthiens;11;3;DBY90;en;texte_brut;;;;the
 2Cor;2 Corinthiens;11;3;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";20/g5547;5547;Christ.
-2Cor;2 Corinthiens;11;4;DBY90;en;reference;Conjunction;2/g1063;1063;For
+2Cor;2 Corinthiens;11;4;DBY90;en;texte_brut;;;;For
 2Cor;2 Corinthiens;11;4;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;if
-2Cor;2 Corinthiens;11;4;DBY90;en;texte_brut;;;;indeed
+2Cor;2 Corinthiens;11;4;DBY90;en;reference;Conjunction;2/g1063;1063;indeed
 2Cor;2 Corinthiens;11;4;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";3/g3588;3588;he that
 2Cor;2 Corinthiens;11;4;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Singular";4/g2064;2064;comes
 2Cor;2 Corinthiens;11;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";7/g2784;2784;preaches
@@ -3426,8 +3468,7 @@
 2Cor;2 Corinthiens;11;6;DBY90;en;reference;Particle, Disjunctive Particle;6/g3756;3756;not
 2Cor;2 Corinthiens;11;6;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";7/g1108;1108;in knowledge,
 2Cor;2 Corinthiens;11;6;DBY90;en;reference;Conjunction;8/g0235;235;but
-2Cor;2 Corinthiens;11;6;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";9/g3956;3956, 1722;in
-2Cor;2 Corinthiens;11;6;DBY90;en;texte_brut;;;;everything making
+2Cor;2 Corinthiens;11;6;DBY90;en;texte_brut;;;;in everything making
 2Cor;2 Corinthiens;11;6;DBY90;en;mot_ajoute;;;;[the truth]
 2Cor;2 Corinthiens;11;6;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Nominative ; Masculine ; Plural";10/g5319;5319;manifest
 2Cor;2 Corinthiens;11;6;DBY90;en;reference;Preposition;11/g1722;1722;in
@@ -3443,7 +3484,7 @@
 2Cor;2 Corinthiens;11;7;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 2nd Person ; Plural";7/g5312;5312;might be exalted,
 2Cor;2 Corinthiens;11;7;DBY90;en;reference;Conjunction;8/g3754;3754;because
 2Cor;2 Corinthiens;11;7;DBY90;en;texte_brut;;;;I
-2Cor;2 Corinthiens;11;7;DBY90;en;texte_brut;;;;gratuitously
+2Cor;2 Corinthiens;11;7;DBY90;en;reference;Adverb;9/g1432;1432;gratuitously
 2Cor;2 Corinthiens;11;7;DBY90;en;reference;"Verb ; Aorist ; Middle ; Indicative ; 1st Person ; Singular";13/g2097;2097;announced
 2Cor;2 Corinthiens;11;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";14/g5213;5213;to you
 2Cor;2 Corinthiens;11;7;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";10/g3588;3588;the
@@ -3454,9 +3495,9 @@
 2Cor;2 Corinthiens;11;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";2/g1577;1577;assemblies,
 2Cor;2 Corinthiens;11;8;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Nominative ; Masculine ; Singular";4/g2983;2983;receiving
 2Cor;2 Corinthiens;11;8;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";5/g3800;3800;hire
-2Cor;2 Corinthiens;11;8;DBY90;en;reference;Preposition;6/g4314;4314;for
+2Cor;2 Corinthiens;11;8;DBY90;en;texte_brut;;;;for
 2Cor;2 Corinthiens;11;8;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g1248;1248;ministry
-2Cor;2 Corinthiens;11;8;DBY90;en;texte_brut;;;;towards
+2Cor;2 Corinthiens;11;8;DBY90;en;reference;Preposition;6/g4314;4314;towards
 2Cor;2 Corinthiens;11;8;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";7/g5216;5216;you.
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;Conjunction;1/g2532;2532;And
 2Cor;2 Corinthiens;11;9;DBY90;en;texte_brut;;;;being
@@ -3465,8 +3506,9 @@
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";4/g5209;5209;you
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;Conjunction;5/g2532;2532;and
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";12/g5303;5303;lacking,
-2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";13/g3450;3450;I did not lazily burden any
-2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";9/g3762;3762;one,
+2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";13/g3450;3450;I did not lazily burden
+2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";9/g3762;3762;any
+2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";22/g3956;3956;one,
 2Cor;2 Corinthiens;11;9;DBY90;en;texte_brut;;;;(for
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Plural";15/g3588;3588;the
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";16/g0080;80;brethren
@@ -3475,10 +3517,11 @@
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;Preposition;18/g0575;575;from
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";19/g3109;3109;Macedonia
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Plural";14/g4322;4322;supplied
-2Cor;2 Corinthiens;11;9;DBY90;en;texte_brut;;;;what I lacked,)
+2Cor;2 Corinthiens;11;9;DBY90;en;texte_brut;;;;what I
+2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Verb ; Aorist ; Passive ; Participle ; Nominative ; Masculine ; Singular";6/g5302;5302;lacked,)
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;Conjunction;20/g2532;2532;and
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;Preposition;21/g1722;1722;in
-2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";22/g3956;3956;everything
+2Cor;2 Corinthiens;11;9;DBY90;en;texte_brut;;;;everything
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";26/g5083;5083;I kept
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Reflexive Pronoun ; 1st Person ; Accusative ; Masculine ; Singular";25/g1683;1683;myself
 2Cor;2 Corinthiens;11;9;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";23/g0004;4;from being a burden
@@ -3512,7 +3555,7 @@
 2Cor;2 Corinthiens;11;12;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 1st Person ; Singular";5/g4160;4160;I will also do,
 2Cor;2 Corinthiens;11;12;DBY90;en;reference;Conjunction;6/g2443;2443;that
 2Cor;2 Corinthiens;11;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 1st Person ; Singular";7/g1581;1581;I may cut off
-2Cor;2 Corinthiens;11;12;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g0874;874;the
+2Cor;2 Corinthiens;11;12;DBY90;en;texte_brut;;;;the
 2Cor;2 Corinthiens;11;12;DBY90;en;texte_brut;;;;opportunity
 2Cor;2 Corinthiens;11;12;DBY90;en;texte_brut;;;;of those wishing
 2Cor;2 Corinthiens;11;12;DBY90;en;mot_ajoute;;;;[for]
@@ -3555,7 +3598,7 @@
 2Cor;2 Corinthiens;11;15;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";6/g1249;1249;ministers
 2Cor;2 Corinthiens;11;15;DBY90;en;reference;Conjunction;5/g2532;2532;also
 2Cor;2 Corinthiens;11;15;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 3rd Person ; Plural";8/g3345;3345;transform
-2Cor;2 Corinthiens;11;15;DBY90;en;texte_brut;;;;themselves
+2Cor;2 Corinthiens;11;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";17/g0846;846;themselves
 2Cor;2 Corinthiens;11;15;DBY90;en;reference;Adverb;9/g5613;5613;as
 2Cor;2 Corinthiens;11;15;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";10/g1249;1249;ministers
 2Cor;2 Corinthiens;11;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";11/g1343;1343;"of righteousness;"
@@ -3563,7 +3606,7 @@
 2Cor;2 Corinthiens;11;15;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";13/g5056;5056;end
 2Cor;2 Corinthiens;11;15;DBY90;en;reference;"Verb ; Future ; (No voice stated) ; Indicative ; 3rd Person ; Singular";14/g2071;2071;shall be
 2Cor;2 Corinthiens;11;15;DBY90;en;reference;Preposition;15/g2596;2596;according
-2Cor;2 Corinthiens;11;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";17/g0846;846;to their
+2Cor;2 Corinthiens;11;15;DBY90;en;texte_brut;;;;to their
 2Cor;2 Corinthiens;11;15;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";16/g2041;2041;works.
 2Cor;2 Corinthiens;11;16;DBY90;en;reference;Adverb;1/g3825;3825;Again
 2Cor;2 Corinthiens;11;16;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";2/g3004;3004;I say,
@@ -3577,7 +3620,8 @@
 2Cor;2 Corinthiens;11;16;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;11;16;DBY90;en;reference;Conditional Particle or Conjunction;8/g1487;1487;if
 2Cor;2 Corinthiens;11;16;DBY90;en;reference;Particle, Disjunctive Particle;9/g3361;3361;otherwise,
-2Cor;2 Corinthiens;11;16;DBY90;en;reference;"Conditional Particle or Conjunction ; Comparative";10/g2579;2579;receive me then even
+2Cor;2 Corinthiens;11;16;DBY90;en;reference;"Verb ; Aorist ; Middle Deponent ; Imperative ; 2nd Person ; Plural";13/g1209;1209;receive
+2Cor;2 Corinthiens;11;16;DBY90;en;texte_brut;;;;me then even
 2Cor;2 Corinthiens;11;16;DBY90;en;reference;Adverb;11/g5613;5613;as
 2Cor;2 Corinthiens;11;16;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";12/g0878;878;a fool,
 2Cor;2 Corinthiens;11;16;DBY90;en;reference;Conjunction;15/g2443;2443;that
@@ -3609,7 +3653,7 @@
 2Cor;2 Corinthiens;11;19;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 2nd Person ; Plural";3/g0430;430;ye bear
 2Cor;2 Corinthiens;11;19;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Plural";4/g0878;878;fools
 2Cor;2 Corinthiens;11;19;DBY90;en;reference;Adverb;1/g2234;2234;readily,
-2Cor;2 Corinthiens;11;19;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Participle ; Nominative ; Masculine ; Plural";6/g5607;5607;being
+2Cor;2 Corinthiens;11;19;DBY90;en;texte_brut;;;;being
 2Cor;2 Corinthiens;11;19;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";5/g5429;5429;wise.
 2Cor;2 Corinthiens;11;20;DBY90;en;reference;Conjunction;2/g1063;1063;For
 2Cor;2 Corinthiens;11;20;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 2nd Person ; Plural";1/g0430;430;ye bear
@@ -3642,7 +3686,7 @@
 2Cor;2 Corinthiens;11;21;DBY90;en;reference;Conjunction;5/g3754;3754;though
 2Cor;2 Corinthiens;11;21;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Plural";6/g2249;2249;we
 2Cor;2 Corinthiens;11;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Plural";7/g0770;770;"had been weak;"
-2Cor;2 Corinthiens;11;21;DBY90;en;reference;Conjunction;9/g1161;1161;but
+2Cor;2 Corinthiens;11;21;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;11;21;DBY90;en;reference;Preposition;8/g1722;1722, 3739;wherein
 2Cor;2 Corinthiens;11;21;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";10/g5100;5100;any
 2Cor;2 Corinthiens;11;21;DBY90;en;texte_brut;;;;one
@@ -3670,15 +3714,14 @@
 2Cor;2 Corinthiens;11;23;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";4/g3912;3912;as being beside myself)
 2Cor;2 Corinthiens;11;23;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Singular";7/g1473;1473;I
 2Cor;2 Corinthiens;11;23;DBY90;en;reference;Preposition;6/g5228;5228;above
-2Cor;2 Corinthiens;11;23;DBY90;en;texte_brut;;;;measure
+2Cor;2 Corinthiens;11;23;DBY90;en;reference;Adverb;13/g5234;5234;measure
 2Cor;2 Corinthiens;11;23;DBY90;en;mot_ajoute;;;;"[so];"
 2Cor;2 Corinthiens;11;23;DBY90;en;reference;Preposition;8/g1722;1722;in
 2Cor;2 Corinthiens;11;23;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";9/g2873;2873;labours
 2Cor;2 Corinthiens;11;23;DBY90;en;reference;Adverb;10/g4056;4056;exceedingly abundant,
 2Cor;2 Corinthiens;11;23;DBY90;en;reference;Preposition;11/g1722;1722;in
 2Cor;2 Corinthiens;11;23;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";12/g4127;4127;stripes
-2Cor;2 Corinthiens;11;23;DBY90;en;reference;Adverb;13/g5234;5234;to
-2Cor;2 Corinthiens;11;23;DBY90;en;texte_brut;;;;excess,
+2Cor;2 Corinthiens;11;23;DBY90;en;texte_brut;;;;to excess,
 2Cor;2 Corinthiens;11;23;DBY90;en;reference;Preposition;14/g1722;1722;in
 2Cor;2 Corinthiens;11;23;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";15/g5438;5438;prisons
 2Cor;2 Corinthiens;11;23;DBY90;en;reference;Adverb;16/g4056;4056;exceedingly abundant,
@@ -3698,7 +3741,8 @@
 2Cor;2 Corinthiens;11;25;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 1st Person ; Singular";2/g4463;4463;have I been scourged,
 2Cor;2 Corinthiens;11;25;DBY90;en;reference;Adverb;3/g0530;530;once
 2Cor;2 Corinthiens;11;25;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 1st Person ; Singular";4/g3034;3034;I have been stoned,
-2Cor;2 Corinthiens;11;25;DBY90;en;reference;Adverb;5/g5151;5151;three times
+2Cor;2 Corinthiens;11;25;DBY90;en;texte_brut;;;;three
+2Cor;2 Corinthiens;11;25;DBY90;en;reference;Adverb;5/g5151;5151;times
 2Cor;2 Corinthiens;11;25;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";6/g3489;3489;I have suffered shipwreck,
 2Cor;2 Corinthiens;11;25;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";7/g3574;3574;a night and day
 2Cor;2 Corinthiens;11;25;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 1st Person ; Singular";11/g4160;4160;I passed
@@ -3788,14 +3832,16 @@
 2Cor;2 Corinthiens;11;29;DBY90;en;reference;"Verb ; Present ; Passive ; Indicative ; 1st Person ; Singular";11/g4448;4448;burn
 2Cor;2 Corinthiens;11;29;DBY90;en;reference;Particle, Disjunctive Particle;9/g3756;3756;not?
 2Cor;2 Corinthiens;11;30;DBY90;en;reference;Conditional Particle or Conjunction;1/g1487;1487;If
-2Cor;2 Corinthiens;11;30;DBY90;en;texte_brut;;;;it is needful to
+2Cor;2 Corinthiens;11;30;DBY90;en;texte_brut;;;;it is
+2Cor;2 Corinthiens;11;30;DBY90;en;reference;"Verb ; Present ; Impersonal Active ; Indicative ; 3rd Person ; Singular";3/g1163;1163;needful
+2Cor;2 Corinthiens;11;30;DBY90;en;texte_brut;;;;to
 2Cor;2 Corinthiens;11;30;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Infinitive";2/g2744;2744;boast,
 2Cor;2 Corinthiens;11;30;DBY90;en;texte_brut;;;;I
 2Cor;2 Corinthiens;11;30;DBY90;en;reference;"Verb ; Future ; Middle Deponent ; Indicative ; 1st Person ; Singular";8/g2744;2744;will boast
 2Cor;2 Corinthiens;11;30;DBY90;en;texte_brut;;;;in
 2Cor;2 Corinthiens;11;30;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";4/g3588;3588;the things
 2Cor;2 Corinthiens;11;30;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Singular";5/g3588;3588;which concern
-2Cor;2 Corinthiens;11;30;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";7/g3450;3450;my
+2Cor;2 Corinthiens;11;30;DBY90;en;texte_brut;;;;my
 2Cor;2 Corinthiens;11;30;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";6/g0769;769;infirmity.
 2Cor;2 Corinthiens;11;31;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";1/g3588;3588;The
 2Cor;2 Corinthiens;11;31;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";2/g2316;2316;God
@@ -3804,7 +3850,8 @@
 2Cor;2 Corinthiens;11;31;DBY90;en;texte_brut;;;;of the
 2Cor;2 Corinthiens;11;31;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";5/g2962;2962;Lord
 2Cor;2 Corinthiens;11;31;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";7/g2424;2424;Jesus
-2Cor;2 Corinthiens;11;31;DBY90;en;texte_brut;;;;knows– he who
+2Cor;2 Corinthiens;11;31;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";9/g1492;1492;knows–
+2Cor;2 Corinthiens;11;31;DBY90;en;texte_brut;;;;he who
 2Cor;2 Corinthiens;11;31;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Participle ; Nominative ; Masculine ; Singular";11/g5607;5607;is
 2Cor;2 Corinthiens;11;31;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";12/g2128;2128;blessed
 2Cor;2 Corinthiens;11;31;DBY90;en;reference;Preposition;13/g1519;1519;for
@@ -3903,7 +3950,7 @@
 2Cor;2 Corinthiens;12;3;DBY90;en;texte_brut;;;;not,
 2Cor;2 Corinthiens;12;3;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";14/g2316;2316;God
 2Cor;2 Corinthiens;12;3;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";15/g1492;1492;"knows;)"
-2Cor;2 Corinthiens;12;4;DBY90;en;reference;Conjunction;1/g3754;3754;that
+2Cor;2 Corinthiens;12;4;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;12;4;DBY90;en;reference;"Verb ; Second Aorist ; Passive ; Indicative ; 3rd Person ; Singular";2/g0726;726;he was caught up
 2Cor;2 Corinthiens;12;4;DBY90;en;reference;Preposition;3/g1519;1519;into
 2Cor;2 Corinthiens;12;4;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";4/g3857;3857;paradise,
@@ -3923,7 +3970,7 @@
 2Cor;2 Corinthiens;12;5;DBY90;en;mot_ajoute;;;;[a one]
 2Cor;2 Corinthiens;12;5;DBY90;en;texte_brut;;;;I
 2Cor;2 Corinthiens;12;5;DBY90;en;reference;"Verb ; Future ; Middle Deponent ; Indicative ; 1st Person ; Singular";3/g2744;2744;will boast,
-2Cor;2 Corinthiens;12;5;DBY90;en;reference;Conjunction;5/g1161;1161;but
+2Cor;2 Corinthiens;12;5;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;12;5;DBY90;en;reference;Preposition;4/g5228;5228;of
 2Cor;2 Corinthiens;12;5;DBY90;en;reference;"Reflexive Pronoun ; 1st Person ; Genitive ; Masculine ; Singular";6/g1683;1683;myself
 2Cor;2 Corinthiens;12;5;DBY90;en;texte_brut;;;;I will
@@ -3931,10 +3978,10 @@
 2Cor;2 Corinthiens;12;5;DBY90;en;reference;"Verb ; Future ; Middle Deponent ; Indicative ; 1st Person ; Singular";8/g2744;2744;boast,
 2Cor;2 Corinthiens;12;5;DBY90;en;reference;Particle, Disjunctive Particle;9/g3361;3361, 1487;unless
 2Cor;2 Corinthiens;12;5;DBY90;en;reference;Preposition;10/g1722;1722;in
-2Cor;2 Corinthiens;12;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";12/g3450;3450;my
+2Cor;2 Corinthiens;12;5;DBY90;en;texte_brut;;;;my
 2Cor;2 Corinthiens;12;5;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";11/g0769;769;weaknesses.
 2Cor;2 Corinthiens;12;6;DBY90;en;reference;Conjunction;2/g1063;1063;For
-2Cor;2 Corinthiens;12;6;DBY90;en;reference;Conditional Particle or Conjunction;1/g1437;1437;if
+2Cor;2 Corinthiens;12;6;DBY90;en;texte_brut;;;;if
 2Cor;2 Corinthiens;12;6;DBY90;en;texte_brut;;;;I
 2Cor;2 Corinthiens;12;6;DBY90;en;texte_brut;;;;shall
 2Cor;2 Corinthiens;12;6;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 1st Person ; Singular";3/g2309;2309;desire
@@ -3966,13 +4013,12 @@
 2Cor;2 Corinthiens;12;6;DBY90;en;reference;Preposition;24/g1537;1537;of
 2Cor;2 Corinthiens;12;6;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";25/g1700;1700;me.
 2Cor;2 Corinthiens;12;7;DBY90;en;reference;Conjunction;1/g2532;2532;And
-2Cor;2 Corinthiens;12;7;DBY90;en;reference;Particle, Disjunctive Particle;6/g3361;3361, 2443;that
+2Cor;2 Corinthiens;12;7;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;12;7;DBY90;en;texte_brut;;;;I
 2Cor;2 Corinthiens;12;7;DBY90;en;texte_brut;;;;might not
 2Cor;2 Corinthiens;12;7;DBY90;en;reference;"Verb ; Present ; Passive ; Subjunctive ; 1st Person ; Singular";7/g5229;5229;be exalted
 2Cor;2 Corinthiens;12;7;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Singular";2/g3588;3588;by the
-2Cor;2 Corinthiens;12;7;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";3/g5236;5236;exceeding
-2Cor;2 Corinthiens;12;7;DBY90;en;texte_brut;;;;greatness
+2Cor;2 Corinthiens;12;7;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";3/g5236;5236;exceeding greatness
 2Cor;2 Corinthiens;12;7;DBY90;en;reference;"Definite article ; Genitive ; Feminine ; Plural";4/g3588;3588;of the
 2Cor;2 Corinthiens;12;7;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";5/g0602;602;revelations,
 2Cor;2 Corinthiens;12;7;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";8/g1325;1325;there was given
@@ -3983,18 +4029,18 @@
 2Cor;2 Corinthiens;12;7;DBY90;en;texte_brut;;;;a
 2Cor;2 Corinthiens;12;7;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";13/g0032;32;messenger
 2Cor;2 Corinthiens;12;7;DBY90;en;reference;Indeclinable Proper Noun;14/g4566;4566;of Satan
-2Cor;2 Corinthiens;12;7;DBY90;en;texte_brut;;;;that
-2Cor;2 Corinthiens;12;7;DBY90;en;texte_brut;;;;he
-2Cor;2 Corinthiens;12;7;DBY90;en;reference;Conjunction;15/g2443;2443;might
+2Cor;2 Corinthiens;12;7;DBY90;en;reference;Conjunction;15/g2443;2443;that he might
 2Cor;2 Corinthiens;12;7;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 3rd Person ; Singular";17/g2852;2852;buffet
 2Cor;2 Corinthiens;12;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Singular";16/g3165;3165;me,
-2Cor;2 Corinthiens;12;7;DBY90;en;reference;Particle, Disjunctive Particle;18/g3361;3361, 2443;that
+2Cor;2 Corinthiens;12;7;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;12;7;DBY90;en;texte_brut;;;;I
 2Cor;2 Corinthiens;12;7;DBY90;en;texte_brut;;;;might not
 2Cor;2 Corinthiens;12;7;DBY90;en;reference;"Verb ; Present ; Passive ; Subjunctive ; 1st Person ; Singular";19/g5229;5229;be exalted.
 2Cor;2 Corinthiens;12;8;DBY90;en;reference;Preposition;1/g5228;5228;For
 2Cor;2 Corinthiens;12;8;DBY90;en;texte_brut;;;;this
-2Cor;2 Corinthiens;12;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";6/g3870;3870;I thrice besought
+2Cor;2 Corinthiens;12;8;DBY90;en;texte_brut;;;;I
+2Cor;2 Corinthiens;12;8;DBY90;en;reference;Adverb;3/g5151;5151;thrice
+2Cor;2 Corinthiens;12;8;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";6/g3870;3870;besought
 2Cor;2 Corinthiens;12;8;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";4/g3588;3588;the
 2Cor;2 Corinthiens;12;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";5/g2962;2962;Lord
 2Cor;2 Corinthiens;12;8;DBY90;en;reference;Conjunction;7/g2443;2443;that
@@ -4071,8 +4117,7 @@
 2Cor;2 Corinthiens;12;11;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";16/g3588;3588;those who were in surpassing
 2Cor;2 Corinthiens;12;11;DBY90;en;reference;Adverb;17/g3029;3029, 5228;degree
 2Cor;2 Corinthiens;12;11;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";18/g0652;652;apostles,
-2Cor;2 Corinthiens;12;11;DBY90;en;reference;Conditional Particle or Conjunction;19/g1487;1487;if
-2Cor;2 Corinthiens;12;11;DBY90;en;texte_brut;;;;also I am
+2Cor;2 Corinthiens;12;11;DBY90;en;texte_brut;;;;if also I am
 2Cor;2 Corinthiens;12;11;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";20/g3762;3762;nothing.
 2Cor;2 Corinthiens;12;12;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Plural";1/g3588;3588;The
 2Cor;2 Corinthiens;12;12;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Plural";3/g4592;4592;signs
@@ -4123,11 +4168,12 @@
 2Cor;2 Corinthiens;12;14;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";5/g2064;2064;to come
 2Cor;2 Corinthiens;12;14;DBY90;en;reference;Preposition;6/g4314;4314;to
 2Cor;2 Corinthiens;12;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";7/g5209;5209;you,
-2Cor;2 Corinthiens;12;14;DBY90;en;reference;Conjunction;8/g2532;2532;and
+2Cor;2 Corinthiens;12;14;DBY90;en;texte_brut;;;;and
 2Cor;2 Corinthiens;12;14;DBY90;en;texte_brut;;;;I will
 2Cor;2 Corinthiens;12;14;DBY90;en;reference;Particle, Disjunctive Particle;9/g3756;3756;not
 2Cor;2 Corinthiens;12;14;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 1st Person ; Singular";10/g2655;2655;be in laziness
-2Cor;2 Corinthiens;12;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";11/g5216;5216;"a charge;"
+2Cor;2 Corinthiens;12;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";11/g5216;5216;a
+2Cor;2 Corinthiens;12;14;DBY90;en;reference;Conjunction;8/g2532;2532;"charge;"
 2Cor;2 Corinthiens;12;14;DBY90;en;reference;Conjunction;13/g1063;1063;for
 2Cor;2 Corinthiens;12;14;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";14/g2212;2212;I do not seek
 2Cor;2 Corinthiens;12;14;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";15/g5216;5216;yours,
@@ -4149,16 +4195,13 @@
 2Cor;2 Corinthiens;12;15;DBY90;en;reference;Conjunction;2/g1161;1161;Now
 2Cor;2 Corinthiens;12;15;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Singular";1/g1473;1473;I
 2Cor;2 Corinthiens;12;15;DBY90;en;texte_brut;;;;shall
-2Cor;2 Corinthiens;12;15;DBY90;en;texte_brut;;;;most
-2Cor;2 Corinthiens;12;15;DBY90;en;reference;Adverb;3/g2236;2236;gladly
+2Cor;2 Corinthiens;12;15;DBY90;en;reference;Adverb;3/g2236;2236;most gladly
 2Cor;2 Corinthiens;12;15;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 1st Person ; Singular";4/g1159;1159;spend
 2Cor;2 Corinthiens;12;15;DBY90;en;reference;Conjunction;5/g2532;2532;and
 2Cor;2 Corinthiens;12;15;DBY90;en;reference;"Verb ; Future ; Passive ; Indicative ; 1st Person ; Singular";6/g1550;1550;be utterly spent
 2Cor;2 Corinthiens;12;15;DBY90;en;reference;Preposition;7/g5228;5228;for
 2Cor;2 Corinthiens;12;15;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";8/g5216;5216;your
-2Cor;2 Corinthiens;12;15;DBY90;en;texte_brut;;;;souls,
-2Cor;2 Corinthiens;12;15;DBY90;en;reference;Conditional Particle or Conjunction;9/g1487;1487;if
-2Cor;2 Corinthiens;12;15;DBY90;en;texte_brut;;;;even in
+2Cor;2 Corinthiens;12;15;DBY90;en;texte_brut;;;;souls, if even in
 2Cor;2 Corinthiens;12;15;DBY90;en;reference;Adverb;10/g4056;4056;abundantly
 2Cor;2 Corinthiens;12;15;DBY90;en;texte_brut;;;;loving you I should be
 2Cor;2 Corinthiens;12;15;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";13/g2276;2276;less
@@ -4170,7 +4213,7 @@
 2Cor;2 Corinthiens;12;16;DBY90;en;reference;Particle, Disjunctive Particle;4/g3756;3756;not
 2Cor;2 Corinthiens;12;16;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";5/g2599;2599;burden
 2Cor;2 Corinthiens;12;16;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";6/g5209;5209;you,
-2Cor;2 Corinthiens;12;16;DBY90;en;reference;Conjunction;7/g0235;235;but
+2Cor;2 Corinthiens;12;16;DBY90;en;texte_brut;;;;but
 2Cor;2 Corinthiens;12;16;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";8/g5225;5225;being
 2Cor;2 Corinthiens;12;16;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";9/g3835;3835;crafty
 2Cor;2 Corinthiens;12;16;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 1st Person ; Singular";12/g2983;2983;I took
@@ -4208,8 +4251,9 @@
 2Cor;2 Corinthiens;12;18;DBY90;en;reference;"Definite article ; Dative ; Neuter ; Plural";16/g3588;3588;in the
 2Cor;2 Corinthiens;12;18;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Neuter ; Plural";17/g0846;846;same
 2Cor;2 Corinthiens;12;18;DBY90;en;reference;"Noun ; Dative ; Neuter ; Plural";18/g2487;2487;steps?
-2Cor;2 Corinthiens;12;19;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";2/g1380;1380;Ye
-2Cor;2 Corinthiens;12;19;DBY90;en;texte_brut;;;;have long been supposing
+2Cor;2 Corinthiens;12;19;DBY90;en;texte_brut;;;;Ye
+2Cor;2 Corinthiens;12;19;DBY90;en;texte_brut;;;;have long been
+2Cor;2 Corinthiens;12;19;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";2/g1380;1380;supposing
 2Cor;2 Corinthiens;12;19;DBY90;en;reference;Conjunction;3/g3754;3754;that
 2Cor;2 Corinthiens;12;19;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Plural";5/g0626;626;we excuse ourselves
 2Cor;2 Corinthiens;12;19;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";4/g5213;5213;to you:
@@ -4244,7 +4288,9 @@
 2Cor;2 Corinthiens;12;20;DBY90;en;reference;Conjunction;16/g3381;3381;lest
 2Cor;2 Corinthiens;12;20;DBY90;en;mot_ajoute;;;;[there might be]
 2Cor;2 Corinthiens;12;20;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Plural";20/g2052;2052;strifes,
-2Cor;2 Corinthiens;12;20;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Plural";21/g2636;2636;jealousies, angers, contentions, evil speakings,
+2Cor;2 Corinthiens;12;20;DBY90;en;texte_brut;;;;jealousies, angers,
+2Cor;2 Corinthiens;12;20;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Plural";17/g2054;2054;contentions,
+2Cor;2 Corinthiens;12;20;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Plural";21/g2636;2636;evil speakings,
 2Cor;2 Corinthiens;12;20;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";22/g5587;5587;whisperings,
 2Cor;2 Corinthiens;12;20;DBY90;en;texte_brut;;;;"puffings up, disturbances;"
 2Cor;2 Corinthiens;12;21;DBY90;en;reference;Particle, Disjunctive Particle;1/g3361;3361;lest
@@ -4253,8 +4299,7 @@
 2Cor;2 Corinthiens;12;21;DBY90;en;texte_brut;;;;should
 2Cor;2 Corinthiens;12;21;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";5/g5013;5013;humble
 2Cor;2 Corinthiens;12;21;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Singular";4/g3165;3165;me
-2Cor;2 Corinthiens;12;21;DBY90;en;texte_brut;;;;as
-2Cor;2 Corinthiens;12;21;DBY90;en;reference;Preposition;8/g4314;4314;to
+2Cor;2 Corinthiens;12;21;DBY90;en;texte_brut;;;;as to
 2Cor;2 Corinthiens;12;21;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";9/g5209;5209;you
 2Cor;2 Corinthiens;12;21;DBY90;en;texte_brut;;;;when I
 2Cor;2 Corinthiens;12;21;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Participle ; Accusative ; Masculine ; Singular";3/g2064;2064;come
@@ -4333,14 +4378,15 @@
 2Cor;2 Corinthiens;13;3;DBY90;en;texte_brut;;;;is
 2Cor;2 Corinthiens;13;3;DBY90;en;reference;Particle, Disjunctive Particle;11/g3756;3756;not
 2Cor;2 Corinthiens;13;3;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";12/g0770;770;weak
-2Cor;2 Corinthiens;13;3;DBY90;en;texte_brut;;;;towards you,
+2Cor;2 Corinthiens;13;3;DBY90;en;reference;Preposition;9/g1519;1519;towards
+2Cor;2 Corinthiens;13;3;DBY90;en;texte_brut;;;;you,
 2Cor;2 Corinthiens;13;3;DBY90;en;reference;Conjunction;13/g0235;235;but
 2Cor;2 Corinthiens;13;3;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";14/g1414;1414;is powerful
 2Cor;2 Corinthiens;13;3;DBY90;en;reference;Preposition;15/g1722;1722;among
 2Cor;2 Corinthiens;13;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";16/g5213;5213;you,
 2Cor;2 Corinthiens;13;4;DBY90;en;reference;Conjunction;1/g1063;1063;for
-2Cor;2 Corinthiens;13;4;DBY90;en;reference;Conditional Particle or Conjunction;2/g1487;1487;if
-2Cor;2 Corinthiens;13;4;DBY90;en;texte_brut;;;;indeed
+2Cor;2 Corinthiens;13;4;DBY90;en;texte_brut;;;;if
+2Cor;2 Corinthiens;13;4;DBY90;en;reference;Conjunction;12/g1063;1063;indeed
 2Cor;2 Corinthiens;13;4;DBY90;en;texte_brut;;;;he
 2Cor;2 Corinthiens;13;4;DBY90;en;texte_brut;;;;has been
 2Cor;2 Corinthiens;13;4;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";3/g4717;4717;crucified
@@ -4351,8 +4397,8 @@
 2Cor;2 Corinthiens;13;4;DBY90;en;reference;Preposition;8/g1537;1537;by
 2Cor;2 Corinthiens;13;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";10/g2316;2316;God's
 2Cor;2 Corinthiens;13;4;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";9/g1411;1411;"power;"
-2Cor;2 Corinthiens;13;4;DBY90;en;reference;Conjunction;12/g1063;1063;for
-2Cor;2 Corinthiens;13;4;DBY90;en;texte_brut;;;;indeed
+2Cor;2 Corinthiens;13;4;DBY90;en;texte_brut;;;;for
+2Cor;2 Corinthiens;13;4;DBY90;en;reference;Conjunction;11/g2532;2532;indeed
 2Cor;2 Corinthiens;13;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Plural";13/g2249;2249;we
 2Cor;2 Corinthiens;13;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";14/g0770;770;are weak
 2Cor;2 Corinthiens;13;4;DBY90;en;reference;Preposition;15/g1722;1722;in
@@ -4368,21 +4414,19 @@
 2Cor;2 Corinthiens;13;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";25/g5209;5209;you,)
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Plural";2/g3985;3985;examine
 2Cor;2 Corinthiens;13;5;DBY90;en;texte_brut;;;;your
-2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Plural";1/g1438;1438;own
-2Cor;2 Corinthiens;13;5;DBY90;en;texte_brut;;;;selves
-2Cor;2 Corinthiens;13;5;DBY90;en;reference;Conditional Particle or Conjunction;3/g1487;1487;if
+2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Plural";1/g1438;1438;own selves
+2Cor;2 Corinthiens;13;5;DBY90;en;texte_brut;;;;if
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 2nd Person ; Plural";4/g2075;2075;ye be
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;Preposition;5/g1722;1722;in
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Definite article ; Dative ; Feminine ; Singular";6/g3588;3588;the
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";7/g4102;4102;"faith;"
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Plural";9/g1381;1381;prove
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Plural";8/g1438;1438;your own selves:
-2Cor;2 Corinthiens;13;5;DBY90;en;texte_brut;;;;do
-2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 2nd Person ; Plural";11/g1921;1921;ye
+2Cor;2 Corinthiens;13;5;DBY90;en;texte_brut;;;;do ye
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;Particle, Disjunctive Particle;10/g3756;3756;not
 2Cor;2 Corinthiens;13;5;DBY90;en;texte_brut;;;;recognise
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Plural";12/g1438;1438;yourselves,
-2Cor;2 Corinthiens;13;5;DBY90;en;reference;Conjunction;13/g3754;3754;that
+2Cor;2 Corinthiens;13;5;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";14/g2424;2424;Jesus
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";15/g5547;5547;Christ
 2Cor;2 Corinthiens;13;5;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";18/g2076;2076;is
@@ -4403,7 +4447,7 @@
 2Cor;2 Corinthiens;13;6;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 1st Person ; Plural";8/g2070;2070;are
 2Cor;2 Corinthiens;13;6;DBY90;en;reference;Particle, Disjunctive Particle;7/g3756;3756;not
 2Cor;2 Corinthiens;13;6;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";9/g0096;96;reprobates.
-2Cor;2 Corinthiens;13;7;DBY90;en;reference;Conjunction;2/g1161;1161;But
+2Cor;2 Corinthiens;13;7;DBY90;en;texte_brut;;;;But
 2Cor;2 Corinthiens;13;7;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Singular";1/g2172;2172;we pray
 2Cor;2 Corinthiens;13;7;DBY90;en;reference;Preposition;3/g4314;4314;to
 2Cor;2 Corinthiens;13;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";4/g2316;2316;God
@@ -4425,7 +4469,7 @@
 2Cor;2 Corinthiens;13;7;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 2nd Person ; Plural";19/g4160;4160;do
 2Cor;2 Corinthiens;13;7;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";17/g3588;3588;what
 2Cor;2 Corinthiens;13;7;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";18/g2570;2570;is right,
-2Cor;2 Corinthiens;13;7;DBY90;en;reference;Conjunction;21/g1161;1161;and
+2Cor;2 Corinthiens;13;7;DBY90;en;texte_brut;;;;and
 2Cor;2 Corinthiens;13;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Plural";20/g2249;2249;we
 2Cor;2 Corinthiens;13;7;DBY90;en;texte_brut;;;;be
 2Cor;2 Corinthiens;13;7;DBY90;en;reference;Adverb;22/g5613;5613;as
@@ -4454,16 +4498,15 @@
 2Cor;2 Corinthiens;13;9;DBY90;en;reference;Conjunction;11/g1161;1161;But
 2Cor;2 Corinthiens;13;9;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";10/g5124;5124;this
 2Cor;2 Corinthiens;13;9;DBY90;en;reference;Conjunction;12/g2532;2532;also
-2Cor;2 Corinthiens;13;9;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Plural";13/g2172;2172;we pray for,
+2Cor;2 Corinthiens;13;9;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 1st Person ; Plural";13/g2172;2172;we pray
+2Cor;2 Corinthiens;13;9;DBY90;en;texte_brut;;;;for,
 2Cor;2 Corinthiens;13;9;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";14/g5216;5216;your
 2Cor;2 Corinthiens;13;9;DBY90;en;texte_brut;;;;perfecting.
-2Cor;2 Corinthiens;13;10;DBY90;en;texte_brut;;;;On
-2Cor;2 Corinthiens;13;10;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Singular";1/g5124;5124;this
-2Cor;2 Corinthiens;13;10;DBY90;en;texte_brut;;;;account
+2Cor;2 Corinthiens;13;10;DBY90;en;texte_brut;;;;On this account
 2Cor;2 Corinthiens;13;10;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";4/g1125;1125;I write
 2Cor;2 Corinthiens;13;10;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Neuter ; Plural";2/g5023;5023;these things
 2Cor;2 Corinthiens;13;10;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Participle ; Nominative ; Masculine ; Singular";3/g0548;548;being absent,
-2Cor;2 Corinthiens;13;10;DBY90;en;reference;Particle, Disjunctive Particle;6/g3361;3361, 2443;that
+2Cor;2 Corinthiens;13;10;DBY90;en;texte_brut;;;;that
 2Cor;2 Corinthiens;13;10;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Participle ; Nominative ; Masculine ; Singular";5/g3918;3918;being present
 2Cor;2 Corinthiens;13;10;DBY90;en;texte_brut;;;;I
 2Cor;2 Corinthiens;13;10;DBY90;en;texte_brut;;;;may not
@@ -4482,8 +4525,8 @@
 2Cor;2 Corinthiens;13;10;DBY90;en;reference;Conjunction;19/g2532;2532;and
 2Cor;2 Corinthiens;13;10;DBY90;en;reference;Particle, Disjunctive Particle;20/g3756;3756;not
 2Cor;2 Corinthiens;13;10;DBY90;en;reference;Preposition;21/g1519;1519;for
-2Cor;2 Corinthiens;13;10;DBY90;en;texte_brut;;;;overthrowing.
-2Cor;2 Corinthiens;13;11;DBY90;en;texte_brut;;;;For the rest,
+2Cor;2 Corinthiens;13;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";22/g2506;2506;overthrowing.
+2Cor;2 Corinthiens;13;11;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";1/g3063;3063;For the rest,
 2Cor;2 Corinthiens;13;11;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";2/g0080;80;brethren,
 2Cor;2 Corinthiens;13;11;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Plural";3/g5463;5463;"rejoice;"
 2Cor;2 Corinthiens;13;11;DBY90;en;reference;"Verb ; Present ; Passive ; Imperative ; 2nd Person ; Plural";4/g2675;2675;"be perfected;"

@@ -51,8 +51,7 @@
 1John;1 Jean;1;3;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 1st Person ; Plural";2/g3708;3708;we have seen
 1John;1 Jean;1;3;DBY90;en;reference;Conjunction;3/g2532;2532;and
 1John;1 Jean;1;3;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 1st Person ; Plural";4/g0191;191;heard
-1John;1 Jean;1;3;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";5/g0518;518;we
-1John;1 Jean;1;3;DBY90;en;texte_brut;;;;report
+1John;1 Jean;1;3;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";5/g0518;518;we report
 1John;1 Jean;1;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";6/g5213;5213;to you,
 1John;1 Jean;1;3;DBY90;en;reference;Conjunction;7/g2443;2443;that
 1John;1 Jean;1;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Nominative ; Plural";9/g5210;5210;ye
@@ -62,14 +61,14 @@
 1John;1 Jean;1;3;DBY90;en;reference;Preposition;12/g3326;3326;with
 1John;1 Jean;1;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";13/g2257;2257;"us;"
 1John;1 Jean;1;3;DBY90;en;reference;Conjunction;14/g2532;2532;and
-1John;1 Jean;1;3;DBY90;en;reference;"Possessive Pronoun ; 1st Person ; Nominative ; Feminine ; Plural";16/g2251;2251;our
+1John;1 Jean;1;3;DBY90;en;texte_brut;;;;our
 1John;1 Jean;1;3;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";15/g2842;2842;fellowship
 1John;1 Jean;1;3;DBY90;en;mot_ajoute;;;;[is]
-1John;1 Jean;1;3;DBY90;en;texte_brut;;;;indeed
+1John;1 Jean;1;3;DBY90;en;reference;Conjunction;20/g2532;2532;indeed
 1John;1 Jean;1;3;DBY90;en;reference;Preposition;17/g3326;3326;with
 1John;1 Jean;1;3;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";18/g3588;3588;the
 1John;1 Jean;1;3;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";19/g3962;3962;Father,
-1John;1 Jean;1;3;DBY90;en;reference;Conjunction;20/g2532;2532;and
+1John;1 Jean;1;3;DBY90;en;texte_brut;;;;and
 1John;1 Jean;1;3;DBY90;en;reference;Preposition;21/g3326;3326;with
 1John;1 Jean;1;3;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";23/g0846;846;his
 1John;1 Jean;1;3;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";22/g5207;5207;Son
@@ -295,7 +294,8 @@
 1John;1 Jean;2;6;DBY90;en;reference;Preposition;3/g1722;1722;in
 1John;1 Jean;2;6;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";4/g0846;846;him
 1John;1 Jean;2;6;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";6/g3784;3784;ought,
-1John;1 Jean;2;6;DBY90;en;texte_brut;;;;even as he walked,
+1John;1 Jean;2;6;DBY90;en;texte_brut;;;;even as he
+1John;1 Jean;2;6;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";13/g4043;4043;walked,
 1John;1 Jean;2;6;DBY90;en;reference;"Personal / Possessive Pronoun ; Nominative ; Masculine ; Singular";11/g0846;846;himself
 1John;1 Jean;2;6;DBY90;en;reference;Conjunction;10/g2532;2532;also
 1John;1 Jean;2;6;DBY90;en;mot_ajoute;;;;[so]
@@ -370,7 +370,7 @@
 1John;1 Jean;2;10;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";7/g5457;5457;light,
 1John;1 Jean;2;10;DBY90;en;reference;Conjunction;9/g2532;2532;and
 1John;1 Jean;2;10;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";14/g2076;2076;there is
-1John;1 Jean;2;10;DBY90;en;reference;Particle, Disjunctive Particle;13/g3756;3756;no
+1John;1 Jean;2;10;DBY90;en;texte_brut;;;;no
 1John;1 Jean;2;10;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";10/g4625;4625;occasion of stumbling
 1John;1 Jean;2;10;DBY90;en;reference;Preposition;11/g1722;1722;in
 1John;1 Jean;2;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";12/g0846;846;him.
@@ -394,7 +394,8 @@
 1John;1 Jean;2;11;DBY90;en;reference;Particle, Disjunctive Particle;16/g4225;4225;where
 1John;1 Jean;2;11;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";17/g5217;5217;he goes,
 1John;1 Jean;2;11;DBY90;en;reference;Conjunction;18/g3754;3754;because
-1John;1 Jean;2;11;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";19/g4653;4653;the darkness
+1John;1 Jean;2;11;DBY90;en;texte_brut;;;;the
+1John;1 Jean;2;11;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";19/g4653;4653;darkness
 1John;1 Jean;2;11;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";20/g5186;5186;has blinded
 1John;1 Jean;2;11;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";22/g0846;846;his
 1John;1 Jean;2;11;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";21/g3788;3788;eyes.
@@ -465,7 +466,7 @@
 1John;1 Jean;2;15;DBY90;en;reference;Particle, Disjunctive Particle;1/g3361;3361;not
 1John;1 Jean;2;15;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";3/g3588;3588;the
 1John;1 Jean;2;15;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";4/g2889;2889;world,
-1John;1 Jean;2;15;DBY90;en;reference;Conjunction;5/g3366;3366;nor
+1John;1 Jean;2;15;DBY90;en;texte_brut;;;;nor
 1John;1 Jean;2;15;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";6/g3588;3588;the things
 1John;1 Jean;2;15;DBY90;en;reference;Preposition;7/g1722;1722;in
 1John;1 Jean;2;15;DBY90;en;reference;"Definite article ; Dative ; Masculine ; Singular";8/g3588;3588;the
@@ -536,16 +537,16 @@
 1John;1 Jean;2;18;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";2/g2078;2078;last
 1John;1 Jean;2;18;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";3/g5610;5610;hour,
 1John;1 Jean;2;18;DBY90;en;reference;Conjunction;5/g2532;2532;and,
-1John;1 Jean;2;18;DBY90;en;texte_brut;;;;according
-1John;1 Jean;2;18;DBY90;en;reference;Adverb;6/g2531;2531;as
+1John;1 Jean;2;18;DBY90;en;reference;Adverb;6/g2531;2531;according as
 1John;1 Jean;2;18;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 2nd Person ; Plural";7/g0191;191;ye have heard
 1John;1 Jean;2;18;DBY90;en;reference;Conjunction;8/g3754;3754;that
 1John;1 Jean;2;18;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";9/g0500;500;antichrist
 1John;1 Jean;2;18;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";10/g2064;2064;comes,
 1John;1 Jean;2;18;DBY90;en;reference;Conjunction;11/g2532;2532;even
 1John;1 Jean;2;18;DBY90;en;reference;Adverb;12/g3568;3568;now
-1John;1 Jean;2;18;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Plural";15/g1096;1096;there
-1John;1 Jean;2;18;DBY90;en;texte_brut;;;;have come
+1John;1 Jean;2;18;DBY90;en;texte_brut;;;;there
+1John;1 Jean;2;18;DBY90;en;texte_brut;;;;have
+1John;1 Jean;2;18;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 3rd Person ; Plural";15/g1096;1096;come
 1John;1 Jean;2;18;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";14/g4183;4183;many
 1John;1 Jean;2;18;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Plural";13/g0500;500;antichrists,
 1John;1 Jean;2;18;DBY90;en;reference;Adverb;16/g3606;3606;whence
@@ -557,7 +558,7 @@
 1John;1 Jean;2;18;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";20/g5610;5610;hour.
 1John;1 Jean;2;19;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Plural";3/g1831;1831;They went out
 1John;1 Jean;2;19;DBY90;en;reference;Preposition;1/g1537;1537;from
-1John;1 Jean;2;19;DBY90;en;texte_brut;;;;among
+1John;1 Jean;2;19;DBY90;en;reference;Preposition;24/g1537;1537;among
 1John;1 Jean;2;19;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";2/g2257;2257;us,
 1John;1 Jean;2;19;DBY90;en;reference;Conjunction;4/g0235;235;but
 1John;1 Jean;2;19;DBY90;en;reference;"Verb ; Imperfect ; (No voice stated) ; Indicative ; 3rd Person ; Plural";6/g2258;2258;they were
@@ -579,9 +580,9 @@
 1John;1 Jean;2;19;DBY90;en;reference;Conjunction;18/g2443;2443;that
 1John;1 Jean;2;19;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Plural";19/g5319;5319;they might be made manifest
 1John;1 Jean;2;19;DBY90;en;reference;Conjunction;20/g3754;3754;that
-1John;1 Jean;2;19;DBY90;en;texte_brut;;;;none
+1John;1 Jean;2;19;DBY90;en;reference;Particle, Disjunctive Particle;21/g3756;3756;none
 1John;1 Jean;2;19;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Plural";22/g1526;1526;are
-1John;1 Jean;2;19;DBY90;en;reference;Preposition;24/g1537;1537;of
+1John;1 Jean;2;19;DBY90;en;texte_brut;;;;of
 1John;1 Jean;2;19;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";25/g2257;2257;us.
 1John;1 Jean;2;20;DBY90;en;reference;Conjunction;1/g2532;2532;And
 1John;1 Jean;2;20;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Nominative ; Plural";2/g5210;5210;ye
@@ -642,7 +643,7 @@
 1John;1 Jean;2;23;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Singular";2/g0720;720;denies
 1John;1 Jean;2;23;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";3/g3588;3588;the
 1John;1 Jean;2;23;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";4/g5207;5207;Son
-1John;1 Jean;2;23;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";8/g2192;2192;has
+1John;1 Jean;2;23;DBY90;en;texte_brut;;;;has
 1John;1 Jean;2;23;DBY90;en;reference;Adverb;5/g3761;3761;not
 1John;1 Jean;2;23;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";6/g3588;3588;the
 1John;1 Jean;2;23;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";7/g3962;3962;Father
@@ -694,11 +695,11 @@
 1John;1 Jean;2;26;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Singular";2/g1125;1125;have I written
 1John;1 Jean;2;26;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Dative ; Plural";3/g5213;5213;to you
 1John;1 Jean;2;26;DBY90;en;reference;Preposition;4/g4012;4012;concerning
-1John;1 Jean;2;26;DBY90;en;texte_brut;;;;those who lead
+1John;1 Jean;2;26;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Plural";5/g3588;3588;those who lead
 1John;1 Jean;2;26;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";7/g5209;5209;you
-1John;1 Jean;2;26;DBY90;en;texte_brut;;;;astray:
+1John;1 Jean;2;26;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Genitive ; Masculine ; Plural";6/g4105;4105;astray:
 1John;1 Jean;2;27;DBY90;en;reference;Conjunction;1/g2532;2532;and
-1John;1 Jean;2;27;DBY90;en;texte_brut;;;;yourselves,
+1John;1 Jean;2;27;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";41/g0846;846;yourselves,
 1John;1 Jean;2;27;DBY90;en;reference;"Definite article ; Nominative ; Neuter ; Singular";3/g3588;3588;the
 1John;1 Jean;2;27;DBY90;en;reference;"Noun ; Nominative ; Neuter ; Singular";4/g5545;5545;unction
 1John;1 Jean;2;27;DBY90;en;reference;"Relative Pronoun ; Nominative ; Neuter ; Singular";5/g3739;3739;which
@@ -739,7 +740,7 @@
 1John;1 Jean;2;27;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";38/g5209;5209;you,
 1John;1 Jean;2;27;DBY90;en;reference;"Verb ; Future ; Active ; Indicative ; 2nd Person ; Plural";39/g3306;3306;ye shall abide
 1John;1 Jean;2;27;DBY90;en;reference;Preposition;40/g1722;1722;in
-1John;1 Jean;2;27;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";41/g0846;846;him.
+1John;1 Jean;2;27;DBY90;en;texte_brut;;;;him.
 1John;1 Jean;2;28;DBY90;en;reference;Conjunction;1/g2532;2532;And
 1John;1 Jean;2;28;DBY90;en;reference;Adverb;2/g3568;3568;now,
 1John;1 Jean;2;28;DBY90;en;reference;"Noun ; Vocative ; Neuter ; Plural";3/g5040;5040;children,
@@ -784,8 +785,7 @@
 1John;1 Jean;3;1;DBY90;en;mot_ajoute;;;;[the]
 1John;1 Jean;3;1;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";9/g5043;5043;children
 1John;1 Jean;3;1;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";10/g2316;2316;of God.
-1John;1 Jean;3;1;DBY90;en;reference;Preposition;12/g1223;1223, 5124;For this
-1John;1 Jean;3;1;DBY90;en;texte_brut;;;;reason
+1John;1 Jean;3;1;DBY90;en;reference;Preposition;12/g1223;1223, 5124;For this reason
 1John;1 Jean;3;1;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";13/g3588;3588;the
 1John;1 Jean;3;1;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";14/g2889;2889;world
 1John;1 Jean;3;1;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";16/g1097;1097;knows
@@ -810,8 +810,8 @@
 1John;1 Jean;3;2;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 1st Person ; Plural";11/g1492;1492;know
 1John;1 Jean;3;2;DBY90;en;reference;Conjunction;13/g3754;3754;that
 1John;1 Jean;3;2;DBY90;en;reference;Conditional Particle or Conjunction;14/g1437;1437;if
-1John;1 Jean;3;2;DBY90;en;texte_brut;;;;it
-1John;1 Jean;3;2;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";15/g5319;5319;is manifested
+1John;1 Jean;3;2;DBY90;en;texte_brut;;;;it is
+1John;1 Jean;3;2;DBY90;en;reference;"Verb ; Aorist ; Passive ; Subjunctive ; 3rd Person ; Singular";15/g5319;5319;manifested
 1John;1 Jean;3;2;DBY90;en;reference;"Verb ; Future ; (No voice stated) ; Indicative ; 1st Person ; Plural";18/g2071;2071;we shall be
 1John;1 Jean;3;2;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";16/g3664;3664;like
 1John;1 Jean;3;2;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";17/g0846;846;him,
@@ -821,8 +821,7 @@
 1John;1 Jean;3;2;DBY90;en;reference;Adverb;22/g2531;2531;as
 1John;1 Jean;3;2;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";23/g2076;2076;he is.
 1John;1 Jean;3;3;DBY90;en;reference;Conjunction;1/g2532;2532;And
-1John;1 Jean;3;3;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";2/g3956;3956;every
-1John;1 Jean;3;3;DBY90;en;texte_brut;;;;one
+1John;1 Jean;3;3;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";2/g3956;3956;every one
 1John;1 Jean;3;3;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";3/g2192;2192;that has
 1John;1 Jean;3;3;DBY90;en;reference;"Demonstrative Pronoun ; Accusative ; Feminine ; Singular";5/g3778;3778;this
 1John;1 Jean;3;3;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g1680;1680;hope
@@ -834,8 +833,8 @@
 1John;1 Jean;3;3;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculine ; Singular";11/g1565;1565;he
 1John;1 Jean;3;3;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";13/g2076;2076;is
 1John;1 Jean;3;3;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";12/g0053;53;pure.
-1John;1 Jean;3;4;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g3956;3956;Every
-1John;1 Jean;3;4;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";2/g4160;4160;one that practises
+1John;1 Jean;3;4;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g3956;3956;Every one
+1John;1 Jean;3;4;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";2/g4160;4160;that practises
 1John;1 Jean;3;4;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";3/g0266;266;sin
 1John;1 Jean;3;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";6/g4160;4160;practises
 1John;1 Jean;3;4;DBY90;en;reference;Conjunction;4/g2532;2532;also
@@ -851,9 +850,7 @@
 1John;1 Jean;3;5;DBY90;en;texte_brut;;;;has
 1John;1 Jean;3;5;DBY90;en;texte_brut;;;;been
 1John;1 Jean;3;5;DBY90;en;reference;"Verb ; Aorist ; Passive ; Indicative ; 3rd Person ; Singular";5/g5319;5319;manifested
-1John;1 Jean;3;5;DBY90;en;texte_brut;;;;that
-1John;1 Jean;3;5;DBY90;en;texte_brut;;;;he
-1John;1 Jean;3;5;DBY90;en;reference;Conjunction;6/g2443;2443;might
+1John;1 Jean;3;5;DBY90;en;reference;Conjunction;6/g2443;2443;that he might
 1John;1 Jean;3;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 3rd Person ; Singular";9/g0142;142;take away
 1John;1 Jean;3;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";8/g2257;2257;our
 1John;1 Jean;3;5;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";7/g0266;266;"sins;"
@@ -880,9 +877,9 @@
 1John;1 Jean;3;7;DBY90;en;reference;"Noun ; Vocative ; Neuter ; Plural";1/g5040;5040;Children,
 1John;1 Jean;3;7;DBY90;en;texte_brut;;;;let
 1John;1 Jean;3;7;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";2/g3367;3367;no man
-1John;1 Jean;3;7;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 3rd Person ; Singular";3/g4105;4105;lead
+1John;1 Jean;3;7;DBY90;en;texte_brut;;;;lead
 1John;1 Jean;3;7;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Plural";4/g5209;5209;you
-1John;1 Jean;3;7;DBY90;en;texte_brut;;;;"astray;"
+1John;1 Jean;3;7;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 3rd Person ; Singular";3/g4105;4105;"astray;"
 1John;1 Jean;3;7;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";5/g3588;3588;he that
 1John;1 Jean;3;7;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";6/g4160;4160;practises
 1John;1 Jean;3;7;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";7/g1343;1343;righteousness
@@ -964,8 +961,7 @@
 1John;1 Jean;3;10;DBY90;en;reference;Particle, Disjunctive Particle;17/g3756;3756;not
 1John;1 Jean;3;10;DBY90;en;reference;Preposition;19/g1537;1537;of
 1John;1 Jean;3;10;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";20/g2316;2316;God,
-1John;1 Jean;3;10;DBY90;en;reference;Conjunction;21/g2532;2532;and
-1John;1 Jean;3;10;DBY90;en;texte_brut;;;;he who does
+1John;1 Jean;3;10;DBY90;en;texte_brut;;;;and he who does
 1John;1 Jean;3;10;DBY90;en;reference;Particle, Disjunctive Particle;23/g3361;3361;not
 1John;1 Jean;3;10;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";24/g0025;25;love
 1John;1 Jean;3;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";26/g0846;846;his
@@ -987,7 +983,8 @@
 1John;1 Jean;3;12;DBY90;en;reference;Indeclinable Proper Noun;3/g2535;2535;Cain
 1John;1 Jean;3;12;DBY90;en;reference;"Verb ; Imperfect ; (No voice stated) ; Indicative ; 3rd Person ; Singular";6/g2258;2258;was
 1John;1 Jean;3;12;DBY90;en;reference;Preposition;4/g1537;1537;of
-1John;1 Jean;3;12;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";5/g4190;4190;the wicked one,
+1John;1 Jean;3;12;DBY90;en;texte_brut;;;;the
+1John;1 Jean;3;12;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";5/g4190;4190;wicked one,
 1John;1 Jean;3;12;DBY90;en;reference;Conjunction;7/g2532;2532;and
 1John;1 Jean;3;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";8/g4969;4969;slew
 1John;1 Jean;3;12;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";10/g0846;846;his
@@ -1008,7 +1005,7 @@
 1John;1 Jean;3;12;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Plural";23/g1342;1342;righteous.
 1John;1 Jean;3;13;DBY90;en;texte_brut;;;;Do
 1John;1 Jean;3;13;DBY90;en;reference;Particle, Disjunctive Particle;1/g3361;3361;not
-1John;1 Jean;3;13;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Singular";4/g3450;3450;wonder,
+1John;1 Jean;3;13;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Plural";2/g2296;2296;wonder,
 1John;1 Jean;3;13;DBY90;en;reference;"Noun ; Vocative ; Masculine ; Plural";3/g0080;80;brethren,
 1John;1 Jean;3;13;DBY90;en;reference;Conditional Particle or Conjunction;5/g1487;1487;if
 1John;1 Jean;3;13;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";8/g3588;3588;the
@@ -1035,8 +1032,8 @@
 1John;1 Jean;3;14;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";17/g3306;3306;abides
 1John;1 Jean;3;14;DBY90;en;reference;Preposition;18/g1722;1722;in
 1John;1 Jean;3;14;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";19/g2288;2288;death.
-1John;1 Jean;3;15;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g3956;3956;Every
-1John;1 Jean;3;15;DBY90;en;texte_brut;;;;one that
+1John;1 Jean;3;15;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g3956;3956;Every one
+1John;1 Jean;3;15;DBY90;en;texte_brut;;;;that
 1John;1 Jean;3;15;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";2/g3404;3404;hates
 1John;1 Jean;3;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";4/g0846;846;his
 1John;1 Jean;3;15;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";3/g0080;80;brother
@@ -1054,8 +1051,9 @@
 1John;1 Jean;3;15;DBY90;en;reference;Preposition;15/g1722;1722;in
 1John;1 Jean;3;15;DBY90;en;reference;"Personal / Possessive Pronoun ; Dative ; Masculine ; Singular";16/g0846;846;him.
 1John;1 Jean;3;16;DBY90;en;reference;Preposition;1/g1722;1722, 5129;Hereby
-1John;1 Jean;3;16;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 1st Person ; Plural";2/g1097;1097;we
-1John;1 Jean;3;16;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";3/g3588;3588;have known
+1John;1 Jean;3;16;DBY90;en;texte_brut;;;;we
+1John;1 Jean;3;16;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";3/g3588;3588;have
+1John;1 Jean;3;16;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 1st Person ; Plural";2/g1097;1097;known
 1John;1 Jean;3;16;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g0026;26;love,
 1John;1 Jean;3;16;DBY90;en;reference;Conjunction;5/g3754;3754;because
 1John;1 Jean;3;16;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculine ; Singular";6/g1565;1565;he
@@ -1105,7 +1103,7 @@
 1John;1 Jean;3;18;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 1st Person ; Plural";4/g0025;25;love
 1John;1 Jean;3;18;DBY90;en;texte_brut;;;;with
 1John;1 Jean;3;18;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";5/g3056;3056;word,
-1John;1 Jean;3;18;DBY90;en;reference;Conjunction;6/g3366;3366;nor
+1John;1 Jean;3;18;DBY90;en;texte_brut;;;;nor
 1John;1 Jean;3;18;DBY90;en;reference;"Noun ; Dative ; Feminine ; Singular";7/g1100;1100;with tongue,
 1John;1 Jean;3;18;DBY90;en;reference;Conjunction;8/g0235;235;but
 1John;1 Jean;3;18;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";9/g2041;2041;in deed
@@ -1223,7 +1221,7 @@
 1John;1 Jean;4;1;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Plural";7/g1381;1381;prove
 1John;1 Jean;4;1;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Plural";8/g3588;3588;the
 1John;1 Jean;4;1;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Plural";9/g4151;4151;spirits,
-1John;1 Jean;4;1;DBY90;en;reference;Conditional Particle or Conjunction;10/g1487;1487;if
+1John;1 Jean;4;1;DBY90;en;texte_brut;;;;if
 1John;1 Jean;4;1;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";13/g2076;2076;they are
 1John;1 Jean;4;1;DBY90;en;reference;Preposition;11/g1537;1537;of
 1John;1 Jean;4;1;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";12/g2316;2316;"God;"
@@ -1274,7 +1272,7 @@
 1John;1 Jean;4;3;DBY90;en;mot_ajoute;;;;[power]
 1John;1 Jean;4;3;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";19/g0500;500;of the antichrist,
 1John;1 Jean;4;3;DBY90;en;mot_ajoute;;;;[of]
-1John;1 Jean;4;3;DBY90;en;reference;"Relative Pronoun ; Nominative ; Neuter ; Singular";20/g3739;3739;which
+1John;1 Jean;4;3;DBY90;en;texte_brut;;;;which
 1John;1 Jean;4;3;DBY90;en;reference;"Verb ; Second Perfect ; Active ; Indicative ; 2nd Person ; Plural";21/g0191;191;ye have heard
 1John;1 Jean;4;3;DBY90;en;reference;Conjunction;22/g3754;3754;that
 1John;1 Jean;4;3;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Indicative ; 3rd Person ; Singular";23/g2064;2064;it comes,
@@ -1310,8 +1308,8 @@
 1John;1 Jean;4;5;DBY90;en;reference;Preposition;2/g1537;1537;of
 1John;1 Jean;4;5;DBY90;en;reference;"Definite article ; Genitive ; Masculine ; Singular";3/g3588;3588;the
 1John;1 Jean;4;5;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";4/g2889;2889;"world;"
-1John;1 Jean;4;5;DBY90;en;reference;Preposition;6/g1223;1223, 5124;for this
-1John;1 Jean;4;5;DBY90;en;texte_brut;;;;reason they
+1John;1 Jean;4;5;DBY90;en;reference;Preposition;6/g1223;1223, 5124;for this reason
+1John;1 Jean;4;5;DBY90;en;texte_brut;;;;they
 1John;1 Jean;4;5;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Plural";10/g2980;2980;speak
 1John;1 Jean;4;5;DBY90;en;mot_ajoute;;;;[as]
 1John;1 Jean;4;5;DBY90;en;reference;Preposition;7/g1537;1537;of
@@ -1339,8 +1337,7 @@
 1John;1 Jean;4;6;DBY90;en;texte_brut;;;;does not
 1John;1 Jean;4;6;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";16/g0191;191;hear
 1John;1 Jean;4;6;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";17/g2257;2257;us.
-1John;1 Jean;4;6;DBY90;en;reference;Preposition;18/g1537;1537, 5127;From this
-1John;1 Jean;4;6;DBY90;en;texte_brut;;;;we
+1John;1 Jean;4;6;DBY90;en;texte_brut;;;;From this we
 1John;1 Jean;4;6;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Plural";19/g1097;1097;know
 1John;1 Jean;4;6;DBY90;en;reference;"Definite article ; Accusative ; Neuter ; Singular";20/g3588;3588;the
 1John;1 Jean;4;6;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";21/g4151;4151;spirit
@@ -1372,13 +1369,14 @@
 1John;1 Jean;4;8;DBY90;en;reference;Particle, Disjunctive Particle;2/g3361;3361;not
 1John;1 Jean;4;8;DBY90;en;texte_brut;;;;has
 1John;1 Jean;4;8;DBY90;en;reference;Particle, Disjunctive Particle;4/g3756;3756;not
-1John;1 Jean;4;8;DBY90;en;texte_brut;;;;known
+1John;1 Jean;4;8;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Indicative ; 3rd Person ; Singular";5/g1097;1097;known
 1John;1 Jean;4;8;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";6/g2316;2316;"God;"
 1John;1 Jean;4;8;DBY90;en;reference;Conjunction;7/g3754;3754;for
 1John;1 Jean;4;8;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";8/g2316;2316;God
 1John;1 Jean;4;8;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";10/g2076;2076;is
 1John;1 Jean;4;8;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";9/g0026;26;love.
-1John;1 Jean;4;9;DBY90;en;texte_brut;;;;Herein as
+1John;1 Jean;4;9;DBY90;en;reference;Preposition;1/g1722;1722;Herein
+1John;1 Jean;4;9;DBY90;en;texte_brut;;;;as
 1John;1 Jean;4;9;DBY90;en;reference;"Demonstrative Pronoun ; Dative ; Neuter ; Singular";2/g5129;5129;to
 1John;1 Jean;4;9;DBY90;en;texte_brut;;;;us
 1John;1 Jean;4;9;DBY90;en;texte_brut;;;;has
@@ -1417,7 +1415,8 @@
 1John;1 Jean;4;10;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";15/g0649;649;sent
 1John;1 Jean;4;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";17/g0846;846;his
 1John;1 Jean;4;10;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";16/g5207;5207;Son
-1John;1 Jean;4;10;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";18/g2434;2434;a propitiation
+1John;1 Jean;4;10;DBY90;en;texte_brut;;;;a
+1John;1 Jean;4;10;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";18/g2434;2434;propitiation
 1John;1 Jean;4;10;DBY90;en;reference;Preposition;19/g4012;4012;for
 1John;1 Jean;4;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";21/g2257;2257;our
 1John;1 Jean;4;10;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Plural";20/g0266;266;sins.
@@ -1626,8 +1625,8 @@
 1John;1 Jean;4;21;DBY90;en;texte_brut;;;;also
 1John;1 Jean;4;21;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";14/g0846;846;his
 1John;1 Jean;4;21;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";13/g0080;80;brother.
-1John;1 Jean;5;1;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g3956;3956;Every
-1John;1 Jean;5;1;DBY90;en;texte_brut;;;;one that
+1John;1 Jean;5;1;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";1/g3956;3956;Every one
+1John;1 Jean;5;1;DBY90;en;texte_brut;;;;that
 1John;1 Jean;5;1;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";2/g4100;4100;believes
 1John;1 Jean;5;1;DBY90;en;reference;Conjunction;3/g3754;3754;that
 1John;1 Jean;5;1;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";4/g2424;2424;Jesus
@@ -1680,13 +1679,13 @@
 1John;1 Jean;5;3;DBY90;en;reference;Particle, Disjunctive Particle;15/g3756;3756;not
 1John;1 Jean;5;3;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Plural";14/g0926;926;grievous.
 1John;1 Jean;5;4;DBY90;en;reference;Conjunction;1/g3754;3754;For
-1John;1 Jean;5;4;DBY90;en;reference;"Adjective ; Nominative ; Neuter ; Singular";2/g3956;3956;all
-1John;1 Jean;5;4;DBY90;en;texte_brut;;;;that has been
+1John;1 Jean;5;4;DBY90;en;texte_brut;;;;all that has been
 1John;1 Jean;5;4;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Nominative ; Neuter ; Singular";3/g1080;1080;begotten
 1John;1 Jean;5;4;DBY90;en;reference;Preposition;4/g1537;1537;of
 1John;1 Jean;5;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";5/g2316;2316;God
-1John;1 Jean;5;4;DBY90;en;texte_brut;;;;gets
-1John;1 Jean;5;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";6/g3528;3528;the victory over
+1John;1 Jean;5;4;DBY90;en;texte_brut;;;;gets the
+1John;1 Jean;5;4;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";6/g3528;3528;victory
+1John;1 Jean;5;4;DBY90;en;texte_brut;;;;over
 1John;1 Jean;5;4;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";7/g3588;3588;the
 1John;1 Jean;5;4;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";8/g2889;2889;"world;"
 1John;1 Jean;5;4;DBY90;en;reference;Conjunction;9/g2532;2532;and
@@ -1694,10 +1693,9 @@
 1John;1 Jean;5;4;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";11/g2076;2076;is
 1John;1 Jean;5;4;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";12/g3588;3588;the
 1John;1 Jean;5;4;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";13/g3529;3529;victory
-1John;1 Jean;5;4;DBY90;en;texte_brut;;;;which
-1John;1 Jean;5;4;DBY90;en;texte_brut;;;;has
-1John;1 Jean;5;4;DBY90;en;texte_brut;;;;gotten
-1John;1 Jean;5;4;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Feminine ; Singular";14/g3528;3528;the victory over
+1John;1 Jean;5;4;DBY90;en;texte_brut;;;;which has gotten the
+1John;1 Jean;5;4;DBY90;en;reference;"Verb ; Aorist ; Active ; Participle ; Nominative ; Feminine ; Singular";14/g3528;3528;victory
+1John;1 Jean;5;4;DBY90;en;texte_brut;;;;over
 1John;1 Jean;5;4;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";15/g3588;3588;the
 1John;1 Jean;5;4;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";16/g2889;2889;world,
 1John;1 Jean;5;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";18/g2257;2257;our
@@ -1705,8 +1703,9 @@
 1John;1 Jean;5;5;DBY90;en;reference;"Interrogative / Indefinite Pronoun ; Nominative ; Masculine ; Singular";1/g5101;5101;Who
 1John;1 Jean;5;5;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";2/g2076;2076;is
 1John;1 Jean;5;5;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";3/g3588;3588;he that
-1John;1 Jean;5;5;DBY90;en;texte_brut;;;;gets
-1John;1 Jean;5;5;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";4/g3528;3528;the victory over
+1John;1 Jean;5;5;DBY90;en;texte_brut;;;;gets the
+1John;1 Jean;5;5;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Singular";4/g3528;3528;victory
+1John;1 Jean;5;5;DBY90;en;texte_brut;;;;over
 1John;1 Jean;5;5;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";5/g3588;3588;the
 1John;1 Jean;5;5;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";6/g2889;2889;world,
 1John;1 Jean;5;5;DBY90;en;reference;Particle, Disjunctive Particle;7/g3361;3361, 1487;but
@@ -1814,7 +1813,8 @@
 1John;1 Jean;5;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";23/g3141;3141;witness
 1John;1 Jean;5;10;DBY90;en;reference;"Relative Pronoun ; Accusative ; Feminine ; Singular";24/g3739;3739;which
 1John;1 Jean;5;10;DBY90;en;reference;"Noun ; Nominative ; Masculine ; Singular";26/g2316;2316;God
-1John;1 Jean;5;10;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";25/g3140;3140;has witnessed
+1John;1 Jean;5;10;DBY90;en;texte_brut;;;;has
+1John;1 Jean;5;10;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 3rd Person ; Singular";25/g3140;3140;witnessed
 1John;1 Jean;5;10;DBY90;en;reference;Preposition;27/g4012;4012;concerning
 1John;1 Jean;5;10;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";29/g0846;846;his
 1John;1 Jean;5;10;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";28/g5207;5207;Son.
@@ -1925,7 +1925,7 @@
 1John;1 Jean;5;16;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Dative ; Masculine ; Plural";17/g0264;264;that do not sin
 1John;1 Jean;5;16;DBY90;en;reference;Preposition;19/g4314;4314;unto
 1John;1 Jean;5;16;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";20/g2288;2288;death.
-1John;1 Jean;5;16;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";21/g2076;2076;There is
+1John;1 Jean;5;16;DBY90;en;texte_brut;;;;There is
 1John;1 Jean;5;16;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";22/g0266;266;a sin
 1John;1 Jean;5;16;DBY90;en;reference;Preposition;23/g4314;4314;to
 1John;1 Jean;5;16;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";24/g2288;2288;death:
@@ -1933,7 +1933,9 @@
 1John;1 Jean;5;16;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 1st Person ; Singular";28/g3004;3004;say
 1John;1 Jean;5;16;DBY90;en;texte_brut;;;;of
 1John;1 Jean;5;16;DBY90;en;reference;Conjunction;29/g2443;2443;that
-1John;1 Jean;5;16;DBY90;en;texte_brut;;;;that he should make a request.
+1John;1 Jean;5;16;DBY90;en;texte_brut;;;;that he should
+1John;1 Jean;5;16;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";21/g2076;2076;make
+1John;1 Jean;5;16;DBY90;en;texte_brut;;;;a request.
 1John;1 Jean;5;17;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Singular";1/g3956;3956;Every
 1John;1 Jean;5;17;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";2/g0093;93;unrighteousness
 1John;1 Jean;5;17;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Singular";4/g2076;2076;is
@@ -1946,8 +1948,7 @@
 1John;1 Jean;5;17;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";10/g2288;2288;death.
 1John;1 Jean;5;18;DBY90;en;reference;"Verb ; Perfect ; Active ; Indicative ; 1st Person ; Plural";1/g1492;1492;We know
 1John;1 Jean;5;18;DBY90;en;reference;Conjunction;2/g3754;3754;that
-1John;1 Jean;5;18;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";3/g3956;3956;every
-1John;1 Jean;5;18;DBY90;en;texte_brut;;;;one
+1John;1 Jean;5;18;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";3/g3956;3956;every one
 1John;1 Jean;5;18;DBY90;en;reference;"Verb ; Perfect ; Passive ; Participle ; Nominative ; Masculine ; Singular";4/g1080;1080;begotten
 1John;1 Jean;5;18;DBY90;en;reference;Preposition;5/g1537;1537;of
 1John;1 Jean;5;18;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";6/g2316;2316;God
@@ -1963,7 +1964,8 @@
 1John;1 Jean;5;18;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";14/g5083;5083;keeps
 1John;1 Jean;5;18;DBY90;en;reference;"Reflexive Pronoun ; 3rd Person ; Accusative ; Masculine ; Singular";15/g1438;1438;himself,
 1John;1 Jean;5;18;DBY90;en;reference;Conjunction;16/g2532;2532;and
-1John;1 Jean;5;18;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";17/g4190;4190;the wicked
+1John;1 Jean;5;18;DBY90;en;texte_brut;;;;the
+1John;1 Jean;5;18;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";17/g4190;4190;wicked
 1John;1 Jean;5;18;DBY90;en;mot_ajoute;;;;[one]
 1John;1 Jean;5;18;DBY90;en;texte_brut;;;;does not
 1John;1 Jean;5;18;DBY90;en;reference;"Verb ; Present ; Middle ; Indicative ; 3rd Person ; Singular";19/g0680;680;touch

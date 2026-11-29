@@ -111,7 +111,10 @@ def lire_kjv():
                 noms[livre] = r['livre_nom']
                 if r['type_entite'] == 'souscription':  # absentes de la Darby
                     continue
-                codes = [int(n) for n in re.findall(r'\d+', r['data_ns']) if int(n) > 0]
+                # Grec décalé de 100 000 pour le calcul seulement : H3956 (langue) ≠ G3956 (tout).
+                # Le fichier écrit garde data_ns tel quel.
+                decalage = 100000 if OSIS.index(livre) >= 39 else 0
+                codes = [decalage + int(n) for n in re.findall(r'\d+', r['data_ns']) if int(n) > 0]
                 lignes[(livre, int(r['chapitre']), int(r['verset']))].append({**r, 'codes': codes})
     return lignes, noms
 
@@ -184,8 +187,46 @@ def aligner(d, k):
     return paires
 
 
+# Synonymes : mots anglais par lesquels la KJV rend chaque code ailleurs dans la Bible (mot principal de la ligne,
+# c.-à-d. son dernier mot qui n'est pas un mot outil) : H3605 -> all, every, whole, any… ; G846 -> him, same, himself…
+SYNONYMES = defaultdict(Counter)
+POIDS_SYNONYME = 0.5
+
+
+AUXILIAIRES = set('may might must can could hast shalt wilt dost didst wast wert canst mayest mightest need let'.split())
+
+
+def apprendre_synonymes(kjv):
+    for lignes in kjv.values():
+        for l in lignes:
+            if len(set(l['codes'])) != 1:  # une ligne à deux codes (« every tongue ») ne dit pas quel mot va avec lequel
+                continue
+            mots = [cle(m.group(0), kjv=True) for m in MOT.finditer(l['contenu'])]
+            tete = next((m for m in reversed(mots) if m not in MOTS_OUTILS and m not in AUXILIAIRES), None)
+            if tete:
+                for c in l['codes']:
+                    SYNONYMES[c][tete] += 1
+                    SYNONYMES[c][racine(tete)] += 1
+
+
+def synonyme(cle_mot, codes):
+    """Le mot Darby est-il une traduction KJV habituelle de ce code ailleurs dans la Bible : au moins 2 fois et
+    1 % des traductions du code (« whole » pour H3605), ou 1 fois pour un code rare ?"""
+    if cle_mot in MOTS_OUTILS or cle_mot in AUXILIAIRES:
+        return 0.0
+    for c in codes:
+        vus = SYNONYMES.get(c)
+        if vus:
+            n = max(vus.get(cle_mot, 0), vus.get(racine(cle_mot), 0))
+            total = sum(vus.values()) / 2  # chaque mot compté avec sa racine
+            if (n >= 2 and n / total >= 0.01) or (n >= 1 and total < 20):
+                return POIDS_SYNONYME
+    return 0.0
+
+
 def poids(dico, totaux, cle_mot, codes):
-    return max((dico[c].get(cle_mot, 0) / totaux[c] for c in codes if totaux[c]), default=0.0)
+    appris = max((dico[c].get(cle_mot, 0) / totaux[c] for c in codes if totaux[c]), default=0.0)
+    return max(appris, synonyme(cle_mot, codes))
 
 
 SEUIL = 0.03  # part minimale d'un mot parmi les traductions Darby d'un code pour compter comme indice
@@ -249,9 +290,13 @@ def attribuer(d, k, lignes, dico, totaux):
             continue
         if not trou_k:
             # Mot Darby en plus, au milieu d'une même ligne KJV (« of the great deep ») : il la rejoint
+            # … sauf s'il traduit (synonyme KJV) le code d'une autre ligne encore sans mot de sens : « over all the
+            # earth » / « over the whole earth » -> « whole » reste libre pour H3605 (étape C)
             if 0 <= j0 and j1 < len(k) and k[j0]['ligne'] == k[j1]['ligne']:
                 for i in trou_d:
-                    attrib[i] = k[j0]['ligne']
+                    if not any(synonyme(d[i]['cle'], l['codes']) for c, l in enumerate(lignes)
+                               if l['codes'] and c not in forts and c != k[j0]['ligne']):
+                        attrib[i] = k[j0]['ligne']
             continue
         # A. indices (dictionnaire, mot proche)
         res = par_indices(trou_d, trou_k, d, k, lignes, dico, totaux, forts)
@@ -335,6 +380,31 @@ def attribuer(d, k, lignes, dico, totaux):
                 and all(d[i]['cle'] in MOTS_OUTILS for i in mots_d)):
             for i in mots_d:
                 del attrib[i]
+
+    # E. pas de code sur des petits mots seuls quand le mot de sens de la ligne KJV n'est pas retrouvé :
+    # Job 42:11 « And » pour « Then came there » (H935), « a » pour « an earring » (H5141)
+    par_ligne = defaultdict(list)
+    for i, c in attrib.items():
+        par_ligne[c].append(i)
+    for c, mots_d in par_ligne.items():
+        sens_kjv = [j for j, mot in enumerate(k) if mot['ligne'] == c and mot['cle'] not in MOTS_OUTILS]
+        if (lignes[c]['codes'] and sens_kjv and all(d[i]['cle'] in MOTS_OUTILS for i in mots_d)
+                and not any(j in alignes_k for j in sens_kjv)):
+            for i in mots_d:
+                del attrib[i]
+    # … et le code va sur un synonyme encore libre du verset, s'il y en a un (« came » pour H935)
+    places = set(attrib.values())
+    pa_places = {lignes[c]['data_pa'] for c in places if lignes[c]['data_pa']}
+    libres = [i for i in range(len(d)) if i not in attrib and not d[i]['ajoute'] and d[i]['cle'] not in MOTS_OUTILS]
+    for c, l in enumerate(lignes):
+        if not l['codes'] or c in places or (l['data_pa'] and l['data_pa'] in pa_places):
+            continue
+        choix = [i for i in libres if synonyme(d[i]['cle'], l['codes'])]
+        if len(choix) == 1:
+            attrib[choix[0]] = c
+            libres.remove(choix[0])
+            places.add(c)
+
     return attrib
 
 
@@ -375,6 +445,7 @@ def main():
     print('Lecture de la Darby 1890 (base, lecture seule) et de la KJV (doc/extraction_blb_kjv)…')
     darby = lire_darby()
     kjv, noms = lire_kjv()
+    apprendre_synonymes(kjv)
     versets = [cle_v for cle_v in darby]
     prep = {}
     for cle_v in versets:

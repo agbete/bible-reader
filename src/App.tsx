@@ -8,6 +8,7 @@ import BiblePage from "./pages/BiblePage";
 import DictionaryPage from "./pages/DictionaryPage";
 import DictionaryEntryPage from "./pages/DictionaryEntryPage";
 import StrongCodesPage from "./pages/StrongCodesPage";
+import CalendarPage from "./pages/CalendarPage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -24,6 +25,7 @@ const App = () => (
           <Route path="/dictionnaire" element={<DictionaryPage />} />
           <Route path="/dictionnaire/:dictionaryId/:entryId" element={<DictionaryEntryPage />} />
           <Route path="/code-strong" element={<StrongCodesPage />} />
+          <Route path="/calendrier" element={<CalendarPage />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

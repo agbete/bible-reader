@@ -36,14 +36,16 @@ Titus;Tite;1;2;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Plural";10/g555
 Titus;Tite;1;3;DBY90;en;reference;Conjunction;2/g1161;1161;but
 Titus;Tite;1;3;DBY90;en;texte_brut;;;;has
 Titus;Tite;1;3;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";1/g5319;5319;manifested
-Titus;Tite;1;3;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Plural";4/g2398;2398;in its own due
+Titus;Tite;1;3;DBY90;en;texte_brut;;;;in its
+Titus;Tite;1;3;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";6/g0846;846;own
+Titus;Tite;1;3;DBY90;en;reference;"Adjective ; Dative ; Masculine ; Plural";4/g2398;2398;due
 Titus;Tite;1;3;DBY90;en;reference;"Noun ; Dative ; Masculine ; Plural";3/g2540;2540;season
-Titus;Tite;1;3;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";6/g0846;846;his
+Titus;Tite;1;3;DBY90;en;texte_brut;;;;his
 Titus;Tite;1;3;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";5/g3056;3056;word,
-Titus;Tite;1;3;DBY90;en;texte_brut;;;;in
+Titus;Tite;1;3;DBY90;en;reference;Preposition;7/g1722;1722;in
 Titus;Tite;1;3;DBY90;en;mot_ajoute;;;;[the]
-Titus;Tite;1;3;DBY90;en;texte_brut;;;;proclamation
-Titus;Tite;1;3;DBY90;en;reference;Preposition;7/g1722;1722;with
+Titus;Tite;1;3;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";8/g2782;2782;proclamation
+Titus;Tite;1;3;DBY90;en;texte_brut;;;;with
 Titus;Tite;1;3;DBY90;en;reference;"Relative Pronoun ; Accusative ; Neuter ; Singular";9/g3739;3739;which
 Titus;Tite;1;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Singular";11/g1473;1473;I
 Titus;Tite;1;3;DBY90;en;texte_brut;;;;have been entrusted,
@@ -60,7 +62,8 @@ Titus;Tite;1;4;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Singular";2/g11
 Titus;Tite;1;4;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";3/g5043;5043;child
 Titus;Tite;1;4;DBY90;en;reference;Preposition;4/g2596;2596;according to
 Titus;Tite;1;4;DBY90;en;mot_ajoute;;;;[the]
-Titus;Tite;1;4;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";5/g2839;2839;faith common
+Titus;Tite;1;4;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";6/g4102;4102;faith
+Titus;Tite;1;4;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";5/g2839;2839;common
 Titus;Tite;1;4;DBY90;en;mot_ajoute;;;;[to us]:
 Titus;Tite;1;4;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";7/g5485;5485;Grace
 Titus;Tite;1;4;DBY90;en;texte_brut;;;;and
@@ -118,7 +121,7 @@ Titus;Tite;1;7;DBY90;en;reference;Conjunction;2/g1063;1063;For
 Titus;Tite;1;7;DBY90;en;reference;"Definite article ; Accusative ; Masculine ; Singular";3/g3588;3588;the
 Titus;Tite;1;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";4/g1985;1985;overseer
 Titus;Tite;1;7;DBY90;en;reference;"Verb ; Present ; Impersonal Active ; Indicative ; 3rd Person ; Singular";1/g1163;1163;must
-Titus;Tite;1;7;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";6/g1511;1511;be
+Titus;Tite;1;7;DBY90;en;texte_brut;;;;be
 Titus;Tite;1;7;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";5/g0410;410;free from all charge
 Titus;Tite;1;7;DBY90;en;mot_ajoute;;;;[against him]
 Titus;Tite;1;7;DBY90;en;reference;Adverb;7/g5613;5613;as
@@ -135,7 +138,8 @@ Titus;Tite;1;7;DBY90;en;reference;Particle, Disjunctive Particle;16/g3361;3361;n
 Titus;Tite;1;7;DBY90;en;texte_brut;;;;a
 Titus;Tite;1;7;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";17/g4131;4131;striker,
 Titus;Tite;1;7;DBY90;en;reference;Particle, Disjunctive Particle;18/g3361;3361;not
-Titus;Tite;1;7;DBY90;en;texte_brut;;;;"seeking gain by base means;"
+Titus;Tite;1;7;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";19/g0146;146;seeking gain by base
+Titus;Tite;1;7;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";6/g1511;1511;"means;"
 Titus;Tite;1;8;DBY90;en;reference;Conjunction;1/g0235;235;but
 Titus;Tite;1;8;DBY90;en;texte_brut;;;;hospitable,
 Titus;Tite;1;8;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";2/g5382;5382;a lover of
@@ -148,7 +152,8 @@ Titus;Tite;1;9;DBY90;en;texte_brut;;;;clinging to
 Titus;Tite;1;9;DBY90;en;reference;"Adjective ; Genitive ; Masculine ; Singular";4/g4103;4103;the faithful
 Titus;Tite;1;9;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";5/g3056;3056;word
 Titus;Tite;1;9;DBY90;en;reference;Preposition;2/g2596;2596;according to
-Titus;Tite;1;9;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";3/g1322;1322;the doctrine taught,
+Titus;Tite;1;9;DBY90;en;texte_brut;;;;the
+Titus;Tite;1;9;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";3/g1322;1322;doctrine taught,
 Titus;Tite;1;9;DBY90;en;reference;Conjunction;6/g2443;2443;that
 Titus;Tite;1;9;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Subjunctive ; 3rd Person ; Singular";8/g5600;5600;he may be
 Titus;Tite;1;9;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";7/g1415;1415;able
@@ -191,7 +196,8 @@ Titus;Tite;1;11;DBY90;en;mot_ajoute;;;;[to be taught]
 Titus;Tite;1;11;DBY90;en;texte_brut;;;;for
 Titus;Tite;1;11;DBY90;en;texte_brut;;;;the
 Titus;Tite;1;11;DBY90;en;reference;Adverb;14/g5484;5484;sake
-Titus;Tite;1;11;DBY90;en;texte_brut;;;;of base gain.
+Titus;Tite;1;11;DBY90;en;texte_brut;;;;of base
+Titus;Tite;1;11;DBY90;en;reference;"Noun ; Genitive ; Neuter ; Singular";13/g2771;2771;gain.
 Titus;Tite;1;12;DBY90;en;reference;"Indefinite Pronoun ; Nominative ; Masculine ; Singular";2/g5100;5100;One
 Titus;Tite;1;12;DBY90;en;reference;Preposition;3/g1537;1537;of
 Titus;Tite;1;12;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Plural";4/g0846;846;themselves,
@@ -298,9 +304,7 @@ Titus;Tite;2;3;DBY90;en;texte_brut;;;;that
 Titus;Tite;2;3;DBY90;en;texte_brut;;;;the
 Titus;Tite;2;3;DBY90;en;texte_brut;;;;elder
 Titus;Tite;2;3;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";1/g4247;4247;women
-Titus;Tite;2;3;DBY90;en;texte_brut;;;;in
-Titus;Tite;2;3;DBY90;en;texte_brut;;;;like
-Titus;Tite;2;3;DBY90;en;reference;Adverb;2/g5615;5615;manner
+Titus;Tite;2;3;DBY90;en;reference;Adverb;2/g5615;5615;in like manner
 Titus;Tite;2;3;DBY90;en;reference;Preposition;3/g1722;1722;be in
 Titus;Tite;2;3;DBY90;en;reference;"Noun ; Dative ; Neuter ; Singular";4/g2688;2688;deportment
 Titus;Tite;2;3;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Plural";5/g2412;2412;as becoming
@@ -386,7 +390,7 @@ Titus;Tite;2;9;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";
 Titus;Tite;2;9;DBY90;en;reference;Preposition;5/g1722;1722;in
 Titus;Tite;2;9;DBY90;en;reference;"Adjective ; Dative ; Neuter ; Plural";6/g3956;3956;"everything;"
 Titus;Tite;2;9;DBY90;en;reference;Particle, Disjunctive Particle;9/g3361;3361;not
-Titus;Tite;2;9;DBY90;en;texte_brut;;;;"gainsaying;"
+Titus;Tite;2;9;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Accusative ; Masculine ; Plural";10/g0483;483;"gainsaying;"
 Titus;Tite;2;10;DBY90;en;reference;Particle, Disjunctive Particle;1/g3361;3361;not
 Titus;Tite;2;10;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Accusative ; Masculine ; Plural";2/g3557;3557;robbing
 Titus;Tite;2;10;DBY90;en;mot_ajoute;;;;[their masters],
@@ -398,8 +402,7 @@ Titus;Tite;2;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";4/g
 Titus;Tite;2;10;DBY90;en;reference;Conjunction;8/g2443;2443;that
 Titus;Tite;2;10;DBY90;en;reference;"Verb ; Present ; Active ; Subjunctive ; 3rd Person ; Plural";14/g2885;2885;they may adorn
 Titus;Tite;2;10;DBY90;en;reference;"Definite article ; Accusative ; Feminine ; Singular";9/g3588;3588;the
-Titus;Tite;2;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";10/g1319;1319;teaching
-Titus;Tite;2;10;DBY90;en;texte_brut;;;;which
+Titus;Tite;2;10;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";10/g1319;1319;teaching which
 Titus;Tite;2;10;DBY90;en;mot_ajoute;;;;[is]
 Titus;Tite;2;10;DBY90;en;texte_brut;;;;of
 Titus;Tite;2;10;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Plural";12/g5216;5216;our
@@ -427,15 +430,15 @@ Titus;Tite;2;12;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Plural";
 Titus;Tite;2;12;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";8/g1939;1939;lusts,
 Titus;Tite;2;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Subjunctive ; 1st Person ; Plural";13/g2198;2198;we should live
 Titus;Tite;2;12;DBY90;en;reference;Adverb;9/g4996;4996;soberly,
-Titus;Tite;2;12;DBY90;en;reference;Adverb;10/g1346;1346;and justly,
+Titus;Tite;2;12;DBY90;en;texte_brut;;;;and
+Titus;Tite;2;12;DBY90;en;reference;Adverb;10/g1346;1346;justly,
 Titus;Tite;2;12;DBY90;en;reference;Conjunction;11/g2532;2532;and
 Titus;Tite;2;12;DBY90;en;reference;Adverb;12/g2153;2153;piously
 Titus;Tite;2;12;DBY90;en;reference;Preposition;14/g1722;1722;in
 Titus;Tite;2;12;DBY90;en;texte_brut;;;;the
 Titus;Tite;2;12;DBY90;en;reference;Adverb;15/g3568;3568;present
-Titus;Tite;2;12;DBY90;en;texte_brut;;;;course
-Titus;Tite;2;12;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";16/g0165;165;of
-Titus;Tite;2;12;DBY90;en;texte_brut;;;;things,
+Titus;Tite;2;12;DBY90;en;reference;"Noun ; Dative ; Masculine ; Singular";16/g0165;165;course
+Titus;Tite;2;12;DBY90;en;texte_brut;;;;of things,
 Titus;Tite;2;13;DBY90;en;reference;"Verb ; Present ; Middle or Passive Deponent ; Participle ; Nominative ; Masculine ; Plural";1/g4327;4327;awaiting
 Titus;Tite;2;13;DBY90;en;texte_brut;;;;the
 Titus;Tite;2;13;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";2/g3107;3107;blessed
@@ -478,20 +481,22 @@ Titus;Tite;2;15;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd P
 Titus;Tite;2;15;DBY90;en;reference;Conjunction;5/g2532;2532;and
 Titus;Tite;2;15;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Singular";6/g1651;1651;rebuke
 Titus;Tite;2;15;DBY90;en;reference;Preposition;7/g3326;3326;with
-Titus;Tite;2;15;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";8/g3956;3956;all
+Titus;Tite;2;15;DBY90;en;texte_brut;;;;all
 Titus;Tite;2;15;DBY90;en;reference;"Noun ; Genitive ; Feminine ; Singular";9/g2003;2003;authority.
 Titus;Tite;2;15;DBY90;en;texte_brut;;;;Let
-Titus;Tite;2;15;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Singular";10/g3367;3367;no one
+Titus;Tite;2;15;DBY90;en;texte_brut;;;;no
+Titus;Tite;2;15;DBY90;en;reference;"Adjective ; Genitive ; Feminine ; Singular";8/g3956;3956;one
 Titus;Tite;2;15;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 3rd Person ; Singular";12/g4065;4065;despise
 Titus;Tite;2;15;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Genitive ; Singular";11/g4675;4675;thee.
 Titus;Tite;3;1;DBY90;en;texte_brut;;;;Put
 Titus;Tite;3;1;DBY90;en;reference;"Personal / Possessive Pronoun ; Accusative ; Masculine ; Plural";2/g0846;846;them
 Titus;Tite;3;1;DBY90;en;reference;"Verb ; Present ; Active ; Imperative ; 2nd Person ; Singular";1/g5279;5279;in mind
 Titus;Tite;3;1;DBY90;en;reference;"Verb ; Present ; Middle ; Infinitive";6/g5293;5293;to be subject
-Titus;Tite;3;1;DBY90;en;texte_brut;;;;to rulers, to
+Titus;Tite;3;1;DBY90;en;texte_brut;;;;to
+Titus;Tite;3;1;DBY90;en;reference;Conjunction;4/g2532;2532;rulers, to
 Titus;Tite;3;1;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";5/g1849;1849;authorities,
-Titus;Tite;3;1;DBY90;en;texte_brut;;;;to be obedient
-Titus;Tite;3;1;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";7/g3980;3980;to rule,
+Titus;Tite;3;1;DBY90;en;texte_brut;;;;to be obedient to
+Titus;Tite;3;1;DBY90;en;reference;"Noun ; Dative ; Feminine ; Plural";3/g0746;746;rule,
 Titus;Tite;3;1;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Infinitive";13/g1511;1511;to be
 Titus;Tite;3;1;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";12/g2092;2092;ready
 Titus;Tite;3;1;DBY90;en;reference;Preposition;8/g4314;4314;to
@@ -500,22 +505,24 @@ Titus;Tite;3;1;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";9
 Titus;Tite;3;1;DBY90;en;reference;"Adjective ; Accusative ; Neuter ; Singular";11/g0018;18;good
 Titus;Tite;3;1;DBY90;en;reference;"Noun ; Accusative ; Neuter ; Singular";10/g2041;2041;work,
 Titus;Tite;3;2;DBY90;en;reference;"Verb ; Present ; Active ; Infinitive";2/g0987;987;to speak evil of
-Titus;Tite;3;2;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Singular";1/g3367;3367;no one,
-Titus;Tite;3;2;DBY90;en;texte_brut;;;;not
-Titus;Tite;3;2;DBY90;en;texte_brut;;;;to
-Titus;Tite;3;2;DBY90;en;texte_brut;;;;be contentious,
+Titus;Tite;3;2;DBY90;en;texte_brut;;;;no
+Titus;Tite;3;2;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";10/g3956;3956;one,
+Titus;Tite;3;2;DBY90;en;texte_brut;;;;not to be contentious,
 Titus;Tite;3;2;DBY90;en;mot_ajoute;;;;[to be]
 Titus;Tite;3;2;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";5/g1933;1933;mild,
 Titus;Tite;3;2;DBY90;en;reference;"Verb ; Present ; Middle ; Participle ; Accusative ; Masculine ; Plural";7/g1731;1731;shewing
 Titus;Tite;3;2;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Singular";6/g3956;3956;all
 Titus;Tite;3;2;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Singular";8/g4236;4236;meekness
 Titus;Tite;3;2;DBY90;en;reference;Preposition;9/g4314;4314;towards
-Titus;Tite;3;2;DBY90;en;reference;"Adjective ; Accusative ; Masculine ; Plural";10/g3956;3956;all
+Titus;Tite;3;2;DBY90;en;texte_brut;;;;all
 Titus;Tite;3;2;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Plural";11/g0444;444;men.
 Titus;Tite;3;3;DBY90;en;reference;Conjunction;2/g1063;1063;For
-Titus;Tite;3;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Plural";5/g2249;2249;we were once ourselves
+Titus;Tite;3;3;DBY90;en;texte_brut;;;;we were
+Titus;Tite;3;3;DBY90;en;reference;Particle, Disjunctive Particle;3/g4218;4218;once
+Titus;Tite;3;3;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Nominative ; Plural";5/g2249;2249;ourselves
 Titus;Tite;3;3;DBY90;en;reference;Conjunction;4/g2532;2532;also
-Titus;Tite;3;3;DBY90;en;texte_brut;;;;without intelligence,
+Titus;Tite;3;3;DBY90;en;reference;"Verb ; Imperfect ; (No voice stated) ; Indicative ; 1st Person ; Plural";1/g1510;1510;without
+Titus;Tite;3;3;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";6/g0453;453;intelligence,
 Titus;Tite;3;3;DBY90;en;reference;"Adjective ; Nominative ; Masculine ; Plural";7/g0545;545;disobedient,
 Titus;Tite;3;3;DBY90;en;reference;"Verb ; Present ; Passive ; Participle ; Nominative ; Masculine ; Plural";8/g4105;4105;wandering in error,
 Titus;Tite;3;3;DBY90;en;reference;"Verb ; Present ; Active ; Participle ; Nominative ; Masculine ; Plural";9/g1398;1398;serving
@@ -537,11 +544,13 @@ Titus;Tite;3;4;DBY90;en;reference;Adverb;1/g3753;3753;when
 Titus;Tite;3;4;DBY90;en;reference;"Definite article ; Nominative ; Feminine ; Singular";3/g3588;3588;the
 Titus;Tite;3;4;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";4/g5544;5544;kindness
 Titus;Tite;3;4;DBY90;en;reference;Conjunction;5/g2532;2532;and
-Titus;Tite;3;4;DBY90;en;texte_brut;;;;love
-Titus;Tite;3;4;DBY90;en;texte_brut;;;;to man of
-Titus;Tite;3;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";9/g2257;2257;our
+Titus;Tite;3;4;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";6/g5363;5363;love
+Titus;Tite;3;4;DBY90;en;texte_brut;;;;to
+Titus;Tite;3;4;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Genitive ; Plural";9/g2257;2257;man
+Titus;Tite;3;4;DBY90;en;texte_brut;;;;of
+Titus;Tite;3;4;DBY90;en;texte_brut;;;;our
 Titus;Tite;3;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";8/g4990;4990;Saviour
-Titus;Tite;3;4;DBY90;en;reference;"Noun ; Nominative ; Feminine ; Singular";6/g5363;5363;God
+Titus;Tite;3;4;DBY90;en;reference;"Noun ; Genitive ; Masculine ; Singular";10/g2316;2316;God
 Titus;Tite;3;4;DBY90;en;reference;"Verb ; Second Aorist ; Passive ; Indicative ; 3rd Person ; Singular";7/g2014;2014;appeared,
 Titus;Tite;3;5;DBY90;en;reference;Particle, Disjunctive Particle;1/g3756;3756;not
 Titus;Tite;3;5;DBY90;en;texte_brut;;;;on
@@ -558,8 +567,7 @@ Titus;Tite;3;5;DBY90;en;texte_brut;;;;had
 Titus;Tite;3;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 1st Person ; Plural";7/g4160;4160;done,
 Titus;Tite;3;5;DBY90;en;reference;Conjunction;9/g0235;235;but
 Titus;Tite;3;5;DBY90;en;reference;Preposition;10/g2596;2596;according to
-Titus;Tite;3;5;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";11/g0846;846;his
-Titus;Tite;3;5;DBY90;en;texte_brut;;;;own
+Titus;Tite;3;5;DBY90;en;reference;"Personal / Possessive Pronoun ; Genitive ; Masculine ; Singular";11/g0846;846;his own
 Titus;Tite;3;5;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";12/g1656;1656;mercy
 Titus;Tite;3;5;DBY90;en;reference;"Verb ; Aorist ; Active ; Indicative ; 3rd Person ; Singular";13/g4982;4982;he saved
 Titus;Tite;3;5;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Plural";14/g2248;2248;us
@@ -627,7 +635,7 @@ Titus;Tite;3;9;DBY90;en;texte_brut;;;;strifes, and
 Titus;Tite;3;9;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";7/g2054;2054;contentions
 Titus;Tite;3;9;DBY90;en;reference;"Noun ; Accusative ; Feminine ; Plural";9/g3163;3163;about
 Titus;Tite;3;9;DBY90;en;reference;"Adjective ; Accusative ; Feminine ; Plural";10/g3544;3544;the law,
-Titus;Tite;3;9;DBY90;en;texte_brut;;;;"shun;"
+Titus;Tite;3;9;DBY90;en;reference;"Verb ; Present ; Middle ; Imperative ; 2nd Person ; Singular";11/g4026;4026;"shun;"
 Titus;Tite;3;9;DBY90;en;reference;Conjunction;13/g1063;1063;for
 Titus;Tite;3;9;DBY90;en;reference;"Verb ; Present ; (No voice stated) ; Indicative ; 3rd Person ; Plural";12/g1526;1526;they are
 Titus;Tite;3;9;DBY90;en;reference;"Adjective ; Nominative ; Feminine ; Plural";14/g0512;512;unprofitable
@@ -645,7 +653,8 @@ Titus;Tite;3;10;DBY90;en;texte_brut;;;;have done with,
 Titus;Tite;3;11;DBY90;en;reference;"Verb ; Perfect ; Active ; Participle ; Nominative ; Masculine ; Singular";1/g1492;1492;knowing
 Titus;Tite;3;11;DBY90;en;reference;Conjunction;2/g3754;3754;that
 Titus;Tite;3;11;DBY90;en;reference;"Demonstrative Pronoun ; Nominative ; Masculine ; Singular";5/g5108;5108;such
-Titus;Tite;3;11;DBY90;en;texte_brut;;;;a one
+Titus;Tite;3;11;DBY90;en;texte_brut;;;;a
+Titus;Tite;3;11;DBY90;en;reference;"Definite article ; Nominative ; Masculine ; Singular";4/g3588;3588;one
 Titus;Tite;3;11;DBY90;en;reference;"Verb ; Perfect ; Passive ; Indicative ; 3rd Person ; Singular";3/g1612;1612;is perverted,
 Titus;Tite;3;11;DBY90;en;reference;Conjunction;6/g2532;2532;and
 Titus;Tite;3;11;DBY90;en;reference;"Verb ; Present ; Active ; Indicative ; 3rd Person ; Singular";7/g0264;264;sins,
@@ -658,7 +667,8 @@ Titus;Tite;3;12;DBY90;en;reference;Preposition;4/g4314;4314;to
 Titus;Tite;3;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 2nd Person ; Accusative ; Singular";5/g4571;4571;thee,
 Titus;Tite;3;12;DBY90;en;reference;Particle, Disjunctive Particle;6/g2228;2228;or
 Titus;Tite;3;12;DBY90;en;reference;"Noun ; Accusative ; Masculine ; Singular";7/g5190;5190;Tychicus,
-Titus;Tite;3;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Singular";8/g4704;4704;use diligence
+Titus;Tite;3;12;DBY90;en;texte_brut;;;;use
+Titus;Tite;3;12;DBY90;en;reference;"Verb ; Aorist ; Active ; Imperative ; 2nd Person ; Singular";8/g4704;4704;diligence
 Titus;Tite;3;12;DBY90;en;reference;"Verb ; Second Aorist ; Active ; Infinitive";9/g2064;2064;to come
 Titus;Tite;3;12;DBY90;en;reference;Preposition;10/g4314;4314;to
 Titus;Tite;3;12;DBY90;en;reference;"Personal / Possessive Pronoun ; 1st Person ; Accusative ; Singular";11/g3165;3165;me

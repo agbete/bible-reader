@@ -1,6 +1,5 @@
 ﻿livre_code;livre_nom;chapitre;verset;version;lang;type_entite;data_lm;data_pa;data_ns;contenu
-Ezra;Esdras;1;1;DBY90;en;texte_brut;;;;And
-Ezra;Esdras;1;1;DBY90;en;texte_brut;;;;in the
+Ezra;Esdras;1;1;DBY90;en;texte_brut;;;;And in the
 Ezra;Esdras;1;1;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";2/h0259;259;first
 Ezra;Esdras;1;1;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Construct";1/h8141;8141;year
 Ezra;Esdras;1;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h3566;3566;of Cyrus
@@ -11,8 +10,7 @@ Ezra;Esdras;1;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Const
 Ezra;Esdras;1;1;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3068;3068;of Jehovah
 Ezra;Esdras;1;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";9/h6310;6310;by the mouth
 Ezra;Esdras;1;1;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h3414;3414;of Jeremiah
-Ezra;Esdras;1;1;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";6/h3615;3615;might be
-Ezra;Esdras;1;1;DBY90;en;texte_brut;;;;accomplished,
+Ezra;Esdras;1;1;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";6/h3615;3615;might be accomplished,
 Ezra;Esdras;1;1;DBY90;en;reference;"Noun ; Noun: Proper Name";12/h3068;3068;Jehovah
 Ezra;Esdras;1;1;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";11/h5782;5782;stirred up
 Ezra;Esdras;1;1;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";13/h7307;7307;the spirit
@@ -33,7 +31,11 @@ Ezra;Esdras;1;2;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3566;3566;Cyrus
 Ezra;Esdras;1;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h4428;4428;king
 Ezra;Esdras;1;2;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h6539;6539;of Persia:
 Ezra;Esdras;1;2;DBY90;en;texte_brut;;;;All
-Ezra;Esdras;1;2;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3068;3068;the kingdoms of the earth has Jehovah
+Ezra;Esdras;1;2;DBY90;en;texte_brut;;;;the
+Ezra;Esdras;1;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Construct";7/h4467;4467;kingdoms
+Ezra;Esdras;1;2;DBY90;en;texte_brut;;;;of the
+Ezra;Esdras;1;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Both Singular Absolute";8/h0776;776;earth
+Ezra;Esdras;1;2;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h3068;3068;has Jehovah
 Ezra;Esdras;1;2;DBY90;en;texte_brut;;;;the
 Ezra;Esdras;1;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";12/h0430;430;God
 Ezra;Esdras;1;2;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";13/h8064;8064;of the heavens
@@ -51,7 +53,8 @@ Ezra;Esdras;1;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";19/h
 Ezra;Esdras;1;2;DBY90;en;reference;"Particle ; Particle: Relative";20/h0834;834;which
 Ezra;Esdras;1;2;DBY90;en;texte_brut;;;;is
 Ezra;Esdras;1;2;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";21/h3063;3063;in Judah.
-Ezra;Esdras;1;3;DBY90;en;texte_brut;;;;Whosoever there
+Ezra;Esdras;1;3;DBY90;en;reference;"Particle ; Particle: Interrogative";1/h4310;4310;Whosoever
+Ezra;Esdras;1;3;DBY90;en;texte_brut;;;;there
 Ezra;Esdras;1;3;DBY90;en;texte_brut;;;;is
 Ezra;Esdras;1;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Plural";2/h0859;859;among you
 Ezra;Esdras;1;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";3/h3605;3605;of all
@@ -98,12 +101,13 @@ Ezra;Esdras;1;4;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Ezra;Esdras;1;4;DBY90;en;reference;"Particle ; Particle: Relative";19/h0834;834;which
 Ezra;Esdras;1;4;DBY90;en;texte_brut;;;;is
 Ezra;Esdras;1;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";20/h3389;3389;at Jerusalem.
-Ezra;Esdras;1;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h6965;6965;And
+Ezra;Esdras;1;5;DBY90;en;texte_brut;;;;And
 Ezra;Esdras;1;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h7218;7218;the chief
 Ezra;Esdras;1;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";3/h0001;1;fathers
 Ezra;Esdras;1;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";4/h3063;3063;of Judah
 Ezra;Esdras;1;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";5/h1144;1144;and Benjamin
-Ezra;Esdras;1;5;DBY90;en;texte_brut;;;;rose up,
+Ezra;Esdras;1;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h6965;6965;rose
+Ezra;Esdras;1;5;DBY90;en;texte_brut;;;;up,
 Ezra;Esdras;1;5;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";6/h3548;3548;and the priests,
 Ezra;Esdras;1;5;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";7/h3881;3881;and the Levites,
 Ezra;Esdras;1;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";8/h3605;3605;even all
@@ -159,7 +163,8 @@ Ezra;Esdras;1;8;DBY90;en;reference;Preposition;5/h5921;5921;by
 Ezra;Esdras;1;8;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";6/h3027;3027;the hand
 Ezra;Esdras;1;8;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h4990;4990;of Mithredath
 Ezra;Esdras;1;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";8/h1489;1489;the treasurer,
-Ezra;Esdras;1;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";9/h5608;5608;who counted them
+Ezra;Esdras;1;8;DBY90;en;texte_brut;;;;who
+Ezra;Esdras;1;8;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Plural";9/h5608;5608;counted them
 Ezra;Esdras;1;8;DBY90;en;texte_brut;;;;out
 Ezra;Esdras;1;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";10/h8339;8339;to Sheshbazzar
 Ezra;Esdras;1;8;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";11/h5387;5387;the prince
@@ -198,7 +203,8 @@ Ezra;Esdras;1;11;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masc
 Ezra;Esdras;1;11;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";6/h0505;505;thousand
 Ezra;Esdras;1;11;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Feminine Singular Absolute";7/h0702;702;four
 Ezra;Esdras;1;11;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";8/h3967;3967;hundred.
-Ezra;Esdras;1;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h3605;3605;The whole
+Ezra;Esdras;1;11;DBY90;en;texte_brut;;;;The
+Ezra;Esdras;1;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h3605;3605;whole
 Ezra;Esdras;1;11;DBY90;en;texte_brut;;;;did
 Ezra;Esdras;1;11;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h8339;8339;Sheshbazzar
 Ezra;Esdras;1;11;DBY90;en;reference;"Verb ; Verb: Hiphil Perfect (qatal) 3rd Person Masculine Singular";10/h5927;5927;bring up,
@@ -208,15 +214,13 @@ Ezra;Esdras;1;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: C
 Ezra;Esdras;1;11;DBY90;en;reference;"Verb ; Verb: Niphal Infinitive Construct";13/h5927;5927;were brought up
 Ezra;Esdras;1;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";15/h0894;894;from Babylon
 Ezra;Esdras;1;11;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";16/h3389;3389;to Jerusalem.
-Ezra;Esdras;2;1;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Common Plural";1/h0428;428;And these
+Ezra;Esdras;2;1;DBY90;en;texte_brut;;;;And these
 Ezra;Esdras;2;1;DBY90;en;texte_brut;;;;are
 Ezra;Esdras;2;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1121;1121;the children
 Ezra;Esdras;2;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";3/h4082;4082;of the province,
 Ezra;Esdras;2;1;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";4/h5927;5927;that went up
 Ezra;Esdras;2;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";5/h7628;7628;out of the captivity
-Ezra;Esdras;2;1;DBY90;en;texte_brut;;;;of those
-Ezra;Esdras;2;1;DBY90;en;texte_brut;;;;that
-Ezra;Esdras;2;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";6/h1473;1473;had been carried away,
+Ezra;Esdras;2;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";6/h1473;1473;of those that had been carried away,
 Ezra;Esdras;2;1;DBY90;en;reference;"Particle ; Particle: Relative";7/h0834;834;whom
 Ezra;Esdras;2;1;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h5020;5020;Nebuchadnezzar
 Ezra;Esdras;2;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";10/h4428;4428;the king
@@ -713,7 +717,7 @@ Ezra;Esdras;2;67;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Femi
 Ezra;Esdras;2;67;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";3/h3967;3967;hundred
 Ezra;Esdras;2;67;DBY90;en;texte_brut;;;;and
 Ezra;Esdras;2;67;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";4/h7970;7970;"thirty-five;"
-Ezra;Esdras;2;67;DBY90;en;reference;"Adjective ; Conjunction ; Adjective: Cardinal Number Masculine Singular Absolute";5/h2568;2568;the
+Ezra;Esdras;2;67;DBY90;en;texte_brut;;;;the
 Ezra;Esdras;2;67;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";6/h2543;2543;asses
 Ezra;Esdras;2;67;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Construct";7/h8337;8337;six
 Ezra;Esdras;2;67;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";8/h0505;505;thousand
@@ -749,10 +753,10 @@ Ezra;Esdras;2;69;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masc
 Ezra;Esdras;2;69;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Plural Absolute";12/h0505;505;thousand
 Ezra;Esdras;2;69;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h4488;4488;pounds
 Ezra;Esdras;2;69;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";9/h3701;3701;of silver,
-Ezra;Esdras;2;69;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct";13/h3801;3801;and
+Ezra;Esdras;2;69;DBY90;en;texte_brut;;;;and
 Ezra;Esdras;2;69;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";15/h3967;3967;one hundred
 Ezra;Esdras;2;69;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";14/h3548;3548;priests'
-Ezra;Esdras;2;69;DBY90;en;texte_brut;;;;coats.
+Ezra;Esdras;2;69;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Construct";13/h3801;3801;coats.
 Ezra;Esdras;2;70;DBY90;en;texte_brut;;;;And
 Ezra;Esdras;2;70;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h3548;3548;the priests,
 Ezra;Esdras;2;70;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";3/h3881;3881;and the Levites,
@@ -801,8 +805,7 @@ Ezra;Esdras;3;2;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3478;3478;of I
 Ezra;Esdras;3;2;DBY90;en;reference;"Verb ; Preposition ; Verb: Hiphil Infinitive Construct";15/h5927;5927;to offer
 Ezra;Esdras;3;2;DBY90;en;texte_brut;;;;up
 Ezra;Esdras;3;2;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";17/h5930;5930;burnt-offerings
-Ezra;Esdras;3;2;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";16/h5921;5921;on
-Ezra;Esdras;3;2;DBY90;en;texte_brut;;;;it,
+Ezra;Esdras;3;2;DBY90;en;texte_brut;;;;on it,
 Ezra;Esdras;3;2;DBY90;en;texte_brut;;;;as
 Ezra;Esdras;3;2;DBY90;en;texte_brut;;;;it is
 Ezra;Esdras;3;2;DBY90;en;reference;"Verb ; Preposition: Definite Article ; Verb: Qal Participle Passive Masculine Singular Absolute";18/h3789;3789;written
@@ -824,10 +827,9 @@ Ezra;Esdras;3;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Ezra;Esdras;3;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";10/h5927;5927;and they offered
 Ezra;Esdras;3;3;DBY90;en;texte_brut;;;;up
 Ezra;Esdras;3;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";12/h5930;5930;burnt-offerings
-Ezra;Esdras;3;3;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";11/h5921;5921;on
-Ezra;Esdras;3;3;DBY90;en;texte_brut;;;;it
+Ezra;Esdras;3;3;DBY90;en;texte_brut;;;;on it
 Ezra;Esdras;3;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";13/h3068;3068;to Jehovah,
-Ezra;Esdras;3;3;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";14/h5930;5930;the
+Ezra;Esdras;3;3;DBY90;en;texte_brut;;;;the
 Ezra;Esdras;3;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";15/h1242;1242;morning
 Ezra;Esdras;3;3;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";16/h6153;6153;and evening
 Ezra;Esdras;3;3;DBY90;en;texte_brut;;;;burnt-offerings.
@@ -843,8 +845,7 @@ Ezra;Esdras;3;4;DBY90;en;mot_ajoute;;;;[offered]
 Ezra;Esdras;3;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";6/h3117;3117, 3117;daily
 Ezra;Esdras;3;4;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Construct";5/h5930;5930;burnt-offerings
 Ezra;Esdras;3;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";7/h4557;4557;by number,
-Ezra;Esdras;3;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";8/h4941;4941;according to the
-Ezra;Esdras;3;4;DBY90;en;texte_brut;;;;ordinance,
+Ezra;Esdras;3;4;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";8/h4941;4941;according to the ordinance,
 Ezra;Esdras;3;4;DBY90;en;texte_brut;;;;as
 Ezra;Esdras;3;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";9/h1697;1697;the duty
 Ezra;Esdras;3;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";10/h3117;3117;of every day
@@ -905,8 +906,7 @@ Ezra;Esdras;3;7;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person 
 Ezra;Esdras;3;7;DBY90;en;reference;"Noun ; Noun: Proper Name";19/h3566;3566;of Cyrus
 Ezra;Esdras;3;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";20/h4428;4428;king
 Ezra;Esdras;3;7;DBY90;en;reference;"Noun ; Noun: Proper Name";21/h6539;6539;of Persia.
-Ezra;Esdras;3;8;DBY90;en;texte_brut;;;;And
-Ezra;Esdras;3;8;DBY90;en;texte_brut;;;;in the
+Ezra;Esdras;3;8;DBY90;en;texte_brut;;;;And in the
 Ezra;Esdras;3;8;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Ordinal Number Feminine Singular Absolute";2/h8145;8145;second
 Ezra;Esdras;3;8;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Feminine Singular Absolute";1/h8141;8141;year
 Ezra;Esdras;3;8;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h0935;935;of their coming
@@ -983,8 +983,7 @@ Ezra;Esdras;3;10;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h0623;623;of A
 Ezra;Esdras;3;10;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Feminine Dual Absolute";12/h4700;4700;with cymbals,
 Ezra;Esdras;3;10;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";13/h1984;1984;to praise
 Ezra;Esdras;3;10;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3068;3068;Jehovah
-Ezra;Esdras;3;10;DBY90;en;texte_brut;;;;according
-Ezra;Esdras;3;10;DBY90;en;reference;Preposition;15/h5921;5921;to
+Ezra;Esdras;3;10;DBY90;en;reference;Preposition;15/h5921;5921;according to
 Ezra;Esdras;3;10;DBY90;en;reference;"Noun ; Noun: Common Both Dual Construct";16/h3027;3027;the directions
 Ezra;Esdras;3;10;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h1732;1732;of David
 Ezra;Esdras;3;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";18/h4428;4428;king
@@ -1030,7 +1029,8 @@ Ezra;Esdras;3;12;DBY90;en;texte_brut;;;;the
 Ezra;Esdras;3;12;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Ordinal Number Masculine Singular Absolute";10/h7223;7223;first
 Ezra;Esdras;3;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";9/h1004;1004;house,
 Ezra;Esdras;3;12;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";15/h1058;1058;wept
-Ezra;Esdras;3;12;DBY90;en;texte_brut;;;;with a loud
+Ezra;Esdras;3;12;DBY90;en;texte_brut;;;;with a
+Ezra;Esdras;3;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";17/h1419;1419;loud
 Ezra;Esdras;3;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";16/h6963;6963;voice,
 Ezra;Esdras;3;12;DBY90;en;mot_ajoute;;;;[when]
 Ezra;Esdras;3;12;DBY90;en;texte_brut;;;;the foundation
@@ -1181,7 +1181,7 @@ Ezra;Esdras;4;7;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine 
 Ezra;Esdras;4;7;DBY90;en;texte_brut;;;;of
 Ezra;Esdras;4;7;DBY90;en;texte_brut;;;;his
 Ezra;Esdras;4;7;DBY90;en;reference;"Pronoun ; Noun: Common Masculine Plural Construct ; Pronoun: Personal 3rd Person Masculine Singular";8/h3674;3674;companions,
-Ezra;Esdras;4;7;DBY90;en;texte_brut;;;;wrote
+Ezra;Esdras;4;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";3/h3789;3789;wrote
 Ezra;Esdras;4;7;DBY90;en;reference;Preposition;9/h5921;5921;to
 Ezra;Esdras;4;7;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h0783;783;Artaxerxes
 Ezra;Esdras;4;7;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";11/h4428;4428;king
@@ -1204,8 +1204,7 @@ Ezra;Esdras;4;8;DBY90;en;reference;Preposition;8/h5922;5922;against
 Ezra;Esdras;4;8;DBY90;en;reference;"Noun ; Noun: Proper Name";9/h3390;3390;Jerusalem
 Ezra;Esdras;4;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";10/h0783;783;to Artaxerxes
 Ezra;Esdras;4;8;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";11/h4430;4430;the king
-Ezra;Esdras;4;8;DBY90;en;texte_brut;;;;after
-Ezra;Esdras;4;8;DBY90;en;reference;Adverb;12/h3660;3660;this sort:
+Ezra;Esdras;4;8;DBY90;en;reference;Adverb;12/h3660;3660;after this sort:
 Ezra;Esdras;4;9;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h7348;7348;Rehum
 Ezra;Esdras;4;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h1169;1169, 2942;the chancellor,
 Ezra;Esdras;4;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";4/h8124;8124;and Shimshai
@@ -1293,15 +1292,15 @@ Ezra;Esdras;4;13;DBY90;en;texte_brut;;;;will
 Ezra;Esdras;4;13;DBY90;en;reference;"Particle ; Particle: Negative";15/h3809;3809;not
 Ezra;Esdras;4;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Plural";16/h5415;5415;pay
 Ezra;Esdras;4;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h1093;1093;tribute,
-Ezra;Esdras;4;13;DBY90;en;texte_brut;;;;tax,
-Ezra;Esdras;4;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";14/h1983;1983;and toll,
+Ezra;Esdras;4;13;DBY90;en;texte_brut;;;;tax, and
+Ezra;Esdras;4;13;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";12/h4061;4061;toll,
 Ezra;Esdras;4;13;DBY90;en;texte_brut;;;;and in
-Ezra;Esdras;4;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";17/h0674;674;the end it will bring damage to
-Ezra;Esdras;4;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";18/h4430;4430;the kings.
+Ezra;Esdras;4;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";17/h0674;674;the end it will bring
+Ezra;Esdras;4;13;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) 3rd Person Masculine Singular";19/h5142;5142;damage
+Ezra;Esdras;4;13;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";18/h4430;4430;to the kings.
 Ezra;Esdras;4;14;DBY90;en;reference;Adverb;1/h3705;3705;Now,
 Ezra;Esdras;4;14;DBY90;en;reference;Conjunction;2/h6903;6903, 1768, 3606;since
-Ezra;Esdras;4;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";5/h4415;4415;we eat
-Ezra;Esdras;4;14;DBY90;en;texte_brut;;;;the
+Ezra;Esdras;4;14;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";5/h4415;4415;we eat the
 Ezra;Esdras;4;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h4416;4416;salt
 Ezra;Esdras;4;14;DBY90;en;texte_brut;;;;of
 Ezra;Esdras;4;14;DBY90;en;texte_brut;;;;the
@@ -1334,11 +1333,14 @@ Ezra;Esdras;4;15;DBY90;en;reference;"Particle ; Noun: Common Feminine Singular D
 Ezra;Esdras;4;15;DBY90;en;texte_brut;;;;is
 Ezra;Esdras;4;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Singular Absolute";15/h4779;4779;a rebellious
 Ezra;Esdras;4;15;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";14/h7149;7149;city,
-Ezra;Esdras;4;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Participle Active Feminine Singular Construct";16/h5142;5142;which has done damage
+Ezra;Esdras;4;15;DBY90;en;texte_brut;;;;which has
+Ezra;Esdras;4;15;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";20/h5648;5648;done
+Ezra;Esdras;4;15;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hiphil Participle Active Feminine Singular Construct";16/h5142;5142;damage
 Ezra;Esdras;4;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";17/h4430;4430;to kings
 Ezra;Esdras;4;15;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Absolute";18/h4083;4083;and provinces,
 Ezra;Esdras;4;15;DBY90;en;texte_brut;;;;and
-Ezra;Esdras;4;15;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";20/h5648;5648;that they have raised
+Ezra;Esdras;4;15;DBY90;en;texte_brut;;;;that they have
+Ezra;Esdras;4;15;DBY90;en;texte_brut;;;;raised
 Ezra;Esdras;4;15;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";19/h0849;849;sedition
 Ezra;Esdras;4;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";21/h1459;1459;within the same
 Ezra;Esdras;4;15;DBY90;en;reference;Preposition;22/h4481;4481;of
@@ -1431,9 +1433,9 @@ Ezra;Esdras;4;20;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h5675;5675;beyo
 Ezra;Esdras;4;20;DBY90;en;reference;"Particle ; Noun: Proper Name ; Particle: Definite Article";9/h5103;5103;"the river;"
 Ezra;Esdras;4;20;DBY90;en;texte_brut;;;;and
 Ezra;Esdras;4;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h1093;1093;tribute,
-Ezra;Esdras;4;20;DBY90;en;texte_brut;;;;tax,
-Ezra;Esdras;4;20;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";12/h1983;1983;and toll were
-Ezra;Esdras;4;20;DBY90;en;reference;"Verb ; Verb: Hithpeel Participle Passive Masculine Singular Absolute";13/h3052;3052;paid
+Ezra;Esdras;4;20;DBY90;en;texte_brut;;;;tax, and
+Ezra;Esdras;4;20;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";10/h4061;4061;toll
+Ezra;Esdras;4;20;DBY90;en;reference;"Verb ; Verb: Hithpeel Participle Passive Masculine Singular Absolute";13/h3052;3052;were paid
 Ezra;Esdras;4;20;DBY90;en;texte_brut;;;;to them.
 Ezra;Esdras;4;21;DBY90;en;reference;Adverb;1/h3705;3705;Now
 Ezra;Esdras;4;21;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Plural";2/h7761;7761;give
@@ -1625,8 +1627,7 @@ Ezra;Esdras;5;6;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular D
 Ezra;Esdras;5;7;DBY90;en;reference;"Verb ; Verb: Peal Perfect (qatal) 3rd Person Masculine Plural";2/h7972;7972;They sent
 Ezra;Esdras;5;7;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";1/h6600;6600;a report
 Ezra;Esdras;5;7;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Singular";3/h5922;5922;to him
-Ezra;Esdras;5;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";6/h1459;1459;in
-Ezra;Esdras;5;7;DBY90;en;texte_brut;;;;which
+Ezra;Esdras;5;7;DBY90;en;texte_brut;;;;in which
 Ezra;Esdras;5;7;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";5/h3790;3790;was written
 Ezra;Esdras;5;7;DBY90;en;reference;"Pronoun ; Conjunction ; Preposition ; Pronoun: Demonstrative Masculine Singular";4/h1836;1836;thus:
 Ezra;Esdras;5;7;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";7/h1868;1868;To Darius
@@ -1667,7 +1668,8 @@ Ezra;Esdras;5;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Perso
 Ezra;Esdras;5;9;DBY90;en;texte_brut;;;;we
 Ezra;Esdras;5;9;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Plural";4/h0479;479;those
 Ezra;Esdras;5;9;DBY90;en;reference;"Particle ; Preposition ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";3/h7868;7868;elders:
-Ezra;Esdras;5;9;DBY90;en;texte_brut;;;;thus we
+Ezra;Esdras;5;9;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Plural";10/h1836;1836;thus
+Ezra;Esdras;5;9;DBY90;en;texte_brut;;;;we
 Ezra;Esdras;5;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Plural";6/h0560;560;said
 Ezra;Esdras;5;9;DBY90;en;texte_brut;;;;to them,
 Ezra;Esdras;5;9;DBY90;en;reference;"Pronoun ; Pronoun: Interrogative";7/h4479;4479;Who
@@ -1675,7 +1677,7 @@ Ezra;Esdras;5;9;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person 
 Ezra;Esdras;5;9;DBY90;en;texte_brut;;;;you
 Ezra;Esdras;5;9;DBY90;en;texte_brut;;;;orders
 Ezra;Esdras;5;9;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";11/h1124;1124;to build
-Ezra;Esdras;5;9;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Masculine Plural";10/h1836;1836;this
+Ezra;Esdras;5;9;DBY90;en;texte_brut;;;;this
 Ezra;Esdras;5;9;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";9/h1005;1005;house
 Ezra;Esdras;5;9;DBY90;en;texte_brut;;;;and
 Ezra;Esdras;5;9;DBY90;en;reference;"Verb ; Preposition ; Verb: Shaphel Infinitive Construct";14/h3635;3635;to complete
@@ -1907,7 +1909,9 @@ Ezra;Esdras;6;2;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person 
 Ezra;Esdras;6;3;DBY90;en;texte_brut;;;;In the
 Ezra;Esdras;6;3;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Feminine Singular Absolute";2/h2298;2298;first
 Ezra;Esdras;6;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";1/h8140;8140;year
-Ezra;Esdras;6;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h3567;3567;of king Cyrus,
+Ezra;Esdras;6;3;DBY90;en;texte_brut;;;;of
+Ezra;Esdras;6;3;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";6/h4430;4430;king
+Ezra;Esdras;6;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";3/h3567;3567;Cyrus,
 Ezra;Esdras;6;3;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";4/h4430;4430;king
 Ezra;Esdras;6;3;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3567;3567;Cyrus
 Ezra;Esdras;6;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";7/h7761;7761;made
@@ -2149,8 +2153,7 @@ Ezra;Esdras;6;13;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h5675;5675;on t
 Ezra;Esdras;6;13;DBY90;en;reference;"Particle ; Noun: Proper Name ; Particle: Definite Article";5/h5103;5103;the river,
 Ezra;Esdras;6;13;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h8370;8370, 8370;Shethar-boznai,
 Ezra;Esdras;6;13;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";7/h3675;3675;and their companions,
-Ezra;Esdras;6;13;DBY90;en;reference;Preposition;8/h6903;6903;because
-Ezra;Esdras;6;13;DBY90;en;texte_brut;;;;of
+Ezra;Esdras;6;13;DBY90;en;texte_brut;;;;because of
 Ezra;Esdras;6;13;DBY90;en;reference;"Particle ; Particle: Relative";9/h1768;1768;that which
 Ezra;Esdras;6;13;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";12/h4430;4430;king
 Ezra;Esdras;6;13;DBY90;en;reference;"Noun ; Noun: Proper Name";11/h1868;1868;Darius
@@ -2197,7 +2200,9 @@ Ezra;Esdras;6;15;DBY90;en;texte_brut;;;;in the
 Ezra;Esdras;6;15;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Both Singular Absolute";12/h8353;8353;sixth
 Ezra;Esdras;6;15;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";11/h8140;8140;year
 Ezra;Esdras;6;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";13/h4437;4437;of the reign
-Ezra;Esdras;6;15;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h1868;1868;of king Darius.
+Ezra;Esdras;6;15;DBY90;en;texte_brut;;;;of
+Ezra;Esdras;6;15;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";15/h4430;4430;king
+Ezra;Esdras;6;15;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h1868;1868;Darius.
 Ezra;Esdras;6;16;DBY90;en;texte_brut;;;;And
 Ezra;Esdras;6;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1123;1123;the children
 Ezra;Esdras;6;16;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3479;3479;of Israel,
@@ -2238,9 +2243,11 @@ Ezra;Esdras;6;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Constr
 Ezra;Esdras;6;17;DBY90;en;reference;"Noun ; Noun: Proper Name";21/h3479;3479;of Israel.
 Ezra;Esdras;6;18;DBY90;en;reference;"Verb ; Conjunction ; Verb: Haphel Perfect (qatal) 3rd Person Masculine Plural";1/h6966;6966;And they set
 Ezra;Esdras;6;18;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";2/h3549;3549;the priests
-Ezra;Esdras;6;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h6392;6392;in their classes,
+Ezra;Esdras;6;18;DBY90;en;texte_brut;;;;in their
+Ezra;Esdras;6;18;DBY90;en;texte_brut;;;;classes,
 Ezra;Esdras;6;18;DBY90;en;reference;"Particle ; Conjunction ; Noun: Gentilic Masculine Plural Determined ; Particle: Definite Article";4/h3879;3879;and the Levites
-Ezra;Esdras;6;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";5/h4255;4255;in their divisions,
+Ezra;Esdras;6;18;DBY90;en;texte_brut;;;;in their
+Ezra;Esdras;6;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h6392;6392;divisions,
 Ezra;Esdras;6;18;DBY90;en;reference;Preposition;6/h5922;5922;for
 Ezra;Esdras;6;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";7/h5673;5673;the service
 Ezra;Esdras;6;18;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";8/h0426;426;of God,
@@ -2281,8 +2288,7 @@ Ezra;Esdras;6;21;DBY90;en;texte_brut;;;;And
 Ezra;Esdras;6;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h1121;1121;the children
 Ezra;Esdras;6;21;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;of Israel
 Ezra;Esdras;6;21;DBY90;en;texte_brut;;;;that
-Ezra;Esdras;6;21;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";4/h7725;7725;were come
-Ezra;Esdras;6;21;DBY90;en;texte_brut;;;;back
+Ezra;Esdras;6;21;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";4/h7725;7725;were come back
 Ezra;Esdras;6;21;DBY90;en;reference;"Noun ; Preposition ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";5/h1473;1473;out of captivity,
 Ezra;Esdras;6;21;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";6/h3605;3605;and all
 Ezra;Esdras;6;21;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Niphal Participle Passive Masculine Singular Absolute";7/h0914;914;such as had separated themselves
@@ -2317,7 +2323,7 @@ Ezra;Esdras;6;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Cons
 Ezra;Esdras;6;22;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";19/h0430;430;of God,
 Ezra;Esdras;6;22;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";20/h0430;430;the God
 Ezra;Esdras;6;22;DBY90;en;reference;"Noun ; Noun: Proper Name";21/h3478;3478;of Israel.
-Ezra;Esdras;7;1;DBY90;en;reference;"Preposition ; Conjunction";1/h0310;310;And after
+Ezra;Esdras;7;1;DBY90;en;texte_brut;;;;And after
 Ezra;Esdras;7;1;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Common Plural";3/h0428;428;these
 Ezra;Esdras;7;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h1697;1697;things,
 Ezra;Esdras;7;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";4/h4438;4438;in the reign
@@ -2420,11 +2426,7 @@ Ezra;Esdras;7;9;DBY90;en;reference;"Adjective ; Preposition ; Adjective: Cardina
 Ezra;Esdras;7;9;DBY90;en;texte_brut;;;;of
 Ezra;Esdras;7;9;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";4/h7223;7223;the first
 Ezra;Esdras;7;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";3/h2320;2320;month
-Ezra;Esdras;7;9;DBY90;en;texte_brut;;;;the
-Ezra;Esdras;7;9;DBY90;en;texte_brut;;;;project
-Ezra;Esdras;7;9;DBY90;en;texte_brut;;;;of
-Ezra;Esdras;7;9;DBY90;en;texte_brut;;;;going
-Ezra;Esdras;7;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";7/h4609;4609;up
+Ezra;Esdras;7;9;DBY90;en;texte_brut;;;;the project of going up
 Ezra;Esdras;7;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";8/h0894;894;from Babylon
 Ezra;Esdras;7;9;DBY90;en;texte_brut;;;;was determined on,
 Ezra;Esdras;7;9;DBY90;en;reference;"Adjective ; Conjunction ; Preposition ; Adjective: Cardinal Number Masculine Singular Absolute";9/h0259;259;and on the first
@@ -2454,7 +2456,7 @@ Ezra;Esdras;7;10;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";10/
 Ezra;Esdras;7;10;DBY90;en;texte_brut;;;;the
 Ezra;Esdras;7;10;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";11/h2706;2706;statutes
 Ezra;Esdras;7;10;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Absolute";12/h4941;4941;and the ordinances.
-Ezra;Esdras;7;11;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Demonstrative Masculine Singular";1/h2088;2088;And this
+Ezra;Esdras;7;11;DBY90;en;texte_brut;;;;And this
 Ezra;Esdras;7;11;DBY90;en;texte_brut;;;;is
 Ezra;Esdras;7;11;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h6572;6572;the copy
 Ezra;Esdras;7;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h5406;5406;of the letter
@@ -2503,7 +2505,7 @@ Ezra;Esdras;7;13;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive C
 Ezra;Esdras;7;13;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";14/h3390;3390;to Jerusalem,
 Ezra;Esdras;7;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";16/h1946;1946;go
 Ezra;Esdras;7;13;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";15/h5974;5974;with thee.
-Ezra;Esdras;7;14;DBY90;en;reference;Conjunction;2/h6903;6903;Because
+Ezra;Esdras;7;14;DBY90;en;texte_brut;;;;Because
 Ezra;Esdras;7;14;DBY90;en;reference;"Verb ; Verb: Qal Participle Passive Masculine Singular Absolute";7/h7972;7972;thou art sent
 Ezra;Esdras;7;14;DBY90;en;reference;Preposition;3/h4481;4481, 6925;by
 Ezra;Esdras;7;14;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";4/h4430;4430;the king,
@@ -2581,7 +2583,7 @@ Ezra;Esdras;7;17;DBY90;en;texte_brut;;;;is
 Ezra;Esdras;7;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";19/h3390;3390;at Jerusalem.
 Ezra;Esdras;7;18;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Indefinite Common Singular";1/h4101;4101, 1768;And whatever
 Ezra;Esdras;7;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";5/h3191;3191;shall seem good
-Ezra;Esdras;7;18;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";2/h5921;5921;to thee
+Ezra;Esdras;7;18;DBY90;en;texte_brut;;;;to thee
 Ezra;Esdras;7;18;DBY90;en;reference;"Preposition ; Conjunction";3/h5922;5922;and to
 Ezra;Esdras;7;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";4/h0252;252;thy brethren
 Ezra;Esdras;7;18;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";9/h5648;5648;to do
@@ -2589,7 +2591,8 @@ Ezra;Esdras;7;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine
 Ezra;Esdras;7;18;DBY90;en;reference;"Particle ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";7/h3702;3702;of the silver
 Ezra;Esdras;7;18;DBY90;en;reference;"Particle ; Conjunction ; Noun: Common Masculine Singular Determined ; Particle: Definite Article";8/h1722;1722;and the gold,
 Ezra;Esdras;7;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 2nd Person Masculine Plural";12/h5648;5648;that do
-Ezra;Esdras;7;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";10/h7470;7470;according to the will
+Ezra;Esdras;7;18;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person Masculine Singular";2/h5921;5921;according
+Ezra;Esdras;7;18;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct";10/h7470;7470;to the will
 Ezra;Esdras;7;18;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Plural";11/h0426;426;of your God.
 Ezra;Esdras;7;19;DBY90;en;texte_brut;;;;And
 Ezra;Esdras;7;19;DBY90;en;reference;"Particle ; Conjunction ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";1/h3984;3984;the vessels
@@ -2690,9 +2693,7 @@ Ezra;Esdras;7;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine
 Ezra;Esdras;7;24;DBY90;en;texte_brut;;;;Also
 Ezra;Esdras;7;24;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Plural Absolute";1/h3046;3046;we inform
 Ezra;Esdras;7;24;DBY90;en;texte_brut;;;;you,
-Ezra;Esdras;7;24;DBY90;en;texte_brut;;;;as
-Ezra;Esdras;7;24;DBY90;en;texte_brut;;;;regards
-Ezra;Esdras;7;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h3606;3606;all
+Ezra;Esdras;7;24;DBY90;en;texte_brut;;;;as regards all
 Ezra;Esdras;7;24;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";4/h3549;3549;the priests
 Ezra;Esdras;7;24;DBY90;en;reference;"Particle ; Conjunction ; Noun: Gentilic Masculine Plural Determined ; Particle: Definite Article";5/h3879;3879;and Levites,
 Ezra;Esdras;7;24;DBY90;en;reference;"Particle ; Noun: Common Masculine Plural Determined ; Particle: Definite Article";6/h2171;2171;singers,
@@ -2708,7 +2709,8 @@ Ezra;Esdras;7;24;DBY90;en;texte_brut;;;;it shall
 Ezra;Esdras;7;24;DBY90;en;reference;"Particle ; Particle: Negative";16/h3809;3809;not
 Ezra;Esdras;7;24;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";17/h7990;7990;be lawful
 Ezra;Esdras;7;24;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";18/h7412;7412;to impose
-Ezra;Esdras;7;24;DBY90;en;texte_brut;;;;tribute, tax, and
+Ezra;Esdras;7;24;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";14/h1093;1093;tribute,
+Ezra;Esdras;7;24;DBY90;en;texte_brut;;;;tax, and
 Ezra;Esdras;7;24;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";13/h4061;4061;toll
 Ezra;Esdras;7;24;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";19/h5922;5922;upon them.
 Ezra;Esdras;7;25;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Singular";1/h0607;607;And thou,
@@ -2815,8 +2817,7 @@ Ezra;Esdras;8;1;DBY90;en;texte_brut;;;;are
 Ezra;Esdras;8;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h7218;7218;the chief
 Ezra;Esdras;8;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";3/h0001;1;fathers,
 Ezra;Esdras;8;1;DBY90;en;texte_brut;;;;and
-Ezra;Esdras;8;1;DBY90;en;texte_brut;;;;their
-Ezra;Esdras;8;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h3187;3187;genealogy,
+Ezra;Esdras;8;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Infinitive Construct ; Suffix: Pronominal 3rd Person Masculine Plural";4/h3187;3187;their genealogy,
 Ezra;Esdras;8;1;DBY90;en;texte_brut;;;;who
 Ezra;Esdras;8;1;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Masculine Plural Absolute";5/h5927;5927;went up
 Ezra;Esdras;8;1;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Singular";6/h5973;5973;with me
@@ -2990,8 +2991,10 @@ Ezra;Esdras;8;17;DBY90;en;texte_brut;;;;at
 Ezra;Esdras;8;17;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";7/h4725;4725;the place
 Ezra;Esdras;8;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";6/h3703;3703;Casiphia,
 Ezra;Esdras;8;17;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Paragogic He";8/h7760;7760;and I put
-Ezra;Esdras;8;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h1697;1697;words
-Ezra;Esdras;8;17;DBY90;en;texte_brut;;;;in their mouths to
+Ezra;Esdras;8;17;DBY90;en;texte_brut;;;;words in
+Ezra;Esdras;8;17;DBY90;en;texte_brut;;;;their
+Ezra;Esdras;8;17;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";9/h6310;6310;mouths
+Ezra;Esdras;8;17;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h1697;1697;to
 Ezra;Esdras;8;17;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";11/h1696;1696;say
 Ezra;Esdras;8;17;DBY90;en;reference;Preposition;12/h0413;413;to
 Ezra;Esdras;8;17;DBY90;en;reference;"Noun ; Noun: Proper Name";13/h0112;112;Iddo
@@ -3056,9 +3059,7 @@ Ezra;Esdras;8;21;DBY90;en;reference;Adverb;2/h8033;8033;there,
 Ezra;Esdras;8;21;DBY90;en;reference;Preposition;4/h5921;5921;at
 Ezra;Esdras;8;21;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h5104;5104;the river
 Ezra;Esdras;8;21;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h0163;163;Ahava,
-Ezra;Esdras;8;21;DBY90;en;texte_brut;;;;that we might
-Ezra;Esdras;8;21;DBY90;en;texte_brut;;;;humble
-Ezra;Esdras;8;21;DBY90;en;reference;"Verb ; Preposition ; Verb: Hithpael Infinitive Construct";7/h6031;6031;ourselves
+Ezra;Esdras;8;21;DBY90;en;reference;"Verb ; Preposition ; Verb: Hithpael Infinitive Construct";7/h6031;6031;that we might humble ourselves
 Ezra;Esdras;8;21;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";8/h6440;6440;before
 Ezra;Esdras;8;21;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";9/h0430;430;our God,
 Ezra;Esdras;8;21;DBY90;en;reference;"Verb ; Preposition ; Verb: Piel Infinitive Construct";10/h1245;1245;to seek
@@ -3201,10 +3202,10 @@ Ezra;Esdras;8;29;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";12/
 Ezra;Esdras;8;29;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Construct";13/h3957;3957;in the chambers
 Ezra;Esdras;8;29;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";14/h1004;1004;of the house
 Ezra;Esdras;8;29;DBY90;en;reference;"Noun ; Noun: Proper Name";15/h3068;3068;of Jehovah.
-Ezra;Esdras;8;30;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Perfect (qatal) 3rd Person Common Plural";1/h6901;6901;And
+Ezra;Esdras;8;30;DBY90;en;texte_brut;;;;And
 Ezra;Esdras;8;30;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";2/h3548;3548;the priests
 Ezra;Esdras;8;30;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";3/h3881;3881;and the Levites
-Ezra;Esdras;8;30;DBY90;en;texte_brut;;;;received
+Ezra;Esdras;8;30;DBY90;en;reference;"Verb ; Conjunction ; Verb: Piel Perfect (qatal) 3rd Person Common Plural";1/h6901;6901;received
 Ezra;Esdras;8;30;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";4/h4948;4948;by weight
 Ezra;Esdras;8;30;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h3701;3701;the silver
 Ezra;Esdras;8;30;DBY90;en;reference;"Noun ; Conjunction ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h2091;2091;and the gold
@@ -3239,8 +3240,7 @@ Ezra;Esdras;8;32;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential i
 Ezra;Esdras;8;32;DBY90;en;reference;Adverb;4/h8033;8033;there
 Ezra;Esdras;8;32;DBY90;en;reference;"Adjective ; Adjective: Cardinal Number Masculine Singular Absolute";6/h7969;7969;three
 Ezra;Esdras;8;32;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";5/h3117;3117;days.
-Ezra;Esdras;8;33;DBY90;en;texte_brut;;;;And
-Ezra;Esdras;8;33;DBY90;en;texte_brut;;;;on the
+Ezra;Esdras;8;33;DBY90;en;texte_brut;;;;And on the
 Ezra;Esdras;8;33;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Ordinal Number Masculine Singular Absolute";2/h7243;7243;fourth
 Ezra;Esdras;8;33;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";1/h3117;3117;day
 Ezra;Esdras;8;33;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h3701;3701;the silver
@@ -3270,12 +3270,13 @@ Ezra;Esdras;8;33;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";23/
 Ezra;Esdras;8;33;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";24/h1121;1121;the son
 Ezra;Esdras;8;33;DBY90;en;reference;"Noun ; Noun: Proper Name";25/h1131;1131;of Binnui,
 Ezra;Esdras;8;33;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Gentilic Masculine Plural Absolute";26/h3881;3881;Levites:
-Ezra;Esdras;8;34;DBY90;en;texte_brut;;;;the whole
+Ezra;Esdras;8;34;DBY90;en;texte_brut;;;;the
+Ezra;Esdras;8;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h3605;3605;whole
 Ezra;Esdras;8;34;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";1/h4557;4557;by number
 Ezra;Esdras;8;34;DBY90;en;texte_brut;;;;and
 Ezra;Esdras;8;34;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";2/h4948;4948;"by weight;"
 Ezra;Esdras;8;34;DBY90;en;texte_brut;;;;and
-Ezra;Esdras;8;34;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h3605;3605;all
+Ezra;Esdras;8;34;DBY90;en;texte_brut;;;;all
 Ezra;Esdras;8;34;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h4948;4948;the weight
 Ezra;Esdras;8;34;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";4/h3789;3789;was written
 Ezra;Esdras;8;34;DBY90;en;texte_brut;;;;down
@@ -3373,7 +3374,9 @@ Ezra;Esdras;9;3;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal
 Ezra;Esdras;9;3;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";3/h2088;2088;this
 Ezra;Esdras;9;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h1697;1697;thing,
 Ezra;Esdras;9;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";4/h7167;7167;I rent
-Ezra;Esdras;9;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";5/h0899;899;my mantle and my garment,
+Ezra;Esdras;9;3;DBY90;en;texte_brut;;;;my
+Ezra;Esdras;9;3;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";6/h4598;4598;mantle
+Ezra;Esdras;9;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";5/h0899;899;and my garment,
 Ezra;Esdras;9;3;DBY90;en;texte_brut;;;;and
 Ezra;Esdras;9;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) First Person Common Singular ; Suffix: Paragogic He";7/h4803;4803;plucked off
 Ezra;Esdras;9;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";8/h8181;8181;the hair
@@ -3402,7 +3405,8 @@ Ezra;Esdras;9;5;DBY90;en;texte_brut;;;;And
 Ezra;Esdras;9;5;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h6153;6153;at the evening
 Ezra;Esdras;9;5;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Construct";1/h4503;4503;oblation
 Ezra;Esdras;9;5;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) First Person Common Singular";3/h6965;6965;I arose up
-Ezra;Esdras;9;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";4/h8589;8589;"from my humiliation; and with my mantle"
+Ezra;Esdras;9;5;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Singular";4/h8589;8589;"from my humiliation; and with my"
+Ezra;Esdras;9;5;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";7/h4598;4598;mantle
 Ezra;Esdras;9;5;DBY90;en;texte_brut;;;;and
 Ezra;Esdras;9;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";6/h0899;899;my garment
 Ezra;Esdras;9;5;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Qal Infinitive Construct";5/h7167;7167;rent,
@@ -3467,7 +3471,7 @@ Ezra;Esdras;9;8;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine 
 Ezra;Esdras;9;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h7281;7281;space
 Ezra;Esdras;9;8;DBY90;en;texte_brut;;;;there
 Ezra;Esdras;9;8;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Feminine Singular";4/h1961;1961;hath been
-Ezra;Esdras;9;8;DBY90;en;texte_brut;;;;favour
+Ezra;Esdras;9;8;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";5/h8467;8467;favour
 Ezra;Esdras;9;8;DBY90;en;reference;Preposition;6/h0854;854;from
 Ezra;Esdras;9;8;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h3068;3068;Jehovah
 Ezra;Esdras;9;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";8/h0430;430;our God,
@@ -3624,9 +3628,11 @@ Ezra;Esdras;9;14;DBY90;en;reference;"Verb ; Verb: Piel Infinitive Construct";11/
 Ezra;Esdras;9;14;DBY90;en;texte_brut;;;;us,
 Ezra;Esdras;9;14;DBY90;en;texte_brut;;;;so that
 Ezra;Esdras;9;14;DBY90;en;texte_brut;;;;there should be
-Ezra;Esdras;9;14;DBY90;en;reference;"Particle ; Preposition ; Particle: Negative";12/h0369;369;no
+Ezra;Esdras;9;14;DBY90;en;texte_brut;;;;no
 Ezra;Esdras;9;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";13/h7611;7611;remnant
-Ezra;Esdras;9;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";14/h6413;6413;nor any to escape?
+Ezra;Esdras;9;14;DBY90;en;texte_brut;;;;nor
+Ezra;Esdras;9;14;DBY90;en;reference;"Particle ; Preposition ; Particle: Negative";12/h0369;369;any
+Ezra;Esdras;9;14;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Singular Absolute";14/h6413;6413;to escape?
 Ezra;Esdras;9;15;DBY90;en;reference;"Noun ; Noun: Proper Name";1/h3068;3068;Jehovah,
 Ezra;Esdras;9;15;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";2/h0430;430;God
 Ezra;Esdras;9;15;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3478;3478;of Israel,
@@ -3634,7 +3640,10 @@ Ezra;Esdras;9;15;DBY90;en;reference;"Pronoun ; Pronoun: Personal 2nd Person Masc
 Ezra;Esdras;9;15;DBY90;en;texte_brut;;;;art
 Ezra;Esdras;9;15;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";4/h6662;6662;"righteous;"
 Ezra;Esdras;9;15;DBY90;en;reference;Conjunction;6/h3588;3588;for
-Ezra;Esdras;9;15;DBY90;en;texte_brut;;;;we are a remnant that is
+Ezra;Esdras;9;15;DBY90;en;texte_brut;;;;we are
+Ezra;Esdras;9;15;DBY90;en;texte_brut;;;;a
+Ezra;Esdras;9;15;DBY90;en;reference;"Verb ; Verb: Niphal Perfect (qatal) First Person Common Plural";7/h7604;7604;remnant that
+Ezra;Esdras;9;15;DBY90;en;texte_brut;;;;is
 Ezra;Esdras;9;15;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";8/h6413;6413;escaped,
 Ezra;Esdras;9;15;DBY90;en;texte_brut;;;;as
 Ezra;Esdras;9;15;DBY90;en;mot_ajoute;;;;[it is]
@@ -3646,20 +3655,20 @@ Ezra;Esdras;9;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plur
 Ezra;Esdras;9;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Feminine Singular Construct ; Suffix: Pronominal First Person Common Plural";13/h0819;819;"in our trespasses;"
 Ezra;Esdras;9;15;DBY90;en;reference;Conjunction;14/h3588;3588;for
 Ezra;Esdras;9;15;DBY90;en;texte_brut;;;;there is
-Ezra;Esdras;9;15;DBY90;en;reference;"Particle ; Particle: Negative";15/h0369;369;no
+Ezra;Esdras;9;15;DBY90;en;texte_brut;;;;no
 Ezra;Esdras;9;15;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";16/h5975;5975;standing
 Ezra;Esdras;9;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct ; Suffix: Pronominal 2nd Person Masculine Singular";17/h6440;6440;before thee
 Ezra;Esdras;9;15;DBY90;en;reference;Preposition;18/h5921;5921;because
 Ezra;Esdras;9;15;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Singular";19/h2063;2063;of this.
 Ezra;Esdras;10;1;DBY90;en;texte_brut;;;;And
-Ezra;Esdras;10;1;DBY90;en;texte_brut;;;;while
+Ezra;Esdras;10;1;DBY90;en;reference;Conjunction;18/h3588;3588;while
 Ezra;Esdras;10;1;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h5830;5830;Ezra
 Ezra;Esdras;10;1;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Hithpael Infinitive Construct";1/h6419;6419;prayed,
-Ezra;Esdras;10;1;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Hithpael Infinitive Construct";3/h3034;3034;and made confession,
-Ezra;Esdras;10;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";4/h1058;1058;weeping
 Ezra;Esdras;10;1;DBY90;en;texte_brut;;;;and
-Ezra;Esdras;10;1;DBY90;en;texte_brut;;;;falling
-Ezra;Esdras;10;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Participle Active Masculine Singular Absolute";5/h5307;5307;down
+Ezra;Esdras;10;1;DBY90;en;texte_brut;;;;made
+Ezra;Esdras;10;1;DBY90;en;reference;"Verb ; Conjunction ; Preposition ; Verb: Hithpael Infinitive Construct";3/h3034;3034;confession,
+Ezra;Esdras;10;1;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";4/h1058;1058;weeping
+Ezra;Esdras;10;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Hithpael Participle Active Masculine Singular Absolute";5/h5307;5307;and falling down
 Ezra;Esdras;10;1;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Plural Construct";6/h6440;6440;before
 Ezra;Esdras;10;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";7/h1004;1004;the house
 Ezra;Esdras;10;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";8/h0430;430;of God,
@@ -3675,7 +3684,7 @@ Ezra;Esdras;10;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Abso
 Ezra;Esdras;10;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";15/h0376;376;of men
 Ezra;Esdras;10;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Feminine Plural Absolute";16/h0802;802;and women
 Ezra;Esdras;10;1;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";17/h3206;3206;"and children;"
-Ezra;Esdras;10;1;DBY90;en;reference;Conjunction;18/h3588;3588;for
+Ezra;Esdras;10;1;DBY90;en;texte_brut;;;;for
 Ezra;Esdras;10;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";20/h5971;5971;the people
 Ezra;Esdras;10;1;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";19/h1058;1058;wept
 Ezra;Esdras;10;1;DBY90;en;reference;"Verb ; Verb: Hiphil Infinitive Absolute";21/h7235;7235;very
@@ -3737,7 +3746,9 @@ Ezra;Esdras;10;4;DBY90;en;reference;"Preposition ; Suffix: Pronominal 2nd Person
 Ezra;Esdras;10;4;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Masculine Singular";7/h2388;2388;be of good courage,
 Ezra;Esdras;10;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Singular";8/h6213;6213;and do
 Ezra;Esdras;10;4;DBY90;en;mot_ajoute;;;;[it].
-Ezra;Esdras;10;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6965;6965;Then Ezra arose,
+Ezra;Esdras;10;5;DBY90;en;texte_brut;;;;Then
+Ezra;Esdras;10;5;DBY90;en;reference;"Noun ; Noun: Proper Name";2/h5830;5830;Ezra
+Ezra;Esdras;10;5;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h6965;6965;arose,
 Ezra;Esdras;10;5;DBY90;en;texte_brut;;;;and made
 Ezra;Esdras;10;5;DBY90;en;texte_brut;;;;the
 Ezra;Esdras;10;5;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";4/h8269;8269;chiefs
@@ -3772,9 +3783,8 @@ Ezra;Esdras;10;6;DBY90;en;reference;Adverb;13/h8033;8033;thither,
 Ezra;Esdras;10;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";16/h0398;398;he ate
 Ezra;Esdras;10;6;DBY90;en;reference;"Particle ; Particle: Negative";15/h3808;3808;no
 Ezra;Esdras;10;6;DBY90;en;reference;"Noun ; Noun: Common Both Singular Absolute";14/h3899;3899;bread
-Ezra;Esdras;10;6;DBY90;en;texte_brut;;;;and
-Ezra;Esdras;10;6;DBY90;en;texte_brut;;;;drank
-Ezra;Esdras;10;6;DBY90;en;reference;"Particle ; Particle: Negative";18/h3808;3808;no
+Ezra;Esdras;10;6;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular";19/h8354;8354;and drank
+Ezra;Esdras;10;6;DBY90;en;texte_brut;;;;no
 Ezra;Esdras;10;6;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Absolute";17/h4325;4325;"water;"
 Ezra;Esdras;10;6;DBY90;en;reference;Conjunction;20/h3588;3588;for
 Ezra;Esdras;10;6;DBY90;en;reference;"Verb ; Verb: Hithpael Participle Active Masculine Singular Absolute";21/h0056;56;he mourned
@@ -3873,17 +3883,18 @@ Ezra;Esdras;10;11;DBY90;en;texte_brut;;;;the
 Ezra;Esdras;10;11;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Feminine Plural Absolute";14/h5237;5237;foreign
 Ezra;Esdras;10;11;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Plural Absolute";13/h0802;802;wives.
 Ezra;Esdras;10;12;DBY90;en;texte_brut;;;;And
-Ezra;Esdras;10;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h6951;6951;the whole congregation
+Ezra;Esdras;10;12;DBY90;en;texte_brut;;;;the
+Ezra;Esdras;10;12;DBY90;en;texte_brut;;;;whole
+Ezra;Esdras;10;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h6951;6951;congregation
 Ezra;Esdras;10;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";1/h6030;6030;answered
 Ezra;Esdras;10;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";4/h0559;559;and said
 Ezra;Esdras;10;12;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";6/h1419;1419;with a loud
 Ezra;Esdras;10;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";5/h6963;6963;voice,
 Ezra;Esdras;10;12;DBY90;en;reference;"Particle ; Particle: Demonstrative";7/h3651;3651;Yes, it is
-Ezra;Esdras;10;12;DBY90;en;texte_brut;;;;for
-Ezra;Esdras;10;12;DBY90;en;texte_brut;;;;us
-Ezra;Esdras;10;12;DBY90;en;reference;"Preposition ; Suffix: Pronominal First Person Common Plural";9/h5921;5921;to
+Ezra;Esdras;10;12;DBY90;en;texte_brut;;;;for us to
 Ezra;Esdras;10;12;DBY90;en;reference;"Verb ; Preposition ; Verb: Qal Infinitive Construct";10/h6213;6213;do
-Ezra;Esdras;10;12;DBY90;en;texte_brut;;;;according to thy
+Ezra;Esdras;10;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;according
+Ezra;Esdras;10;12;DBY90;en;texte_brut;;;;to thy
 Ezra;Esdras;10;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 2nd Person Masculine Singular";8/h1697;1697;words.
 Ezra;Esdras;10;13;DBY90;en;reference;Adverb;1/h0061;61;But
 Ezra;Esdras;10;13;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";2/h5971;5971;the people
@@ -3918,7 +3929,9 @@ Ezra;Esdras;10;13;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Nou
 Ezra;Esdras;10;14;DBY90;en;texte_brut;;;;Let
 Ezra;Esdras;10;14;DBY90;en;reference;"Particle ; Particle: Exhortation";2/h4994;4994;now
 Ezra;Esdras;10;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal First Person Common Plural";3/h8269;8269;our princes,
-Ezra;Esdras;10;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h3605;3605;while this matter is going on,
+Ezra;Esdras;10;14;DBY90;en;texte_brut;;;;while this
+Ezra;Esdras;10;14;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";25/h1697;1697;matter
+Ezra;Esdras;10;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";4/h3605;3605;is going on,
 Ezra;Esdras;10;14;DBY90;en;reference;"Verb ; Verb: Qal Jussive 3rd Person Masculine Plural";1/h5975;5975;stand
 Ezra;Esdras;10;14;DBY90;en;texte_brut;;;;for all
 Ezra;Esdras;10;14;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";5/h6951;6951;the congregation,
@@ -3976,11 +3989,11 @@ Ezra;Esdras;10;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Const
 Ezra;Esdras;10;16;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Plural Absolute";10/h0001;1;fathers
 Ezra;Esdras;10;16;DBY90;en;texte_brut;;;;were
 Ezra;Esdras;10;16;DBY90;en;reference;"Verb ; Conjunction ; Verb: Niphal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";5/h0914;914;separated
-Ezra;Esdras;10;16;DBY90;en;texte_brut;;;;according
-Ezra;Esdras;10;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";11/h1004;1004;to
+Ezra;Esdras;10;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";13/h3605;3605;according
+Ezra;Esdras;10;16;DBY90;en;texte_brut;;;;to
 Ezra;Esdras;10;16;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";12/h0001;1;their fathers'
-Ezra;Esdras;10;16;DBY90;en;texte_brut;;;;houses,
-Ezra;Esdras;10;16;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Plural";13/h3605;3605;and all of them
+Ezra;Esdras;10;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";11/h1004;1004;houses,
+Ezra;Esdras;10;16;DBY90;en;texte_brut;;;;and all of them
 Ezra;Esdras;10;16;DBY90;en;mot_ajoute;;;;[expressed]
 Ezra;Esdras;10;16;DBY90;en;texte_brut;;;;by
 Ezra;Esdras;10;16;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Plural Absolute";14/h8034;8034;"name;"
@@ -4059,7 +4072,7 @@ Ezra;Esdras;10;23;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: 
 Ezra;Esdras;10;23;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3107;3107;Jozabad,
 Ezra;Esdras;10;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";4/h8096;8096;and Shimei,
 Ezra;Esdras;10;23;DBY90;en;reference;"Noun ; Conjunction ; Noun: Proper Name";5/h7041;7041;and Kelaiah
-Ezra;Esdras;10;23;DBY90;en;reference;"Pronoun ; Pronoun: Personal 3rd Person Masculine Singular";6/h1931;1931;(that
+Ezra;Esdras;10;23;DBY90;en;texte_brut;;;;(that
 Ezra;Esdras;10;23;DBY90;en;texte_brut;;;;is,
 Ezra;Esdras;10;23;DBY90;en;reference;"Noun ; Noun: Proper Name";7/h7042;7042;Kelita),
 Ezra;Esdras;10;23;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h6611;6611;Pethahiah,
@@ -4189,7 +4202,8 @@ Ezra;Esdras;10;44;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Perso
 Ezra;Esdras;10;44;DBY90;en;reference;"Adjective ; Adjective: Adjective Feminine Plural Absolute";5/h5237;5237;foreign
 Ezra;Esdras;10;44;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";4/h0802;802;"wives;"
 Ezra;Esdras;10;44;DBY90;en;reference;"Particle ; Conjunction ; Particle: Demonstrative";6/h3426;3426;and
-Ezra;Esdras;10;44;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";7/h1992;1992;there were among them
+Ezra;Esdras;10;44;DBY90;en;texte_brut;;;;there were
+Ezra;Esdras;10;44;DBY90;en;reference;"Preposition ; Suffix: Pronominal 3rd Person Masculine Plural";7/h1992;1992;among them
 Ezra;Esdras;10;44;DBY90;en;reference;"Noun ; Noun: Common Feminine Plural Absolute";8/h0802;802;wives
 Ezra;Esdras;10;44;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Plural";9/h7760;7760;who had had
 Ezra;Esdras;10;44;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Absolute";10/h1121;1121;children.

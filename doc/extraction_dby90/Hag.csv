@@ -47,10 +47,10 @@ Hag;Aggée;1;2;DBY90;en;texte_brut;;;;that
 Hag;Aggée;1;2;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3068;3068;Jehovah's
 Hag;Aggée;1;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";13/h1004;1004;house
 Hag;Aggée;1;2;DBY90;en;reference;"Verb ; Preposition ; Verb: Niphal Infinitive Construct";15/h1129;1129;should be built.
-Hag;Aggée;1;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;And
+Hag;Aggée;1;3;DBY90;en;texte_brut;;;;And
 Hag;Aggée;1;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h1697;1697;the word
 Hag;Aggée;1;3;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;of Jehovah
-Hag;Aggée;1;3;DBY90;en;texte_brut;;;;came
+Hag;Aggée;1;3;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;came
 Hag;Aggée;1;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Singular Construct";4/h3027;3027;by
 Hag;Aggée;1;3;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h2292;2292;Haggai
 Hag;Aggée;1;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";6/h5030;5030;the prophet,
@@ -135,10 +135,11 @@ Hag;Aggée;1;9;DBY90;en;reference;Conjunction;13/h3282;3282;Because
 Hag;Aggée;1;9;DBY90;en;texte_brut;;;;of
 Hag;Aggée;1;9;DBY90;en;texte_brut;;;;my
 Hag;Aggée;1;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal First Person Common Singular";14/h1004;1004;house
-Hag;Aggée;1;9;DBY90;en;reference;"Particle ; Particle: Relative";15/h0834;834;that
+Hag;Aggée;1;9;DBY90;en;texte_brut;;;;that
 Hag;Aggée;1;9;DBY90;en;texte_brut;;;;lieth
 Hag;Aggée;1;9;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";16/h2720;2720;waste,
-Hag;Aggée;1;9;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Plural";17/h0859;859;whilst ye
+Hag;Aggée;1;9;DBY90;en;reference;"Particle ; Particle: Relative";15/h0834;834;whilst
+Hag;Aggée;1;9;DBY90;en;reference;"Pronoun ; Conjunction ; Pronoun: Personal 2nd Person Masculine Plural";17/h0859;859;ye
 Hag;Aggée;1;9;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Plural Absolute";18/h7323;7323;run
 Hag;Aggée;1;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";19/h0376;376;every man
 Hag;Aggée;1;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Masculine Singular";20/h1004;1004;to his own house.
@@ -188,7 +189,8 @@ Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Co
 Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Singular Construct";10/h3605;3605;and all
 Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";11/h7611;7611;the remnant
 Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";12/h5971;5971;of the people,
-Hag;Aggée;1;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h8085;8085;hearkened to
+Hag;Aggée;1;12;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h8085;8085;hearkened
+Hag;Aggée;1;12;DBY90;en;texte_brut;;;;to
 Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";13/h6963;6963;the voice
 Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h3068;3068;of Jehovah
 Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";15/h0430;430;their God,
@@ -196,8 +198,7 @@ Hag;Aggée;1;12;DBY90;en;reference;"Preposition ; Conjunction";16/h5921;5921;and
 Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";17/h1697;1697;the words
 Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h2292;2292;of Haggai
 Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";19/h5030;5030;the prophet,
-Hag;Aggée;1;12;DBY90;en;texte_brut;;;;according
-Hag;Aggée;1;12;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";20/h0834;834;as
+Hag;Aggée;1;12;DBY90;en;reference;"Particle ; Preposition ; Particle: Relative";20/h0834;834;according as
 Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Noun: Proper Name";22/h3068;3068;Jehovah
 Hag;Aggée;1;12;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Masculine Plural";23/h0430;430;their God
 Hag;Aggée;1;12;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Masculine Singular ; Suffix: Pronominal 3rd Person Masculine Singular";21/h7971;7971;had sent him,
@@ -310,7 +311,8 @@ Hag;Aggée;2;3;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; S
 Hag;Aggée;2;3;DBY90;en;reference;Adverb;14/h6258;6258;now?
 Hag;Aggée;2;3;DBY90;en;texte_brut;;;;Is it
 Hag;Aggée;2;3;DBY90;en;reference;"Particle ; Particle: Interrogative ; Particle: Negative";15/h3808;3808;not
-Hag;Aggée;2;3;DBY90;en;texte_brut;;;;as nothing
+Hag;Aggée;2;3;DBY90;en;texte_brut;;;;as
+Hag;Aggée;2;3;DBY90;en;reference;"Particle ; Preposition ; Particle: Negative";17/h0369;369;nothing
 Hag;Aggée;2;3;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Both Dual Construct ; Suffix: Pronominal 2nd Person Masculine Plural";18/h5869;5869;in your eyes?
 Hag;Aggée;2;4;DBY90;en;texte_brut;;;;But
 Hag;Aggée;2;4;DBY90;en;reference;"Adverb ; Conjunction";1/h6258;6258;now
@@ -394,7 +396,9 @@ Hag;Aggée;2;8;DBY90;en;reference;"Preposition ; Conjunction ; Suffix: Pronomina
 Hag;Aggée;2;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";5/h5002;5002;saith
 Hag;Aggée;2;8;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h3068;3068;Jehovah
 Hag;Aggée;2;8;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";7/h6635;6635;of hosts.
-Hag;Aggée;2;9;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";3/h3519;3519;The latter glory
+Hag;Aggée;2;9;DBY90;en;texte_brut;;;;The
+Hag;Aggée;2;9;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Masculine Singular Absolute";6/h0314;314;latter
+Hag;Aggée;2;9;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct";3/h3519;3519;glory
 Hag;Aggée;2;9;DBY90;en;texte_brut;;;;of
 Hag;Aggée;2;9;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Demonstrative Masculine Singular";5/h2088;2088;this
 Hag;Aggée;2;9;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";4/h1004;1004;house
@@ -607,9 +611,8 @@ Hag;Aggée;2;20;DBY90;en;texte_brut;;;;And
 Hag;Aggée;2;20;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h1697;1697;the word
 Hag;Aggée;2;20;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h3068;3068;of Jehovah
 Hag;Aggée;2;20;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential imperfect (wayyiqtol) 3rd Person Masculine Singular";1/h1961;1961;came
-Hag;Aggée;2;20;DBY90;en;texte_brut;;;;the
-Hag;Aggée;2;20;DBY90;en;reference;"Adjective ; Adjective: Ordinal Number Feminine Singular Absolute";4/h8145;8145;second
-Hag;Aggée;2;20;DBY90;en;texte_brut;;;;time
+Hag;Aggée;2;20;DBY90;en;texte_brut;;;;the second
+Hag;Aggée;2;20;DBY90;en;reference;"Adjective ; Adjective: Ordinal Number Feminine Singular Absolute";4/h8145;8145;time
 Hag;Aggée;2;20;DBY90;en;reference;Preposition;5/h0413;413;unto
 Hag;Aggée;2;20;DBY90;en;reference;"Noun ; Noun: Proper Name";6/h2292;2292;Haggai
 Hag;Aggée;2;20;DBY90;en;texte_brut;;;;on the

@@ -19,9 +19,11 @@ Zeph;Sophonie;1;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Con
 Zeph;Sophonie;1;1;DBY90;en;reference;"Noun ; Noun: Proper Name";18/h0526;526;of Amon,
 Zeph;Sophonie;1;1;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";19/h4428;4428;king
 Zeph;Sophonie;1;1;DBY90;en;reference;"Noun ; Noun: Proper Name";20/h3063;3063;of Judah.
-Zeph;Sophonie;1;2;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular";2/h5486;5486;I will
+Zeph;Sophonie;1;2;DBY90;en;texte_brut;;;;I will
 Zeph;Sophonie;1;2;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Absolute";1/h0622;622;utterly
-Zeph;Sophonie;1;2;DBY90;en;texte_brut;;;;take away everything
+Zeph;Sophonie;1;2;DBY90;en;texte_brut;;;;take
+Zeph;Sophonie;1;2;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular";2/h5486;5486;away
+Zeph;Sophonie;1;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h3605;3605;everything
 Zeph;Sophonie;1;2;DBY90;en;reference;Preposition;4/h5921;5921;from off
 Zeph;Sophonie;1;2;DBY90;en;texte_brut;;;;the
 Zeph;Sophonie;1;2;DBY90;en;texte_brut;;;;face
@@ -48,8 +50,8 @@ Zeph;Sophonie;1;3;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: 
 Zeph;Sophonie;1;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";16/h5002;5002;saith
 Zeph;Sophonie;1;3;DBY90;en;reference;"Noun ; Noun: Proper Name";17/h3068;3068;Jehovah.
 Zeph;Sophonie;1;4;DBY90;en;texte_brut;;;;And
-Zeph;Sophonie;1;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) First Person Common Singular";1/h5186;5186;I will stretch
-Zeph;Sophonie;1;4;DBY90;en;texte_brut;;;;forth my
+Zeph;Sophonie;1;4;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) First Person Common Singular";1/h5186;5186;I will stretch forth
+Zeph;Sophonie;1;4;DBY90;en;texte_brut;;;;my
 Zeph;Sophonie;1;4;DBY90;en;reference;"Noun ; Noun: Common Both Singular Construct ; Suffix: Pronominal First Person Common Singular";2/h3027;3027;hand
 Zeph;Sophonie;1;4;DBY90;en;reference;Preposition;3/h5921;5921;upon
 Zeph;Sophonie;1;4;DBY90;en;reference;"Noun ; Noun: Proper Name";4/h3063;3063;Judah,
@@ -125,8 +127,7 @@ Zeph;Sophonie;1;8;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: 
 Zeph;Sophonie;1;8;DBY90;en;texte_brut;;;;with
 Zeph;Sophonie;1;8;DBY90;en;reference;"Adjective ; Adjective: Adjective Masculine Singular Absolute";14/h5237;5237;foreign
 Zeph;Sophonie;1;8;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";13/h4403;4403;apparel.
-Zeph;Sophonie;1;9;DBY90;en;texte_brut;;;;And in
-Zeph;Sophonie;1;9;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Masculine Singular";7/h1931;1931;that
+Zeph;Sophonie;1;9;DBY90;en;texte_brut;;;;And in that
 Zeph;Sophonie;1;9;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";6/h3117;3117;day
 Zeph;Sophonie;1;9;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) First Person Common Singular";1/h6485;6485;will I punish
 Zeph;Sophonie;1;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";2/h3605;3605;all
@@ -290,7 +291,8 @@ Zeph;Sophonie;1;18;DBY90;en;reference;Conjunction;15/h3588;3588;for
 Zeph;Sophonie;1;18;DBY90;en;texte_brut;;;;a
 Zeph;Sophonie;1;18;DBY90;en;texte_brut;;;;full
 Zeph;Sophonie;1;18;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";16/h3617;3617;end,
-Zeph;Sophonie;1;18;DBY90;en;texte_brut;;;;yea, a sudden
+Zeph;Sophonie;1;18;DBY90;en;reference;"Verb ; Verb: Niphal Participle Passive Feminine Singular Absolute";18/h0926;926;yea,
+Zeph;Sophonie;1;18;DBY90;en;texte_brut;;;;a sudden
 Zeph;Sophonie;1;18;DBY90;en;mot_ajoute;;;;[end],
 Zeph;Sophonie;1;18;DBY90;en;texte_brut;;;;shall
 Zeph;Sophonie;1;18;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Masculine Singular";19/h6213;6213;he make
@@ -301,7 +303,8 @@ Zeph;Sophonie;2;1;DBY90;en;texte_brut;;;;Collect
 Zeph;Sophonie;2;1;DBY90;en;reference;"Verb ; Verb: Hithpolel Imperative 2nd Person Masculine Plural";1/h7197;7197;yourselves and
 Zeph;Sophonie;2;1;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Masculine Plural";2/h7197;7197;gather together,
 Zeph;Sophonie;2;1;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Masculine Singular Absolute";3/h1471;1471;O nation
-Zeph;Sophonie;2;1;DBY90;en;texte_brut;;;;without shame,
+Zeph;Sophonie;2;1;DBY90;en;reference;"Particle ; Particle: Negative";4/h3808;3808;without
+Zeph;Sophonie;2;1;DBY90;en;texte_brut;;;;shame,
 Zeph;Sophonie;2;2;DBY90;en;reference;"Adverb ; Preposition";1/h2962;2962;before
 Zeph;Sophonie;2;2;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";3/h2706;2706;the decree
 Zeph;Sophonie;2;2;DBY90;en;reference;"Verb ; Verb: Qal Infinitive Construct";2/h3205;3205;bring forth,
@@ -416,7 +419,9 @@ Zeph;Sophonie;2;9;DBY90;en;reference;"Noun ; Noun: Common Both Plural Absolute";
 Zeph;Sophonie;2;9;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";7/h0430;430;the God
 Zeph;Sophonie;2;9;DBY90;en;reference;"Noun ; Noun: Proper Name";8/h3478;3478;of Israel,
 Zeph;Sophonie;2;9;DBY90;en;reference;"Noun ; Noun: Proper Name";10/h4124;4124;Moab
-Zeph;Sophonie;2;9;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";12/h1961;1961;shall certainly be
+Zeph;Sophonie;2;9;DBY90;en;texte_brut;;;;shall
+Zeph;Sophonie;2;9;DBY90;en;reference;Conjunction;9/h3588;3588;certainly
+Zeph;Sophonie;2;9;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd Person Feminine Singular";12/h1961;1961;be
 Zeph;Sophonie;2;9;DBY90;en;reference;"Noun ; Preposition ; Noun: Proper Name";11/h5467;5467;as Sodom,
 Zeph;Sophonie;2;9;DBY90;en;reference;"Noun ; Conjunction ; Noun: Common Masculine Plural Construct";13/h1121;1121;and the children
 Zeph;Sophonie;2;9;DBY90;en;reference;"Noun ; Noun: Proper Name";14/h5983;5983;of Ammon
@@ -502,7 +507,9 @@ Zeph;Sophonie;2;14;DBY90;en;texte_brut;;;;shall be
 Zeph;Sophonie;2;14;DBY90;en;texte_brut;;;;on
 Zeph;Sophonie;2;14;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";17/h5592;5592;the thresholds:
 Zeph;Sophonie;2;14;DBY90;en;reference;Conjunction;18/h3588;3588;for
-Zeph;Sophonie;2;14;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";20/h6168;6168;he hath laid bare
+Zeph;Sophonie;2;14;DBY90;en;texte_brut;;;;he hath
+Zeph;Sophonie;2;14;DBY90;en;texte_brut;;;;laid
+Zeph;Sophonie;2;14;DBY90;en;reference;"Verb ; Verb: Piel Perfect (qatal) 3rd Person Masculine Singular";20/h6168;6168;bare
 Zeph;Sophonie;2;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Absolute";19/h0731;731;the cedar work.
 Zeph;Sophonie;2;15;DBY90;en;reference;"Pronoun ; Pronoun: Demonstrative Feminine Singular";1/h2063;2063;This
 Zeph;Sophonie;2;15;DBY90;en;texte_brut;;;;is
@@ -510,8 +517,7 @@ Zeph;Sophonie;2;15;DBY90;en;texte_brut;;;;the
 Zeph;Sophonie;2;15;DBY90;en;reference;"Adjective ; Particle: Definite Article ; Adjective: Adjective Feminine Singular Absolute";3/h5947;5947;rejoicing
 Zeph;Sophonie;2;15;DBY90;en;reference;"Noun ; Particle: Definite Article ; Noun: Common Feminine Singular Absolute";2/h5892;5892;city
 Zeph;Sophonie;2;15;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Feminine Singular Absolute";4/h3427;3427;that dwelt
-Zeph;Sophonie;2;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";5/h0983;983;in
-Zeph;Sophonie;2;15;DBY90;en;texte_brut;;;;security,
+Zeph;Sophonie;2;15;DBY90;en;texte_brut;;;;in security,
 Zeph;Sophonie;2;15;DBY90;en;reference;"Verb ; Particle: Definite Article ; Verb: Qal Participle Active Feminine Singular Absolute";6/h0559;559;that said
 Zeph;Sophonie;2;15;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct ; Suffix: Pronominal 3rd Person Feminine Singular";7/h3824;3824;in her heart,
 Zeph;Sophonie;2;15;DBY90;en;reference;"Pronoun ; Pronoun: Personal First Person Common Singular";8/h0589;589;I
@@ -559,8 +565,8 @@ Zeph;Sophonie;3;3;DBY90;en;texte_brut;;;;are
 Zeph;Sophonie;3;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";7/h6153;6153;evening
 Zeph;Sophonie;3;3;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct";6/h2061;2061;wolves,
 Zeph;Sophonie;3;3;DBY90;en;reference;"Verb ; Verb: Qal Perfect (qatal) 3rd Person Common Plural";9/h1633;1633;that leave
-Zeph;Sophonie;3;3;DBY90;en;reference;"Particle ; Particle: Negative";8/h3808;3808;nothing for
-Zeph;Sophonie;3;3;DBY90;en;texte_brut;;;;the
+Zeph;Sophonie;3;3;DBY90;en;reference;"Particle ; Particle: Negative";8/h3808;3808;nothing
+Zeph;Sophonie;3;3;DBY90;en;texte_brut;;;;for the
 Zeph;Sophonie;3;3;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Masculine Singular Absolute";10/h1242;1242;morning.
 Zeph;Sophonie;3;4;DBY90;en;reference;"Noun ; Noun: Common Masculine Plural Construct ; Suffix: Pronominal 3rd Person Feminine Singular";1/h5030;5030;Her prophets
 Zeph;Sophonie;3;4;DBY90;en;texte_brut;;;;are
@@ -743,12 +749,13 @@ Zeph;Sophonie;3;13;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) 3rd P
 Zeph;Sophonie;3;13;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Sequential Perfect (weqatal) 3rd Person Common Plural";17/h7257;7257;and lie down,
 Zeph;Sophonie;3;13;DBY90;en;reference;"Particle ; Conjunction ; Particle: Negative";18/h0369;369;and none
 Zeph;Sophonie;3;13;DBY90;en;reference;"Verb ; Verb: Hiphil Participle Active Masculine Singular Absolute";19/h2729;2729;shall make them afraid.
-Zeph;Sophonie;3;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Feminine Singular";7/h5937;5937;Exult,
+Zeph;Sophonie;3;14;DBY90;en;texte_brut;;;;Exult,
 Zeph;Sophonie;3;14;DBY90;en;reference;"Noun ; Noun: Common Feminine Singular Construct";2/h1323;1323;O daughter
 Zeph;Sophonie;3;14;DBY90;en;reference;"Noun ; Noun: Proper Name";3/h6726;6726;"of Zion;"
 Zeph;Sophonie;3;14;DBY90;en;reference;"Verb ; Verb: Hiphil Imperative 2nd Person Masculine Plural";4/h7321;7321;shout,
 Zeph;Sophonie;3;14;DBY90;en;reference;"Noun ; Noun: Proper Name";5/h3478;3478;"O Israel;"
-Zeph;Sophonie;3;14;DBY90;en;texte_brut;;;;rejoice and
+Zeph;Sophonie;3;14;DBY90;en;reference;"Verb ; Conjunction ; Verb: Qal Imperative 2nd Person Feminine Singular";7/h5937;5937;rejoice
+Zeph;Sophonie;3;14;DBY90;en;texte_brut;;;;and
 Zeph;Sophonie;3;14;DBY90;en;reference;"Verb ; Verb: Qal Imperative 2nd Person Feminine Singular";6/h8055;8055;be glad
 Zeph;Sophonie;3;14;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";8/h3605;3605;with all
 Zeph;Sophonie;3;14;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Absolute";9/h3820;3820;the heart,
@@ -817,7 +824,8 @@ Zeph;Sophonie;3;19;DBY90;en;texte_brut;;;;at
 Zeph;Sophonie;3;19;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pronoun: Personal 3rd Person Feminine Singular";6/h1931;1931;that
 Zeph;Sophonie;3;19;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";5/h6256;6256;time
 Zeph;Sophonie;3;19;DBY90;en;texte_brut;;;;I
-Zeph;Sophonie;3;19;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";2/h6213;6213;will deal with
+Zeph;Sophonie;3;19;DBY90;en;reference;"Verb ; Verb: Qal Participle Active Masculine Singular Absolute";2/h6213;6213;will deal
+Zeph;Sophonie;3;19;DBY90;en;texte_brut;;;;with
 Zeph;Sophonie;3;19;DBY90;en;reference;"Noun ; Noun: Common Masculine Singular Construct";3/h3605;3605;all
 Zeph;Sophonie;3;19;DBY90;en;texte_brut;;;;them
 Zeph;Sophonie;3;19;DBY90;en;reference;"Verb ; Verb: Piel Participle Active Masculine Plural Construct ; Suffix: Pronominal 2nd Person Feminine Singular";4/h6031;6031;"that afflict thee;"
@@ -840,13 +848,13 @@ Zeph;Sophonie;3;20;DBY90;en;reference;"Pronoun ; Particle: Definite Article ; Pr
 Zeph;Sophonie;3;20;DBY90;en;reference;"Noun ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";1/h6256;6256;time
 Zeph;Sophonie;3;20;DBY90;en;reference;"Verb ; Verb: Hiphil Imperfect (yiqtol) First Person Common Singular";3/h0935;935;will I bring
 Zeph;Sophonie;3;20;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 2nd Person Masculine Plural";4/h0853;853;you,
-Zeph;Sophonie;3;20;DBY90;en;texte_brut;;;;yea,
+Zeph;Sophonie;3;20;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 2nd Person Masculine Plural";10/h0853;853;yea,
 Zeph;Sophonie;3;20;DBY90;en;reference;"Noun ; Conjunction ; Preposition: Definite Article ; Noun: Common Both Singular Absolute";5/h6256;6256;at the time
 Zeph;Sophonie;3;20;DBY90;en;reference;"Verb ; Verb: Piel Infinitive Construct ; Suffix: Pronominal First Person Common Singular";6/h6908;6908;that I gather
 Zeph;Sophonie;3;20;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 2nd Person Masculine Plural";7/h0853;853;"you;"
 Zeph;Sophonie;3;20;DBY90;en;reference;Conjunction;8/h3588;3588;for
 Zeph;Sophonie;3;20;DBY90;en;reference;"Verb ; Verb: Qal Imperfect (yiqtol) First Person Common Singular";9/h5414;5414;I will make
-Zeph;Sophonie;3;20;DBY90;en;reference;"Particle ; Particle: Direct Object Marker ; Suffix: Pronominal 2nd Person Masculine Plural";10/h0853;853;you
+Zeph;Sophonie;3;20;DBY90;en;texte_brut;;;;you
 Zeph;Sophonie;3;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Absolute";11/h8034;8034;a name
 Zeph;Sophonie;3;20;DBY90;en;reference;"Noun ; Conjunction ; Preposition ; Noun: Common Feminine Singular Absolute";12/h8416;8416;and a praise,
 Zeph;Sophonie;3;20;DBY90;en;reference;"Noun ; Preposition ; Noun: Common Masculine Singular Construct";13/h3605;3605;among all
