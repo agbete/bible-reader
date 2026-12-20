@@ -1,4 +1,5 @@
 import { supabase } from '@/integrations/supabase/client';
+import { groupTreasures } from '@/utils/treasureGrouping';
 
 export interface DbLanguage {
   id: number;
@@ -63,6 +64,15 @@ export interface DbTreasureItem {
   description: string;
   target_references: string[];
   target_items?: DbTreasureTargetItem[];
+  /** Une entrée par trésor, dans l'ordre : libellé du site (« 33:6,9 », sans le livre) et ses versets cités */
+  entries?: DbTreasureEntry[];
+}
+
+export interface DbTreasureEntry {
+  treasure_id: number;
+  /** Libellé du Trésor de l'Écriture sans le nom du livre (« 102:25-30,40,45 ») ; vide s'il manque */
+  label: string;
+  items: DbTreasureTargetItem[];
 }
 
 export interface DbCrossReferenceItem {
@@ -689,7 +699,7 @@ export async function getDbVerseTreasures(
     const { data: treasures, error: tErr } = await supabase
       .from('treasures')
       .select(`
-        id, source_verse_id,
+        id, source_verse_id, reference_label,
         treasure_translations (title, description, language_id),
         treasure_verses (
           id, target_verse_id, display_order,
@@ -752,80 +762,61 @@ export async function getDbVerseTreasures(
       translations.find((tr: any) => tr.language_id === requestedLangId && tr.title?.trim())
       ?? translations.find((tr: any) => tr.language_id === englishLangId && tr.title?.trim());
 
-    // Group treasures by title (not by treasure_id)
-    // This ensures treasures with the same title are grouped together
-    const titleGroups = new Map<string, DbTreasureItem[]>();
+    // Titres affichés : seulement ceux qui se trouvent dans le texte KJV du verset source ; les versets cités
+    // d'un trésor au titre absent du verset vont sous le titre précédent (voir utils/treasureGrouping)
+    const { data: kjvVersion } = await supabase.from('bible_versions').select('id').eq('code', 'KJV').maybeSingle();
+    let kjvText = '';
+    if (kjvVersion?.id) {
+      const { data: kjvRow } = await supabase
+        .from('verse_texts').select('text')
+        .eq('verse_id', sourceVerseId).eq('version_id', kjvVersion.id)
+        .maybeSingle();
+      kjvText = kjvRow?.text || '';
+    }
 
-    treasures.forEach(t => {
-      const availableTranslations = t.treasure_translations || [];
-      
-      console.log('[bibleDb] Treasure', t.id, '- available translations:', availableTranslations.map((tr: any) => ({ langId: tr.language_id, title: tr.title?.substring(0, 30) })));
-      
-      // Langue demandée, sinon anglais
-      const trans = pickTranslation(availableTranslations);
+    const toItem = (tv: any): DbTreasureTargetItem => {
+      const v = tv.verses;
+      const ch = v?.chapters;
+      const bookCode = ch?.books?.code || '';
+      return {
+        reference_code: v?.reference_code || '',
+        book_code: bookCode,
+        book_name: bookNameMap.get(bookCode) || bookCode,
+        chapter: ch?.number || 1,
+        verse_number: v?.verse_number || 1,
+        text: targetTextsMap.get(tv.target_verse_id) || undefined
+      };
+    };
+    const descriptionById = new Map<number, string>();
+    const groups = groupTreasures(
+      treasures.map(t => {
+        const trans = pickTranslation(t.treasure_translations || []);
+        descriptionById.set(t.id, trans?.description || '');
+        return {
+          id: t.id,
+          label: (t as any).reference_label || '',
+          title: trans?.title || '',
+          // Versets cités dans leur ordre d'affichage
+          targets: [...(t.treasure_verses || [])]
+            .sort((a: any, b: any) => (a.display_order ?? 0) - (b.display_order ?? 0) || a.id - b.id)
+            .map(toItem)
+            .filter(item => item.reference_code)
+        };
+      }),
+      kjvText,
+      item => item.reference_code
+    );
 
-      console.log('[bibleDb] Treasure', t.id, '- requested langId:', requestedLangId, 'selected translation:', trans?.title?.substring(0, 30) || 'NONE');
-
-      // Titre trouvé (langue demandée ou anglais), sinon chaîne vide
-      const title = trans?.title || '';
-
-      // Group by title (even if empty)
-      if (!titleGroups.has(title)) {
-        titleGroups.set(title, []);
-      }
-      titleGroups.get(title)!.push(t);
-    });
-
-    console.log('[bibleDb] Title groups:', Array.from(titleGroups.keys()));
-
-    // Convert grouped treasures to array
-    const result: DbTreasureItem[] = [];
-    
-    titleGroups.forEach((group, title) => {
-      if (group.length === 0) return;
-
-      // Merge all target items from treasures in this group
-      const allTargetItems: DbTreasureTargetItem[] = [];
-      const seenRefs = new Set<string>();
-      
-      group.forEach(t => {
-        (t.treasure_verses || []).forEach((tv: any) => {
-          const v = tv.verses;
-          const ch = v?.chapters;
-          const bk = ch?.books;
-          const bookCode = bk?.code || '';
-          const bookName = bookNameMap.get(bookCode) || bookCode;
-          const refCode = v?.reference_code || '';
-          
-          // Avoid duplicates
-          if (!seenRefs.has(refCode)) {
-            seenRefs.add(refCode);
-            allTargetItems.push({
-              reference_code: refCode,
-              book_code: bookCode,
-              book_name: bookName,
-              chapter: ch?.number || 1,
-              verse_number: v?.verse_number || 1,
-              text: targetTextsMap.get(tv.target_verse_id) || undefined
-            });
-          }
-        });
-      });
-
-      // Get description from first treasure in group
-      const description = pickTranslation(group[0]?.treasure_translations || [])?.description || '';
-
-      // Get target references
-      const targetReferences = allTargetItems.map(i => i.reference_code).filter(Boolean);
-
-      result.push({
-        treasure_id: group[0].id, // Use first treasure's ID
-        title,
-        description,
-        target_references: targetReferences,
-        target_items: allTargetItems
-      });
-    });
+    const result: DbTreasureItem[] = groups.map(group => ({
+      treasure_id: group.firstId,
+      title: group.title,
+      description: descriptionById.get(group.firstId) || '',
+      target_references: group.targets.map(i => i.reference_code),
+      target_items: group.targets,
+      entries: group.entries
+        .filter(e => e.targets.length > 0)
+        .map(e => ({ treasure_id: e.id, label: e.label, items: e.targets }))
+    }));
 
     console.log('[bibleDb] Returning', result.length, 'grouped treasures by title');
     result.forEach((tr, i) => {

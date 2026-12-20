@@ -40,3 +40,7 @@ doc/Dictionnaires/*/.cache_*/
 supabase/*.sql
 supabase/.temp/
 supabase/backups/
+
+# Pages du Trésor de l’Écriture (doc/Tresors/extraireTSK.py)
+doc/Tresors/.cache_tsk/
+doc/Tresors/.cache_lots/

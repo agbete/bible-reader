@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { BookSearchSelect } from '@/components/bible/BookSearchSelect';
+import { consecutiveBlocks } from '@/utils/treasureGrouping';
 import { ChapterNavigator } from '@/components/bible/ChapterNavigator';
 import { 
   DbBookItem, 
@@ -108,6 +109,8 @@ export const VerseTreasuresModal: React.FC<VerseTreasuresModalProps> = ({
   const [referenceBookName, setReferenceBookName] = useState<string>('');
   // Thème survolé dans la colonne des trésors : surligné dans le texte du verset
   const [hoveredTheme, setHoveredTheme] = useState<string | null>(null);
+  // Blocs de versets consécutifs dont les autres versets sont affichés (clé : thème | premier verset)
+  const [expandedBlocks, setExpandedBlocks] = useState<Set<string>>(new Set());
   // Noms des livres par langue (clé "languageId|CODE"), pour afficher les livres dans la langue de la version choisie
   const [bookNamesByLanguage, setBookNamesByLanguage] = useState<Map<string, string>>(new Map());
   useEffect(() => {
@@ -121,6 +124,8 @@ export const VerseTreasuresModal: React.FC<VerseTreasuresModalProps> = ({
 
   const [crossReferences, setCrossReferences] = useState<DbCrossReferenceItem[]>([]);
   const [treasures, setTreasures] = useState<DbTreasureItem[]>([]);
+  // Nouveau verset (ou nouvelle version) : les blocs se referment
+  useEffect(() => { setExpandedBlocks(new Set()); }, [treasures]);
   const [loading, setLoading] = useState(false);
 
   // Version selector state
@@ -892,11 +897,21 @@ export const VerseTreasuresModal: React.FC<VerseTreasuresModalProps> = ({
                       );
                     }
 
+                    // Une ligne par trésor, avec le libellé du Trésor de l'Écriture (« Psaume 33:6,9 », « Psaume 102:25-30,40,45 »)
+                    // et le texte du premier verset ; sans libellé enregistré : versets consécutifs en bloc (« Psaumes 6:1-9 »)
+                    const lines = treasure.entries?.length
+                      ? treasure.entries.map(e => ({ items: e.items, label: e.label }))
+                      : consecutiveBlocks(treasure.target_items).map(items => ({ items, label: '' }));
                     return (
                         <div className="space-y-[10px]">
-                          {treasure.target_items.map((target, tIdx) => {
+                          {lines.map(({ items: block, label }, tIdx) => {
+                            const target = block[0];
+                            const lastVerse = block[block.length - 1].verse_number;
                             const matchedBook = booksList.find(b => b.code.toLowerCase() === target.book_code.toLowerCase());
-                            const humanRef = formatHumanReference(target.book_code, target.chapter, target.verse_number, target.book_name);
+                            const firstRef = formatHumanReference(target.book_code, target.chapter, target.verse_number, target.book_name);
+                            const humanRef = label
+                              ? `${firstRef.replace(/\s\d+:\d+$/, '')} ${label}`
+                              : firstRef + (block.length > 1 ? `-${lastVerse}` : '');
 
                             return (
                               <div key={tIdx} className="font-cambria text-[16px] leading-snug">
@@ -913,6 +928,44 @@ export const VerseTreasuresModal: React.FC<VerseTreasuresModalProps> = ({
                                   <span className="block font-bold text-amber-700 dark:text-amber-400">{humanRef}</span>
                                 )}
                                 <p className="text-foreground">{target.text || ''}</p>
+                                {/* Autres versets du bloc : affichés au clic, sous le premier */}
+                                {block.length > 1 && (() => {
+                                  const blockKey = `${index}|${tIdx}`;
+                                  const open = expandedBlocks.has(blockKey);
+                                  return (
+                                    <>
+                                      {open && (
+                                        <div className="mt-1.5 space-y-1.5">
+                                          {block.slice(1).map((next, nIdx) => (
+                                            <p key={`${next.reference_code}-${nIdx}`} className="text-foreground">
+                                              <button
+                                                type="button"
+                                                onClick={() => matchedBook && goToVerse(matchedBook, next.chapter, next.verse_number)}
+                                                className="mr-1 align-super text-[11px] font-bold text-amber-700 dark:text-amber-400 hover:underline"
+                                                title={`Aller à ${formatHumanReference(next.book_code, next.chapter, next.verse_number, next.book_name)}`}
+                                              >
+                                                {/* Numéro du verset ; chapitre:verset quand le chapitre change (« 15:1-18:33 », « 1:11,2:1 ») */}
+                                                {next.chapter === target.chapter ? next.verse_number : `${next.chapter}:${next.verse_number}`}
+                                              </button>
+                                              {next.text || ''}
+                                            </p>
+                                          ))}
+                                        </div>
+                                      )}
+                                      <button
+                                        type="button"
+                                        onClick={() => setExpandedBlocks(prev => {
+                                          const nextSet = new Set(prev);
+                                          if (nextSet.has(blockKey)) nextSet.delete(blockKey); else nextSet.add(blockKey);
+                                          return nextSet;
+                                        })}
+                                        className="mt-0.5 text-[13px] font-semibold text-blue-700 dark:text-blue-400 hover:underline"
+                                      >
+                                        {open ? 'Masquer les autres versets' : `Lire les autres versets (${block.length - 1})`}
+                                      </button>
+                                    </>
+                                  );
+                                })()}
                               </div>
                             );
                           })}
