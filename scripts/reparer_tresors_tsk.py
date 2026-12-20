@@ -78,8 +78,14 @@ def main():
     with open('doc/Tresors/corrections_appliquees.csv', encoding='utf-8-sig', newline='') as f:
         corrections = {(r['verset_principal'], r['reference_du_site']): (r['correction'], r['versets'].split())
                        for r in csv.DictReader(f, delimiter=';')}
+    passages_decales = {}
+    if os.path.exists('doc/Tresors/deplacements_appliques.csv'):
+        with open('doc/Tresors/deplacements_appliques.csv', encoding='utf-8-sig', newline='') as f:
+            passages_decales = {(r['verset_principal'], r['reference']): r['nouveau_verset_principal']
+                                for r in csv.DictReader(f, delimiter=';')}
     with open('doc/Tresors/tsk_site.csv', encoding='utf-8-sig', newline='') as f:
         site = defaultdict(list)
+        deplaces = []
         for r in csv.DictReader(f, delimiter=';'):
             cites = r['versets'].split()
             if (r['verset_source'], r['libelle']) in LIVRES_CORRIGES:
@@ -90,10 +96,26 @@ def main():
             if cle in corrections:
                 if not corrections[cle][0]:
                     continue  # doublon supprimé : la bonne référence est déjà sous le verset
+                if corrections[cle][0].startswith('→'):  # trésor déplacé sous un autre verset principal
+                    deplaces.append((corrections[cle][0][1:], (r['titre'], libelle, cites)))
+                    continue
                 libelle, cites = corrections[cle]
+            cle = (r['verset_source'], f"{cites[0].split('.')[0]} {etiquette(libelle)}" if cites else libelle)
+            if cle in passages_decales:  # passage décalé dans la source : vrai verset principal (vide = doublon supprimé)
+                if passages_decales[cle]:
+                    deplaces.append((passages_decales[cle], (r['titre'], libelle, cites)))
+                continue
             site[r['verset_source']].append((r['titre'], libelle, cites))
+        for cible, ligne in deplaces:  # nouveaux trésors : après ceux du verset
+            site[cible].append(ligne)
     id_verset = {ref: int(vid) for vid, ref in psql_csv('select id, reference_code from verses')}
     kjv = {int(vid): t for vid, t in psql_csv(f'select verse_id, text from verse_texts where version_id = {KJV}')}
+    # Renvois du Treasury (« See on », « See on ver »… ou « See » absent du verset) : supprimés de la base, donc ignorés ici.
+    renvoi = re.compile(r'(?i)^\s*see (on( ch| ver)?|the note on verse|note on|tsk notes on|more on)\W*$')
+    for ref in site:
+        texte = kjv.get(id_verset.get(ref), '')
+        site[ref] = [l for l in site[ref] if not (renvoi.match(l[0]) or (
+            re.fullmatch(r'(?i)\s*see\W*', l[0]) and not re.search(r'(?i)\bsee\b', texte)))]
     base = defaultdict(list)
     for ref, tid, titre, refs in psql_csv(
             "select v.reference_code, t.id, tt.title, coalesce(string_agg(v2.reference_code, ' ' order by tv.display_order, tv.id), '') "
